@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>碳費與碳盤查計算公式速記專頁 | 淨零碳規劃管理師</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        .formula-hero {
+            background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+            border: 1.5px solid rgba(52, 211, 153, 0.55);
+            border-radius: 20px;
+            padding: 1.75rem 2rem;
+            color: #f8fafc;
+            margin-bottom: 2rem;
+            box-shadow: 0 14px 36px rgba(6, 78, 59, 0.3);
+        }
+        .formula-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 1.35rem;
+            margin-bottom: 2.25rem;
+        }
+        .formula-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+        .formula-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.65rem;
+        }
+        .formula-card-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 0;
+        }
+        .formula-badge {
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+        .math-box {
+            background: var(--bg-main);
+            border-left: 4px solid var(--primary);
+            border-radius: var(--radius-sm);
+            padding: 0.85rem 1rem;
+            font-size: 0.96rem;
+            overflow-x: auto;
+        }
+        .pitfall-box {
+            background: var(--accent-light);
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius-sm);
+            padding: 0.75rem 1rem;
+            font-size: 0.88rem;
+            color: var(--text-primary);
+            line-height: 1.55;
+        }
+        .svg-showcase {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2.25rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .calc-panel {
+            background: var(--bg-card);
+            border: 1.5px solid var(--primary);
+            border-radius: var(--radius-lg);
+            padding: 1.75rem;
+            margin-bottom: 2.25rem;
+            box-shadow: var(--shadow-md);
+        }
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0 1.25rem 0;
+        }
+        .calc-field label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 0.35rem;
+        }
+        .calc-field input, .calc-field select {
+            width: 100%;
+            padding: 0.55rem 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            box-sizing: border-box;
+        }
+        .calc-result-box {
+            background: var(--primary-light);
+            border: 1px solid var(--primary);
+            border-radius: var(--radius-md);
+            padding: 1.15rem 1.35rem;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+        .ref-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            margin-top: 0.75rem;
+        }
+        .ref-table th, .ref-table td {
+            border: 1px solid var(--border-color);
+            padding: 0.65rem 0.85rem;
+            text-align: left;
+        }
+        .ref-table th {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">CO₂</div>
+                <div class="logo-text">
+                    <h1>🧮 碳費與碳盤查計算公式速記</h1>
+                    <p>iPAS 淨零碳規劃管理師（初級 & 中級）高頻計算題型全解析</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回考古題系統</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-wrapper" style="display: block; max-width: 1200px; margin: 0 auto; padding: 1.5rem;">
+            <!-- Hero -->
+            <div class="formula-hero">
+                <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.5rem;">
+                    <span style="background: rgba(16, 185, 129, 0.25); border: 1px solid #34d399; color: #a7f3d0; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 999px;">考前必背公式總整理</span>
+                    <span style="background: rgba(245, 158, 11, 0.25); border: 1px solid #fbbf24; color: #fde68a; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 999px;">涵蓋 115 年初級 & 中級歷屆計算題</span>
+                </div>
+                <h2 style="font-size: 1.65rem; font-weight: 800; margin: 0 0 0.5rem 0;">淨零碳盤查量化、碳費扣抵與節能財務決策公式寶典</h2>
+                <p style="margin: 0; color: #d1fae5; font-size: 0.95rem; line-height: 1.6;">
+                    彙整經濟部 iPAS 淨零碳規劃管理師考科最常出現的 <strong>8 大核心計算模型</strong>，搭配<strong>雙層架構 SVG 圖解</strong>與<strong>互動式台灣碳費／碳排試算器</strong>，協助您在考場快速拆解題組與計算題！
+                </p>
+            </div>
+
+            <!-- Dual-Layer SVG Architecture Diagram -->
+            <div class="svg-showcase">
+                <h3 style="margin-top: 0; color: var(--primary); font-size: 1.2rem; display: flex; align-items: center; gap: 0.5rem;">
+                    📐 雙層架構圖解：從「組織碳盤查量化」到「台灣碳費徵收與扣抵邏輯」
+                </h3>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                    上層呈現 ISO 14064-1 活動數據乘以排放係數與 GWP 換算為公噸 $\text{CO}_2\text{e}$ 的標準流程；下層呈現《氣候變遷因應法》碳費免徵額度扣除、優惠費率與減量額度上限（10% / 5%）之計算路徑。
+                </p>
+                <div style="overflow-x: auto;">
+                    <svg viewBox="0 0 980 420" width="100%" style="min-width: 760px; max-height: 440px; display: block; margin: 0 auto;" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gTop" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0%" stop-color="#059669"/>
+                                <stop offset="100%" stop-color="#0284c7"/>
+                            </linearGradient>
+                            <linearGradient id="gBot" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0%" stop-color="#d97706"/>
+                                <stop offset="100%" stop-color="#dc2626"/>
+                            </linearGradient>
+                            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+                            </marker>
+                        </defs>
+
+                        <!-- Layer 1 Container -->
+                        <rect x="10" y="10" width="960" height="175" rx="14" fill="rgba(5, 150, 105, 0.06)" stroke="#059669" stroke-width="1.5"/>
+                        <rect x="10" y="10" width="240" height="30" rx="8" fill="url(#gTop)"/>
+                        <text x="130" y="30" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">第一層：ISO 14064-1 碳盤查量化</text>
+
+                        <!-- Layer 1 Nodes -->
+                        <rect x="30" y="58" width="190" height="105" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+                        <text x="125" y="82" fill="#065f46" font-size="14" font-weight="bold" text-anchor="middle">① 活動數據 (AD)</text>
+                        <text x="125" y="105" fill="#334155" font-size="12" text-anchor="middle">外購電力 (kWh / 度)</text>
+                        <text x="125" y="124" fill="#334155" font-size="12" text-anchor="middle">燃料用量 (公秉 / m³)</text>
+                        <text x="125" y="143" fill="#334155" font-size="12" text-anchor="middle">冷媒填充 / 員工數</text>
+
+                        <line x1="220" y1="110" x2="262" y2="110" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+                        <text x="241" y="102" fill="#059669" font-size="15" font-weight="bold" text-anchor="middle">×</text>
+
+                        <rect x="268" y="58" width="205" height="105" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+                        <text x="370" y="82" fill="#075985" font-size="14" font-weight="bold" text-anchor="middle">② 排放係數 (EF)</text>
+                        <text x="370" y="105" fill="#334155" font-size="12" text-anchor="middle">電力係數 (kgCO₂e/度)</text>
+                        <text x="370" y="124" fill="#334155" font-size="12" text-anchor="middle">燃料熱值 × 碳含量</text>
+                        <text x="370" y="143" fill="#334155" font-size="12" text-anchor="middle">一級實測 &gt; 二級資料庫</text>
+
+                        <line x1="473" y1="110" x2="515" y2="110" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+                        <text x="494" y="102" fill="#0284c7" font-size="15" font-weight="bold" text-anchor="middle">×</text>
+
+                        <rect x="521" y="58" width="185" height="105" rx="10" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+                        <text x="613" y="82" fill="#3730a3" font-size="14" font-weight="bold" text-anchor="middle">③ GWP 換算 ÷ 1000</text>
+                        <text x="613" y="105" fill="#334155" font-size="12" text-anchor="middle">CO₂=1, CH₄, N₂O, HFCs</text>
+                        <text x="613" y="124" fill="#334155" font-size="12" text-anchor="middle">公斤 (kg) → 公噸 (t)</text>
+                        <text x="613" y="143" fill="#dc2626" font-size="11.5" font-weight="bold" text-anchor="middle">※ 登錄至小數點後第 3 位</text>
+
+                        <line x1="706" y1="110" x2="748" y2="110" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+                        <text x="727" y="102" fill="#475569" font-size="15" font-weight="bold" text-anchor="middle">=</text>
+
+                        <rect x="754" y="58" width="195" height="105" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+                        <text x="851" y="82" fill="#065f46" font-size="14" font-weight="bold" text-anchor="middle">總排放量 (tCO₂e)</text>
+                        <text x="851" y="106" fill="#0f172a" font-size="12" text-anchor="middle">Scope 1 + Scope 2</text>
+                        <text x="851" y="126" fill="#059669" font-size="12" font-weight="bold" text-anchor="middle">門檻 ≥ 2.5 萬公噸/年</text>
+                        <text x="851" y="146" fill="#475569" font-size="11.5" text-anchor="middle">進入第二層碳費徵收計算</text>
+
+                        <!-- Connector between Layer 1 and Layer 2 -->
+                        <path d="M 851 163 L 851 196 L 125 196 L 125 225" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+                        <!-- Layer 2 Container -->
+                        <rect x="10" y="210" width="960" height="195" rx="14" fill="rgba(245, 158, 11, 0.06)" stroke="#d97706" stroke-width="1.5"/>
+                        <rect x="10" y="210" width="260" height="30" rx="8" fill="url(#gBot)"/>
+                        <text x="140" y="230" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">第二層：台灣碳費徵收與減量扣抵</text>
+
+                        <!-- Layer 2 Nodes -->
+                        <rect x="30" y="255" width="215" height="130" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+                        <text x="137" y="278" fill="#92400e" font-size="13.5" font-weight="bold" text-anchor="middle">① 收費排放量計算</text>
+                        <text x="137" y="302" fill="#334155" font-size="12" text-anchor="middle">非高碳洩漏事業：</text>
+                        <text x="137" y="320" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">(Scope 1+2) - 2.5 萬噸</text>
+                        <text x="137" y="344" fill="#334155" font-size="12" text-anchor="middle">高碳洩漏風險事業：</text>
+                        <text x="137" y="362" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">(Scope 1+2) × 調整係數</text>
+
+                        <line x1="245" y1="320" x2="285" y2="320" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+                        <text x="265" y="312" fill="#dc2626" font-size="15" font-weight="bold" text-anchor="middle">−</text>
+
+                        <rect x="291" y="255" width="245" height="130" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+                        <text x="413" y="278" fill="#991b1b" font-size="13.5" font-weight="bold" text-anchor="middle">② 減量額度（碳權）扣抵</text>
+                        <text x="413" y="302" fill="#334155" font-size="11.5" text-anchor="middle">• 國內自願減量：上限 10% (1 : 1.2)</text>
+                        <text x="413" y="322" fill="#334155" font-size="11.5" text-anchor="middle">• 國內先期減量：上限 10% (1 : 0.3)</text>
+                        <text x="413" y="342" fill="#334155" font-size="11.5" text-anchor="middle">• 國外減量額度：上限 5% (非高碳洩漏)</text>
+                        <text x="413" y="365" fill="#b45309" font-size="11" font-weight="bold" text-anchor="middle">※ 扣抵上限 = 收費排放量 × 10% (或 5%)</text>
+
+                        <line x1="536" y1="320" x2="576" y2="320" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+                        <text x="556" y="312" fill="#059669" font-size="15" font-weight="bold" text-anchor="middle">×</text>
+
+                        <rect x="582" y="255" width="180" height="130" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+                        <text x="672" y="278" fill="#075985" font-size="13.5" font-weight="bold" text-anchor="middle">③ 適用碳費費率</text>
+                        <text x="672" y="304" fill="#334155" font-size="12" text-anchor="middle">一般費率：300 元/噸</text>
+                        <text x="672" y="326" fill="#059669" font-size="12" font-weight="bold" text-anchor="middle">優惠費率 B：100 元/噸</text>
+                        <text x="672" y="348" fill="#0284c7" font-size="12" font-weight="bold" text-anchor="middle">優惠費率 A：50 元/噸</text>
+                        <text x="672" y="368" fill="#64748b" font-size="11" text-anchor="middle">(須通過自主減量計畫)</text>
+
+                        <line x1="762" y1="320" x2="795" y2="320" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+                        <rect x="801" y="255" width="148" height="130" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+                        <text x="875" y="285" fill="#92400e" font-size="14" font-weight="bold" text-anchor="middle">最終應繳碳費</text>
+                        <text x="875" y="315" fill="#dc2626" font-size="13.5" font-weight="bold" text-anchor="middle">(新臺幣元)</text>
+                        <text x="875" y="342" fill="#475569" font-size="11.5" text-anchor="middle">淨收費排放量</text>
+                        <text x="875" y="360" fill="#475569" font-size="11.5" text-anchor="middle">× 適用費率</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Interactive Taiwan Carbon Fee Calculator -->
+            <div class="calc-panel">
+                <h3 style="margin-top: 0; color: var(--primary); font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem;">
+                    🎛️ 互動式「台灣碳費與碳權扣抵」考題試算器
+                </h3>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0.5rem;">
+                    預設參數為 <strong>115 年第一次中級考科二第 48～50 題</strong>經典題組（A 公司年排 175,000 噸、優惠費率 100 元/噸），可自由調整數值即時驗證計算邏輯：
+                </p>
+                <div class="calc-grid">
+                    <div class="calc-field">
+                        <label>年度 Scope 1 + 2 總排放量（公噸 CO₂e）</label>
+                        <input type="number" id="calc-total-emission" value="175000" min="0" step="1000">
+                    </div>
+                    <div class="calc-field">
+                        <label>事業類型與免徵/調整方式</label>
+                        <select id="calc-leakage-type">
+                            <option value="non_leakage" selected>非高碳洩漏風險事業（扣除 2.5 萬噸免徵額）</option>
+                            <option value="leakage_02">高碳洩漏風險事業（第一期調整係數 0.2）</option>
+                        </select>
+                    </div>
+                    <div class="calc-field">
+                        <label>適用碳費費率（元 / 公噸 CO₂e）</label>
+                        <select id="calc-rate">
+                            <option value="300">一般費率：300 元 / 噸</option>
+                            <option value="100" selected>自主減量優惠費率 B（技術標竿）：100 元 / 噸</option>
+                            <option value="50">自主減量優惠費率 A（行業指定削減率）：50 元 / 噸</option>
+                        </select>
+                    </div>
+                    <div class="calc-field">
+                        <label>減量額度（碳權）扣抵方案</label>
+                        <select id="calc-credit-type">
+                            <option value="none" selected>不採用任何碳權扣抵（第 48 題情境）</option>
+                            <option value="domestic_voluntary">購買 10,000 噸國內自願減量額度（1:1.2，上限 10%）</option>
+                            <option value="early_action">使用先期減量額度扣抵滿上限（1:0.3，上限 10%）</option>
+                            <option value="foreign">購買 10,000 噸認可國外減量額度（上限 5%）</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="calc-result-box" id="calc-output"></div>
+            </div>
+
+            <!-- 8 Core Formulas Grid -->
+            <h3 style="font-size: 1.35rem; font-weight: 800; border-left: 4px solid var(--primary); padding-left: 0.75rem; margin-bottom: 1.25rem; color: var(--text-primary);">
+                📐 八大必考計算公式與考場避坑指南
+            </h3>
+
+            <div class="formula-grid">
+                <!-- Formula 1 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">1. 溫室氣體排放量與再生能源減碳量</h4>
+                        <span class="formula-badge">初級 L12 & 中級考科一</span>
+                    </div>
+                    <div class="math-box">
+                        $$\text{排放量 (tCO}_2\text{e)} = \frac{\text{活動數據} \times \text{排放係數} \times \text{GWP}}{1,000}$$
+                        $$\text{綠電減碳量 (tCO}_2\text{e)} = \frac{\text{取代用電度數 (kWh)} \times \text{電力碳排係數}}{1,000}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>電力排放係數單位通常為 $\text{kgCO}_2\text{e/kWh}$（如 $0.474$ 或 $0.424$），題目問「公噸」時<strong>務必除以 1,000</strong>！依環境部登錄辦法，組織總排放量應計算至<strong>小數點後第三位</strong>（第四位四捨五入）。
+                    </div>
+                </div>
+
+                <!-- Formula 2 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">2. 台灣碳費與減量額度扣抵計算</h4>
+                        <span class="formula-badge">中級考科二必考</span>
+                    </div>
+                    <div class="math-box">
+                        $$\text{收費排放量} = \text{Scope 1+2 排放量} - 25,000\text{ 噸}$$
+                        $$\text{應繳碳費} = (\text{收費排放量} - \text{實際扣抵噸數}) \times \text{費率}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>扣抵上限是依「<strong>收費排放量</strong>（已扣 2.5 萬噸後）」的 10%（國內）或 5%（國外）計算！例如收費排放量 15 萬噸，最多只能扣抵 $15\text{ 萬} \times 10\% = 1.5$ 萬噸。
+                    </div>
+                </div>
+
+                <!-- Formula 3 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">3. 自主減量計畫：標竿削減率公式</h4>
+                        <span class="formula-badge">中級考科二第 2～3 題</span>
+                    </div>
+                    <div class="math-box">
+                        $$\text{須達成削減率} = \frac{\text{基準年排放強度} - \text{目標年指定標竿}}{\text{基準年排放強度}}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>以基準年為分母！例如鋼鐵廠基準年 $0.316\text{ gCO}_2\text{e/Kcal}$，目標標竿 $0.235$，削減率 $= (0.316 - 0.235) / 0.316 \approx 25.63\%$（注意為正值削減率）。
+                    </div>
+                </div>
+
+                <!-- Formula 4 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">4. SBTi 絕對減量與排放強度轉換</h4>
+                        <span class="formula-badge">中級考科一第 2 題</span>
+                    </div>
+                    <div class="math-box">
+                        $$1 - \text{強度削減率} = \frac{1 - \text{絕對減量率}}{1 + \text{產量成長率}}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>若絕對排放須減量 42%（剩 $58\%$），同時產量成長 50%（變 $1.5$ 倍），則目標單位排放強度須降至 $0.58 / 1.5 = 38.67\%$，即<strong>排放強度必須降低約 61.3%</strong>！
+                    </div>
+                </div>
+
+                <!-- Formula 5 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">5. 太陽光電發電量與回收年限估算</h4>
+                        <span class="formula-badge">中級考科一第 41 題</span>
+                    </div>
+                    <div class="math-box">
+                        $$\text{年發電量 (kWh)} = \text{裝置容量 (kW)} \times \text{日照時數} \times 365 \times \text{系統效率}$$
+                        $$\text{回收年限 (年)} = \frac{\text{建置總成本}}{\text{年發電量} \times \text{替代電價}}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>別漏乘 <strong>365 天</strong>與<strong>系統效率（如 75%）</strong>！面積換算容量：$\text{容量 (kW)} = \text{面積 (m}^2) \times \text{單位面積容量 (kW/m}^2)$。
+                    </div>
+                </div>
+
+                <!-- Formula 6 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">6. 投資回收年限 (PB) 與碳費回收年限 (CPP)</h4>
+                        <span class="formula-badge">中級考科一題組常客</span>
+                    </div>
+                    <div class="math-box">
+                        $$\text{淨初始投資} = \text{新設備採購} + \text{安裝試車} - \text{舊設備殘值}$$
+                        $$\text{CPP (年)} = \frac{\text{淨初始投資}}{\text{年節電費} - \text{年增維護費} + (\text{年減碳噸數} \times \text{影子碳價})}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>計算淨初始投資時<strong>必須扣除舊設備處分殘值</strong>；計算年度淨現金流入時須扣除每年新增的維護保養費，並採用企業內部「影子碳價」計算 CPP。
+                    </div>
+                </div>
+
+                <!-- Formula 7 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">7. 淨現值 (NPV) 與折現現值因子</h4>
+                        <span class="formula-badge">中級考科一第 44 題</span>
+                    </div>
+                    <div class="math-box">
+                        $$\text{NPV} = (\text{年度淨現金流入} \times \text{年金現值因子}) - \text{淨初始投資}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>當題目直接給定「$n$ 年期 $r\%$ 現值因子（如 $6.46$）」且每年現金流量固定時，直接將「含碳效益之年淨現金流入 $\times 6.46 - \text{初始投資}$」，$\text{NPV} > 0$ 即具財務可行性。
+                    </div>
+                </div>
+
+                <!-- Formula 8 -->
+                <div class="formula-card">
+                    <div class="formula-card-header">
+                        <h4 class="formula-card-title">8. 設備汰換年節電量與 ESCO 效益分潤</h4>
+                        <span class="formula-badge">中級考科一第 10, 45~47 題</span>
+                    </div>
+                    <div class="math-box">
+                        $$\text{年節電量 (kWh)} = \frac{\text{盞數} \times (W_{\text{舊}} - W_{\text{新}})}{1,000} \times \text{每日時數} \times \text{年運轉天數}$$
+                        $$\text{業主分得效益} = \text{實際總節電費} \times \text{業主分潤比例}$$
+                    </div>
+                    <div class="pitfall-box">
+                        <strong>⚠️ 考場避坑：</strong>瓦特（W）換算為度（kWh）<strong>務必除以 1,000</strong>！ESCO 績效保證合約（ESPC）中，若實際節能效益僅達預估 80%，業主與 ESCO 業者皆依「實際達成效益」按契約比例分配。
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Reference Table -->
+            <div class="svg-showcase">
+                <h3 style="margin-top: 0; color: var(--primary); font-size: 1.2rem;">📊 台灣碳費減量額度扣抵比率與上限速查表</h3>
+                <table class="ref-table">
+                    <thead>
+                        <tr>
+                            <th>減量額度（碳權）類型</th>
+                            <th>扣抵比例（額度 : 收費排放量）</th>
+                            <th>最高扣抵上限</th>
+                            <th>適用對象限制</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>國內自願減量專案額度</strong></td>
+                            <td><strong>1 : 1.2</strong>（買 1 萬噸可抵 1.2 萬噸）</td>
+                            <td>收費排放量之 <strong>10%</strong></td>
+                            <td>全體碳費徵收對象皆適用</td>
+                        </tr>
+                        <tr>
+                            <td><strong>國內先期減量專案額度</strong></td>
+                            <td><strong>1 : 0.3</strong>（買 1 萬噸僅抵 0.3 萬噸）</td>
+                            <td>收費排放量之 <strong>10%</strong></td>
+                            <td>僅限 2025～2026 年過渡期使用</td>
+                        </tr>
+                        <tr>
+                            <td><strong>經環境部認可之國外減量額度</strong></td>
+                            <td><strong>1 : 1</strong></td>
+                            <td>收費排放量之 <strong>5%</strong></td>
+                            <td><strong>僅限「非高碳洩漏風險事業」</strong>（高碳洩漏事業不得使用）</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const getPreferredTheme = () => localStorage.getItem("theme") || "light";
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                if (theme === "dark") {
+                    document.getElementById("sun-icon").classList.remove("hidden");
+                    document.getElementById("moon-icon").classList.add("hidden");
+                } else {
+                    document.getElementById("sun-icon").classList.add("hidden");
+                    document.getElementById("moon-icon").classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const cur = document.documentElement.getAttribute("data-theme");
+                setTheme(cur === "dark" ? "light" : "dark");
+            });
+
+            const elTotal = document.getElementById("calc-total-emission");
+            const elLeak = document.getElementById("calc-leakage-type");
+            const elRate = document.getElementById("calc-rate");
+            const elCredit = document.getElementById("calc-credit-type");
+            const elOut = document.getElementById("calc-output");
+
+            const runCalc = () => {
+                const total = Math.max(0, parseFloat(elTotal.value) || 0);
+                const leakType = elLeak.value;
+                const rate = parseFloat(elRate.value) || 100;
+                const creditType = elCredit.value;
+
+                let chargeable = 0;
+                let baseDesc = "";
+                if (leakType === "non_leakage") {
+                    chargeable = Math.max(0, total - 25000);
+                    baseDesc = `${total.toLocaleString()} - 25,000（免徵額度）= ${chargeable.toLocaleString()} 公噸 CO₂e`;
+                } else {
+                    chargeable = total * 0.2;
+                    baseDesc = `${total.toLocaleString()} × 0.2（高碳洩漏第一期調整係數）= ${chargeable.toLocaleString()} 公噸 CO₂e`;
+                }
+
+                let deductible = 0;
+                let creditDesc = "無扣抵（0 公噸）";
+                if (creditType === "domestic_voluntary") {
+                    const maxCap = chargeable * 0.10;
+                    const rawDeduct = 10000 * 1.2;
+                    deductible = Math.min(maxCap, rawDeduct);
+                    creditDesc = `購買 10,000 噸 × 1.2 = 12,000 噸（未超過 10% 上限 ${maxCap.toLocaleString()} 噸，全數認列 ${deductible.toLocaleString()} 噸）`;
+                } else if (creditType === "early_action") {
+                    const maxCap = chargeable * 0.10;
+                    deductible = maxCap;
+                    const needed = Math.ceil(maxCap / 0.3);
+                    creditDesc = `上限 10% = ${maxCap.toLocaleString()} 噸（因折算率 1:0.3，需持有 ${needed.toLocaleString()} 噸先期額度）`;
+                } else if (creditType === "foreign") {
+                    if (leakType !== "non_leakage") {
+                        deductible = 0;
+                        creditDesc = "⚠️ 高碳洩漏風險事業依法不得使用國外減量額度（扣抵 0 噸）";
+                    } else {
+                        const maxCap = chargeable * 0.05;
+                        deductible = Math.min(maxCap, 10000);
+                        creditDesc = `上限 5% = ${maxCap.toLocaleString()} 噸，購買 10,000 噸實際僅能扣抵 ${deductible.toLocaleString()} 噸`;
+                    }
+                }
+
+                const netEmission = Math.max(0, chargeable - deductible);
+                const feeNTD = netEmission * rate;
+                const feeWan = feeNTD / 10000;
+
+                elOut.innerHTML = `
+                    <div><strong>① 收費排放量：</strong>${baseDesc}</div>
+                    <div><strong>② 減量額度扣抵：</strong>${creditDesc}</div>
+                    <div><strong>③ 淨應繳費排放量：</strong>${chargeable.toLocaleString()} - ${deductible.toLocaleString()} = <strong>${netEmission.toLocaleString()} 公噸 CO₂e</strong></div>
+                    <div style="margin-top: 0.45rem; font-size: 1.08rem; color: var(--primary);">
+                        <strong>💰 應繳碳費總額：</strong>${netEmission.toLocaleString()} 噸 × ${rate} 元/噸 = <strong>新臺幣 ${feeNTD.toLocaleString()} 元（${feeWan.toLocaleString()} 萬元）</strong>
+                    </div>
+                `;
+            };
+
+            [elTotal, elLeak, elRate, elCredit].forEach(el => el.addEventListener("input", runCalc));
+            runCalc();
+        });
+    </script>
+</body>
+</html>

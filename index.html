@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>淨零碳規劃管理師 考古題學習系統（初級 & 中級）</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true,
+                processEnvironments: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+            },
+            startup: {
+                ready: () => {
+                    MathJax.startup.defaultReady();
+                    MathJax.startup.promise.then(() => {
+                        if (window.typesetMath) {
+                            window.typesetMath();
+                        }
+                    });
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo-section" id="btn-home">
+                <div class="logo-icon">CO₂</div>
+                <div class="logo-text">
+                    <h1>🌱 淨零碳規劃管理師 考古題</h1>
+                    <p>iPAS 初級 & 中級能力鑑定互動式研習系統（500 題完整收錄）</p>
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <label class="switch-container" id="mode-toggle-wrapper">
+                    <span>背題模式</span>
+                    <div class="switch">
+                        <input type="checkbox" id="mode-toggle">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+                
+                <button class="btn btn-secondary" id="btn-jump-syllabus" style="color: #059669; font-weight: 700;">📋 評鑑大綱與勘誤表</button>
+                <a href="full_guide_reader.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #0284c7; font-weight: 700;">📚 指引完整章節精讀</a>
+                <a href="study_guide_notes.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #7c3aed; font-weight: 700;">📖 學習指引速記</a>
+                <a href="study_guide_notes.html?cat=mid1" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #2563eb; font-weight: 700;">⚡ 中級一速記</a>
+                <a href="study_guide_notes.html?cat=mid2" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #059669; font-weight: 700;">⚡ 中級二速記</a>
+                <a href="study_guide_notes.html?cat=pri1" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #8b5cf6; font-weight: 700;">⚡ 初級一速記</a>
+                <a href="study_guide_notes.html?cat=pri2" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #ec4899; font-weight: 700;">⚡ 初級二速記</a>
+                <a href="formula_notes.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #d97706; font-weight: 700;">🧮 公式速記</a>
+                <button class="btn btn-secondary" id="btn-toggle-view">📚 淨零碳百科</button>
+                <a href="https://echomanrido.github.io/wugu_mechatronics_AI/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #0284c7; font-weight: 700;">🤖 智慧機電 AI ↗</a>
+                <a href="https://echomanrido.github.io/ipas-ai-mid-exam/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #7c3aed; font-weight: 700;">👑 iPAS AI 考古題 ↗</a>
+                <a href="https://echomanrido.github.io/ipas-ai-note/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #db2777; font-weight: 700;">📝 AI 學習筆記 ↗</a>
+                
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+                
+                <button class="btn btn-secondary hidden" id="btn-back-landing">返回大綱</button>
+            </div>
+        </header>
+
+        <!-- Main Wrapper -->
+        <main class="main-wrapper">
+            <!-- SUBJECT SELECTOR (LANDING PAGE) -->
+            <section class="landing-panel" id="landing-panel">
+                <!-- 精選推薦外部學習系統傳送門看板（對照參考設計 3 卡片版） -->
+                <div style="width: 100%; margin: 0 0 1.75rem 0;">
+                    <style>
+                        .ext-portal-box {
+                            background: linear-gradient(135deg, #0b1f3a 0%, #112d58 48%, #182046 100%);
+                            border: 1.5px solid rgba(56, 189, 248, 0.6);
+                            border-radius: 20px;
+                            padding: 1.35rem 1.65rem;
+                            box-shadow: 0 16px 40px rgba(2, 6, 23, 0.45), 0 0 28px rgba(14, 165, 233, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+                            color: #f8fafc;
+                            position: relative;
+                            overflow: hidden;
+                            text-align: left;
+                        }
+                        .ext-portal-box::before {
+                            content: '';
+                            position: absolute;
+                            top: 0; left: 0; right: 0; height: 3px;
+                            background: linear-gradient(90deg, #38bdf8, #a855f7, #ec4899, #10b981);
+                        }
+                        .ext-portal-hdr {
+                            display: flex;
+                            align-items: center;
+                            gap: 0.95rem;
+                            margin-bottom: 1.15rem;
+                        }
+                        .ext-portal-hdr-icon {
+                            width: 42px;
+                            height: 42px;
+                            border-radius: 12px;
+                            background: linear-gradient(135deg, #0284c7 0%, #06b6d4 100%);
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            box-shadow: 0 0 16px rgba(6, 182, 212, 0.6);
+                            color: #ffffff;
+                            flex-shrink: 0;
+                        }
+                        .ext-portal-grid {
+                            display: grid;
+                            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+                            gap: 1.1rem;
+                            width: 100%;
+                        }
+                        .ext-card-link {
+                            background: linear-gradient(145deg, rgba(13, 31, 60, 0.9) 0%, rgba(20, 44, 84, 0.92) 100%);
+                            border: 1.5px solid rgba(56, 189, 248, 0.35);
+                            border-radius: 16px;
+                            padding: 1.15rem 1.25rem;
+                            display: flex;
+                            align-items: flex-start;
+                            gap: 0.95rem;
+                            text-decoration: none;
+                            color: inherit;
+                            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+                            box-shadow: 0 6px 18px rgba(2, 6, 23, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+                        }
+                        .ext-card-link:hover {
+                            transform: translateY(-3px);
+                            border-color: #38bdf8;
+                            background: linear-gradient(145deg, rgba(20, 48, 92, 0.96) 0%, rgba(30, 64, 118, 0.96) 100%);
+                            box-shadow: 0 12px 28px rgba(2, 6, 23, 0.55), 0 0 22px rgba(56, 189, 248, 0.32);
+                        }
+                        .ext-card-link.card-purple {
+                            border-color: rgba(168, 85, 247, 0.45);
+                        }
+                        .ext-card-link.card-purple:hover {
+                            border-color: #c084fc;
+                            box-shadow: 0 12px 28px rgba(2, 6, 23, 0.55), 0 0 22px rgba(168, 85, 247, 0.35);
+                        }
+                        .ext-card-link.card-pink {
+                            border-color: rgba(236, 72, 153, 0.45);
+                        }
+                        .ext-card-link.card-pink:hover {
+                            border-color: #f472b6;
+                            box-shadow: 0 12px 28px rgba(2, 6, 23, 0.55), 0 0 22px rgba(236, 72, 153, 0.35);
+                        }
+                        .ext-icon-box {
+                            width: 48px;
+                            height: 48px;
+                            border-radius: 13px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            flex-shrink: 0;
+                            color: #ffffff;
+                        }
+                    </style>
+
+                    <div class="ext-portal-box">
+                        <div class="ext-portal-hdr">
+                            <div class="ext-portal-hdr-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 3px;">
+                                    <span style="font-size: 1.15rem; font-weight: 800; color: #ffffff;">精選推薦外部學習系統</span>
+                                    <span style="background: linear-gradient(135deg, #0284c7, #38bdf8); border: 1px solid #7dd3fc; color: #ffffff; font-size: 0.74rem; font-weight: 800; padding: 2px 9px; border-radius: 14px;">外鏈推薦</span>
+                                </div>
+                                <div style="font-size: 0.85rem; color: #bfdbfe;">智慧機電 AI 控制課程實務・iPAS AI 應用規劃師完整考古題研習系統 / 精選筆記精華</div>
+                            </div>
+                        </div>
+
+                        <div class="ext-portal-grid">
+                            <!-- Link 1: 智慧機電 AI 實務控制課程 -->
+                            <a href="https://echomanrido.github.io/wugu_mechatronics_AI/index.html" target="_blank" rel="noopener noreferrer" class="ext-card-link">
+                                <div class="ext-icon-box" style="background: linear-gradient(135deg, #06b6d4 0%, #0284c7 100%); box-shadow: 0 0 18px rgba(6, 182, 212, 0.55);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="18" cy="5" r="3"></circle>
+                                        <circle cx="6" cy="12" r="3"></circle>
+                                        <circle cx="18" cy="19" r="3"></circle>
+                                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                    </svg>
+                                </div>
+                                <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.42rem;">
+                                    <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;">
+                                        <span style="font-size: 1.02rem; font-weight: 800; color: #ffffff;">智慧機電 AI 實務控制課程</span>
+                                        <span style="background: rgba(6, 182, 212, 0.22); border: 1.5px solid #22d3ee; color: #22d3ee; font-size: 0.72rem; font-weight: 800; padding: 2px 8px; border-radius: 10px;">Node-RED &amp; C#</span>
+                                    </div>
+                                    <div style="font-size: 0.84rem; color: #e2e8f0; line-height: 1.45;">教學大綱與目標・智慧機電控制・8大分組實戰儀表板</div>
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 0.2rem; gap: 0.5rem;">
+                                        <span style="font-size: 0.76rem; color: #38bdf8; font-weight: 600; font-family: ui-monospace, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">echomanrido.github.io/wugu_mechatronics_AI</span>
+                                        <span style="background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.5); color: #7dd3fc; font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: 8px; white-space: nowrap;">進入課程 ➔</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <!-- Link 2: iPAS AI 應用規劃師 (中級) 考古題系統 -->
+                            <a href="https://echomanrido.github.io/ipas-ai-mid-exam/index.html" target="_blank" rel="noopener noreferrer" class="ext-card-link card-purple">
+                                <div class="ext-icon-box" style="background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%); box-shadow: 0 0 18px rgba(139, 92, 246, 0.55);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M5 16L3 5L8.5 10L12 4L15.5 10L21 5L19 16H5M19 19C19 19.6 18.6 20 18 20H6C5.4 20 5 19.6 5 19V18H19V19Z"/>
+                                    </svg>
+                                </div>
+                                <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.42rem;">
+                                    <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;">
+                                        <span style="font-size: 1.02rem; font-weight: 800; color: #ffffff;">iPAS AI 應用規劃師考古題系統</span>
+                                        <span style="background: rgba(234, 179, 8, 0.22); border: 1.5px solid #facc15; color: #fde047; font-size: 0.72rem; font-weight: 800; padding: 2px 8px; border-radius: 10px;">👑 AI 學習王</span>
+                                    </div>
+                                    <div style="font-size: 0.84rem; color: #e2e8f0; line-height: 1.45;">初級與中級互動考古題研習・背題模式・考點速記・技術百科</div>
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 0.2rem; gap: 0.5rem;">
+                                        <span style="font-size: 0.76rem; color: #c084fc; font-weight: 600; font-family: ui-monospace, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">echomanrido.github.io/ipas-ai-mid-exam</span>
+                                        <span style="background: rgba(168, 85, 247, 0.25); border: 1px solid rgba(192, 132, 252, 0.5); color: #e9d5ff; font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: 8px; white-space: nowrap;">開始刷題 ➔</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <!-- Link 3: iPAS AI 學習筆記精華 -->
+                            <a href="https://echomanrido.github.io/ipas-ai-note/" target="_blank" rel="noopener noreferrer" class="ext-card-link card-pink">
+                                <div class="ext-icon-box" style="background: linear-gradient(135deg, #ec4899 0%, #d946ef 100%); box-shadow: 0 0 18px rgba(236, 72, 153, 0.55);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                    </svg>
+                                </div>
+                                <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.42rem;">
+                                    <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;">
+                                        <span style="font-size: 1.02rem; font-weight: 800; color: #ffffff;">iPAS AI 學習筆記精華</span>
+                                        <span style="background: rgba(236, 72, 153, 0.22); border: 1.5px solid #f472b6; color: #f9a8d4; font-size: 0.72rem; font-weight: 800; padding: 2px 8px; border-radius: 10px;">筆記精華</span>
+                                    </div>
+                                    <div style="font-size: 0.84rem; color: #e2e8f0; line-height: 1.45;">官方指引精華速記・關鍵考點提煉・實戰核心概念全面整理</div>
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 0.2rem; gap: 0.5rem;">
+                                        <span style="font-size: 0.76rem; color: #f472b6; font-weight: 600; font-family: ui-monospace, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">echomanrido.github.io/ipas-ai-note</span>
+                                        <span style="background: rgba(236, 72, 153, 0.25); border: 1px solid rgba(244, 114, 182, 0.5); color: #fbcfe8; font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: 8px; white-space: nowrap;">前往筆記 ➔</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flagship Portal Banner -->
+                <div style="width: 100%; margin: 0 0 2rem 0;">
+                    <div style="background: linear-gradient(135deg, #064e3b 0%, #065f46 45%, #0f172a 100%); border: 1.5px solid rgba(52, 211, 153, 0.65); border-radius: 20px; padding: 1.5rem 1.75rem; box-shadow: 0 16px 40px rgba(6, 78, 59, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.2); color: #f8fafc; position: relative; overflow: hidden;">
+                        <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #34d399, #38bdf8, #a7f3d0, #eab308);"></div>
+                        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem;">
+                            <div style="display: flex; align-items: flex-start; gap: 1.25rem; flex: 1; min-width: 300px;">
+                                <div style="width: 58px; height: 58px; border-radius: 16px; background: linear-gradient(135deg, #10b981, #0284c7); display: flex; align-items: center; justify-content: center; font-size: 1.85rem; box-shadow: 0 8px 20px rgba(16, 185, 129, 0.45); flex-shrink: 0;">
+                                    🌍
+                                </div>
+                                <div>
+                                    <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.4rem;">
+                                        <h3 style="font-size: 1.35rem; font-weight: 800; margin: 0; color: #ffffff;">經濟部 iPAS 淨零碳規劃管理師 完整題庫與學習指引</h3>
+                                        <span style="background: rgba(16, 185, 129, 0.25); border: 1px solid rgba(52, 211, 153, 0.6); color: #a7f3d0; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 9999px;">115 年官方公告試題</span>
+                                        <span style="background: rgba(56, 189, 248, 0.25); border: 1px solid rgba(56, 189, 248, 0.6); color: #bae6fd; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 9999px;">10 科 500 題全收錄</span>
+                                    </div>
+                                    <p style="font-size: 0.92rem; color: #d1fae5; margin: 0 0 0.75rem 0; line-height: 1.6;">
+                                        整合初級（115 年第 1～3 次）與中級（115 年第 1～2 次）官方公告試題，完整支援<strong>單選題、中級多選題互動勾選、情境題組閱讀</strong>，並對齊《114 初級 / 115.02 中級學習指引》與官方勘誤表建立知識百科。
+                                    </p>
+                                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                                        <span style="background: rgba(16, 185, 129, 0.2); border: 1px solid rgba(52, 211, 153, 0.5); color: #6ee7b7; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px;">⚙️ 中級 4 科（200 題・含複選與題組）</span>
+                                        <span style="background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.5); color: #7dd3fc; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px;">🎓 初級 6 科（300 題）</span>
+                                        <span style="background: rgba(234, 179, 8, 0.2); border: 1px solid rgba(234, 179, 8, 0.5); color: #fde047; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px;">📘 11 大核心考點百科 + 勘誤修正</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="flex-shrink: 0; display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-end;">
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; justify-content: flex-end;">
+                                    <a href="formula_notes.html" class="btn" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #ffffff; text-decoration: none; font-size: 0.95rem; font-weight: 800; padding: 0.85rem 1.35rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.45rem; box-shadow: 0 6px 20px rgba(217, 119, 6, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">
+                                        🧮 碳費與盤查公式速記 ➔
+                                    </a>
+                                    <button id="btn-banner-wiki" class="btn" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; font-size: 0.95rem; font-weight: 800; padding: 0.85rem 1.35rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.45rem; box-shadow: 0 6px 20px rgba(5, 150, 105, 0.45); border: 1px solid rgba(255, 255, 255, 0.2);">
+                                        瀏覽淨零碳知識百科 ➔
+                                    </button>
+                                </div>
+                                <span style="font-size: 0.75rem; color: #a7f3d0;">支援背題模式 • 錯題篩選 • 互動式碳費試算與公式圖解</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="landing-title">淨零碳規劃管理師能力鑑定考古題系統</h2>
+                <p class="landing-desc">選擇下方任一官方指引速記模組或歷屆考科，即可進行重點導讀、模擬測驗或切換右上角「背題模式」直接檢視官方解答與學習指引出處。</p>
+
+                <!-- Official Study Guide & Quick Notes Feature Cards (Reference Style) -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; width: 100%; margin: 1.25rem 0 2rem 0;">
+                    <!-- Card 0: Full Official Guide Reader -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #0284c7; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>📚</span> 官方學習指引：四冊 35 章節完整內容精讀本
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                完整收錄初級（L11/L12）與中級（考科一/考科二）四冊官方教材共 35 個章節完整內文導讀、關鍵字螢光標記，並附 346 題官方隨堂演練與詳解。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="full_guide_reader.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #0284c7; border-color: #0284c7; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入完整章節導讀 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 1: Full Study Guide + Errata -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #7c3aed; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>📖</span> 官方學習指引：全科目精華導讀與勘誤特輯
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                深度提煉自官方學習指引四冊與 115.02 勘誤表。涵蓋 CCGTs 縮寫勘誤、鈉離子電池特性、自然碳匯最長 40 年修正、IFRS 永續揭露時程與歷屆真題直達。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #7c3aed; border-color: #7c3aed; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入學習指引速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Middle Subject 1 -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #2563eb; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：中級 考科一（節能減碳技術實務）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋 BAU 基準線與碳排熱區 80/20 法則、NPV/IRR/CPP 財務決策、HVAC/空壓變頻節能、ESCO 合約、ISO 50001 EnPI 與 CPPA/T-REC 綠電採購。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=mid1" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #2563eb; border-color: #2563eb; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入中級一考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Middle Subject 2 -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #059669; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：中級 考科二（碳管理制度實務）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋氣候變遷因應法與碳費三子法、GRI/SASB/IFRS S1-S2、SBTi 1.5°C、TCFD/TNFD、碳權交易所規則、BECCS/DAC 負碳與 Scope 3 供應鏈議合。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=mid2" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #059669; border-color: #059669; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入中級二考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Formula & Carbon Fee Calculator -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #d97706; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>🧮</span> 碳費與盤查計算公式寶典（含互動式試算器）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                彙整 8 大必考計算公式、雙層架構 SVG 圖解、台灣碳費免徵與減量額度扣抵比率表，並內建可即時驗證歷屆題組的碳費試算器。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="formula_notes.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #d97706; border-color: #d97706; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入計算公式速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Primary Subject 1 (L11) -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #8b5cf6; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：初級 科目一（L11 基礎概論）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋 UNFCCC / 京都議定書 / 巴黎協定、COP28/29/30 重點決議、CBDR-RC 原則、歐盟 CBAM 碳關稅、臺灣 2050 淨零路徑與 ISO 14068-1 碳中和標準。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=pri1" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #8b5cf6; border-color: #8b5cf6; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入初級一考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Primary Subject 2 (L12) -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #ec4899; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：初級 科目二（L12 盤查規範）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋 ISO 14064-1 組織邊界三法與六大類別、登錄小數點第三位規則、ISO 14067 產品碳足跡、搖籃到墳墓/大門、PCR 規則與 LCA 四階段評估。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=pri2" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #ec4899; border-color: #ec4899; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入初級二考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3 style="font-size: 1.35rem; font-weight: 700; text-align: left; width: 100%; margin: 1.5rem 0 1rem 0; border-left: 4px solid var(--primary); padding-left: 0.75rem; color: var(--text-primary);">
+                    ⚙️ 中級能力鑑定考古題（四科・含單選、複選與題組）
+                </h3>
+                <div class="subjects-grid">
+                    <div class="subject-card" data-subject="middle_115_1_1">
+                        <span class="subject-tag ">第一科</span>
+                        <h3 class="subject-name">115 年第一次 節能減碳技術實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 04 月 11 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_1_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="middle_115_1_2">
+                        <span class="subject-tag ml-tag">第二科</span>
+                        <h3 class="subject-name">115 年第一次 碳管理制度實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 04 月 11 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_1_2">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="middle_115_2_1">
+                        <span class="subject-tag ">第一科</span>
+                        <h3 class="subject-name">115 年第二次 節能減碳技術實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 22 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_2_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="middle_115_2_2">
+                        <span class="subject-tag ml-tag">第二科</span>
+                        <h3 class="subject-name">115 年第二次 碳管理制度實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 22 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_2_2">未開始</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 1.35rem; font-weight: 700; text-align: left; width: 100%; margin: 2rem 0 1rem 0; border-left: 4px solid var(--accent); padding-left: 0.75rem; color: var(--text-primary);">
+                    🎓 初級能力鑑定考古題（六科・L11 基礎概論 & L12 盤查規範）
+                </h3>
+                <div class="subjects-grid">
+                    <div class="subject-card" data-subject="primary_115_1_1">
+                        <span class="subject-tag ">第一科 (L11)</span>
+                        <h3 class="subject-name">115 年第一次 淨零碳規劃管理基礎概論</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 05 月 16 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_1_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_1_2">
+                        <span class="subject-tag ml-tag">第二科 (L12)</span>
+                        <h3 class="subject-name">115 年第一次 淨零碳盤查規範與程序概要</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 05 月 16 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_1_2">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_2_1">
+                        <span class="subject-tag ">第一科 (L11)</span>
+                        <h3 class="subject-name">115 年第二次 淨零碳規劃管理基礎概論</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 15 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_2_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_2_2">
+                        <span class="subject-tag ml-tag">第二科 (L12)</span>
+                        <h3 class="subject-name">115 年第二次 淨零碳盤查規範與程序概要</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 15 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_2_2">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_3_1">
+                        <span class="subject-tag ">第一科 (L11)</span>
+                        <h3 class="subject-name">115 年第三次 淨零碳規劃管理基礎概論</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 11 月 07 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_3_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_3_2">
+                        <span class="subject-tag ml-tag">第二科 (L12)</span>
+                        <h3 class="subject-name">115 年第三次 淨零碳盤查規範與程序概要</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 11 月 07 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_3_2">未開始</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="btn btn-secondary" id="btn-clear-all" style="margin-top: 1.75rem; color: var(--error)">
+                    🗑️ 清除所有答題紀錄
+                </button>
+            </section>
+
+            <!-- PRACTICE CONTAINER -->
+            <section class="practice-container" id="practice-container">
+                <!-- Question Sidebar -->
+                <aside class="question-sidebar">
+                    <div class="sidebar-header">
+                        <h3 class="sidebar-title" id="sidebar-subject-title">學科名稱</h3>
+                        <div class="progress-container">
+                            <div class="stats-row" style="margin-bottom: 0.25rem;">
+                                <span>測驗進度</span>
+                                <span id="progress-percent">0%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" id="progress-bar"></div>
+                            </div>
+                        </div>
+                        <div class="stats-row">
+                            <div class="stats-item">答對: <span id="stat-correct" style="color: var(--success)">0</span></div>
+                            <div class="stats-item">答錯: <span id="stat-incorrect" style="color: var(--error)">0</span></div>
+                            <div class="stats-item">未答: <span id="stat-unanswered">50</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-header" style="padding-bottom: 0.5rem; border-bottom: none;">
+                        <input type="text" class="search-input" id="search-input" placeholder="搜尋題目關鍵字或考點...">
+                        <div class="filter-row">
+                            <button class="btn btn-secondary btn-icon" id="btn-filter-all" title="顯示所有題目" style="flex: 1; padding: 0.25rem 0.5rem; font-size: 0.75rem; background-color: var(--primary-light); color: var(--primary); border-color: var(--primary);">全部</button>
+                            <button class="btn btn-secondary btn-icon" id="btn-filter-wrong" title="僅顯示答錯題目" style="flex: 1; padding: 0.25rem 0.5rem; font-size: 0.75rem;">僅錯題</button>
+                        </div>
+                    </div>
+                    
+                    <div class="questions-grid-wrapper">
+                        <div class="questions-grid" id="questions-grid"></div>
+                    </div>
+                    
+                    <div class="sidebar-footer">
+                        <button class="btn btn-secondary" id="btn-reset-current" style="width: 100%; font-size: 0.8rem;">重置本科目紀錄</button>
+                    </div>
+                </aside>
+
+                <!-- Workspace content -->
+                <div class="workspace-area">
+                    <div class="nav-breadcrumb-wrapper">
+                        <div class="nav-breadcrumb">
+                            <a id="breadcrumb-home">首頁</a> &gt; <span id="breadcrumb-subject">當前學科</span> &gt; <span>第 <span id="current-q-index">1</span> 題</span>
+                        </div>
+                        <div class="quick-jump-container">
+                            <label for="jump-question-select" class="quick-jump-label">🎯 跳至：</label>
+                            <select id="jump-question-select" class="jump-select" aria-label="選擇題目跳轉"></select>
+                            <button class="btn btn-secondary btn-mobile-sheet" id="btn-mobile-sheet-toggle" title="開啟題號清單">📋 題號清單</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Question Card -->
+                    <div class="card" id="question-card">
+                        <div class="question-header">
+                            <span class="q-badge" id="question-number-badge">Question 1</span>
+                            <span class="q-type-badge" id="question-type-badge" style="display: none;">複選題</span>
+                            <span class="q-badge" id="question-ml-method-badge" style="background-color: var(--primary-light); color: var(--primary); display: none;">ISO 14064-1</span>
+                        </div>
+
+                        <!-- Group Question Context Box -->
+                        <div class="group-context-box" id="group-context-box" style="display: none;">
+                            <div class="group-context-title">📄 題組共用情境說明</div>
+                            <div id="group-context-text"></div>
+                        </div>
+
+                        <div class="question-text" id="question-text">讀取中...</div>
+                        
+                        <div class="options-list" id="options-list"></div>
+
+                        <!-- Multi-select Confirm Bar -->
+                        <div class="multi-submit-bar" id="multi-submit-bar" style="display: none;">
+                            <span style="font-size: 0.88rem; font-weight: 600; color: var(--primary);">☑️ 本題為複選題，請勾選所有正確選項後送出</span>
+                            <button class="btn btn-primary" id="btn-submit-multi">確認送出答案</button>
+                        </div>
+
+                        <!-- Link to Wiki page -->
+                        <div id="algo-wiki-link-container" style="margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px dashed var(--border-color); display: none;">
+                            <a id="algo-wiki-link" style="color: var(--primary); font-weight: 600; font-size: 0.9rem; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                📖 補充百科：深入了解 <span id="algo-wiki-name">核心考點</span> 詳細規範 &gt;
+                            </a>
+                        </div>
+                        
+                        <!-- Nav buttons -->
+                        <div class="nav-actions">
+                            <button class="btn btn-secondary" id="btn-prev-q">⬅️ 上一題</button>
+                            <div class="nav-jump-center">
+                                <span>第</span>
+                                <select id="nav-jump-select" class="nav-jump-select" aria-label="切換題號"></select>
+                                <span>/ <span id="nav-total-q">50</span> 題</span>
+                            </div>
+                            <button class="btn btn-primary" id="btn-next-q">下一題 ➡️</button>
+                        </div>
+                    </div>
+
+                    <!-- Explanation Panel -->
+                    <div class="explanation-panel" id="explanation-panel">
+                        <div class="result-banner" id="result-banner">
+                            <span id="result-icon">✓</span> <span id="result-text">回答正確！</span>
+                        </div>
+                        
+                        <h3 class="panel-title">💡 答案與解析</h3>
+                        <div class="explanation-text" id="explanation-text" style="white-space: pre-line;"></div>
+                        
+                        <div class="section-divider"></div>
+                        
+                        <!-- Core Concept Details -->
+                        <div class="method-box">
+                            <div class="method-header">
+                                <span class="method-name" id="method-name">核心考點</span>
+                                <span class="q-badge" style="background-color: var(--primary); color: white;">官方指引重點</span>
+                            </div>
+                            <div class="method-explanation" id="method-explanation"></div>
+                        </div>
+
+                        <!-- Comparison Section -->
+                        <div class="method-box" id="comparison-box" style="background-color: var(--accent-light); border-left-color: var(--accent);">
+                            <div class="method-header">
+                                <span class="method-name" style="color: var(--accent);">⚖️ 制度與標準對比</span>
+                                <span class="q-badge" style="background-color: var(--accent); color: white;">觀念釐清</span>
+                            </div>
+                            <div class="method-explanation" id="comparison-explanation" style="white-space: pre-wrap;"></div>
+                        </div>
+
+                        <!-- Knowledge Card Section -->
+                        <h3 class="panel-title">📚 知識擴充圖卡</h3>
+                        <div class="card" style="padding: 1.75rem; margin-bottom: 2rem;">
+                            <div style="margin-bottom: 1.5rem;">
+                                <h4 style="font-size: 0.9rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--primary); display: flex; align-items: center; gap: 0.25rem;">
+                                    🏷️ 核心關鍵字 (Keywords)
+                                </h4>
+                                <div class="tag-container" id="keywords-tags"></div>
+                            </div>
+                            
+                            <div style="margin-bottom: 1.5rem;">
+                                <h4 style="font-size: 0.9rem; font-weight: 700; margin-bottom: 0.6rem; color: #7c3aed; display: flex; align-items: center; gap: 0.25rem;">
+                                    🧠 延伸規範與考點 (Extended Concepts)
+                                </h4>
+                                <div id="extended-tech-list"></div>
+                            </div>
+                            
+                            <div>
+                                <h4 style="font-size: 0.9rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--accent); display: flex; align-items: center; gap: 0.25rem;">
+                                    📖 相關領域術語 (Terminology)
+                                </h4>
+                                <div class="tag-container" id="terminology-tags"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Examples section -->
+                        <h3 class="panel-title">🏭 企業減碳與盤查實務案例</h3>
+                        <div class="examples-grid" id="examples-grid">
+                            <div class="example-card">
+                                <h4 class="example-title" id="example1-title">實務案例一</h4>
+                                <p class="example-content" id="example1-content"></p>
+                            </div>
+                            <div class="example-card">
+                                <h4 class="example-title" id="example2-title">實務案例二</h4>
+                                <p class="example-content" id="example2-content"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WIKI CONTAINER -->
+            <section class="practice-container" id="wiki-container" style="display: none;">
+                <aside class="question-sidebar">
+                    <div class="sidebar-header">
+                        <h3 class="sidebar-title">📚 淨零碳知識百科</h3>
+                        <p style="font-size: 0.75rem; color: var(--text-muted);">整理自官方學習指引（初級/中級）與勘誤表，提供標準對比、計算公式與歷屆相關考題跳轉。</p>
+                    </div>
+                    <div class="questions-grid-wrapper" style="padding-top: 0.5rem;">
+                        <input type="text" id="wiki-search-input" placeholder="🔍 搜尋標準、法規或關鍵字..." style="width: 100%; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background-color: var(--bg-main); color: var(--text-primary); font-size: 0.88rem; margin-bottom: 0.6rem; box-sizing: border-box; outline: none;">
+                        
+                        <div class="wiki-category-tabs" id="wiki-category-tabs">
+                            <button class="wiki-cat-tab active" data-category="all">全部</button>
+                            <button class="wiki-cat-tab" data-category="inventory">📊 盤查足跡</button>
+                            <button class="wiki-cat-tab" data-category="policy">⚖️ 法規揭露</button>
+                            <button class="wiki-cat-tab" data-category="tech">⚡ 節能綠電</button>
+                            <button class="wiki-cat-tab" data-category="strategy">🎯 策略供應鏈</button>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;" id="wiki-menu-list"></div>
+                    </div>
+                </aside>
+
+                <div class="workspace-area">
+                    <div class="nav-breadcrumb">
+                        <a id="wiki-breadcrumb-home">首頁</a> &gt; <span>淨零碳百科</span> &gt; <span id="wiki-breadcrumb-algo" style="color: var(--primary); font-weight: 600;">主題名稱</span>
+                    </div>
+                    
+                    <div class="card" style="padding: 2.5rem; margin-bottom: 2rem;">
+                        <h2 id="wiki-title" style="font-size: 1.75rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--primary);">主題名稱</h2>
+                        <p id="wiki-summary" style="font-size: 1rem; color: var(--text-secondary); font-style: italic; margin-bottom: 1.5rem; border-left: 3px solid var(--primary); padding-left: 0.75rem;">摘要...</p>
+                        
+                        <div class="section-divider" style="margin: 1.5rem 0;"></div>
+                        
+                        <div id="wiki-content" class="explanation-text" style="font-size: 1rem; color: var(--text-primary); line-height: 1.75;"></div>
+                        
+                        <div class="section-divider" style="margin: 2rem 0;"></div>
+                        
+                        <h3 class="panel-title" style="color: var(--accent); margin-bottom: 1.25rem;">💡 歷屆考題關聯練習（點擊直達該題）</h3>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem;" id="wiki-related-questions"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="questions_data.js"></script>
+    <script src="wiki_data.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const STORAGE_KEY = "netzero_exam_user_progress_v1";
+            let currentView = "landing";
+            let currentSubject = null;
+            let currentQuestionIdx = 0;
+            let filterMode = "all";
+            let searchKeyword = "";
+            let userProgress = {};
+            let studyMode = false;
+            let activeWikiKey = "ExamSyllabus";
+            let multiSelection = new Set();
+
+            if (localStorage.getItem(STORAGE_KEY)) {
+                try {
+                    userProgress = JSON.parse(localStorage.getItem(STORAGE_KEY));
+                } catch(e) {
+                    userProgress = {};
+                }
+            }
+
+            const getPreferredTheme = () => localStorage.getItem("theme") || "light";
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                if (theme === "dark") {
+                    document.getElementById("sun-icon").classList.remove("hidden");
+                    document.getElementById("moon-icon").classList.add("hidden");
+                } else {
+                    document.getElementById("sun-icon").classList.add("hidden");
+                    document.getElementById("moon-icon").classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const currentTheme = document.documentElement.getAttribute("data-theme");
+                setTheme(currentTheme === "dark" ? "light" : "dark");
+            });
+
+            const landingPanel = document.getElementById("landing-panel");
+            const practiceContainer = document.getElementById("practice-container");
+            const wikiContainer = document.getElementById("wiki-container");
+            const btnBackLanding = document.getElementById("btn-back-landing");
+            const sidebarSubjectTitle = document.getElementById("sidebar-subject-title");
+            const questionsGrid = document.getElementById("questions-grid");
+            const questionNumberBadge = document.getElementById("question-number-badge");
+            const questionTypeBadge = document.getElementById("question-type-badge");
+            const questionMlBadge = document.getElementById("question-ml-method-badge");
+            const groupContextBox = document.getElementById("group-context-box");
+            const groupContextText = document.getElementById("group-context-text");
+            const questionText = document.getElementById("question-text");
+            const optionsList = document.getElementById("options-list");
+            const multiSubmitBar = document.getElementById("multi-submit-bar");
+            const btnSubmitMulti = document.getElementById("btn-submit-multi");
+            const explanationPanel = document.getElementById("explanation-panel");
+            const explanationText = document.getElementById("explanation-text");
+            const resultBanner = document.getElementById("result-banner");
+            const resultIcon = document.getElementById("result-icon");
+            const resultText = document.getElementById("result-text");
+            const methodName = document.getElementById("method-name");
+            const methodExplanation = document.getElementById("method-explanation");
+            const example1Title = document.getElementById("example1-title");
+            const example1Content = document.getElementById("example1-content");
+            const example2Title = document.getElementById("example2-title");
+            const example2Content = document.getElementById("example2-content");
+            const btnPrevQ = document.getElementById("btn-prev-q");
+            const btnNextQ = document.getElementById("btn-next-q");
+            const breadcrumbSubject = document.getElementById("breadcrumb-subject");
+            const modeToggle = document.getElementById("mode-toggle");
+            const modeToggleWrapper = document.getElementById("mode-toggle-wrapper");
+            const searchInput = document.getElementById("search-input");
+            const btnFilterAll = document.getElementById("btn-filter-all");
+            const btnFilterWrong = document.getElementById("btn-filter-wrong");
+            const btnResetCurrent = document.getElementById("btn-reset-current");
+            const btnClearAll = document.getElementById("btn-clear-all");
+            const btnToggleView = document.getElementById("btn-toggle-view");
+
+            const jumpQuestionSelect = document.getElementById("jump-question-select");
+            const navJumpSelect = document.getElementById("nav-jump-select");
+            const navTotalQ = document.getElementById("nav-total-q");
+            const btnMobileSheetToggle = document.getElementById("btn-mobile-sheet-toggle");
+            const mobileSheetModal = document.getElementById("mobile-sheet-modal");
+            const mobileSheetBackdrop = document.getElementById("mobile-sheet-backdrop");
+            const btnCloseMobileSheet = document.getElementById("btn-close-mobile-sheet");
+            const mobileQuestionsGrid = document.getElementById("mobile-questions-grid");
+
+            const typesetMath = () => {
+                if (typeof MathJax !== 'undefined' && MathJax.typesetPromise) {
+                    MathJax.typesetPromise().catch(() => {});
+                }
+            };
+            window.typesetMath = typesetMath;
+
+            const updateLandingProgress = () => {
+                document.querySelectorAll(".subj-progress-status").forEach(span => {
+                    const key = span.getAttribute("data-subj");
+                    if (userProgress[key]) {
+                        const total = EXAM_DATA[key] ? EXAM_DATA[key].questions.length : 50;
+                        const answered = Object.keys(userProgress[key]).length;
+                        const correct = Object.values(userProgress[key]).filter(v => v.isCorrect).length;
+                        if (answered === 0) {
+                            span.textContent = "未開始";
+                            span.style.color = "var(--text-muted)";
+                        } else if (answered === total) {
+                            span.textContent = `已完成 (得分率: ${Math.round(correct/total*100)}%)`;
+                            span.style.color = "var(--success)";
+                        } else {
+                            span.textContent = `答題中 (${answered}/${total})`;
+                            span.style.color = "var(--primary)";
+                        }
+                    } else {
+                        span.textContent = "未開始";
+                        span.style.color = "var(--text-muted)";
+                    }
+                });
+            };
+            updateLandingProgress();
+
+            // URL Deep Linking (?subj=xxx&qid=yyy)
+            const urlParams = new URLSearchParams(window.location.search);
+            const targetSubj = urlParams.get("subj");
+            const targetQid = parseInt(urlParams.get("qid"), 10);
+            if (targetSubj && typeof EXAM_DATA !== 'undefined' && EXAM_DATA[targetSubj]) {
+                studyMode = true;
+                if (modeToggle) modeToggle.checked = true;
+                loadSubject(targetSubj);
+                if (!isNaN(targetQid)) {
+                    const qIdx = EXAM_DATA[targetSubj].questions.findIndex(q => q.id === targetQid);
+                    if (qIdx !== -1) {
+                        currentQuestionIdx = qIdx;
+                        renderSidebarGrid();
+                        renderQuestion();
+                        updateStats();
+                    }
+                }
+            }
+
+            modeToggle.addEventListener("change", (e) => {
+                studyMode = e.target.checked;
+                renderQuestion();
+            });
+
+            const switchToLandingView = () => {
+                currentView = "landing";
+                landingPanel.classList.remove("hidden");
+                practiceContainer.style.display = "none";
+                wikiContainer.style.display = "none";
+                btnBackLanding.classList.add("hidden");
+                modeToggleWrapper.classList.remove("hidden");
+                btnToggleView.textContent = "📚 淨零碳百科";
+                btnToggleView.className = "btn btn-secondary";
+                currentSubject = null;
+                updateLandingProgress();
+            };
+
+            const switchToPracticeView = () => {
+                currentView = "practice";
+                landingPanel.classList.add("hidden");
+                practiceContainer.style.display = "flex";
+                wikiContainer.style.display = "none";
+                btnBackLanding.classList.remove("hidden");
+                modeToggleWrapper.classList.remove("hidden");
+                btnToggleView.textContent = "📚 淨零碳百科";
+                btnToggleView.className = "btn btn-secondary";
+            };
+
+            const switchToWikiView = (wikiKey = "ExamSyllabus") => {
+                currentView = "wiki";
+                activeWikiKey = wikiKey;
+                landingPanel.classList.add("hidden");
+                practiceContainer.style.display = "none";
+                wikiContainer.style.display = "flex";
+                btnBackLanding.classList.remove("hidden");
+                modeToggleWrapper.classList.add("hidden");
+                btnToggleView.textContent = "📝 考古題練習";
+                btnToggleView.className = "btn btn-primary";
+                renderWikiMenu();
+                renderWikiArticle(activeWikiKey);
+            };
+
+            btnToggleView.addEventListener("click", () => {
+                if (currentView === "wiki") {
+                    if (currentSubject) switchToPracticeView();
+                    else switchToLandingView();
+                } else {
+                    switchToWikiView(activeWikiKey);
+                }
+            });
+
+            document.getElementById("btn-jump-syllabus").addEventListener("click", () => switchToWikiView("ExamSyllabus"));
+            document.getElementById("btn-banner-wiki").addEventListener("click", () => switchToWikiView("ISO14064_1"));
+            document.getElementById("btn-home").addEventListener("click", switchToLandingView);
+            btnBackLanding.addEventListener("click", switchToLandingView);
+            document.getElementById("breadcrumb-home").addEventListener("click", switchToLandingView);
+            document.getElementById("wiki-breadcrumb-home").addEventListener("click", switchToLandingView);
+
+            document.querySelectorAll(".subject-card").forEach(card => {
+                card.addEventListener("click", () => {
+                    const subjKey = card.getAttribute("data-subject");
+                    if (typeof EXAM_DATA !== 'undefined' && EXAM_DATA[subjKey]) {
+                        loadSubject(subjKey);
+                    }
+                });
+            });
+
+            const loadSubject = (subjKey) => {
+                currentSubject = subjKey;
+                currentQuestionIdx = 0;
+                filterMode = "all";
+                searchKeyword = "";
+                searchInput.value = "";
+                multiSelection = new Set();
+
+                btnFilterAll.style.backgroundColor = "var(--primary-light)";
+                btnFilterAll.style.color = "var(--primary)";
+                btnFilterAll.style.borderColor = "var(--primary)";
+                btnFilterWrong.style.backgroundColor = "transparent";
+                btnFilterWrong.style.color = "var(--text-secondary)";
+                btnFilterWrong.style.borderColor = "var(--border-color)";
+
+                if (!userProgress[currentSubject]) userProgress[currentSubject] = {};
+
+                sidebarSubjectTitle.textContent = EXAM_DATA[currentSubject].title;
+                breadcrumbSubject.textContent = EXAM_DATA[currentSubject].short_name;
+
+                switchToPracticeView();
+                renderSidebarGrid();
+                renderQuestion();
+                updateStats();
+            };
+
+            btnFilterAll.addEventListener("click", () => {
+                filterMode = "all";
+                btnFilterAll.style.backgroundColor = "var(--primary-light)";
+                btnFilterAll.style.color = "var(--primary)";
+                btnFilterAll.style.borderColor = "var(--primary)";
+                btnFilterWrong.style.backgroundColor = "transparent";
+                btnFilterWrong.style.color = "var(--text-secondary)";
+                btnFilterWrong.style.borderColor = "var(--border-color)";
+                renderSidebarGrid();
+            });
+
+            btnFilterWrong.addEventListener("click", () => {
+                filterMode = "wrong";
+                btnFilterWrong.style.backgroundColor = "var(--error-light)";
+                btnFilterWrong.style.color = "var(--error)";
+                btnFilterWrong.style.borderColor = "var(--error)";
+                btnFilterAll.style.backgroundColor = "transparent";
+                btnFilterAll.style.color = "var(--text-secondary)";
+                btnFilterAll.style.borderColor = "var(--border-color)";
+                renderSidebarGrid();
+            });
+
+            searchInput.addEventListener("input", (e) => {
+                searchKeyword = e.target.value.toLowerCase();
+                renderSidebarGrid();
+            });
+
+            const updateJumpSelects = () => {
+                if (!currentSubject || !EXAM_DATA[currentSubject]) return;
+                const questions = EXAM_DATA[currentSubject].questions;
+                if (navTotalQ) navTotalQ.textContent = questions.length;
+
+                if (jumpQuestionSelect) {
+                    jumpQuestionSelect.innerHTML = "";
+                    questions.forEach((q, idx) => {
+                        const opt = document.createElement("option");
+                        opt.value = idx;
+                        const progress = userProgress[currentSubject]?.[q.id];
+                        let statusIcon = progress ? (progress.isCorrect ? "✅" : "❌") : "⚪";
+                        let qSnippet = q.question.replace(/\s+/g, ' ').trim();
+                        if (qSnippet.length > 26) qSnippet = qSnippet.substring(0, 26) + "...";
+                        const multiTag = q.type === "multi" ? "[複選] " : "";
+                        opt.textContent = `${statusIcon} 第 ${q.id} 題：${multiTag}${qSnippet}`;
+                        if (idx === currentQuestionIdx) opt.selected = true;
+                        jumpQuestionSelect.appendChild(opt);
+                    });
+                    jumpQuestionSelect.value = currentQuestionIdx;
+                }
+
+                if (navJumpSelect) {
+                    navJumpSelect.innerHTML = "";
+                    questions.forEach((q, idx) => {
+                        const opt = document.createElement("option");
+                        opt.value = idx;
+                        const progress = userProgress[currentSubject]?.[q.id];
+                        let statusIcon = progress ? (progress.isCorrect ? "✅" : "❌") : "⚪";
+                        opt.textContent = `${q.id} ${statusIcon}`;
+                        if (idx === currentQuestionIdx) opt.selected = true;
+                        navJumpSelect.appendChild(opt);
+                    });
+                    navJumpSelect.value = currentQuestionIdx;
+                }
+            };
+
+            const renderMobileSheetGrid = () => {
+                if (!mobileQuestionsGrid || !currentSubject) return;
+                mobileQuestionsGrid.innerHTML = "";
+                EXAM_DATA[currentSubject].questions.forEach((q, index) => {
+                    const progress = userProgress[currentSubject]?.[q.id];
+                    const qBtn = document.createElement("button");
+                    qBtn.className = "q-btn";
+                    qBtn.textContent = q.id;
+                    if (progress) qBtn.classList.add(progress.isCorrect ? "correct" : "incorrect");
+                    if (index === currentQuestionIdx) qBtn.classList.add("active");
+                    qBtn.addEventListener("click", () => {
+                        currentQuestionIdx = index;
+                        multiSelection = new Set();
+                        renderSidebarGrid();
+                        renderQuestion();
+                        mobileSheetModal.classList.add("hidden");
+                    });
+                    mobileQuestionsGrid.appendChild(qBtn);
+                });
+            };
+
+            const renderSidebarGrid = () => {
+                questionsGrid.innerHTML = "";
+                const subject = EXAM_DATA[currentSubject];
+                subject.questions.forEach((q, index) => {
+                    const progress = userProgress[currentSubject]?.[q.id];
+                    if (filterMode === "wrong" && (!progress || progress.isCorrect)) return;
+                    if (searchKeyword) {
+                        const hay = (q.question + " " + (q.group_context || "") + " " + (q.ml_method || "") + " " + Object.values(q.options).join(" ")).toLowerCase();
+                        if (!hay.includes(searchKeyword)) return;
+                    }
+                    const qBtn = document.createElement("button");
+                    qBtn.className = "q-btn";
+                    qBtn.textContent = q.id;
+                    if (progress) qBtn.classList.add(progress.isCorrect ? "correct" : "incorrect");
+                    if (index === currentQuestionIdx) qBtn.classList.add("active");
+                    qBtn.addEventListener("click", () => {
+                        currentQuestionIdx = index;
+                        multiSelection = new Set();
+                        document.querySelectorAll(".q-btn").forEach(b => b.classList.remove("active"));
+                        qBtn.classList.add("active");
+                        renderQuestion();
+                    });
+                    questionsGrid.appendChild(qBtn);
+                });
+            };
+
+            const renderQuestion = () => {
+                const subject = EXAM_DATA[currentSubject];
+                const q = subject.questions[currentQuestionIdx];
+
+                document.getElementById("current-q-index").textContent = q.id;
+                questionNumberBadge.textContent = `Question ${q.id}`;
+                questionText.textContent = q.question;
+
+                if (q.type === "multi") {
+                    questionTypeBadge.style.display = "inline-block";
+                    questionTypeBadge.textContent = "複選題";
+                } else if (q.group_context) {
+                    questionTypeBadge.style.display = "inline-block";
+                    questionTypeBadge.textContent = "題組題";
+                } else {
+                    questionTypeBadge.style.display = "none";
+                }
+
+                if (q.ml_method) {
+                    questionMlBadge.textContent = q.ml_method;
+                    questionMlBadge.style.display = "inline-block";
+                } else {
+                    questionMlBadge.style.display = "none";
+                }
+
+                if (q.group_context) {
+                    groupContextBox.style.display = "block";
+                    groupContextText.textContent = q.group_context;
+                } else {
+                    groupContextBox.style.display = "none";
+                    groupContextText.textContent = "";
+                }
+
+                optionsList.innerHTML = "";
+                const record = userProgress[currentSubject]?.[q.id];
+                const userChoice = record?.userAnswer;
+                const isAnswered = userChoice !== undefined;
+                const correctLetters = q.answer === "送分" ? ["A", "B", "C", "D"] : q.answer.split("");
+                const validSingleSet = new Set(q.valid_answers || [q.answer]);
+
+                Object.keys(q.options).forEach(letter => {
+                    const optionItem = document.createElement("div");
+                    optionItem.className = "option-item";
+
+                    const optionLetter = document.createElement("span");
+                    optionLetter.className = "option-letter";
+                    optionLetter.textContent = letter;
+
+                    const optionTextSpan = document.createElement("span");
+                    optionTextSpan.className = "option-text";
+                    optionTextSpan.textContent = q.options[letter];
+
+                    optionItem.appendChild(optionLetter);
+                    optionItem.appendChild(optionTextSpan);
+
+                    if (studyMode) {
+                        if (q.answer === "送分" || validSingleSet.has(letter) || correctLetters.includes(letter)) {
+                            optionItem.classList.add("correct");
+                        }
+                    } else if (isAnswered) {
+                        const userLetters = userChoice.split("");
+                        if (q.answer === "送分" || validSingleSet.has(letter) || correctLetters.includes(letter)) {
+                            optionItem.classList.add("correct");
+                        } else if (userLetters.includes(letter)) {
+                            optionItem.classList.add("incorrect");
+                        }
+                    } else {
+                        if (q.type === "multi") {
+                            if (multiSelection.has(letter)) optionItem.classList.add("selected-multi");
+                            optionItem.addEventListener("click", () => {
+                                if (multiSelection.has(letter)) multiSelection.delete(letter);
+                                else multiSelection.add(letter);
+                                renderQuestion();
+                            });
+                        } else {
+                            optionItem.addEventListener("click", () => handleSelectSingle(letter));
+                        }
+                    }
+                    optionsList.appendChild(optionItem);
+                });
+
+                if (q.type === "multi" && !studyMode && !isAnswered) {
+                    multiSubmitBar.style.display = "flex";
+                } else {
+                    multiSubmitBar.style.display = "none";
+                }
+
+                // Wiki link
+                const wikiLinkContainer = document.getElementById("algo-wiki-link-container");
+                const wikiLink = document.getElementById("algo-wiki-link");
+                const wikiName = document.getElementById("algo-wiki-name");
+                const matchedWikiKey = q.wiki_key && WIKI_DATA[q.wiki_key] ? q.wiki_key : null;
+                if (matchedWikiKey) {
+                    wikiLinkContainer.style.display = "block";
+                    wikiName.textContent = WIKI_DATA[matchedWikiKey].title.split(" (")[0];
+                    const newWikiLink = wikiLink.cloneNode(true);
+                    wikiLink.parentNode.replaceChild(newWikiLink, wikiLink);
+                    newWikiLink.addEventListener("click", () => switchToWikiView(matchedWikiKey));
+                } else {
+                    wikiLinkContainer.style.display = "none";
+                }
+
+                if (studyMode || isAnswered) {
+                    explanationPanel.style.display = "block";
+                    explanationText.textContent = q.explanation;
+
+                    if (isAnswered && !studyMode) {
+                        const isCorrect = record.isCorrect;
+                        resultBanner.className = isCorrect ? "result-banner correct" : "result-banner incorrect";
+                        resultIcon.textContent = isCorrect ? "✓" : "✗";
+                        resultText.textContent = isCorrect
+                            ? `回答正確！（答案：${q.raw_answer}）`
+                            : `回答錯誤！您的作答為 (${userChoice})，正確答案是 (${q.raw_answer})`;
+                    } else {
+                        resultBanner.className = "result-banner correct";
+                        resultIcon.textContent = "★";
+                        resultText.textContent = `官方公告參考答案：(${q.raw_answer})`;
+                    }
+
+                    methodName.textContent = q.ml_method || "核心考點";
+                    methodExplanation.textContent = q.ml_method_explanation || "";
+
+                    const comparisonBox = document.getElementById("comparison-box");
+                    const comparisonExplanation = document.getElementById("comparison-explanation");
+                    if (q.comparison) {
+                        comparisonBox.style.display = "block";
+                        comparisonExplanation.textContent = q.comparison;
+                    } else {
+                        comparisonBox.style.display = "none";
+                    }
+
+                    const keywordsTags = document.getElementById("keywords-tags");
+                    keywordsTags.innerHTML = "";
+                    (q.keywords || []).forEach(kw => {
+                        const tag = document.createElement("span");
+                        tag.className = "keyword-tag";
+                        tag.textContent = kw;
+                        keywordsTags.appendChild(tag);
+                    });
+
+                    const extTechList = document.getElementById("extended-tech-list");
+                    extTechList.innerHTML = "";
+                    (q.extended_tech || []).forEach(tech => {
+                        const item = document.createElement("div");
+                        item.className = "extended-tech-item";
+                        const nameSpan = document.createElement("div");
+                        nameSpan.className = "extended-tech-name";
+                        nameSpan.textContent = tech.name;
+                        const descSpan = document.createElement("div");
+                        descSpan.className = "extended-tech-desc";
+                        descSpan.textContent = tech.desc;
+                        item.appendChild(nameSpan);
+                        item.appendChild(descSpan);
+                        extTechList.appendChild(item);
+                    });
+
+                    const termTags = document.getElementById("terminology-tags");
+                    termTags.innerHTML = "";
+                    (q.terminology || []).forEach(term => {
+                        const tag = document.createElement("span");
+                        tag.className = "term-tag";
+                        tag.textContent = term;
+                        termTags.appendChild(tag);
+                    });
+
+                    example1Title.textContent = "實務案例一";
+                    example1Content.textContent = q.examples?.[0] || "";
+                    example2Title.textContent = "實務案例二";
+                    example2Content.textContent = q.examples?.[1] || "";
+                } else {
+                    explanationPanel.style.display = "none";
+                }
+
+                btnPrevQ.disabled = currentQuestionIdx === 0;
+                btnNextQ.disabled = currentQuestionIdx === subject.questions.length - 1;
+                updateJumpSelects();
+                typesetMath();
+            };
+
+            const handleSelectSingle = (letter) => {
+                const q = EXAM_DATA[currentSubject].questions[currentQuestionIdx];
+                const validSet = new Set(q.valid_answers || [q.answer]);
+                const isCorrect = q.answer === "送分" || validSet.has(letter);
+                userProgress[currentSubject][q.id] = {
+                    userAnswer: letter,
+                    isCorrect: isCorrect
+                };
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(userProgress));
+                renderQuestion();
+                renderSidebarGrid();
+                updateStats();
+            };
+
+            btnSubmitMulti.addEventListener("click", () => {
+                if (multiSelection.size === 0) {
+                    alert("請至少勾選一個選項！");
+                    return;
+                }
+                const q = EXAM_DATA[currentSubject].questions[currentQuestionIdx];
+                const sortedAns = ["A", "B", "C", "D"].filter(l => multiSelection.has(l)).join("");
+                const isCorrect = q.answer === "送分" || sortedAns === q.answer;
+                userProgress[currentSubject][q.id] = {
+                    userAnswer: sortedAns,
+                    isCorrect: isCorrect
+                };
+                multiSelection = new Set();
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(userProgress));
+                renderQuestion();
+                renderSidebarGrid();
+                updateStats();
+            });
+
+            const updateStats = () => {
+                const subject = EXAM_DATA[currentSubject];
+                const total = subject.questions.length;
+                const progressObj = userProgress[currentSubject] || {};
+                const answered = Object.keys(progressObj).length;
+                const correct = Object.values(progressObj).filter(v => v.isCorrect).length;
+                const incorrect = answered - correct;
+                const unanswered = total - answered;
+                const pct = Math.round((answered / total) * 100);
+
+                document.getElementById("progress-percent").textContent = `${pct}%`;
+                document.getElementById("progress-bar").style.width = `${pct}%`;
+                document.getElementById("stat-correct").textContent = correct;
+                document.getElementById("stat-incorrect").textContent = incorrect;
+                document.getElementById("stat-unanswered").textContent = unanswered;
+            };
+
+            btnPrevQ.addEventListener("click", () => {
+                if (currentQuestionIdx > 0) {
+                    currentQuestionIdx--;
+                    multiSelection = new Set();
+                    renderSidebarGrid();
+                    renderQuestion();
+                }
+            });
+
+            btnNextQ.addEventListener("click", () => {
+                const subject = EXAM_DATA[currentSubject];
+                if (currentQuestionIdx < subject.questions.length - 1) {
+                    currentQuestionIdx++;
+                    multiSelection = new Set();
+                    renderSidebarGrid();
+                    renderQuestion();
+                }
+            });
+
+            if (jumpQuestionSelect) {
+                jumpQuestionSelect.addEventListener("change", (e) => {
+                    const newIdx = parseInt(e.target.value, 10);
+                    if (!isNaN(newIdx)) {
+                        currentQuestionIdx = newIdx;
+                        multiSelection = new Set();
+                        renderSidebarGrid();
+                        renderQuestion();
+                    }
+                });
+            }
+
+            if (navJumpSelect) {
+                navJumpSelect.addEventListener("change", (e) => {
+                    const newIdx = parseInt(e.target.value, 10);
+                    if (!isNaN(newIdx)) {
+                        currentQuestionIdx = newIdx;
+                        multiSelection = new Set();
+                        renderSidebarGrid();
+                        renderQuestion();
+                    }
+                });
+            }
+
+            if (btnMobileSheetToggle) {
+                btnMobileSheetToggle.addEventListener("click", () => {
+                    renderMobileSheetGrid();
+                    mobileSheetModal.classList.remove("hidden");
+                });
+            }
+            if (btnCloseMobileSheet) btnCloseMobileSheet.addEventListener("click", () => mobileSheetModal.classList.add("hidden"));
+            if (mobileSheetBackdrop) mobileSheetBackdrop.addEventListener("click", () => mobileSheetModal.classList.add("hidden"));
+
+            btnResetCurrent.addEventListener("click", () => {
+                if (confirm("確定要重置本科目的所有答題紀錄嗎？此動作無法復原。")) {
+                    userProgress[currentSubject] = {};
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(userProgress));
+                    loadSubject(currentSubject);
+                }
+            });
+
+            btnClearAll.addEventListener("click", () => {
+                if (confirm("確定要清除本系統中的所有科目練習紀錄嗎？")) {
+                    userProgress = {};
+                    localStorage.removeItem(STORAGE_KEY);
+                    updateLandingProgress();
+                    alert("已清除所有練習紀錄。");
+                }
+            });
+
+            // WIKI LOGIC
+            const wikiMenuList = document.getElementById("wiki-menu-list");
+            const wikiTitle = document.getElementById("wiki-title");
+            const wikiSummary = document.getElementById("wiki-summary");
+            const wikiContent = document.getElementById("wiki-content");
+            const wikiBreadcrumbAlgo = document.getElementById("wiki-breadcrumb-algo");
+            const wikiRelatedQuestions = document.getElementById("wiki-related-questions");
+            let activeWikiCategory = "all";
+
+            const renderWikiMenu = (filterKw = "", category = activeWikiCategory) => {
+                wikiMenuList.innerHTML = "";
+                const kw = filterKw.trim().toLowerCase();
+                Object.keys(WIKI_DATA).forEach(key => {
+                    const item = WIKI_DATA[key];
+                    if (category !== "all" && item.category !== category) return;
+                    const matches = !kw ||
+                        key.toLowerCase().includes(kw) ||
+                        item.title.toLowerCase().includes(kw) ||
+                        (item.summary && item.summary.toLowerCase().includes(kw)) ||
+                        (item.keywords && item.keywords.some(k => k.toLowerCase().includes(kw)));
+                    if (!matches) return;
+
+                    const btn = document.createElement("button");
+                    btn.className = "wiki-menu-btn";
+                    if (key === activeWikiKey) btn.classList.add("active");
+                    btn.innerHTML = `<span>${item.title}</span> <span>&gt;</span>`;
+                    btn.addEventListener("click", () => {
+                        document.querySelectorAll(".wiki-menu-btn").forEach(b => b.classList.remove("active"));
+                        btn.classList.add("active");
+                        renderWikiArticle(key);
+                    });
+                    wikiMenuList.appendChild(btn);
+                });
+            };
+
+            const wikiSearchInput = document.getElementById("wiki-search-input");
+            if (wikiSearchInput) {
+                wikiSearchInput.addEventListener("input", (e) => renderWikiMenu(e.target.value, activeWikiCategory));
+            }
+
+            document.querySelectorAll(".wiki-cat-tab").forEach(tab => {
+                tab.addEventListener("click", () => {
+                    document.querySelectorAll(".wiki-cat-tab").forEach(t => t.classList.remove("active"));
+                    tab.classList.add("active");
+                    activeWikiCategory = tab.dataset.category;
+                    renderWikiMenu(wikiSearchInput ? wikiSearchInput.value : "", activeWikiCategory);
+                });
+            });
+
+            const renderWikiArticle = (wikiKey) => {
+                activeWikiKey = wikiKey;
+                const item = WIKI_DATA[wikiKey];
+                wikiTitle.textContent = item.title;
+                wikiSummary.textContent = item.summary;
+                wikiContent.innerHTML = item.content;
+                wikiBreadcrumbAlgo.textContent = item.title.split(" (")[0];
+                typesetMath();
+                renderRelatedQuestions(wikiKey);
+            };
+
+            const renderRelatedQuestions = (wikiKey) => {
+                wikiRelatedQuestions.innerHTML = "";
+                if (wikiKey === "ExamSyllabus") {
+                    wikiRelatedQuestions.innerHTML = "<p style='color: var(--text-muted); font-size: 0.92rem;'>💡 點選左側其他核心考點條目，即可檢視該標準與法規在 500 題歷屆試題中的所有關聯考題。</p>";
+                    return;
+                }
+                let count = 0;
+                for (let subjKey in EXAM_DATA) {
+                    const subj = EXAM_DATA[subjKey];
+                    subj.questions.forEach((question, index) => {
+                        if (question.wiki_key === wikiKey) {
+                            count++;
+                            if (count > 25) return;
+                            const qLink = document.createElement("a");
+                            qLink.style.cssText = "color: var(--primary); font-weight: 500; font-size: 0.95rem; text-decoration: none; cursor: pointer; display: block; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background-color: var(--bg-main); transition: all 0.2s;";
+                            qLink.innerHTML = `✏️ <b>${subj.short_name}</b> - 第 ${question.id} 題 <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: normal; display: block; margin-top: 0.25rem;">${question.question.substring(0, 95)}...</span>`;
+                            qLink.addEventListener("mouseenter", () => {
+                                qLink.style.borderColor = "var(--primary)";
+                                qLink.style.backgroundColor = "var(--primary-light)";
+                            });
+                            qLink.addEventListener("mouseleave", () => {
+                                qLink.style.borderColor = "var(--border-color)";
+                                qLink.style.backgroundColor = "var(--bg-main)";
+                            });
+                            qLink.addEventListener("click", () => {
+                                loadSubject(subjKey);
+                                currentQuestionIdx = index;
+                                multiSelection = new Set();
+                                renderSidebarGrid();
+                                renderQuestion();
+                                updateStats();
+                            });
+                            wikiRelatedQuestions.appendChild(qLink);
+                        }
+                    });
+                }
+                if (count === 0) {
+                    wikiRelatedQuestions.innerHTML = "<span style='color: var(--text-muted); font-size: 0.9rem;'>尚無直接關聯考題。</span>";
+                } else if (count > 25) {
+                    const moreNote = document.createElement("div");
+                    moreNote.style.cssText = "font-size: 0.85rem; color: var(--text-muted); padding: 0.4rem 0;";
+                    moreNote.textContent = `（共關聯 ${count} 題，以上顯示前 25 題代表試題）`;
+                    wikiRelatedQuestions.appendChild(moreNote);
+                }
+            };
+        });
+    </script>
+
+    <!-- Mobile Question Sheet Modal -->
+    <div class="mobile-sheet-modal hidden" id="mobile-sheet-modal">
+        <div class="mobile-sheet-backdrop" id="mobile-sheet-backdrop"></div>
+        <div class="mobile-sheet-content">
+            <div class="mobile-sheet-header">
+                <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin: 0; display: flex; align-items: center; gap: 0.5rem;">
+                    <span>📋</span> 題目清單快速跳轉
+                </h3>
+                <button class="modal-close" id="btn-close-mobile-sheet" aria-label="關閉">&times;</button>
+            </div>
+            <div class="questions-grid-wrapper" style="max-height: 60vh; padding: 0.5rem 0;">
+                <div class="questions-grid" id="mobile-questions-grid"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

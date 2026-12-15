@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>官方學習指引完整內容導讀與章節精讀 | iPAS 淨零碳規劃管理師</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        .guide-layout {
+            display: flex;
+            gap: 1.5rem;
+            max-width: 1480px;
+            margin: 0 auto;
+            padding: 1.5rem;
+            align-items: flex-start;
+        }
+        .guide-sidebar {
+            width: 320px;
+            flex-shrink: 0;
+            position: sticky;
+            top: 84px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.15rem;
+            box-shadow: var(--shadow-sm);
+            max-height: calc(100vh - 105px);
+            overflow-y: auto;
+        }
+        .guide-book-tabs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.45rem;
+            margin-bottom: 0.9rem;
+        }
+        .book-tab-btn {
+            padding: 0.5rem 0.6rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s;
+        }
+        .book-tab-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        .book-tab-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+        .sec-nav-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .sec-nav-btn {
+            width: 100%;
+            text-align: left;
+            padding: 0.6rem 0.75rem;
+            border-radius: 8px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--text-primary);
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 0.5rem;
+            line-height: 1.4;
+            transition: all 0.15s;
+        }
+        .sec-nav-btn:hover {
+            background: var(--bg-main);
+            border-color: var(--border-color);
+        }
+        .sec-nav-btn.active {
+            background: var(--primary-light);
+            color: var(--primary);
+            border-color: var(--primary);
+            font-weight: 700;
+        }
+        .sec-code-pill {
+            font-size: 0.74rem;
+            font-weight: 800;
+            padding: 0.12rem 0.42rem;
+            border-radius: 5px;
+            background: rgba(5, 150, 105, 0.12);
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+        .guide-reader {
+            flex: 1;
+            min-width: 0;
+        }
+        .reader-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2rem 2.25rem;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 1.75rem;
+        }
+        .reader-header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 1.15rem;
+            margin-bottom: 1.5rem;
+        }
+        .reader-book-tag {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+            margin-bottom: 0.55rem;
+        }
+        .reader-title {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin: 0 0 0.65rem 0;
+            line-height: 1.35;
+        }
+        .reader-meta-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+        }
+        .prose-container {
+            font-size: 1rem;
+            line-height: 1.82;
+            color: var(--text-primary);
+        }
+        .prose-para {
+            margin: 0 0 1.05rem 0;
+            text-align: justify;
+        }
+        .prose-bullet {
+            margin: 0 0 0.8rem 0;
+            padding: 0.65rem 0.95rem;
+            background: var(--bg-main);
+            border-left: 3.5px solid var(--primary);
+            border-radius: 0 8px 8px 0;
+            line-height: 1.72;
+        }
+        .prose-table-caption {
+            margin: 1.1rem 0 0.55rem 0;
+            padding: 0.45rem 0.8rem;
+            background: var(--accent-light);
+            border-left: 4px solid var(--accent);
+            font-weight: 700;
+            font-size: 0.92rem;
+            color: var(--text-primary);
+            border-radius: 4px;
+        }
+        .svg-diagram-card {
+            background: var(--bg-card);
+            border: 1.5px solid rgba(5, 150, 105, 0.35);
+            border-radius: var(--radius-lg);
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .svg-diagram-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .svg-diagram-badge {
+            font-size: 0.76rem;
+            font-weight: 800;
+            padding: 0.2rem 0.65rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+            border: 1px solid rgba(5, 150, 105, 0.3);
+        }
+        .svg-diagram-title {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin: 0.25rem 0 0 0;
+        }
+        .svg-diagram-caption {
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            margin: 0.55rem 0 0 0;
+            text-align: center;
+        }
+        .svg-scroll-wrap {
+            overflow-x: auto;
+            padding: 0.25rem 0;
+        }
+        .section-svg-box {
+            margin: 1.25rem 0 1.5rem 0;
+            padding: 1rem 1.2rem;
+            border-radius: var(--radius-md);
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+        }
+        .section-svg-title {
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+        }
+        .highlight-mark {
+            background-color: #fef08a;
+            color: #0f172a;
+            padding: 0 2px;
+            border-radius: 3px;
+        }
+        /* Section Drill Exercises */
+        .drill-section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+        }
+        .drill-card {
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1.25rem 1.4rem;
+            margin-bottom: 1.1rem;
+            background: var(--bg-main);
+        }
+        .drill-q-title {
+            font-weight: 700;
+            font-size: 0.98rem;
+            line-height: 1.6;
+            margin-bottom: 0.85rem;
+            color: var(--text-primary);
+        }
+        .drill-opts {
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+        .drill-opt {
+            padding: 0.55rem 0.85rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            font-size: 0.92rem;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+        .drill-opt:hover {
+            border-color: var(--primary);
+        }
+        .drill-opt.correct {
+            border-color: #059669;
+            background: #ecfdf5;
+            color: #065f46;
+            font-weight: 700;
+        }
+        [data-theme="dark"] .drill-opt.correct {
+            background: rgba(6, 78, 59, 0.45);
+            color: #6ee7b7;
+        }
+        .drill-opt.wrong {
+            border-color: #ef4444;
+            background: #fef2f2;
+            color: #991b1b;
+        }
+        .drill-exp {
+            margin-top: 0.85rem;
+            padding: 0.85rem 1rem;
+            border-radius: 8px;
+            background: var(--bg-card);
+            border-left: 4px solid #059669;
+            font-size: 0.9rem;
+            line-height: 1.65;
+            display: none;
+            white-space: pre-line;
+        }
+        .drill-exp.visible {
+            display: block;
+        }
+        .section-nav-footer {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-color);
+        }
+        @media (max-width: 960px) {
+            .guide-layout {
+                flex-direction: column;
+            }
+            .guide-sidebar {
+                width: 100%;
+                position: static;
+                max-height: none;
+            }
+            .reader-card {
+                padding: 1.35rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+            <div class="logo-icon">📖</div>
+            <div class="logo-text">
+                <h1>官方學習指引完整內容導讀</h1>
+                <p>iPAS 淨零碳規劃管理師（初級 & 中級 4 冊完整 35 章節精讀 + 346 題官方隨堂演練）</p>
+            </div>
+        </a>
+        <div class="header-actions">
+            <a href="index.html" class="btn btn-secondary" style="text-decoration: none;">🏠 首頁測驗</a>
+            <a href="study_guide_notes.html" class="btn btn-secondary" style="text-decoration: none; color: #7c3aed; font-weight: 700;">⚡ 考點速記卡</a>
+            <a href="formula_notes.html" class="btn btn-secondary" style="text-decoration: none; color: #d97706; font-weight: 700;">🧮 公式速記</a>
+            <button id="theme-toggle" class="btn btn-icon theme-toggle" title="切換主題">
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                </svg>
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="guide-layout">
+        <!-- Left Sidebar: 4 Official Books & 35 Chapters -->
+        <aside class="guide-sidebar">
+            <div style="font-weight: 800; font-size: 0.95rem; margin-bottom: 0.65rem; color: var(--text-primary);">📚 選擇官方學習指引冊別</div>
+            <div class="guide-book-tabs" id="book-tabs">
+                <button class="book-tab-btn active" data-book="mid1">中級 考科一</button>
+                <button class="book-tab-btn" data-book="mid2">中級 考科二</button>
+                <button class="book-tab-btn" data-book="pri1">初級 考科一</button>
+                <button class="book-tab-btn" data-book="pri2">初級 考科二</button>
+            </div>
+
+            <input type="text" id="guide-search-input" class="search-input" placeholder="🔍 搜尋章節或內文關鍵字..." style="margin-bottom: 0.75rem;">
+
+            <div style="font-size: 0.78rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.45rem;" id="book-full-name">章節目錄</div>
+            <div class="sec-nav-list" id="sec-nav-list"></div>
+        </aside>
+
+        <!-- Right Main Reader -->
+        <main class="guide-reader">
+            <!-- Book-Level Master Flowchart (Updates automatically when switching between the 4 books) -->
+            <section class="svg-diagram-card" id="book-flowchart-card">
+                <div class="svg-diagram-header">
+                    <div>
+                        <span class="svg-diagram-badge" id="book-flow-badge">中級考科一・核心架構總流程圖</span>
+                        <h3 class="svg-diagram-title" id="book-flow-title">🏭 企業節能減碳技術實務全流程</h3>
+                    </div>
+                    <button class="btn btn-secondary" id="btn-toggle-flow" style="font-size: 0.8rem; padding: 0.3rem 0.7rem;">🔽 收合總流程圖</button>
+                </div>
+                <div class="svg-scroll-wrap" id="book-flow-svg"></div>
+                <p class="svg-diagram-caption" id="book-flow-caption"></p>
+            </section>
+
+            <article class="reader-card">
+                <div class="reader-header">
+                    <span class="reader-book-tag" id="reader-book-tag">中級考科一：節能減碳技術實務</span>
+                    <h2 class="reader-title" id="reader-sec-title">1.1 減碳／節能目標設定與路徑規劃</h2>
+                    <div class="reader-meta-bar">
+                        <span id="reader-stats">本節共 21 段完整指引說明・附 10 題官方隨堂演練</span>
+                        <div style="display: flex; gap: 0.5rem; align-items: center;">
+                            <a href="study_guide_notes.html" class="btn btn-secondary" style="text-decoration: none; font-size: 0.82rem; padding: 0.35rem 0.75rem;">⚡ 切換至速記卡模式</a>
+                            <button class="btn btn-primary" id="btn-scroll-drills" style="font-size: 0.82rem; padding: 0.35rem 0.75rem;">✍️ 前往本節隨堂練習</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section-Specific SVG Diagram (Shown when the chapter has a dedicated visual diagram) -->
+                <div class="section-svg-box" id="section-svg-box" style="display: none;">
+                    <div class="section-svg-title" id="section-svg-title"></div>
+                    <div class="svg-scroll-wrap" id="section-svg-content"></div>
+                </div>
+
+                <!-- Full Instructional Content -->
+                <div class="prose-container" id="prose-container"></div>
+
+                <!-- Prev / Next Chapter Footer -->
+                <div class="section-nav-footer">
+                    <button class="btn btn-secondary" id="btn-prev-sec">⬅️ 上一章節</button>
+                    <button class="btn btn-primary" id="btn-next-sec">下一章節 ➡️</button>
+                </div>
+            </article>
+
+            <!-- Official Guide Section Drill Exercises -->
+            <section class="reader-card" id="drills-section">
+                <div class="drill-section-header">
+                    <div>
+                        <h3 style="margin: 0 0 0.25rem 0; font-size: 1.25rem; font-weight: 800; color: var(--primary);">✍️ 官方學習指引隨堂演練與詳解</h3>
+                        <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">直接點擊選項即時核對官方解答與詳細解析，亦可點選右側按鈕一次展開全部詳解。</p>
+                    </div>
+                    <button class="btn btn-secondary" id="btn-toggle-all-drills" style="font-size: 0.85rem;">👁️ 顯示全部解答與解析</button>
+                </div>
+                <div id="drills-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="full_guide_data.js"></script>
+    <script src="guide_diagrams.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const getPreferredTheme = () => localStorage.getItem("theme") || "light";
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (theme === "dark") {
+                    sun.classList.remove("hidden");
+                    moon.classList.add("hidden");
+                } else {
+                    sun.classList.add("hidden");
+                    moon.classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const cur = document.documentElement.getAttribute("data-theme");
+                setTheme(cur === "dark" ? "light" : "dark");
+            });
+
+            const urlParams = new URLSearchParams(window.location.search);
+            let activeBook = FULL_GUIDE_DATA[urlParams.get("book")] ? urlParams.get("book") : "mid1";
+            let activeSecIdx = 0;
+            let searchKw = "";
+            let showAllDrills = false;
+
+            const bookTabs = document.querySelectorAll(".book-tab-btn");
+            const secNavList = document.getElementById("sec-nav-list");
+            const bookFullName = document.getElementById("book-full-name");
+            const guideSearchInput = document.getElementById("guide-search-input");
+
+            const readerBookTag = document.getElementById("reader-book-tag");
+            const readerSecTitle = document.getElementById("reader-sec-title");
+            const readerStats = document.getElementById("reader-stats");
+            const proseContainer = document.getElementById("prose-container");
+            const drillsList = document.getElementById("drills-list");
+            const btnPrevSec = document.getElementById("btn-prev-sec");
+            const btnNextSec = document.getElementById("btn-next-sec");
+            const btnToggleAllDrills = document.getElementById("btn-toggle-all-drills");
+
+            const syncBookTabs = () => {
+                bookTabs.forEach(b => {
+                    if (b.getAttribute("data-book") === activeBook) b.classList.add("active");
+                    else b.classList.remove("active");
+                });
+                // Render Book-Level Master Flowchart SVG
+                if (typeof GUIDE_SVG_DIAGRAMS !== "undefined" && GUIDE_SVG_DIAGRAMS.books[activeBook]) {
+                    const bf = GUIDE_SVG_DIAGRAMS.books[activeBook];
+                    document.getElementById("book-flow-badge").textContent = bf.badge;
+                    document.getElementById("book-flow-title").textContent = bf.title;
+                    document.getElementById("book-flow-svg").innerHTML = bf.svg;
+                    document.getElementById("book-flow-caption").textContent = bf.caption;
+                }
+            };
+
+            const btnToggleFlow = document.getElementById("btn-toggle-flow");
+            const bookFlowSvg = document.getElementById("book-flow-svg");
+            const bookFlowCaption = document.getElementById("book-flow-caption");
+            let flowVisible = true;
+            if (btnToggleFlow) {
+                btnToggleFlow.addEventListener("click", () => {
+                    flowVisible = !flowVisible;
+                    bookFlowSvg.style.display = flowVisible ? "block" : "none";
+                    bookFlowCaption.style.display = flowVisible ? "block" : "none";
+                    btnToggleFlow.textContent = flowVisible ? "🔽 收合總流程圖" : "▶️ 展開總流程圖";
+                });
+            }
+
+            const highlightText = (text, kw) => {
+                if (!kw) return text;
+                const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                return text.replace(new RegExp(`(${esc})`, 'gi'), '<mark class="highlight-mark">$1</mark>');
+            };
+
+            const renderSidebar = () => {
+                const book = FULL_GUIDE_DATA[activeBook];
+                bookFullName.textContent = book.title;
+                secNavList.innerHTML = "";
+                const kw = searchKw.toLowerCase();
+
+                book.sections.forEach((sec, idx) => {
+                    if (kw) {
+                        const hay = (sec.code + " " + sec.title + " " + sec.paragraphs.join(" ")).toLowerCase();
+                        if (!hay.includes(kw)) return;
+                    }
+                    const btn = document.createElement("button");
+                    btn.className = `sec-nav-btn ${idx === activeSecIdx ? "active" : ""}`;
+                    btn.innerHTML = `<span>${sec.title}</span><span class="sec-code-pill">${sec.code}</span>`;
+                    btn.addEventListener("click", () => {
+                        activeSecIdx = idx;
+                        showAllDrills = false;
+                        btnToggleAllDrills.textContent = "👁️ 顯示全部解答與解析";
+                        renderSidebar();
+                        renderSection();
+                        window.scrollTo({ top: 0, behavior: "smooth" });
+                    });
+                    secNavList.appendChild(btn);
+                });
+            };
+
+            const renderSection = () => {
+                const book = FULL_GUIDE_DATA[activeBook];
+                const sec = book.sections[activeSecIdx] || book.sections[0];
+                if (!sec) return;
+
+                readerBookTag.textContent = book.title;
+                readerSecTitle.textContent = `${sec.code} ${sec.title}`;
+                readerStats.textContent = `本節完整導讀共 ${sec.paragraphs.length} 個知識段落・附 ${sec.drills.length} 題官方學習指引隨堂演練`;
+
+                // Render Section-Specific SVG Diagram if available
+                const secSvgBox = document.getElementById("section-svg-box");
+                const secSvgTitle = document.getElementById("section-svg-title");
+                const secSvgContent = document.getElementById("section-svg-content");
+                const secKey = `${activeBook}:${sec.code}`;
+                if (typeof GUIDE_SVG_DIAGRAMS !== "undefined" && GUIDE_SVG_DIAGRAMS.sections[secKey]) {
+                    const sd = GUIDE_SVG_DIAGRAMS.sections[secKey];
+                    secSvgTitle.textContent = sd.title;
+                    secSvgContent.innerHTML = sd.svg;
+                    secSvgBox.style.display = "block";
+                } else {
+                    secSvgBox.style.display = "none";
+                    secSvgContent.innerHTML = "";
+                }
+
+                proseContainer.innerHTML = "";
+                sec.paragraphs.forEach(p => {
+                    const div = document.createElement("div");
+                    if (/^(表\s*\d+|圖\s*\d+)/.test(p)) {
+                        div.className = "prose-table-caption";
+                    } else if (/^(||•|\(\d+\)|[1-9]\.|[一二三四五六七八九十]+、|註\s*\d+)/.test(p)) {
+                        div.className = "prose-bullet";
+                    } else {
+                        div.className = "prose-para";
+                    }
+                    div.innerHTML = highlightText(p, searchKw);
+                    proseContainer.appendChild(div);
+                });
+
+                // Render Drills
+                drillsList.innerHTML = "";
+                sec.drills.forEach(d => {
+                    const card = document.createElement("div");
+                    card.className = "drill-card";
+
+                    const qTitle = document.createElement("div");
+                    qTitle.className = "drill-q-title";
+                    qTitle.textContent = `${d.num}. ${d.question}`;
+                    card.appendChild(qTitle);
+
+                    const optsWrap = document.createElement("div");
+                    optsWrap.className = "drill-opts";
+
+                    const expBox = document.createElement("div");
+                    expBox.className = `drill-exp ${showAllDrills ? "visible" : ""}`;
+                    expBox.innerHTML = `<strong>官方解答：${d.answer}</strong>\n${d.explanation || ""}`;
+
+                    const cleanAns = d.answer.replace(/[\(（\)）\s]/g, "");
+                    const ansLetters = new Set(cleanAns.split(""));
+
+                    ["A", "B", "C", "D"].forEach(letter => {
+                        if (!d.options[letter]) return;
+                        const optDiv = document.createElement("div");
+                        optDiv.className = "drill-opt";
+                        if (showAllDrills && ansLetters.has(letter)) {
+                            optDiv.classList.add("correct");
+                        }
+                        optDiv.textContent = `(${letter}) ${d.options[letter]}`;
+                        optDiv.addEventListener("click", () => {
+                            if (ansLetters.has(letter)) {
+                                optDiv.classList.add("correct");
+                            } else {
+                                optDiv.classList.add("wrong");
+                                // Also highlight correct options
+                                optsWrap.querySelectorAll(".drill-opt").forEach((el, i) => {
+                                    const l = ["A", "B", "C", "D"][i];
+                                    if (ansLetters.has(l)) el.classList.add("correct");
+                                });
+                            }
+                            expBox.classList.add("visible");
+                        });
+                        optsWrap.appendChild(optDiv);
+                    });
+
+                    card.appendChild(optsWrap);
+                    card.appendChild(expBox);
+                    drillsList.appendChild(card);
+                });
+
+                btnPrevSec.disabled = activeSecIdx === 0;
+                btnNextSec.disabled = activeSecIdx === book.sections.length - 1;
+
+                if (window.MathJax && window.MathJax.typesetPromise) {
+                    window.MathJax.typesetPromise([proseContainer, drillsList]).catch(() => {});
+                }
+            };
+
+            bookTabs.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    activeBook = btn.getAttribute("data-book");
+                    activeSecIdx = 0;
+                    showAllDrills = false;
+                    btnToggleAllDrills.textContent = "👁️ 顯示全部解答與解析";
+                    syncBookTabs();
+                    renderSidebar();
+                    renderSection();
+                });
+            });
+
+            guideSearchInput.addEventListener("input", (e) => {
+                searchKw = e.target.value.trim();
+                renderSidebar();
+                renderSection();
+            });
+
+            btnPrevSec.addEventListener("click", () => {
+                if (activeSecIdx > 0) {
+                    activeSecIdx--;
+                    showAllDrills = false;
+                    btnToggleAllDrills.textContent = "👁️ 顯示全部解答與解析";
+                    renderSidebar();
+                    renderSection();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+            });
+
+            btnNextSec.addEventListener("click", () => {
+                const book = FULL_GUIDE_DATA[activeBook];
+                if (activeSecIdx < book.sections.length - 1) {
+                    activeSecIdx++;
+                    showAllDrills = false;
+                    btnToggleAllDrills.textContent = "👁️ 顯示全部解答與解析";
+                    renderSidebar();
+                    renderSection();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+            });
+
+            btnToggleAllDrills.addEventListener("click", () => {
+                showAllDrills = !showAllDrills;
+                btnToggleAllDrills.textContent = showAllDrills ? "🙈 隱藏全部解答與解析" : "👁️ 顯示全部解答與解析";
+                renderSection();
+            });
+
+            document.getElementById("btn-scroll-drills").addEventListener("click", () => {
+                document.getElementById("drills-section").scrollIntoView({ behavior: "smooth" });
+            });
+
+            syncBookTabs();
+            renderSidebar();
+            renderSection();
+        });
+    </script>
+</body>
+</html>

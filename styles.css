@@ -1,0 +1,1877 @@
+/* Premium Practice Exam Web App Styling */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+
+:root {
+    /* Light Mode Tokens */
+    --bg-main: #f8fafc;
+    --bg-card: #ffffff;
+    --bg-sidebar: #ffffff;
+    --border-color: #e2e8f0;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #94a3b8;
+    
+    --primary: #059669;
+    --primary-hover: #047857;
+    --primary-light: #ecfdf5;
+    
+    --success: #10b981;
+    --success-light: #ecfdf5;
+    --error: #ef4444;
+    --error-light: #fef2f2;
+    
+    --accent: #f59e0b;
+    --accent-light: #fffbeb;
+    
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    
+    --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+    /* Dark Mode Tokens */
+    --bg-main: #0b0f19;
+    --bg-card: #151f32;
+    --bg-sidebar: #111a2e;
+    --border-color: #22314d;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #64748b;
+    
+    --primary: #3b82f6;
+    --primary-hover: #60a5fa;
+    --primary-light: #1e293b;
+    
+    --success: #10b981;
+    --success-light: #064e3b;
+    --error: #ef4444;
+    --error-light: #7f1d1d;
+    
+    --accent: #fbbf24;
+    --accent-light: #78350f;
+    
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.6;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+    overflow-x: hidden;
+}
+
+/* Layout */
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+header {
+    background-color: var(--bg-sidebar);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+    transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    background: linear-gradient(135deg, var(--primary), #8b5cf6);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.25rem;
+    box-shadow: 0 4px 10px rgb(37 99 235 / 0.3);
+}
+
+.logo-text h1 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Button general */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    gap: 0.5rem;
+}
+
+.btn-icon {
+    padding: 0.5rem;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
+
+.btn-icon:hover {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    box-shadow: 0 4px 12px rgb(37 99 235 / 0.2);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+}
+
+.theme-toggle svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* Main Dashboard Area */
+.main-wrapper {
+    display: flex;
+    flex: 1;
+    position: relative;
+    max-width: 1600px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Landing Panel */
+.landing-panel {
+    flex: 1;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.landing-title {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    letter-spacing: -0.025em;
+    background: linear-gradient(135deg, var(--text-primary), var(--primary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.landing-desc {
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.subject-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    text-align: left;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.subject-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: var(--primary);
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.subject-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-lg);
+}
+
+.subject-card:hover::before {
+    opacity: 1;
+}
+
+.subject-tag {
+    align-self: flex-start;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    margin-bottom: 1rem;
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+.subject-tag.ml-tag {
+    background-color: var(--accent-light);
+    color: var(--accent);
+}
+
+.subject-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.subject-info {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Practice Area Layout */
+.practice-container {
+    display: none; /* Shown dynamically */
+    flex: 1;
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar List of Questions */
+.question-sidebar {
+    width: 320px;
+    border-right: 1px solid var(--border-color);
+    background-color: var(--bg-sidebar);
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 65px);
+    position: sticky;
+    top: 65px;
+    transition: transform var(--transition-normal), background-color var(--transition-fast);
+}
+
+.sidebar-header {
+    padding: 1.25rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar-title {
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.progress-container {
+    margin-bottom: 1rem;
+}
+
+.progress-bar-bg {
+    height: 6px;
+    background-color: var(--border-color);
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--primary), var(--success));
+    transition: width var(--transition-normal);
+}
+
+.stats-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.stats-item span {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.filter-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.search-input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+    transition: border-color var(--transition-fast);
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* Grid of numbers */
+.questions-grid-wrapper {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1.25rem;
+}
+
+.questions-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+}
+
+.q-btn {
+    aspect-ratio: 1;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 0.875rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+}
+
+.q-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background-color: var(--primary-light);
+}
+
+.q-btn.active {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.q-btn.correct {
+    background-color: var(--success-light);
+    color: var(--success);
+    border-color: var(--success);
+}
+
+.q-btn.incorrect {
+    background-color: var(--error-light);
+    color: var(--error);
+    border-color: var(--error);
+}
+
+.q-btn.answered-unscored {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.sidebar-footer {
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* Main content workspace */
+.workspace-area {
+    flex: 1;
+    padding: 2.5rem;
+    overflow-y: auto;
+    height: calc(100vh - 65px);
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (max-width: 992px) {
+    .question-sidebar {
+        display: none; /* Toggle sidebar implementation later */
+    }
+}
+
+.nav-breadcrumb-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.nav-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.nav-breadcrumb a {
+    color: var(--primary);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.quick-jump-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.quick-jump-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.jump-select {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.85rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    cursor: pointer;
+    max-width: 320px;
+    outline: none;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.jump-select:hover {
+    border-color: var(--primary);
+}
+
+.jump-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgb(37 99 235 / 0.2);
+}
+
+.btn-mobile-sheet {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .btn-mobile-sheet {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.4rem 0.75rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Question Section */
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.q-badge {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    background-color: var(--bg-main);
+    color: var(--text-secondary);
+}
+
+.question-text {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    white-space: pre-wrap;
+}
+
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    position: relative;
+    background-color: var(--bg-card);
+}
+
+.option-item:hover {
+    border-color: var(--primary);
+    background-color: var(--primary-light);
+}
+
+.option-letter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-right: 1.25rem;
+    transition: all var(--transition-fast);
+    background-color: var(--bg-main);
+    color: var(--text-secondary);
+    flex-shrink: 0;
+}
+
+.option-item:hover .option-letter {
+    border-color: var(--primary);
+    background-color: var(--primary);
+    color: white;
+}
+
+.option-text {
+    font-size: 1rem;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+/* Option states after answering */
+.option-item.correct {
+    border-color: var(--success);
+    background-color: var(--success-light);
+}
+
+.option-item.correct .option-letter {
+    border-color: var(--success);
+    background-color: var(--success);
+    color: white;
+}
+
+.option-item.incorrect {
+    border-color: var(--error);
+    background-color: var(--error-light);
+}
+
+.option-item.incorrect .option-letter {
+    border-color: var(--error);
+    background-color: var(--error);
+    color: white;
+}
+
+/* Nav Actions and Quick Jump Below Question */
+.nav-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+    gap: 0.75rem;
+}
+
+.nav-jump-center {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.nav-jump-select {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--primary);
+    cursor: pointer;
+    outline: none;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.nav-jump-select:hover {
+    border-color: var(--primary);
+}
+
+.nav-jump-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgb(37 99 235 / 0.2);
+}
+
+/* Explanation Panel */
+.explanation-panel {
+    display: none; /* Dynamic show */
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.section-divider {
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 2rem 0;
+}
+
+.panel-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.result-banner {
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.result-banner.correct {
+    background-color: var(--success-light);
+    color: var(--success);
+    border-left: 4px solid var(--success);
+}
+
+.result-banner.incorrect {
+    background-color: var(--error-light);
+    color: var(--error);
+    border-left: 4px solid var(--error);
+}
+
+.explanation-text {
+    font-size: 0.975rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+/* Method Section */
+.method-box {
+    background-color: var(--primary-light);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--primary);
+}
+
+.method-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.method-name {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 1.05rem;
+}
+
+.method-explanation {
+    font-size: 0.925rem;
+    color: var(--text-secondary);
+}
+
+/* Tags container */
+.tag-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+}
+
+.keyword-tag {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    background-color: var(--primary-light);
+    color: var(--primary);
+    border: 1px solid rgb(37 99 235 / 0.15);
+}
+
+[data-theme="dark"] .keyword-tag {
+    border-color: rgb(59 130 246 / 0.25);
+}
+
+.term-tag {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    background-color: #f5f3ff;
+    color: #7c3aed;
+    border: 1px solid rgb(124 58 237 / 0.15);
+}
+
+[data-theme="dark"] .term-tag {
+    background-color: #1e1b4b;
+    color: #a78bfa;
+    border-color: rgb(167 139 250 / 0.15);
+}
+
+.extended-tech-item {
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    margin-bottom: 0.5rem;
+    transition: all var(--transition-fast);
+}
+
+.extended-tech-item:hover {
+    border-color: #8b5cf6;
+    background-color: var(--bg-card);
+}
+
+.extended-tech-name {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.extended-tech-desc {
+    font-size: 0.825rem;
+    color: var(--text-secondary);
+}
+
+/* Examples section */
+.examples-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+@media (max-width: 768px) {
+    .examples-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.example-card {
+    background-color: var(--bg-main);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    border: 1px solid var(--border-color);
+}
+
+.example-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.example-title::before {
+    content: "⚡";
+    font-size: 0.85rem;
+}
+
+.example-content {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+/* Nav Actions beneath question */
+.nav-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+/* Utility classes */
+.hidden {
+    display: none !important;
+}
+
+/* Custom Checkbox/Switch */
+.switch-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 2.5rem;
+    height: 1.25rem;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-color);
+    transition: .3s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 0.9rem;
+    width: 0.9rem;
+    left: 0.15rem;
+    bottom: 0.15rem;
+    background-color: white;
+    transition: .3s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: var(--primary);
+}
+
+input:checked + .slider:before {
+    transform: translateX(1.2rem);
+}
+
+/* Wiki Menu List Buttons */
+.wiki-menu-btn {
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: left;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wiki-menu-btn:hover {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.wiki-menu-btn.active {
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* ==========================================================================
+   PREMIUM GRAPHICS & CONCEPT LAYOUT OVERRIDES (AI LEARNING KING VIBE)
+   ========================================================================== */
+
+/* Dark Premium Navigation Bar */
+header {
+    background: linear-gradient(135deg, #0b1528 0%, #112240 100%) !important;
+    border-bottom: 1px solid #1d2d47 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+header .logo-text h1 {
+    color: #ffffff !important;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    background: linear-gradient(to right, #ffffff, #93c5fd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header .logo-text p {
+    color: #94a3b8 !important;
+}
+
+header .logo-icon {
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%) !important;
+    color: white !important;
+    border: 1.5px solid rgba(255,255,255,0.2);
+}
+
+header label, header span {
+    color: #e2e8f0 !important;
+}
+
+/* Light border / text for buttons in Dark Header */
+#btn-back-landing {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: #f1f5f9 !important;
+}
+#btn-back-landing:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+}
+
+#btn-toggle-view {
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Sidebar Styling Optimization (Wiki Selector) */
+#wiki-container .question-sidebar {
+    background-color: #ffffff !important;
+    border-right: 1px solid #e2e8f0 !important;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.02) !important;
+}
+
+[data-theme="dark"] #wiki-container .question-sidebar {
+    background-color: #0f172a !important;
+    border-right: 1px solid #1e293b !important;
+}
+
+/* Sidebar Title header */
+#wiki-container .sidebar-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+[data-theme="dark"] #wiki-container .sidebar-title {
+    color: #f8fafc;
+}
+
+/* Ultra Clean Wiki Selector Buttons (Flat Accordion Vibe) */
+.wiki-menu-btn {
+    background-color: #f8fafc !important;
+    border: 1px solid #f1f5f9 !important;
+    border-radius: 10px !important;
+    padding: 0.9rem 1.25rem !important;
+    font-size: 0.9rem !important;
+    color: #334155 !important;
+    font-weight: 500 !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.01) !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+[data-theme="dark"] .wiki-menu-btn {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: #cbd5e1 !important;
+}
+
+.wiki-menu-btn:hover {
+    background-color: #eff6ff !important;
+    border-color: #bfdbfe !important;
+    color: #2563eb !important;
+    transform: translateY(-1px);
+}
+
+[data-theme="dark"] .wiki-menu-btn:hover {
+    background-color: #0f172a !important;
+    border-color: #3b82f6 !important;
+    color: #60a5fa !important;
+}
+
+.wiki-menu-btn.active {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+    color: #ffffff !important;
+    border-color: #2563eb !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2) !important;
+    font-weight: 600 !important;
+}
+
+/* Technology Dot-Grid Background in Wiki Workspace Area */
+#wiki-container .workspace-area {
+    background-color: #f8fafc;
+    background-image: radial-gradient(#e2e8f0 1.5px, transparent 1.5px) !important;
+    background-size: 24px 24px !important;
+    padding: 2.5rem !important;
+}
+
+[data-theme="dark"] #wiki-container .workspace-area {
+    background-color: #0b0f19;
+    background-image: radial-gradient(#1e293b 1.5px, transparent 1.5px) !important;
+}
+
+/* Elegant Wiki Main Card styling */
+#wiki-container .card {
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04) !important;
+    border-radius: 16px !important;
+    background-color: #ffffff !important;
+}
+[data-theme="dark"] #wiki-container .card {
+    border: 1px solid #1e293b !important;
+    background-color: #131e35 !important;
+}
+
+/* Title Centered Vibe */
+#wiki-title {
+    text-align: center;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.75rem !important;
+    background: linear-gradient(to right, #0f172a, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+[data-theme="dark"] #wiki-title {
+    background: linear-gradient(to right, #ffffff, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#wiki-summary {
+    text-align: center;
+    border-left: none !important;
+    padding-left: 0 !important;
+    color: #64748b !important;
+    font-size: 1.05rem !important;
+    margin-bottom: 2rem !important;
+}
+[data-theme="dark"] #wiki-summary {
+    color: #94a3b8 !important;
+}
+
+/* Wiki Content List Style Refinement to match the concept mockup */
+#wiki-content ul {
+    list-style-type: none !important;
+    padding-left: 0.5rem !important;
+    margin: 0.75rem 0 1.25rem 0 !important;
+}
+
+#wiki-content ul li {
+    position: relative !important;
+    padding-left: 1.25rem !important;
+    margin-bottom: 0.65rem !important;
+    color: var(--text-primary) !important;
+    font-size: 0.95rem !important;
+}
+
+#wiki-content ul li::before {
+    content: "•" !important;
+    color: #2563eb !important; /* Premium Blue Bullet */
+    font-weight: 900 !important;
+    font-size: 1.2rem !important;
+    position: absolute !important;
+    left: 0.1rem !important;
+    top: -0.15rem !important;
+}
+
+#wiki-content p {
+    font-size: 0.95rem !important;
+    margin-bottom: 0.85rem !important;
+    color: var(--text-secondary) !important;
+}
+
+/* Custom styles for the exam analysis cards list items to match individual category colors */
+div[style*="border-left: 4px solid var(--accent)"] ul li::before {
+    color: var(--accent) !important;
+}
+
+div[style*="border-left: 4px solid var(--success)"] ul li::before {
+    color: var(--success) !important;
+}
+
+div[style*="border-left: 4px solid #8e44ad"] ul li::before {
+    color: #8e44ad !important;
+}
+
+/* ==========================================================================
+   QUESTION ATTACHED IMAGES & LIGHTBOX MODAL
+   ========================================================================== */
+.question-image-wrapper {
+    margin: 1.25rem 0 1.75rem 0;
+    padding: 1rem;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+}
+
+.question-image-wrapper:hover {
+    border-color: var(--primary);
+}
+
+.question-img {
+    max-width: 100%;
+    max-height: 480px;
+    height: auto;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    cursor: zoom-in;
+    background-color: #ffffff;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.question-img:hover {
+    transform: scale(1.01);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.question-img-hint {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    user-select: none;
+}
+
+/* Lightbox Modal */
+.image-modal {
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(4px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    cursor: zoom-out;
+    animation: modalFadeIn 0.2s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.image-modal-content {
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    background-color: #ffffff;
+    padding: 6px;
+    cursor: default;
+    animation: modalZoomIn 0.25s ease-out;
+}
+
+@keyframes modalZoomIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.image-modal-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: 300;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s;
+    user-select: none;
+}
+    background-size: 24px 24px !important;
+    padding: 2.5rem !important;
+}
+
+[data-theme="dark"] #wiki-container .workspace-area {
+    background-color: #0b0f19;
+    background-image: radial-gradient(#1e293b 1.5px, transparent 1.5px) !important;
+}
+
+/* Elegant Wiki Main Card styling */
+#wiki-container .card {
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04) !important;
+    border-radius: 16px !important;
+    background-color: #ffffff !important;
+}
+[data-theme="dark"] #wiki-container .card {
+    border: 1px solid #1e293b !important;
+    background-color: #131e35 !important;
+}
+
+/* Title Centered Vibe */
+#wiki-title {
+    text-align: center;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.75rem !important;
+    background: linear-gradient(to right, #0f172a, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+[data-theme="dark"] #wiki-title {
+    background: linear-gradient(to right, #ffffff, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#wiki-summary {
+    text-align: center;
+    border-left: none !important;
+    padding-left: 0 !important;
+    color: #64748b !important;
+    font-size: 1.05rem !important;
+    margin-bottom: 2rem !important;
+}
+[data-theme="dark"] #wiki-summary {
+    color: #94a3b8 !important;
+}
+
+/* Wiki Content List Style Refinement to match the concept mockup */
+#wiki-content ul {
+    list-style-type: none !important;
+    padding-left: 0.5rem !important;
+    margin: 0.75rem 0 1.25rem 0 !important;
+}
+
+#wiki-content ul li {
+    position: relative !important;
+    padding-left: 1.25rem !important;
+    margin-bottom: 0.65rem !important;
+    color: var(--text-primary) !important;
+    font-size: 0.95rem !important;
+}
+
+#wiki-content ul li::before {
+    content: "•" !important;
+    color: #2563eb !important; /* Premium Blue Bullet */
+    font-weight: 900 !important;
+    font-size: 1.2rem !important;
+    position: absolute !important;
+    left: 0.1rem !important;
+    top: -0.15rem !important;
+}
+
+#wiki-content p {
+    font-size: 0.95rem !important;
+    margin-bottom: 0.85rem !important;
+    color: var(--text-secondary) !important;
+}
+
+/* Custom styles for the exam analysis cards list items to match individual category colors */
+div[style*="border-left: 4px solid var(--accent)"] ul li::before {
+    color: var(--accent) !important;
+}
+
+div[style*="border-left: 4px solid var(--success)"] ul li::before {
+    color: var(--success) !important;
+}
+
+div[style*="border-left: 4px solid #8e44ad"] ul li::before {
+    color: #8e44ad !important;
+}
+
+/* ==========================================================================
+   QUESTION ATTACHED IMAGES & LIGHTBOX MODAL
+   ========================================================================== */
+.question-image-wrapper {
+    margin: 1.25rem 0 1.75rem 0;
+    padding: 1rem;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+}
+
+.question-image-wrapper:hover {
+    border-color: var(--primary);
+}
+
+.question-img {
+    max-width: 100%;
+    max-height: 480px;
+    height: auto;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    cursor: zoom-in;
+    background-color: #ffffff;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.question-img:hover {
+    transform: scale(1.01);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.question-img-hint {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    user-select: none;
+}
+
+/* Lightbox Modal */
+.image-modal {
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(4px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    cursor: zoom-out;
+    animation: modalFadeIn 0.2s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.image-modal-content {
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    background-color: #ffffff;
+    padding: 6px;
+    cursor: default;
+    animation: modalZoomIn 0.25s ease-out;
+}
+
+@keyframes modalZoomIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.image-modal-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: 300;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s;
+    user-select: none;
+}
+
+.image-modal-close:hover {
+    color: #ef4444;
+}
+
+.image-modal-caption {
+    margin-top: 1rem;
+    color: #cbd5e1;
+    font-size: 0.9rem;
+    text-align: center;
+    user-select: none;
+}
+
+/* Wiki Category Filter Tabs */
+.wiki-category-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.35rem;
+    margin-bottom: 0.85rem;
+}
+
+.wiki-cat-tab {
+    padding: 0.45rem 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-main);
+    color: var(--text-secondary);
+    cursor: pointer;
+    text-align: center;
+    transition: all var(--transition-fast);
+    user-select: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wiki-cat-tab:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background-color: var(--primary-light);
+}
+
+.wiki-cat-tab.active {
+    background-color: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+}
+
+[data-theme="dark"] .wiki-cat-tab.active {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* Mobile Question Sheet Drawer / Modal */
+.mobile-sheet-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    animation: modalFadeIn 0.2s ease-out;
+}
+
+.mobile-sheet-modal.hidden {
+    display: none !important;
+}
+
+.mobile-sheet-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+}
+
+.mobile-sheet-content {
+    position: relative;
+    z-index: 1;
+    background: var(--bg-card);
+    width: 100%;
+    max-width: 600px;
+    max-height: 80vh;
+    border-top-left-radius: var(--radius-lg);
+    border-top-right-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.3);
+    animation: sheetSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes sheetSlideUp {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.mobile-sheet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    color: var(--text-secondary);
+    padding: 0 0.25rem;
+    border-radius: var(--radius-sm);
+    transition: color var(--transition-fast);
+}
+
+.modal-close:hover {
+    color: var(--error);
+}
+
+
+        /* =================================================== */
+        /* 高對比頂部導航列按鈕樣式（完美兼顧深色與淺色模式） */
+        /* =================================================== */
+        .nav-btn-link {
+            font-size: 0.85rem !important;
+            font-weight: 600 !important;
+            padding: 0.4rem 0.75rem !important;
+            border-radius: 6px !important;
+            border: 1px solid var(--border-color, #cbd5e1) !important;
+            background-color: var(--bg-card, #ffffff) !important;
+            color: var(--text-primary, #1e293b) !important;
+            text-decoration: none !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 0.35rem !important;
+            white-space: nowrap !important;
+            transition: all 0.2s ease !important;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+        }
+
+        .nav-btn-link:hover {
+            border-color: var(--primary, #2563eb) !important;
+            color: var(--primary, #2563eb) !important;
+            background-color: var(--primary-light, #eff6ff) !important;
+            transform: translateY(-1px);
+        }
+
+        .nav-btn-link.active {
+            background-color: var(--primary, #2563eb) !important;
+            color: #ffffff !important;
+            border-color: var(--primary, #2563eb) !important;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35) !important;
+        }
+
+        /* 深色模式 Dark Mode：極高對比，純白文字徹底解決看不清問題 */
+        [data-theme="dark"] .nav-btn-link {
+            background-color: #1e293b !important;
+            border-color: #475569 !important;
+            color: #f8fafc !important; /* 鮮明純白文字 */
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+        }
+
+        [data-theme="dark"] .nav-btn-link:hover {
+            background-color: #334155 !important;
+            border-color: #60a5fa !important;
+            color: #93c5fd !important;
+        }
+
+        [data-theme="dark"] .nav-btn-link.active {
+            background-color: #2563eb !important;
+            border-color: #3b82f6 !important;
+            color: #ffffff !important;
+            box-shadow: 0 2px 8px rgba(59, 130, 246, 0.5) !important;
+        }
+
+
+
+/* =================================================== */
+/* 頂部導航按鈕樣式 (高對比、支援深淺色模式)            */
+/* =================================================== */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-btn-link {
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    padding: 0.45rem 0.8rem !important;
+    border-radius: 6px !important;
+    border: 1px solid #cbd5e1 !important;
+    background-color: #ffffff !important;
+    color: #1e293b !important; /* 淺色模式：深黑文字，極高對比 */
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.35rem !important;
+    white-space: nowrap !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.nav-btn-link:hover {
+    border-color: #2563eb !important;
+    color: #2563eb !important;
+    background-color: #eff6ff !important;
+    transform: translateY(-1px);
+}
+
+.nav-btn-link.active {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border-color: #2563eb !important;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35) !important;
+}
+
+/* 深色模式 Dark Mode：徹底解決導航文字暗沉看不清楚問題 */
+[data-theme="dark"] .nav-btn-link {
+    background-color: #1e293b !important;
+    border-color: #475569 !important;
+    color: #f8fafc !important; /* 純白明亮文字，對比度 > 12:1 */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4) !important;
+}
+
+[data-theme="dark"] .nav-btn-link:hover {
+    background-color: #334155 !important;
+    border-color: #60a5fa !important;
+    color: #93c5fd !important;
+}
+
+[data-theme="dark"] .nav-btn-link.active {
+    background-color: #2563eb !important;
+    border-color: #3b82f6 !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.5) !important;
+}
+
+
+
+        /* =================================================== */
+        /* 高對比頂部導航列按鈕樣式（完美支援深淺色模式）     */
+        /* =================================================== */
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn-link {
+            font-size: 0.85rem !important;
+            font-weight: 600 !important;
+            padding: 0.42rem 0.75rem !important;
+            border-radius: 6px !important;
+            border: 1px solid #cbd5e1 !important;
+            background-color: #ffffff !important;
+            color: #1e293b !important; /* 淺色模式：清晰深黑字體 */
+            text-decoration: none !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 0.35rem !important;
+            white-space: nowrap !important;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+        }
+
+        .nav-btn-link:hover {
+            border-color: #2563eb !important;
+            color: #2563eb !important;
+            background-color: #eff6ff !important;
+            transform: translateY(-1px);
+        }
+
+        .nav-btn-link.active {
+            background-color: #2563eb !important;
+            color: #ffffff !important;
+            border-color: #2563eb !important;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35) !important;
+        }
+
+        /* 深色模式 Dark Mode：高對比純白文字，告別看不清 */
+        [data-theme="dark"] .nav-btn-link {
+            background-color: #1e293b !important;
+            border-color: #475569 !important;
+            color: #f8fafc !important; /* 極度清晰的純白字體 */
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4) !important;
+        }
+
+        [data-theme="dark"] .nav-btn-link:hover {
+            background-color: #334155 !important;
+            border-color: #60a5fa !important;
+            color: #93c5fd !important;
+        }
+
+        [data-theme="dark"] .nav-btn-link.active {
+            background-color: #2563eb !important;
+            border-color: #3b82f6 !important;
+            color: #ffffff !important;
+            box-shadow: 0 2px 8px rgba(59, 130, 246, 0.5) !important;
+        }
+
+
+
+/* Multi-select & Group Context Enhancements for Net-Zero Exam */
+.option-item.selected-multi {
+    border-color: var(--primary);
+    background-color: var(--primary-light);
+    box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.25);
+}
+.option-item.selected-multi .option-letter {
+    background-color: var(--primary);
+    color: #ffffff;
+}
+.multi-submit-bar {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--primary-light);
+    border: 1px solid var(--primary);
+}
+.group-context-box {
+    background: linear-gradient(135deg, rgba(5, 150, 105, 0.08), rgba(14, 165, 233, 0.08));
+    border-left: 4px solid #0284c7;
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.25rem;
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--text-primary);
+    white-space: pre-line;
+}
+.group-context-title {
+    font-weight: 800;
+    color: #0284c7;
+    margin-bottom: 0.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+}
+.q-type-badge {
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.22rem 0.65rem;
+    border-radius: 999px;
+    background-color: #fef3c7;
+    color: #b45309;
+    border: 1px solid #f59e0b;
+}
+[data-theme="dark"] .q-type-badge {
+    background-color: rgba(245, 158, 11, 0.2);
+    color: #fbbf24;
+}
