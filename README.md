@@ -1,6 +1,10 @@
 # 🌱 iPAS 淨零碳規劃管理師｜互動式考古題與官方學習指引研習系統
 
+👉 **線上網站連結**：[https://echomanrido.github.io/ipas-net_zero/](https://echomanrido.github.io/ipas-net_zero/)
+
 專為經濟部 **iPAS 淨零碳規劃管理師（初級 & 中級能力鑑定）** 打造的純靜態互動式學習與刷題網站。完整整合 115 年度官方公告歷屆試題、官方學習指引四冊完整導讀、115.02 官方勘誤表重點、SVG 視覺化流程圖，以及互動式台灣碳費與盤查公式試算器。
+
+---
 
 ## ✨ 核心功能亮點
 
@@ -42,5 +46,12 @@ ipas-net_zero/
 \
 ## 🚀 本機執行與部署方式
 
-1. **本機直接預覽**：雙擊開啟 \index.html\，或使用 VS Code \Live Server\ 啟動。
-2. **GitHub Pages 部署**：將本儲存庫推送至 GitHub 後，於 \Settings → Pages\ 設定從 \main\ 分支根目錄發布即可。
+1. **線上直接瀏覽**：[https://echomanrido.github.io/ipas-net_zero/](https://echomanrido.github.io/ipas-net_zero/)
+2. **本機直接預覽**：雙擊開啟 \index.html\，或使用 VS Code \Live Server\ 啟動。
+3. **GitHub Pages 部署**：將本儲存庫推送至 GitHub 後，於 \Settings → Pages\ 設定從 \main\ 分支根目錄發布即可。
+
+## 🔗 相關延伸學習系統
+
+* 🤖 **智慧機電 AI 實務控制課程（Node-RED & C#）**：[https://echomanrido.github.io/wugu_mechatronics_AI/index.html](https://echomanrido.github.io/wugu_mechatronics_AI/index.html)
+* 👑 **iPAS AI 應用規劃師考古題系統**：[https://echomanrido.github.io/ipas-ai-mid-exam/index.html](https://echomanrido.github.io/ipas-ai-mid-exam/index.html)
+* 📝 **iPAS AI 學習筆記精華**：[https://echomanrido.github.io/ipas-ai-note/](https://echomanrido.github.io/ipas-ai-note/)
