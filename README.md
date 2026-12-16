@@ -4,6 +4,15 @@
 
 專為經濟部 **iPAS 淨零碳規劃管理師（初級 & 中級能力鑑定）** 打造的純靜態互動式學習與刷題網站。完整整合 115 年度官方公告歷屆試題、官方學習指引四冊完整導讀、115.02 官方勘誤表重點、SVG 視覺化流程圖，以及互動式台灣碳費與盤查公式試算器。
 
+> [!IMPORTANT]
+> ### 🌟 相關延伸學習系統（精選推薦）
+>
+> | 系統名稱 | 線上直達連結 |
+> | :--- | :--- |
+> | 🤖 **智慧機電 AI 實務控制課程（Node-RED & C#）** | 👉 **[https://wugu-mechatronics-ai.web.app](https://wugu-mechatronics-ai.web.app)** |
+> | 👑 **iPAS AI 應用規劃師考古題系統** | 👉 **[https://echomanrido.github.io/ipas-ai-mid-exam/index.html](https://echomanrido.github.io/ipas-ai-mid-exam/index.html)** |
+> | 📝 **iPAS AI 學習筆記精華** | 👉 **[https://ipas-ai-note-7913.web.app](https://ipas-ai-note-7913.web.app)** |
+
 ---
 
 ## ✨ 核心功能亮點
@@ -52,6 +61,11 @@ ipas-net_zero/
 
 ## 🔗 相關延伸學習系統
 
-* 🤖 **智慧機電 AI 實務控制課程（Node-RED & C#）**：[https://wugu-mechatronics-ai.web.app](https://wugu-mechatronics-ai.web.app)
-* 👑 **iPAS AI 應用規劃師考古題系統**：[https://echomanrido.github.io/ipas-ai-mid-exam/index.html](https://echomanrido.github.io/ipas-ai-mid-exam/index.html)
-* 📝 **iPAS AI 學習筆記精華**：[https://echomanrido.github.io/ipas-ai-note/](https://echomanrido.github.io/ipas-ai-note/)
+> [!TIP]
+> 歡迎搭配以下系列學習系統一起複習與實作：
+
+| 系統 | 連結 |
+| :--- | :--- |
+| 🤖 **智慧機電 AI 實務控制課程（Node-RED & C#）** | **[https://wugu-mechatronics-ai.web.app](https://wugu-mechatronics-ai.web.app)** |
+| 👑 **iPAS AI 應用規劃師考古題系統** | **[https://echomanrido.github.io/ipas-ai-mid-exam/index.html](https://echomanrido.github.io/ipas-ai-mid-exam/index.html)** |
+| 📝 **iPAS AI 學習筆記精華** | **[https://ipas-ai-note-7913.web.app](https://ipas-ai-note-7913.web.app)** |
