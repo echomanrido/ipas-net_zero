@@ -52,6 +52,6 @@ ipas-net_zero/
 
 ## 🔗 相關延伸學習系統
 
-* 🤖 **智慧機電 AI 實務控制課程（Node-RED & C#）**：[https://echomanrido.github.io/wugu_mechatronics_AI/index.html](https://echomanrido.github.io/wugu_mechatronics_AI/index.html)
+* 🤖 **智慧機電 AI 實務控制課程（Node-RED & C#）**：[https://wugu-mechatronics-ai.web.app](https://wugu-mechatronics-ai.web.app)
 * 👑 **iPAS AI 應用規劃師考古題系統**：[https://echomanrido.github.io/ipas-ai-mid-exam/index.html](https://echomanrido.github.io/ipas-ai-mid-exam/index.html)
 * 📝 **iPAS AI 學習筆記精華**：[https://echomanrido.github.io/ipas-ai-note/](https://echomanrido.github.io/ipas-ai-note/)
