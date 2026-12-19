@@ -59,6 +59,7 @@
                 <a href="study_guide_notes.html?cat=pri1" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #8b5cf6; font-weight: 700;">⚡ 初級一速記</a>
                 <a href="study_guide_notes.html?cat=pri2" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #ec4899; font-weight: 700;">⚡ 初級二速記</a>
                 <a href="formula_notes.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #d97706; font-weight: 700;">🧮 公式速記</a>
+                <a href="netzero_courses_slides.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #059669; font-weight: 700;">🎓 淨零課程互動簡報</a>
                 <button class="btn btn-secondary" id="btn-toggle-view">📚 淨零碳百科</button>
                 <a href="https://wugu-mechatronics-ai.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #0284c7; font-weight: 700;">🤖 智慧機電 AI ↗</a>
                 <a href="https://echomanrido.github.io/ipas-ai-mid-exam/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #7c3aed; font-weight: 700;">👑 iPAS AI 考古題 ↗</a>
@@ -283,6 +284,9 @@
                             </div>
                             <div style="flex-shrink: 0; display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-end;">
                                 <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; justify-content: flex-end;">
+                                    <a href="netzero_courses_slides.html" class="btn" style="background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #ffffff; text-decoration: none; font-size: 0.95rem; font-weight: 800; padding: 0.85rem 1.35rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.45rem; box-shadow: 0 6px 20px rgba(2, 132, 199, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">
+                                        🎓 淨零課程互動簡報 ➔
+                                    </a>
                                     <a href="formula_notes.html" class="btn" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #ffffff; text-decoration: none; font-size: 0.95rem; font-weight: 800; padding: 0.85rem 1.35rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.45rem; box-shadow: 0 6px 20px rgba(217, 119, 6, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">
                                         🧮 碳費與盤查公式速記 ➔
                                     </a>
@@ -301,6 +305,23 @@
 
                 <!-- Official Study Guide & Quick Notes Feature Cards (Reference Style) -->
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; width: 100%; margin: 1.25rem 0 2rem 0;">
+                    <!-- Card -1: NetZero Course Interactive Slides -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #059669; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>🎓</span> 淨零課程五大單元互動簡報（含數位孿生 C# VS2026）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                依《溫室氣體盤查 3 日班》與《碳足跡 2 日班》重製 32 頁雙模式簡報（大綱＋全域架構心智圖／詳細說明），每頁皆含 SVG 流程圖、生活比喻、工業應用與 96 題關聯考古題直達連結。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="netzero_courses_slides.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #059669; border-color: #059669; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入淨零課程互動簡報 ➔
+                            </a>
+                        </div>
+                    </div>
+
                     <!-- Card 0: Full Official Guide Reader -->
                     <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #0284c7; text-align: left;">
                         <div>
@@ -529,7 +550,7 @@
             </section>
 
             <!-- PRACTICE CONTAINER -->
-            <section class="practice-container" id="practice-container">
+            <section class="practice-container" id="practice-container" style="display: none;">
                 <!-- Question Sidebar -->
                 <aside class="question-sidebar">
                     <div class="sidebar-header">
@@ -865,25 +886,6 @@
                 });
             };
             updateLandingProgress();
-
-            // URL Deep Linking (?subj=xxx&qid=yyy)
-            const urlParams = new URLSearchParams(window.location.search);
-            const targetSubj = urlParams.get("subj");
-            const targetQid = parseInt(urlParams.get("qid"), 10);
-            if (targetSubj && typeof EXAM_DATA !== 'undefined' && EXAM_DATA[targetSubj]) {
-                studyMode = true;
-                if (modeToggle) modeToggle.checked = true;
-                loadSubject(targetSubj);
-                if (!isNaN(targetQid)) {
-                    const qIdx = EXAM_DATA[targetSubj].questions.findIndex(q => q.id === targetQid);
-                    if (qIdx !== -1) {
-                        currentQuestionIdx = qIdx;
-                        renderSidebarGrid();
-                        renderQuestion();
-                        updateStats();
-                    }
-                }
-            }
 
             modeToggle.addEventListener("change", (e) => {
                 studyMode = e.target.checked;
@@ -1569,6 +1571,29 @@
             }
 
             initVisitCounter();
+
+            // URL Deep Linking (?subj=xxx&q=yyy or ?subj=xxx&qid=yyy or ?wiki=xxx)
+            const urlParams = new URLSearchParams(window.location.search);
+            const targetSubj = urlParams.get("subj");
+            const rawQ = urlParams.get("q") || urlParams.get("qid");
+            const targetQid = rawQ !== null ? parseInt(rawQ, 10) : NaN;
+            const targetWiki = urlParams.get("wiki");
+            if (targetSubj && typeof EXAM_DATA !== 'undefined' && EXAM_DATA[targetSubj]) {
+                studyMode = true;
+                if (modeToggle) modeToggle.checked = true;
+                loadSubject(targetSubj);
+                if (!isNaN(targetQid)) {
+                    const qIdx = EXAM_DATA[targetSubj].questions.findIndex(q => q.id === targetQid);
+                    if (qIdx !== -1) {
+                        currentQuestionIdx = qIdx;
+                        renderSidebarGrid();
+                        renderQuestion();
+                        updateStats();
+                    }
+                }
+            } else if (targetWiki && typeof WIKI_DATA !== 'undefined' && WIKI_DATA[targetWiki]) {
+                switchToWikiView(targetWiki);
+            }
         });
     </script>
 

@@ -1,0 +1,14 @@
+# PDF files (exclude large course & official guide PDFs)
+*.pdf
+*.PDF
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini

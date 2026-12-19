@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>淨零碳規劃管理師 5日課程互動簡報系統</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="淨零碳規劃管理師 5日課程（溫室氣體盤查 3日 + 產品碳足跡 2日 + 機電數位孿生專題）互動式教學簡報系統，含全域架構心智圖與每頁流程圖、生活比喻、工業應用。">
+  <style>
+    :root {
+      --bg-main: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-item: #f8fafc;
+      --border-color: #e2e8f0;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --color-primary: #059669;
+      --color-primary-hover: #047857;
+      --color-accent-bg: #f0fdf4;
+      --color-accent-border: #bbf7d0;
+      --color-accent-text: #166534;
+      --color-accent-icon: #22c55e;
+      --color-industry-bg: #eff6ff;
+      --color-industry-border: #bfdbfe;
+      --color-industry-text: #1e40af;
+      --color-industry-icon: #0284c7;
+      --color-badge-bg: #d1fae5;
+      --color-badge-text: #065f46;
+      --color-num-bg: #d1fae5;
+      --color-num-text: #047857;
+      --svg-canvas-bg: #ffffff;
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+
+    [data-theme="dark"] {
+      --bg-main: #0f172a;
+      --bg-card: #1e293b;
+      --bg-item: #334155;
+      --border-color: #475569;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --color-primary: #34d399;
+      --color-primary-hover: #10b981;
+      --color-accent-bg: #14532d;
+      --color-accent-border: #15803d;
+      --color-accent-text: #bbf7d0;
+      --color-accent-icon: #4ade80;
+      --color-industry-bg: #1e3a8a;
+      --color-industry-border: #1d4ed8;
+      --color-industry-text: #bfdbfe;
+      --color-industry-icon: #38bdf8;
+      --color-badge-bg: #064e3b;
+      --color-badge-text: #6ee7b7;
+      --color-num-bg: #064e3b;
+      --color-num-text: #6ee7b7;
+      --svg-canvas-bg: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: background-color 0.25s, color 0.25s;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      padding: 10px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      z-index: 10;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.25s, border-color 0.25s;
+    }
+
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, #059669, #0d9488);
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: 800;
+      font-size: 13px;
+      box-shadow: 0 2px 6px rgba(5, 150, 105, 0.35);
+      flex-shrink: 0;
+    }
+
+    .header-logo h1 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: -0.01em;
+    }
+
+    .header-logo .version-badge {
+      font-size: 11px;
+      font-weight: 600;
+      background-color: var(--color-badge-bg);
+      color: var(--color-badge-text);
+      padding: 2px 9px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+
+    /* Center Tabs */
+    .tab-container {
+      display: flex;
+      background-color: var(--bg-item);
+      border: 1px solid var(--border-color);
+      padding: 3px;
+      border-radius: 8px;
+      gap: 4px;
+    }
+
+    .tab-btn {
+      padding: 6px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: var(--text-muted);
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .tab-btn.active {
+      background-color: var(--bg-card);
+      color: var(--color-primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tab-btn:hover:not(.active) {
+      color: var(--text-main);
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .chapter-select {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 7px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      outline: none;
+      min-width: 190px;
+      max-width: 270px;
+      transition: all 0.2s;
+    }
+
+    .chapter-select:focus {
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.2);
+    }
+
+    .icon-btn {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      color: var(--text-main);
+      transition: all 0.2s;
+    }
+
+    .icon-btn:hover {
+      background-color: var(--bg-item);
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    /* Cross-page Navigation Strip */
+    .sub-nav-strip {
+      background-color: var(--bg-item);
+      border-bottom: 1px solid var(--border-color);
+      padding: 6px 24px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      z-index: 9;
+    }
+
+    .sub-nav-label {
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .sub-nav-link {
+      text-decoration: none;
+      color: var(--text-main);
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 3px 11px;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: all 0.15s;
+    }
+
+    .sub-nav-link:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    .sub-nav-link.active {
+      background: var(--color-badge-bg);
+      color: var(--color-badge-text);
+      border-color: var(--color-primary);
+    }
+
+    /* Main Layout */
+    .main-container {
+      flex: 1;
+      display: flex;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Sidebar Drawer */
+    .sidebar {
+      width: 320px;
+      background-color: var(--bg-card);
+      border-right: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: margin-left 0.3s ease;
+      z-index: 5;
+      flex-shrink: 0;
+    }
+
+    .sidebar.collapsed {
+      margin-left: -320px;
+    }
+
+    .sidebar-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-color);
+      background-color: var(--bg-item);
+    }
+
+    .sidebar-top-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sidebar-collapse-btn {
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.2s;
+    }
+
+    .sidebar-collapse-btn:hover {
+      color: var(--color-primary);
+      border-color: var(--color-primary);
+      background: var(--color-primary-light);
+    }
+
+    .sidebar-toggle-pill {
+      height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-item);
+      color: var(--text-main);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+
+    .sidebar-toggle-pill:hover,
+    .sidebar-toggle-pill.active {
+      background: var(--color-primary-light);
+      color: var(--color-primary);
+      border-color: var(--color-primary);
+    }
+
+    .sub-nav-divider {
+      width: 1px;
+      height: 16px;
+      background-color: var(--border-color);
+      margin: 0 4px;
+    }
+
+    .sub-nav-jump {
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 9999px;
+      padding: 3px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .sub-nav-jump:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+      background: var(--color-primary-light);
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        position: fixed;
+        top: 102px;
+        bottom: 0;
+        left: 0;
+        box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+      }
+    }
+
+    .search-box {
+      padding: 12px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .search-input-wrapper {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 12px 8px 34px;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-size: 13px;
+      background-color: var(--bg-item);
+      color: var(--text-main);
+      outline: none;
+      transition: border 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--color-primary);
+      background-color: var(--bg-card);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .sidebar-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px;
+    }
+
+    .chapter-group {
+      margin-bottom: 12px;
+    }
+
+    .chapter-header {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+      padding: 6px 8px;
+      margin-bottom: 3px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .page-item {
+      padding: 7px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-main);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.15s;
+      margin-bottom: 2px;
+    }
+
+    .page-item:hover {
+      background-color: var(--bg-item);
+      color: var(--color-primary);
+    }
+
+    .page-item.active {
+      background-color: var(--color-badge-bg);
+      color: var(--color-badge-text);
+      font-weight: 700;
+    }
+
+    .page-badge {
+      font-size: 10px;
+      padding: 1px 6px;
+      background-color: var(--bg-main);
+      color: var(--text-muted);
+      border-radius: 4px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .page-item.active .page-badge {
+      background-color: var(--color-primary);
+      color: #ffffff;
+    }
+
+    /* Slide Area */
+    .slide-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .slide-container-wrapper {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 18px 22px;
+      overflow-y: auto;
+    }
+
+    .slide-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      width: 100%;
+      max-width: 1280px;
+      min-height: 620px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-md);
+      padding: 22px 26px;
+      position: relative;
+      margin: auto 0;
+      transition: background-color 0.25s, border-color 0.25s;
+    }
+
+    .card-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .card-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .chapter-badge {
+      background-color: var(--color-badge-bg);
+      color: var(--color-badge-text);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 9999px;
+    }
+
+    .page-indicator-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .slide-title-block {
+      margin-bottom: 14px;
+    }
+
+    .slide-title {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .slide-subtitle {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--color-primary);
+    }
+
+    .takeaway-banner {
+      background-color: var(--bg-item);
+      border-left: 4px solid var(--color-primary);
+      padding: 8px 12px;
+      border-radius: 0 8px 8px 0;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    /* Columns */
+    .slide-content-columns {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 1024px) {
+      .slide-content-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .left-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section-header {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+
+    .section-header::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--color-primary);
+    }
+
+    .numbered-points-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .numbered-point-item {
+      display: flex;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .num-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--color-num-bg);
+      color: var(--color-num-text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .point-text-box {
+      flex: 1;
+      background-color: var(--bg-item);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 12.8px;
+      line-height: 1.5;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .point-text-box code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      background-color: rgba(5, 150, 105, 0.12);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: var(--color-primary);
+    }
+
+    /* Life Metaphor & Industrial Application Cards */
+    .cards-stack {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .cards-stack {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .metaphor-card {
+      background-color: var(--color-accent-bg);
+      border: 1px solid var(--color-accent-border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .metaphor-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--color-accent-text);
+      margin-bottom: 5px;
+    }
+
+    .metaphor-icon {
+      color: var(--color-accent-icon);
+      display: flex;
+      align-items: center;
+    }
+
+    .metaphor-text {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--color-accent-text);
+      font-weight: 500;
+    }
+
+    .industry-card {
+      background-color: var(--color-industry-bg);
+      border: 1px solid var(--color-industry-border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .industry-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--color-industry-text);
+      margin-bottom: 5px;
+    }
+
+    .industry-icon {
+      color: var(--color-industry-icon);
+      display: flex;
+      align-items: center;
+    }
+
+    .industry-text {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--color-industry-text);
+      font-weight: 500;
+    }
+
+    /* Related Exam Questions Block */
+    .related-questions-card {
+      margin-top: 14px;
+      background-color: var(--bg-item);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid #059669;
+      border-radius: 10px;
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .related-questions-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #059669;
+      margin-bottom: 10px;
+    }
+
+    body.dark .related-questions-header {
+      color: #34d399;
+    }
+
+    .related-questions-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 8px;
+    }
+
+    .related-q-link {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-card);
+      text-decoration: none;
+      color: var(--text-primary);
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .related-q-link:hover {
+      border-color: #059669;
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(5, 150, 105, 0.14);
+    }
+
+    .related-q-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .related-q-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: #047857;
+      background-color: rgba(16, 185, 129, 0.12);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    body.dark .related-q-badge {
+      color: #6ee7b7;
+      background-color: rgba(16, 185, 129, 0.18);
+    }
+
+    .related-q-arrow {
+      font-size: 11px;
+      font-weight: 600;
+      color: #059669;
+    }
+
+    body.dark .related-q-arrow {
+      color: #34d399;
+    }
+
+    .related-q-preview {
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Flowchart Panel */
+    .visual-layout-panel {
+      background-color: var(--bg-item);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      height: 100%;
+    }
+
+    .visual-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .visual-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .visual-controls {
+      display: flex;
+      gap: 4px;
+    }
+
+    .visual-desc {
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: var(--text-muted);
+    }
+
+    .flowchart-wrapper {
+      flex: 1;
+      min-height: 290px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      background-color: var(--svg-canvas-bg);
+      overflow: hidden;
+      cursor: grab;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      user-select: none;
+    }
+
+    /* Bottom Bar */
+    .card-bottom-bar {
+      border-top: 1px solid var(--border-color);
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .shortcut-tips {
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .key-badge {
+      background-color: var(--bg-item);
+      border: 1px solid var(--border-color);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .slide-counter {
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .slide-counter span {
+      color: var(--color-primary);
+    }
+
+    .nav-btns {
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-btn {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s;
+    }
+
+    .nav-btn:hover:not(:disabled) {
+      background-color: var(--bg-item);
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* Mindmap Outer (Overview Slide 2) */
+    .mindmap-outer-container {
+      flex: 1;
+      height: 100%;
+      min-height: 500px;
+      position: relative;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: var(--svg-canvas-bg);
+      cursor: grab;
+      user-select: none;
+    }
+
+    .mindmap-controls {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      display: flex;
+      gap: 6px;
+      z-index: 15;
+    }
+
+    .mindmap-control-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 5px;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 13px;
+      font-weight: bold;
+      color: #1e293b;
+      transition: all 0.2s;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mindmap-control-btn:hover {
+      border-color: #059669;
+      color: #059669;
+    }
+
+    .mindmap-tooltip {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background-color: rgba(15, 23, 42, 0.95);
+      color: #ffffff;
+      padding: 12px 14px;
+      border-radius: 8px;
+      max-width: 340px;
+      font-size: 12px;
+      line-height: 1.5;
+      pointer-events: none;
+      z-index: 15;
+      display: none;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .mindmap-tooltip-title {
+      font-weight: 700;
+      color: #34d399;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+
+    .link-active {
+      stroke: #059669 !important;
+      stroke-width: 3.5px !important;
+      filter: drop-shadow(0 0 4px rgba(5, 150, 105, 0.55));
+    }
+
+    .node-active {
+      stroke: #059669 !important;
+      stroke-width: 3px !important;
+      filter: drop-shadow(0 0 6px rgba(5, 150, 105, 0.45));
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-logo">
+      <div class="logo-icon">NZ</div>
+      <div>
+        <h1>淨零碳規劃管理師 互動課程簡報</h1>
+      </div>
+      <span class="version-badge">GHG 3日 + CFP 2日 + 數位孿生</span>
+    </div>
+
+    <!-- Mode Switch -->
+    <div class="tab-container">
+      <button class="tab-btn" id="tab-overview" onclick="switchMode('overview')">簡報大綱 (Overview)</button>
+      <button class="tab-btn active" id="tab-detailed" onclick="switchMode('detailed')">詳細說明 (25 Slides)</button>
+    </div>
+
+    <div class="header-controls">
+      <select class="chapter-select" id="chapter-select" onchange="handleChapterSelect(this.value)">
+        <option value="all">所有章節導覽 (7 章)</option>
+      </select>
+
+      <button class="sidebar-toggle-pill active" id="grid-btn" title="展開/收合目錄 (M)" onclick="toggleSidebar()">
+        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        <span id="grid-btn-label">收合目錄</span>
+      </button>
+
+      <button class="icon-btn" id="theme-btn" title="切換深淺主題 (D)" onclick="toggleTheme()">
+        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+      </button>
+
+      <button class="icon-btn" id="fullscreen-btn" title="全螢幕模式 (F)" onclick="toggleFullscreen()">
+        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4h4M4 16v4h4M20 8V4h-4M20 16v4h-4"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="sub-nav-strip">
+    <span class="sub-nav-label">📌 核心總覽直達：</span>
+    <button class="sub-nav-jump" onclick="jumpToCore('overview', 0)">★ 全篇內容總結</button>
+    <button class="sub-nav-jump" onclick="jumpToCore('overview', 1)">🗺️ 全域架構圖</button>
+    <button class="sub-nav-jump" onclick="jumpToCore('detailed', 23)">🤖 數位孿生 (C# VS2026)</button>
+    <span class="sub-nav-divider"></span>
+    <span class="sub-nav-label">📚 學習系統：</span>
+    <a class="sub-nav-link" href="index.html">🌱 考古題測驗主頁</a>
+    <a class="sub-nav-link" href="full_guide_reader.html">📚 指引完整章節精讀</a>
+    <a class="sub-nav-link" href="study_guide_notes.html">📖 學習指引速記</a>
+    <a class="sub-nav-link" href="formula_notes.html">🧮 公式速記</a>
+    <a class="sub-nav-link active" href="netzero_courses_slides.html">🎓 淨零課程互動簡報</a>
+  </nav>
+
+  <div class="main-container">
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-top-bar">
+        <span class="sidebar-top-title">📑 課程投影片目錄</span>
+        <button class="sidebar-collapse-btn" onclick="toggleSidebar()" title="收合側邊目錄 (M)">◀ 收合</button>
+      </div>
+      <div class="search-box">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          <input type="text" class="search-input" id="search-input" placeholder="搜尋主題、關鍵字、頁碼..." oninput="handleSearch()">
+        </div>
+      </div>
+      <div class="sidebar-list" id="sidebar-list"></div>
+    </div>
+
+    <div class="slide-area">
+      <div class="slide-container-wrapper">
+        <div class="slide-card" id="slide-card"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="netzero_courses_data.js"></script>
+  <script>
+    const overviewSlides = window.NETZERO_OVERVIEW_SLIDES || [];
+    const detailedSlides = window.NETZERO_DETAILED_SLIDES || [];
+    const flowcharts = window.NETZERO_FLOWCHARTS || {};
+    const chapters = window.NETZERO_CHAPTERS || [];
+    const mindmapInfo = window.NETZERO_MINDMAP_INFO || {};
+
+    let currentMode = 'detailed';
+    let currentDetailedIdx = 0;
+    let currentOverviewIdx = 0;
+
+    let flowchartTransform = { x: 0, y: 0, scale: 1 };
+    let mindmapTransform = { x: 0, y: 0, scale: 1 };
+
+    // 主題同步 (與 index.html / full_guide_reader.html 共用 localStorage "theme")
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      localStorage.setItem("theme", theme);
+    }
+
+    function initTheme() {
+      const saved = localStorage.getItem("theme") || "light";
+      applyTheme(saved);
+    }
+
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute("data-theme") || "light";
+      applyTheme(cur === "light" ? "dark" : "light");
+    }
+
+    function populateChapterSelect() {
+      const sel = document.getElementById("chapter-select");
+      chapters.forEach(ch => {
+        const opt = document.createElement("option");
+        opt.value = ch.id.toString();
+        opt.textContent = ch.name;
+        sel.appendChild(opt);
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      initTheme();
+      populateChapterSelect();
+
+      const params = new URLSearchParams(window.location.search);
+      let chParam = params.get("ch");
+      if (!chParam && window.location.hash) {
+        const m = window.location.hash.match(/ch=(\d+)/);
+        if (m) chParam = m[1];
+      }
+      if (chParam) {
+        const targetCh = parseInt(chParam, 10);
+        const idx = detailedSlides.findIndex(s => s.chapter_id === targetCh);
+        if (idx !== -1) {
+          currentMode = 'detailed';
+          currentDetailedIdx = idx;
+        }
+      }
+      buildSidebar();
+      renderSlide();
+      setupKeyboardShortcuts();
+    });
+
+    function switchMode(mode) {
+      currentMode = mode;
+      document.getElementById("tab-overview").classList.toggle("active", mode === 'overview');
+      document.getElementById("tab-detailed").classList.toggle("active", mode === 'detailed');
+      document.getElementById("search-input").value = "";
+      buildSidebar();
+      renderSlide();
+    }
+
+    function handleChapterSelect(chVal) {
+      if (chVal === 'all') return;
+      const targetCh = parseInt(chVal, 10);
+      if (currentMode === 'overview') {
+        switchMode('detailed');
+      }
+      const targetIdx = detailedSlides.findIndex(s => s.chapter_id === targetCh);
+      if (targetIdx !== -1) {
+        currentDetailedIdx = targetIdx;
+        renderSlide();
+      }
+    }
+
+    function buildSidebar() {
+      const listContainer = document.getElementById("sidebar-list");
+      listContainer.innerHTML = "";
+      const slides = (currentMode === 'detailed') ? detailedSlides : overviewSlides;
+
+      const groups = {};
+      slides.forEach((slide, idx) => {
+        const chName = slide.chapter_name || `Chapter ${slide.chapter_id}`;
+        if (!groups[chName]) groups[chName] = [];
+        groups[chName].push({ slide, idx });
+      });
+
+      for (const [chName, items] of Object.entries(groups)) {
+        const groupDiv = document.createElement("div");
+        groupDiv.className = "chapter-group";
+
+        const headerDiv = document.createElement("div");
+        headerDiv.className = "chapter-header";
+        headerDiv.textContent = chName;
+        groupDiv.appendChild(headerDiv);
+
+        items.forEach(item => {
+          const itemDiv = document.createElement("div");
+          itemDiv.className = `page-item page-item-${item.idx}`;
+          const currentIdx = (currentMode === 'detailed') ? currentDetailedIdx : currentOverviewIdx;
+          if (item.idx === currentIdx) itemDiv.classList.add("active");
+
+          itemDiv.onclick = () => {
+            if (currentMode === 'detailed') currentDetailedIdx = item.idx;
+            else currentOverviewIdx = item.idx;
+            renderSlide();
+          };
+
+          const titleSpan = document.createElement("span");
+          titleSpan.style.overflow = "hidden";
+          titleSpan.style.textOverflow = "ellipsis";
+          titleSpan.style.whiteSpace = "nowrap";
+          titleSpan.style.marginRight = "8px";
+          titleSpan.textContent = item.slide.title;
+
+          const badgeSpan = document.createElement("span");
+          badgeSpan.className = "page-badge";
+          badgeSpan.textContent = `P.${item.slide.page_num}`;
+
+          itemDiv.appendChild(titleSpan);
+          itemDiv.appendChild(badgeSpan);
+          groupDiv.appendChild(itemDiv);
+        });
+
+        listContainer.appendChild(groupDiv);
+      }
+    }
+
+    function renderRelatedQuestionsHtml(slide) {
+      const items = Array.isArray(slide.related_questions) ? slide.related_questions : [];
+      if (!items.length) return "";
+      const linksHtml = items.map(q => {
+        const href = `index.html?subj=${encodeURIComponent(q.subj)}&q=${encodeURIComponent(q.id)}`;
+        return `
+          <a class="related-q-link" href="${href}" target="_blank" rel="noopener noreferrer">
+            <div class="related-q-top">
+              <span class="related-q-badge">${q.label || `${q.subj} Q${q.id}`}</span>
+              <span class="related-q-arrow">直達刷題 ↗</span>
+            </div>
+            <div class="related-q-preview">${q.preview || ""}</div>
+          </a>
+        `;
+      }).join("");
+      return `
+        <div class="related-questions-card">
+          <div class="related-questions-header">
+            <span>📝 關聯考古題練習（點擊直達刷題）</span>
+          </div>
+          <div class="related-questions-list">
+            ${linksHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSlide() {
+      const card = document.getElementById("slide-card");
+      const slides = (currentMode === 'detailed') ? detailedSlides : overviewSlides;
+      const idx = (currentMode === 'detailed') ? currentDetailedIdx : currentOverviewIdx;
+      const slide = slides[idx];
+      if (!slide) return;
+
+      document.querySelectorAll(".page-item").forEach(el => el.classList.remove("active"));
+      const activeItem = document.querySelector(`.page-item-${idx}`);
+      if (activeItem) {
+        activeItem.classList.add("active");
+        activeItem.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+
+      const chSelect = document.getElementById("chapter-select");
+      if (chSelect && slide.chapter_id) {
+        chSelect.value = slide.chapter_id.toString();
+      }
+
+      if (currentMode === 'overview' && slide.is_mindmap) {
+        renderMindmapSlide(card, slide, idx, slides.length);
+        return;
+      }
+
+      const svgHtml = flowcharts[slide.flowchart_id] || "";
+      flowchartTransform = { x: 0, y: 0, scale: 1 };
+
+      let detailsHtml = "";
+      if (Array.isArray(slide.details)) {
+        detailsHtml = slide.details.map((d, i) => `
+          <div class="numbered-point-item">
+            <div class="num-badge">${i + 1}</div>
+            <div class="point-text-box">${d}</div>
+          </div>
+        `).join("");
+      }
+
+      const metaphorHtml = `
+        <div class="metaphor-card">
+          <div class="metaphor-header">
+            <span class="metaphor-icon">🌿</span>
+            <span>生活上比喻 (Life Metaphor)</span>
+          </div>
+          <div class="metaphor-text">${slide.metaphor || "—"}</div>
+        </div>
+      `;
+
+      const industryHtml = `
+        <div class="industry-card">
+          <div class="industry-header">
+            <span class="industry-icon">🏭</span>
+            <span>工業上應用 (Industrial Application)</span>
+          </div>
+          <div class="industry-text">${slide.industry || "—"}</div>
+        </div>
+      `;
+
+      const rightColContent = `
+        <div class="visual-layout-panel">
+          <div class="visual-header-row">
+            <span class="visual-title">📊 流程圖 (Flowchart — 可拖曳平移與滾輪縮放)</span>
+            <div class="visual-controls">
+              <button class="mindmap-control-btn" title="放大" onclick="zoomFlowchart(1.15)">+</button>
+              <button class="mindmap-control-btn" title="縮小" onclick="zoomFlowchart(0.85)">-</button>
+              <button class="mindmap-control-btn" title="重置縮放" onclick="resetFlowchartZoom()">↺</button>
+            </div>
+          </div>
+          <div class="visual-desc">${slide.layout || "滾輪縮放、滑鼠拖曳平移觀察流程細節"}</div>
+          <div class="flowchart-wrapper" id="flowchart-wrapper">
+            ${svgHtml}
+          </div>
+        </div>
+      `;
+
+      card.innerHTML = `
+        <div class="card-meta-row">
+          <div class="card-meta-left">
+            <span class="chapter-badge">${slide.chapter_name || `Chapter ${slide.chapter_id}`}</span>
+            <span class="page-indicator-text">Page ${slide.page_num}</span>
+          </div>
+          <span class="page-indicator-text">${currentMode === 'overview' ? '大綱模式' : '詳細說明模式'}</span>
+        </div>
+
+        <div class="slide-title-block">
+          <h2 class="slide-title">${slide.title}</h2>
+          <div class="slide-subtitle">${slide.subtitle || ""}</div>
+        </div>
+
+        ${slide.takeaway ? `<div class="takeaway-banner">💡 核心結論：${slide.takeaway}</div>` : ""}
+
+        <div class="slide-content-columns">
+          <div class="left-col">
+            <div class="section-header">核心技術要點 (Key Takeaways)</div>
+            <div class="numbered-points-list">
+              ${detailsHtml}
+            </div>
+            <div class="cards-stack">
+              ${metaphorHtml}
+              ${industryHtml}
+            </div>
+          </div>
+          <div class="right-col">
+            ${rightColContent}
+          </div>
+        </div>
+
+        ${renderRelatedQuestionsHtml(slide)}
+
+        <div class="card-bottom-bar">
+          <div class="shortcut-tips">
+            <span>快捷鍵：</span>
+            <span><kbd class="key-badge">←</kbd> <kbd class="key-badge">→</kbd> 翻頁</span>
+            <span><kbd class="key-badge">M</kbd> 目錄</span>
+            <span><kbd class="key-badge">D</kbd> 主題</span>
+            <span><kbd class="key-badge">F</kbd> 全螢幕</span>
+          </div>
+          <div class="slide-counter">
+            <span>${idx + 1}</span> / ${slides.length}
+          </div>
+          <div class="nav-btns">
+            <button class="nav-btn" onclick="prevSlide()" ${idx === 0 ? 'disabled' : ''}>
+              <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+              上一頁
+            </button>
+            <button class="nav-btn" onclick="nextSlide()" ${idx === slides.length - 1 ? 'disabled' : ''}>
+              下一頁
+              <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+        </div>
+      `;
+
+      if (svgHtml) {
+        setupFlowchartInteraction();
+      }
+    }
+
+    function renderMindmapSlide(card, slide, idx, totalCount) {
+      mindmapTransform = { x: 0, y: 0, scale: 1 };
+      card.innerHTML = `
+        <div class="card-meta-row">
+          <div class="card-meta-left">
+            <span class="chapter-badge">全域架構圖</span>
+            <span class="page-indicator-text">Global Architecture Mindmap</span>
+          </div>
+          <span class="page-indicator-text">大綱模式</span>
+        </div>
+
+        <div class="slide-title-block" style="margin-bottom:10px;">
+          <h2 class="slide-title">${slide.title}</h2>
+          <div class="slide-subtitle">${slide.subtitle}</div>
+        </div>
+
+        <div class="mindmap-outer-container" id="mindmap-svg-wrapper">
+          <div class="mindmap-controls">
+            <button class="mindmap-control-btn" title="放大" onclick="zoomMindmap(1.2)">+</button>
+            <button class="mindmap-control-btn" title="縮小" onclick="zoomMindmap(0.8)">-</button>
+            <button class="mindmap-control-btn" title="重置" onclick="resetMindmap()">↺</button>
+          </div>
+
+          <div class="mindmap-tooltip" id="mindmap-tooltip">
+            <div class="mindmap-tooltip-title" id="mm-title">模組標題</div>
+            <div id="mm-desc">模組詳細說明文字...</div>
+            <div style="font-size:10.5px;color:#94a3b8;margin-top:5px;">💡 提示：點擊節點可直接跳轉至該章節詳細簡報</div>
+          </div>
+
+          ${slide.svg_content}
+        </div>
+
+        ${renderRelatedQuestionsHtml(slide)}
+
+        <div class="card-bottom-bar" style="margin-top:10px;">
+          <div class="shortcut-tips">
+            <span>操作指南：滑鼠拖曳平移、滾輪縮放、懸停高亮連線、點擊節點跳轉各章</span>
+          </div>
+          <div class="slide-counter">
+            <span>${idx + 1}</span> / ${totalCount}
+          </div>
+          <div class="nav-btns">
+            <button class="nav-btn" onclick="prevSlide()" ${idx === 0 ? 'disabled' : ''}>上一頁</button>
+            <button class="nav-btn" onclick="nextSlide()" ${idx === totalCount - 1 ? 'disabled' : ''}>下一頁</button>
+          </div>
+        </div>
+      `;
+
+      setupMindmapInteraction();
+    }
+
+    function nextSlide() {
+      if (currentMode === 'detailed') {
+        if (currentDetailedIdx < detailedSlides.length - 1) {
+          currentDetailedIdx++;
+          renderSlide();
+        }
+      } else {
+        if (currentOverviewIdx < overviewSlides.length - 1) {
+          currentOverviewIdx++;
+          renderSlide();
+        }
+      }
+    }
+
+    function prevSlide() {
+      if (currentMode === 'detailed') {
+        if (currentDetailedIdx > 0) {
+          currentDetailedIdx--;
+          renderSlide();
+        }
+      } else {
+        if (currentOverviewIdx > 0) {
+          currentOverviewIdx--;
+          renderSlide();
+        }
+      }
+    }
+
+    function handleSearch() {
+      const query = document.getElementById("search-input").value.trim().toLowerCase();
+      const groups = document.querySelectorAll(".chapter-group");
+      const slides = (currentMode === 'detailed') ? detailedSlides : overviewSlides;
+
+      slides.forEach((slide, idx) => {
+        const node = document.querySelector(`.page-item-${idx}`);
+        if (!node) return;
+
+        const matchTitle = (slide.title || "").toLowerCase().includes(query);
+        const matchSubtitle = (slide.subtitle || "").toLowerCase().includes(query);
+        const matchTakeaway = (slide.takeaway || "").toLowerCase().includes(query);
+        const matchPage = (slide.page_num || "").toString().toLowerCase().includes(query);
+        const matchDetails = Array.isArray(slide.details) && slide.details.some(d => d.toLowerCase().includes(query));
+        const matchMetaphor = (slide.metaphor || "").toLowerCase().includes(query);
+        const matchIndustry = (slide.industry || "").toLowerCase().includes(query);
+
+        if (matchTitle || matchSubtitle || matchTakeaway || matchPage || matchDetails || matchMetaphor || matchIndustry || query === '') {
+          node.style.display = 'flex';
+        } else {
+          node.style.display = 'none';
+        }
+      });
+
+      groups.forEach(group => {
+        const visibleItems = Array.from(group.querySelectorAll('.page-item')).filter(el => el.style.display !== 'none');
+        group.style.display = (visibleItems.length === 0 && query !== '') ? 'none' : 'block';
+      });
+    }
+
+    // Flowchart Pan / Zoom / Reset
+    function applyFlowchartTransform() {
+      const svg = document.querySelector(".flowchart-wrapper svg");
+      if (svg) {
+        svg.style.transform = `translate(${flowchartTransform.x}px, ${flowchartTransform.y}px) scale(${flowchartTransform.scale})`;
+      }
+    }
+
+    function zoomFlowchart(factor) {
+      flowchartTransform.scale = Math.max(0.5, Math.min(3.5, flowchartTransform.scale * factor));
+      applyFlowchartTransform();
+    }
+
+    function resetFlowchartZoom() {
+      flowchartTransform = { x: 0, y: 0, scale: 1 };
+      applyFlowchartTransform();
+    }
+
+    function setupFlowchartInteraction() {
+      const wrapper = document.getElementById("flowchart-wrapper");
+      if (!wrapper) return;
+      const svg = wrapper.querySelector("svg");
+      if (!svg) return;
+
+      let dragging = false;
+      let start = { x: 0, y: 0 };
+
+      svg.style.transition = "transform 0.08s ease-out";
+      svg.style.transformOrigin = "center center";
+
+      wrapper.onmousedown = (e) => {
+        dragging = true;
+        start = { x: e.clientX - flowchartTransform.x, y: e.clientY - flowchartTransform.y };
+        wrapper.style.cursor = "grabbing";
+      };
+
+      window.onmousemove = (e) => {
+        if (!dragging) return;
+        flowchartTransform.x = e.clientX - start.x;
+        flowchartTransform.y = e.clientY - start.y;
+        applyFlowchartTransform();
+      };
+
+      window.onmouseup = () => {
+        dragging = false;
+        if (wrapper) wrapper.style.cursor = "grab";
+      };
+
+      wrapper.onwheel = (e) => {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.12 : 0.88;
+        zoomFlowchart(factor);
+      };
+    }
+
+    // Mindmap Pan / Zoom / Reset & Click-to-jump
+    function zoomMindmap(factor) {
+      const container = document.getElementById("mindmap-container");
+      if (!container) return;
+      mindmapTransform.scale = Math.max(0.4, Math.min(3.5, mindmapTransform.scale * factor));
+      container.setAttribute("transform", `translate(${mindmapTransform.x}, ${mindmapTransform.y}) scale(${mindmapTransform.scale})`);
+    }
+
+    function resetMindmap() {
+      const container = document.getElementById("mindmap-container");
+      if (!container) return;
+      mindmapTransform = { x: 0, y: 0, scale: 1 };
+      container.setAttribute("transform", `translate(0, 0) scale(1)`);
+    }
+
+    function setupMindmapInteraction() {
+      const wrapper = document.getElementById("mindmap-svg-wrapper");
+      const container = document.getElementById("mindmap-container");
+      if (!wrapper || !container) return;
+
+      let dragging = false;
+      let start = { x: 0, y: 0 };
+
+      wrapper.onmousedown = (e) => {
+        if (e.target.closest('.ch-node-group')) return;
+        dragging = true;
+        start = { x: e.clientX - mindmapTransform.x, y: e.clientY - mindmapTransform.y };
+        wrapper.style.cursor = "grabbing";
+      };
+
+      window.onmousemove = (e) => {
+        if (!dragging) return;
+        mindmapTransform.x = e.clientX - start.x;
+        mindmapTransform.y = e.clientY - start.y;
+        container.setAttribute("transform", `translate(${mindmapTransform.x}, ${mindmapTransform.y}) scale(${mindmapTransform.scale})`);
+      };
+
+      window.onmouseup = () => {
+        dragging = false;
+        if (wrapper) wrapper.style.cursor = "grab";
+      };
+
+      wrapper.onwheel = (e) => {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.1 : 0.9;
+        zoomMindmap(factor);
+      };
+
+      const nodeGroups = document.querySelectorAll(".ch-node-group");
+      const tooltip = document.getElementById("mindmap-tooltip");
+      const mmTitle = document.getElementById("mm-title");
+      const mmDesc = document.getElementById("mm-desc");
+
+      nodeGroups.forEach(group => {
+        const chId = group.getAttribute("data-ch");
+
+        group.onmouseenter = () => {
+          const linksStr = group.getAttribute("data-links") || "";
+          linksStr.split(",").forEach(id => {
+            const path = document.getElementById(id.trim());
+            if (path) path.classList.add("link-active");
+          });
+          const rect = group.querySelector("rect");
+          if (rect) rect.classList.add("node-active");
+
+          const textEl = group.querySelector("text");
+          if (textEl) mmTitle.textContent = textEl.textContent;
+          mmDesc.textContent = mindmapInfo[chId] || "點擊跳轉至該章節詳細投影片。";
+          tooltip.style.display = "block";
+        };
+
+        group.onmouseleave = () => {
+          const linksStr = group.getAttribute("data-links") || "";
+          linksStr.split(",").forEach(id => {
+            const path = document.getElementById(id.trim());
+            if (path) path.classList.remove("link-active");
+          });
+          const rect = group.querySelector("rect");
+          if (rect) rect.classList.remove("node-active");
+          tooltip.style.display = "none";
+        };
+
+        group.onclick = () => {
+          const firstSlideIdx = detailedSlides.findIndex(s => s.chapter_id.toString() === chId);
+          if (firstSlideIdx !== -1) {
+            currentDetailedIdx = firstSlideIdx;
+            switchMode('detailed');
+          }
+        };
+      });
+    }
+
+    function setupKeyboardShortcuts() {
+      window.addEventListener("keydown", (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || e.target.tagName === 'TEXTAREA') return;
+
+        if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") {
+          e.preventDefault();
+          nextSlide();
+        } else if (e.key === "ArrowLeft" || e.key === "PageUp") {
+          e.preventDefault();
+          prevSlide();
+        } else if (e.key.toLowerCase() === "m") {
+          toggleSidebar();
+        } else if (e.key.toLowerCase() === "d") {
+          toggleTheme();
+        } else if (e.key.toLowerCase() === "f") {
+          toggleFullscreen();
+        }
+      });
+    }
+
+    function toggleSidebar() {
+      const sidebar = document.getElementById("sidebar");
+      const isCollapsed = sidebar.classList.toggle("collapsed");
+      const btn = document.getElementById("grid-btn");
+      const label = document.getElementById("grid-btn-label");
+      if (btn) btn.classList.toggle("active", !isCollapsed);
+      if (label) label.textContent = isCollapsed ? "展開目錄" : "收合目錄";
+    }
+
+    function jumpToCore(mode, idx) {
+      if (currentMode !== mode) {
+        switchMode(mode);
+      }
+      if (mode === "detailed") {
+        currentDetailedIdx = Math.min(idx, Math.max(0, detailedSlides.length - 1));
+      } else {
+        currentOverviewIdx = Math.min(idx, Math.max(0, overviewSlides.length - 1));
+      }
+      renderSlide();
+    }
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else if (document.exitFullscreen) {
+        document.exitFullscreen();
+      }
+    }
+  </script>
+</body>
+</html>
