@@ -146,616 +146,1855 @@ window.NETZERO_FLOWCHARTS = {
     </svg>
   `,
   "u1_trends": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="30" y="25" width="210" height="70" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="135" y="52" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">國際減碳壓力</text>
-      <text x="135" y="73" text-anchor="middle" fill="#0369a1" font-size="10.5">COP29・EU CBAM・RE100・IRA</text>
+<svg viewBox="0 0 680 420" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u1t_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker>
+    <marker id="arr_u1t_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="404" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="34" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">國內外碳管理趨勢與產業三部曲 (Day 1 P25, P29, P34)</text>
 
-      <rect x="300" y="25" width="210" height="70" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="405" y="52" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">國內法規與揭露</text>
-      <text x="405" y="73" text-anchor="middle" fill="#047857" font-size="10.5">環境部碳費・擴大盤查・IFRS S2</text>
+  <!-- Top Row: International & Domestic Drivers -->
+  <rect x="24" y="48" width="306" height="92" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="177" y="68" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">國際淨零與貿易門檻</text>
+  <text x="36" y="88" fill="#0369a1" font-size="11">• COP29 碳市場 (巴黎協定第6條) / 150國2050淨零</text>
+  <text x="36" y="106" fill="#0369a1" font-size="11">• 歐盟綠色政綱 &amp; CBAM (2026 正式徵收碳關稅)</text>
+  <text x="36" y="124" fill="#0369a1" font-size="11">• 美 IRA / 日綠色成長 / RE100 與品牌供應鏈要求</text>
 
-      <path d="M135 95 L135 130 L250 130 L250 148" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr2)"/>
-      <path d="M405 95 L405 130 L290 130 L290 148" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr2)"/>
+  <rect x="350" y="48" width="306" height="92" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="503" y="68" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">國內碳費與 IFRS S1/S2 揭露藍圖</text>
+  <text x="362" y="88" fill="#047857" font-size="11">• 碳費 = 收費排放量 × 費率 (114生效/115.5繳納)</text>
+  <text x="362" y="106" fill="#047857" font-size="11">• 自主減量計畫達指定目標 → 申請核定優惠費率</text>
+  <text x="362" y="124" fill="#047857" font-size="11">• 金管會 IFRS S1/S2：2026(100億)→2028全上市櫃</text>
 
-      <rect x="120" y="152" width="300" height="62" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-      <text x="270" y="178" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">企業碳管理雙軌策略</text>
-      <text x="270" y="198" text-anchor="middle" fill="#92400e" font-size="11">盤查清冊 (ISO 14064-1) ＋ 自主減量計畫</text>
+  <!-- Axes for P34 Trilogy -->
+  <line x1="48" y1="365" x2="48" y2="162" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr_u1t_b)"/>
+  <text x="28" y="260" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700" writing-mode="tb">碳管理能力</text>
+  <line x1="48" y1="365" x2="646" y2="365" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr_u1t_b)"/>
+  <text x="345" y="396" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">時間演進路徑</text>
 
-      <path d="M270 214 L270 248" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr2)"/>
+  <!-- 4 Escalating Stages -->
+  <rect x="64" y="232" width="132" height="90" rx="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <rect x="64" y="232" width="132" height="26" rx="6" fill="#2563eb"/>
+  <text x="130" y="250" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">1. 組織型盤查</text>
+  <text x="74" y="276" fill="#713f12" font-size="10.5">• 企業減碳基礎</text>
+  <text x="74" y="294" fill="#713f12" font-size="10.5">• 具行業推廣性</text>
+  <text x="74" y="312" fill="#713f12" font-size="10.5">• 擴大盤查/碳費</text>
 
-      <rect x="90" y="252" width="360" height="64" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
-      <text x="270" y="279" text-anchor="middle" fill="#14532d" font-size="12.5" font-weight="700">產業落實與資源對接</text>
-      <text x="270" y="299" text-anchor="middle" fill="#166534" font-size="10.5">ESCO 深度節能・產發署輔導・自願減量專案</text>
-    </svg>
+  <rect x="210" y="210" width="132" height="112" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+  <rect x="210" y="210" width="132" height="26" rx="6" fill="#2563eb"/>
+  <text x="276" y="228" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">2. 產品碳足跡</text>
+  <text x="220" y="254" fill="#78350f" font-size="10.5">• 消費端產品為主</text>
+  <text x="220" y="272" fill="#78350f" font-size="10.5">• 計算擴及供應鏈</text>
+  <text x="220" y="290" fill="#78350f" font-size="10.5">• 投入人力/經費高</text>
+  <text x="220" y="308" fill="#78350f" font-size="10.5">• 可接軌 EU CBAM</text>
+
+  <rect x="356" y="186" width="132" height="136" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+  <rect x="356" y="186" width="132" height="26" rx="6" fill="#2563eb"/>
+  <text x="422" y="204" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">3. 減量目標方案</text>
+  <text x="366" y="232" fill="#1e3a8a" font-size="10.5">• 提升減碳積極度</text>
+  <text x="366" y="250" fill="#1e3a8a" font-size="10.5">• 導入人力/技術/</text>
+  <text x="372" y="266" fill="#1e3a8a" font-size="10.5">經費 (ESCO 節能)</text>
+  <text x="366" y="286" fill="#1e3a8a" font-size="10.5">• 產發署輔導資源</text>
+  <text x="366" y="304" fill="#1e3a8a" font-size="10.5">• 自願減量專案</text>
+
+  <rect x="502" y="162" width="136" height="160" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+  <rect x="502" y="162" width="136" height="26" rx="6" fill="#16a34a"/>
+  <text x="570" y="180" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">4. 抵換與交易</text>
+  <text x="512" y="208" fill="#14532d" font-size="10.5">• 完備相關制度與</text>
+  <text x="518" y="224" fill="#14532d" font-size="10.5">碳權市場機制</text>
+  <text x="512" y="244" fill="#14532d" font-size="10.5">• ISO 14068-1 碳中和</text>
+  <circle cx="570" cy="288" r="25" fill="#16a34a"/>
+  <text x="570" y="284" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">2050</text>
+  <text x="570" y="299" text-anchor="middle" fill="#dcfce7" font-size="10" font-weight="700">Net Zero</text>
+
+  <!-- Bottom Chevron Bar -->
+  <polygon points="64,332 332,332 346,345 332,358 64,358" fill="#fcd34d" stroke="#d97706" stroke-width="1.2"/>
+  <text x="200" y="350" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">碳盤查 (基礎)</text>
+  <polygon points="340,332 482,332 496,345 482,358 340,358 352,345" fill="#93c5fd" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="418" y="350" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">碳減量</text>
+  <polygon points="490,332 626,332 640,345 626,358 490,358 502,345" fill="#86efac" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="565" y="350" text-anchor="middle" fill="#14532d" font-size="12" font-weight="700">碳中和</text>
+</svg>
   `,
   "u1_iso14064": `
-    <svg viewBox="0 0 560 360" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="30" y="20" width="500" height="52" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
-      <text x="280" y="43" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">ISO 14064-1:2018 五大基本原則</text>
-      <text x="280" y="61" text-anchor="middle" fill="#d1fae5" font-size="11">相關性 ・ 完整性 ・ 一致性 ・ 準確性 ・ 透明度</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u1i_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker>
+    <marker id="arr_u1i_s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#475569"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">ISO 14064-1:2018 標準架構、五大原則與七字口訣 (Day 1 P69–70, P76)</text>
 
-      <rect x="30" y="95" width="110" height="62" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="85" y="122" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">1. 邊 (Ch.5)</text>
-      <text x="85" y="142" text-anchor="middle" fill="#047857" font-size="10.5">組織與報告邊界</text>
+  <!-- Ch.4 Five Principles -->
+  <rect x="24" y="44" width="632" height="58" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+  <text x="340" y="63" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">第 4 章 五大基本原則 (定性盤查重點)</text>
+  <rect x="36" y="71" width="114" height="24" rx="5" fill="#ffffff" stroke="#d97706"/><text x="93" y="87" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">4.2 相關性</text>
+  <rect x="160" y="71" width="114" height="24" rx="5" fill="#ffffff" stroke="#d97706"/><text x="217" y="87" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">4.3 完整性</text>
+  <rect x="284" y="71" width="114" height="24" rx="5" fill="#ffffff" stroke="#d97706"/><text x="341" y="87" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">4.4 一致性</text>
+  <rect x="408" y="71" width="114" height="24" rx="5" fill="#ffffff" stroke="#d97706"/><text x="465" y="87" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">4.5 準確性</text>
+  <rect x="532" y="71" width="114" height="24" rx="5" fill="#ffffff" stroke="#d97706"/><text x="589" y="87" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">4.6 透明度</text>
 
-      <rect x="160" y="95" width="110" height="62" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="215" y="122" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">2. 源 (Ch.6)</text>
-      <text x="215" y="142" text-anchor="middle" fill="#047857" font-size="10.5">排放源鑑別</text>
+  <!-- 7-Word Mnemonic Circles & Chapter Boxes -->
+  <circle cx="70" cy="140" r="22" fill="#581c87"/><text x="70" y="146" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">邊</text>
+  <circle cx="160" cy="140" r="22" fill="#b91c1c"/><text x="160" y="146" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">源</text>
+  <circle cx="250" cy="140" r="22" fill="#1e3a8a"/><text x="250" y="146" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">算</text>
+  <circle cx="340" cy="140" r="22" fill="#0e7490"/><text x="340" y="146" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">減</text>
+  <circle cx="430" cy="140" r="22" fill="#ea580c"/><text x="430" y="146" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">品</text>
+  <circle cx="520" cy="140" r="22" fill="#92400e"/><text x="520" y="146" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">報</text>
+  <circle cx="610" cy="140" r="22" fill="#0f172a"/><text x="610" y="146" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">查</text>
 
-      <rect x="290" y="95" width="110" height="62" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="345" y="122" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">3. 算 (Ch.6)</text>
-      <text x="345" y="142" text-anchor="middle" fill="#047857" font-size="10.5">量化與基準年</text>
+  <line x1="94" y1="140" x2="134" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arr_u1i_s)"/>
+  <line x1="184" y1="140" x2="224" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arr_u1i_s)"/>
+  <line x1="274" y1="140" x2="314" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arr_u1i_s)"/>
+  <line x1="364" y1="140" x2="404" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arr_u1i_s)"/>
+  <line x1="454" y1="140" x2="494" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arr_u1i_s)"/>
+  <line x1="544" y1="140" x2="584" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arr_u1i_s)"/>
 
-      <rect x="420" y="95" width="110" height="62" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="475" y="122" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">4. 減 (Ch.7)</text>
-      <text x="475" y="142" text-anchor="middle" fill="#047857" font-size="10.5">減緩與移除活動</text>
+  <!-- Chapter Detail Cards -->
+  <rect x="28" y="172" width="84" height="88" rx="6" fill="#f3e8ff" stroke="#7e22ce"/>
+  <text x="70" y="190" text-anchor="middle" fill="#581c87" font-size="11" font-weight="700">Ch.5 邊界</text>
+  <text x="70" y="210" text-anchor="middle" fill="#6b21a8" font-size="10">5.1 組織邊界</text>
+  <text x="70" y="228" text-anchor="middle" fill="#6b21a8" font-size="10">5.2 報告邊界</text>
+  <text x="70" y="246" text-anchor="middle" fill="#6b21a8" font-size="9.5">(直接/間接)</text>
 
-      <path d="M140 126 L156 126" stroke="#059669" stroke-width="2" marker-end="url(#arr3)"/>
-      <path d="M270 126 L286 126" stroke="#059669" stroke-width="2" marker-end="url(#arr3)"/>
-      <path d="M400 126 L416 126" stroke="#059669" stroke-width="2" marker-end="url(#arr3)"/>
-      <path d="M475 157 L475 190 L430 190 L430 206" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr3)"/>
+  <rect x="118" y="172" width="84" height="88" rx="6" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="160" y="190" text-anchor="middle" fill="#991b1b" font-size="11" font-weight="700">Ch.6.1 源匯</text>
+  <text x="160" y="210" text-anchor="middle" fill="#b91c1c" font-size="10">溫室氣體源</text>
+  <text x="160" y="228" text-anchor="middle" fill="#b91c1c" font-size="10">與匯之鑑別</text>
+  <text x="160" y="246" text-anchor="middle" fill="#b91c1c" font-size="9.5">(類別 1~6)</text>
 
-      <rect x="330" y="210" width="150" height="64" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="405" y="238" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">5. 品 (Ch.8)</text>
-      <text x="405" y="258" text-anchor="middle" fill="#0369a1" font-size="10.5">品質管理與不確定性</text>
+  <rect x="208" y="172" width="84" height="88" rx="6" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="250" y="190" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="700">Ch.6.2-4 算</text>
+  <text x="250" y="210" text-anchor="middle" fill="#1d4ed8" font-size="10">6.2 方法選擇</text>
+  <text x="250" y="228" text-anchor="middle" fill="#1d4ed8" font-size="10">6.3 排放計算</text>
+  <text x="250" y="246" text-anchor="middle" fill="#1d4ed8" font-size="10">6.4 基準年</text>
 
-      <rect x="155" y="210" width="150" height="64" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="230" y="238" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">6. 報 (Ch.9)</text>
-      <text x="230" y="258" text-anchor="middle" fill="#0369a1" font-size="10.5">溫室氣體報告書</text>
+  <rect x="298" y="172" width="84" height="88" rx="6" fill="#cffafe" stroke="#0891b2"/>
+  <text x="340" y="190" text-anchor="middle" fill="#164e63" font-size="11" font-weight="700">Ch.7 減緩</text>
+  <text x="340" y="210" text-anchor="middle" fill="#0e7490" font-size="10">7.1 減量倡議</text>
+  <text x="340" y="228" text-anchor="middle" fill="#0e7490" font-size="10">7.2 減量計畫</text>
+  <text x="340" y="246" text-anchor="middle" fill="#0e7490" font-size="10">7.3 減量標的</text>
 
-      <rect x="30" y="210" width="105" height="64" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="82" y="238" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">7. 查 (Ch.10)</text>
-      <text x="82" y="258" text-anchor="middle" fill="#92400e" font-size="10.5">查證作業</text>
+  <rect x="388" y="172" width="84" height="88" rx="6" fill="#ffedd5" stroke="#ea580c"/>
+  <text x="430" y="190" text-anchor="middle" fill="#7c2d12" font-size="11" font-weight="700">Ch.8 品管</text>
+  <text x="430" y="210" text-anchor="middle" fill="#9a3412" font-size="10">8.1 資訊管理</text>
+  <text x="430" y="228" text-anchor="middle" fill="#9a3412" font-size="10">8.2 文件保存</text>
+  <text x="430" y="246" text-anchor="middle" fill="#9a3412" font-size="10">8.3 不確定性</text>
 
-      <path d="M330 242 L309 242" stroke="#0284c7" stroke-width="2" marker-end="url(#arr3)"/>
-      <path d="M155 242 L139 242" stroke="#d97706" stroke-width="2" marker-end="url(#arr3)"/>
+  <rect x="478" y="172" width="84" height="88" rx="6" fill="#fef3c7" stroke="#b45309"/>
+  <text x="520" y="190" text-anchor="middle" fill="#78350f" font-size="11" font-weight="700">Ch.9 報告</text>
+  <text x="520" y="210" text-anchor="middle" fill="#92400e" font-size="10">9.1 一般</text>
+  <text x="520" y="228" text-anchor="middle" fill="#92400e" font-size="10">9.2 規劃報告</text>
+  <text x="520" y="246" text-anchor="middle" fill="#92400e" font-size="10">9.3 報告內容</text>
 
-      <rect x="30" y="295" width="500" height="44" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
-      <text x="280" y="322" text-anchor="middle" fill="#334155" font-size="11.5" font-weight="600">口訣記憶：「邊、源、算、減、品、報、查」對應標準第 5 至 10 章</text>
-    </svg>
+  <rect x="568" y="172" width="84" height="88" rx="6" fill="#e2e8f0" stroke="#334155"/>
+  <text x="610" y="190" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">Ch.10 查證</text>
+  <text x="610" y="214" text-anchor="middle" fill="#334155" font-size="10">組織在查證</text>
+  <text x="610" y="232" text-anchor="middle" fill="#334155" font-size="10">活動之角色</text>
+  <text x="610" y="248" text-anchor="middle" fill="#475569" font-size="9.5">(→ 14064-3)</text>
+
+  <!-- Appendix A-H & ISO 14060 Family -->
+  <rect x="24" y="274" width="330" height="134" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="189" y="294" text-anchor="middle" fill="#14532d" font-size="12" font-weight="700">附錄 A～H 重點 (D、E 為強制規定)</text>
+  <text x="36" y="314" fill="#166534" font-size="10.5">• A 數據彙總　• B 直接與間接排放類別</text>
+  <text x="36" y="332" fill="#166534" font-size="10.5">• C 直接排放量化方法與數據蒐集指引</text>
+  <text x="36" y="350" fill="#dc2626" font-size="10.5" font-weight="700">• D 生物源排放與移除(規定) • E 電力處理(規定)</text>
+  <text x="36" y="368" fill="#166534" font-size="10.5">• F 清冊報告架構　• G 農業林業指引</text>
+  <text x="36" y="386" fill="#166534" font-size="10.5">• H 重大間接溫室氣體排放鑑別指引</text>
+
+  <rect x="368" y="274" width="288" height="134" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="512" y="294" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">ISO 14060 家族標準關聯 (P69)</text>
+  <rect x="380" y="304" width="84" height="36" rx="4" fill="#1e3a8a"/><text x="422" y="320" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">14064-1</text><text x="422" y="333" text-anchor="middle" fill="#bfdbfe" font-size="9">組織盤查清冊</text>
+  <rect x="470" y="304" width="84" height="36" rx="4" fill="#1e3a8a"/><text x="512" y="320" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">14064-2</text><text x="512" y="333" text-anchor="middle" fill="#bfdbfe" font-size="9">專案減量移除</text>
+  <rect x="560" y="304" width="84" height="36" rx="4" fill="#1e3a8a"/><text x="602" y="320" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">14067</text><text x="602" y="333" text-anchor="middle" fill="#bfdbfe" font-size="9">產品碳足跡</text>
+  <rect x="380" y="350" width="264" height="22" rx="4" fill="#fca5a5" stroke="#dc2626"/><text x="512" y="365" text-anchor="middle" fill="#7f1d1d" font-size="10.5" font-weight="700">ISO 14064-3 溫室氣體聲明確證與查證規範</text>
+  <rect x="380" y="378" width="264" height="22" rx="4" fill="#fecaca" stroke="#dc2626"/><text x="512" y="393" text-anchor="middle" fill="#7f1d1d" font-size="10">ISO 14065 機構要求 / ISO 14066 小組適任性</text>
+</svg>
   `,
   "u1_boundary": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="135" y="15" width="270" height="52" rx="8" fill="#059669" stroke="#047857" stroke-width="2"/>
-      <text x="270" y="38" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">Step 1：設定組織邊界</text>
-      <text x="270" y="56" text-anchor="middle" fill="#d1fae5" font-size="10.5">營運控制權法 / 財務控制權法 / 股權持分法</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u1b_s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#475569"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">組織邊界三法案例與重大間接排放鑑別流程 (Day 1 P80, P82, P84)</text>
 
-      <path d="M270 67 L270 92" stroke="#059669" stroke-width="2" marker-end="url(#arr4)"/>
+  <!-- Top Section: Org Boundary Case (P82) -->
+  <rect x="24" y="44" width="632" height="170" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+  <text x="340" y="63" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">組織邊界設定案例：乙公司 vs. 丙公司 (A廠・B廠・C辦公室)</text>
 
-      <rect x="115" y="96" width="310" height="52" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="270" y="119" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">Step 2：定義報告邊界與重大性準則</text>
-      <text x="270" y="137" text-anchor="middle" fill="#047857" font-size="10.5">鑑別預期用途 → 訂定重大性門檻 (好運算/量體大/關注高)</text>
+  <!-- Tree Diagram on Left -->
+  <rect x="65" y="74" width="76" height="26" rx="4" fill="#ecfdf5" stroke="#059669"/><text x="103" y="91" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="700">乙公司</text>
+  <rect x="200" y="74" width="76" height="26" rx="4" fill="#eff6ff" stroke="#0284c7"/><text x="238" y="91" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="700">丙公司</text>
+  <path d="M103 100 L103 114 L62 114 L62 132" stroke="#475569" stroke-width="1.4" fill="none" marker-end="url(#arr_u1b_s)"/>
+  <path d="M103 114 L156 114 L156 132" stroke="#475569" stroke-width="1.4" fill="none" marker-end="url(#arr_u1b_s)"/>
+  <path d="M238 100 L238 148 L192 148" stroke="#475569" stroke-width="1.4" fill="none" marker-end="url(#arr_u1b_s)"/>
+  <path d="M238 114 L276 114 L276 132" stroke="#475569" stroke-width="1.4" fill="none" marker-end="url(#arr_u1b_s)"/>
+  <text x="58" y="110" fill="#475569" font-size="9.5">100%</text>
+  <text x="242" y="110" fill="#475569" font-size="9.5">100%</text>
+  <text x="194" y="142" fill="#0284c7" font-size="9">丙50%且營運控制</text>
 
-      <path d="M270 148 L270 174" stroke="#059669" stroke-width="2" marker-end="url(#arr4)"/>
+  <rect x="34" y="135" width="56" height="26" rx="4" fill="#fef9c3" stroke="#ca8a04"/><text x="62" y="152" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">A 廠</text>
+  <rect x="128" y="135" width="56" height="26" rx="4" fill="#fef9c3" stroke="#ca8a04"/><text x="156" y="152" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">B 廠</text>
+  <rect x="242" y="135" width="68" height="26" rx="4" fill="#fef9c3" stroke="#ca8a04"/><text x="276" y="152" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">C辦公室</text>
+  <text x="170" y="182" text-anchor="middle" fill="#475569" font-size="10">B廠：乙丙各持股50%・共享財務控制・丙享營運控制</text>
+  <text x="170" y="198" text-anchor="middle" fill="#dc2626" font-size="10" font-weight="700">同一組織邊界內須採「一致性」方法，不可混用</text>
 
-      <rect x="35" y="178" width="215" height="62" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
-      <text x="142" y="204" text-anchor="middle" fill="#14532d" font-size="12" font-weight="700">直接排放 (類別 1)</text>
-      <text x="142" y="224" text-anchor="middle" fill="#166534" font-size="10.5">強制納入盤查清冊</text>
+  <!-- Comparison Table on Right -->
+  <rect x="322" y="74" width="322" height="128" fill="#fff7ed" stroke="#94a3b8"/>
+  <line x1="322" y1="98" x2="644" y2="98" stroke="#94a3b8"/><line x1="322" y1="132" x2="644" y2="132" stroke="#94a3b8"/><line x1="322" y1="168" x2="644" y2="168" stroke="#94a3b8"/>
+  <line x1="382" y1="74" x2="382" y2="202" stroke="#94a3b8"/><line x1="513" y1="74" x2="513" y2="202" stroke="#94a3b8"/>
+  <text x="352" y="90" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">廠區</text>
+  <text x="447" y="90" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">乙公司 (股權 / 控制)</text>
+  <text x="578" y="90" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">丙公司 (股權 / 控制)</text>
 
-      <rect x="290" y="178" width="215" height="62" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="397" y="204" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">間接排放 (類別 2-6)</text>
-      <text x="397" y="224" text-anchor="middle" fill="#0369a1" font-size="10.5">類別2必納・類別3-6依準則篩選</text>
+  <text x="352" y="119" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">A 廠</text>
+  <text x="447" y="119" text-anchor="middle" fill="#047857" font-size="10">100% / 營運100% 財務100%</text>
+  <text x="578" y="119" text-anchor="middle" fill="#64748b" font-size="10">-</text>
 
-      <path d="M142 240 L142 270 L250 270 L250 282" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr4)"/>
-      <path d="M397 240 L397 270 L290 270 L290 282" stroke="#0284c7" stroke-width="2" fill="none" marker-end="url(#arr4)"/>
+  <text x="352" y="153" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">B 廠</text>
+  <text x="447" y="153" text-anchor="middle" fill="#047857" font-size="10">50% / 營運0% 財務50%</text>
+  <text x="578" y="153" text-anchor="middle" fill="#0369a1" font-size="10" font-weight="700">50% / 營運100% 財務50%</text>
 
-      <rect x="95" y="286" width="350" height="48" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="314" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">產出重大間接排放清單 (排除項目須說明理由)</text>
-    </svg>
+  <text x="352" y="189" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">C辦公</text>
+  <text x="447" y="189" text-anchor="middle" fill="#64748b" font-size="10">-</text>
+  <text x="578" y="189" text-anchor="middle" fill="#0369a1" font-size="10">100% / 營運100% 財務100%</text>
+
+  <!-- Bottom Section: Report Boundary & Materiality Process (P80, P84) -->
+  <rect x="24" y="226" width="632" height="184" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="340" y="246" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">報告邊界：類別 1(直接) ＋ 類別 2(輸入能源) 必納；類別 3～6 重大間接排放鑑別流程 (P80)</text>
+
+  <!-- 4 Chevron Steps -->
+  <polygon points="38,260 170,260 184,288 170,316 38,316" fill="#ea580c"/>
+  <text x="108" y="284" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">1. 鑑別溫室氣體</text>
+  <text x="108" y="302" text-anchor="middle" fill="#ffedd5" font-size="11" font-weight="700">清冊之預期用途</text>
+
+  <polygon points="180,260 322,260 336,288 322,316 180,316 194,288" fill="#2563eb"/>
+  <text x="256" y="284" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">2. 定義評估間接</text>
+  <text x="256" y="302" text-anchor="middle" fill="#dbeafe" font-size="11" font-weight="700">排放重大性準則</text>
+
+  <polygon points="332,260 474,260 488,288 474,316 332,316 346,288" fill="#ca8a04"/>
+  <text x="408" y="284" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">3. 鑑別及評估</text>
+  <text x="408" y="302" text-anchor="middle" fill="#fef9c3" font-size="11" font-weight="700">間接溫室氣體排放</text>
+
+  <polygon points="484,260 628,260 642,288 628,316 484,316 498,288" fill="#c026d3"/>
+  <text x="562" y="284" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">4. 應用準則選擇</text>
+  <text x="562" y="302" text-anchor="middle" fill="#fae8ff" font-size="11" font-weight="700">重大性間接排放</text>
+
+  <!-- Evaluation Factors -->
+  <rect x="38" y="328" width="290" height="70" rx="6" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="183" y="346" text-anchor="middle" fill="#991b1b" font-size="11.5" font-weight="700">實務篩選三原則 (P84)</text>
+  <text x="183" y="366" text-anchor="middle" fill="#b91c1c" font-size="11.5" font-weight="700">好運算 ・ 排放量大 ・ 關注度高</text>
+  <text x="183" y="386" text-anchor="middle" fill="#7f1d1d" font-size="10">※ 不可用準則排除較大間接排放或迴避法規</text>
+
+  <rect x="342" y="328" width="300" height="70" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="492" y="346" text-anchor="middle" fill="#14532d" font-size="11.5" font-weight="700">附錄 H 評估因子 (P80)</text>
+  <text x="492" y="366" text-anchor="middle" fill="#166534" font-size="10.5">量的大小 ・ 影響程度 ・ 風險與機會</text>
+  <text x="492" y="386" text-anchor="middle" fill="#166534" font-size="10.5">特定部門指引 ・ 外包程度 ・ 員工參與</text>
+</svg>
   `,
   "u1_baseyear": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="130" y="20" width="280" height="54" rx="8" fill="#059669" stroke="#047857" stroke-width="2"/>
-      <text x="270" y="44" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">建立歷史基準年 (Base Year)</text>
-      <text x="270" y="62" text-anchor="middle" fill="#d1fae5" font-size="10.5">單一代表性年度 / 多年度平均 / 滾動基準年</text>
+<svg viewBox="0 0 680 420" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u1y_s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#334155"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="404" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">基準年建立與重新計算原則圖解 (Day 1 P140, P144)</text>
 
-      <path d="M270 74 L270 102" stroke="#059669" stroke-width="2" marker-end="url(#arr5)"/>
+  <!-- Left: Re-calculation Chart (P144) -->
+  <rect x="24" y="46" width="376" height="270" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+  <text x="212" y="66" text-anchor="middle" fill="#115e59" font-size="12" font-weight="700">情境：收購「基準年不存在」的設施 C (P144)</text>
 
-      <polygon points="270,106 405,152 270,198 135,152" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-      <text x="270" y="148" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">是否發生顯著變動?</text>
-      <text x="270" y="166" text-anchor="middle" fill="#92400e" font-size="10">(併購/出售/外包/誤差 ≥ 門檻)</text>
+  <text x="58" y="92" fill="#334155" font-size="10.5" font-weight="700">設施C:</text>
+  <rect x="118" y="78" width="52" height="22" rx="4" fill="#86efac"/><text x="144" y="93" text-anchor="middle" fill="#14532d" font-size="10.5" font-weight="700">不存在</text>
+  <rect x="206" y="78" width="52" height="22" rx="4" fill="#2dd4bf"/><text x="232" y="93" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">15</text>
+  <rect x="294" y="78" width="52" height="22" rx="4" fill="#ffffff" stroke="#0f172a" stroke-dasharray="3,2"/><text x="320" y="93" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">20</text>
+  <line x1="48" y1="106" x2="365" y2="106" stroke="#64748b" stroke-dasharray="4,3"/>
 
-      <path d="M405 152 L455 152 L455 215" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#arr5)"/>
-      <text x="435" y="143" fill="#b45309" font-size="11" font-weight="700">是</text>
+  <!-- Y & X Axes -->
+  <line x1="78" y1="270" x2="78" y2="116" stroke="#1e293b" stroke-width="2" marker-end="url(#arr_u1y_s)"/>
+  <text x="56" y="195" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="700" writing-mode="tb">EMISSIONS</text>
+  <line x1="78" y1="270" x2="375" y2="270" stroke="#1e293b" stroke-width="2" marker-end="url(#arr_u1y_s)"/>
 
-      <path d="M135 152 L85 152 L85 215" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr5)"/>
-      <text x="105" y="143" fill="#047857" font-size="11" font-weight="700">否</text>
+  <!-- Year 1 Bars (25 + 25 = 50) -->
+  <rect x="114" y="232" width="58" height="36" fill="#0f766e" stroke="#ffffff"/><text x="143" y="255" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">25</text>
+  <rect x="114" y="196" width="58" height="36" fill="#14b8a6" stroke="#ffffff"/><text x="143" y="219" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">25</text>
+  <text x="143" y="286" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">1</text>
+  <text x="143" y="302" text-anchor="middle" fill="#475569" font-size="10">基準年</text>
 
-      <rect x="20" y="218" width="175" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="107" y="244" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">維持原基準年</text>
-      <text x="107" y="263" text-anchor="middle" fill="#047857" font-size="10.5">新增產線/自然成長不重算</text>
+  <!-- Year 2 Bars (30 + 30 = 60) -->
+  <rect x="202" y="226" width="58" height="42" fill="#0f766e" stroke="#ffffff"/><text x="231" y="252" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">30</text>
+  <rect x="202" y="184" width="58" height="42" fill="#14b8a6" stroke="#ffffff"/><text x="231" y="210" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">30</text>
+  <text x="231" y="286" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">2</text>
+  <text x="231" y="302" text-anchor="middle" fill="#059669" font-size="10" font-weight="700">生產增加(不重算)</text>
 
-      <rect x="345" y="218" width="175" height="58" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
-      <text x="432" y="244" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="700">重新計算基準年</text>
-      <text x="432" y="263" text-anchor="middle" fill="#b91c1c" font-size="10.5">維持跨年度比較一致性</text>
+  <!-- Year 3 Bars (30 + 30 + 20 = 80) -->
+  <rect x="290" y="226" width="58" height="42" fill="#0f766e" stroke="#ffffff"/><text x="319" y="252" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">30</text>
+  <rect x="290" y="184" width="58" height="42" fill="#14b8a6" stroke="#ffffff"/><text x="319" y="210" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">30</text>
+  <rect x="290" y="148" width="58" height="36" fill="#2dd4bf" stroke="#ffffff"/><text x="319" y="170" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">20</text>
+  <rect x="288" y="274" width="62" height="34" rx="4" fill="#16a34a"/>
+  <text x="319" y="289" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">3 公司併購C</text>
+  <text x="319" y="303" text-anchor="middle" fill="#dcfce7" font-size="9.5">不重算基準年</text>
 
-      <path d="M107 276 L107 296 L245 296" stroke="#059669" stroke-width="1.8" fill="none"/>
-      <path d="M432 276 L432 296 L295 296" stroke="#dc2626" stroke-width="1.8" fill="none"/>
+  <!-- Right: Recalculation Triggers (P140) -->
+  <rect x="412" y="46" width="244" height="132" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="534" y="66" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="700">必須重新計算基準年之時機 (P140)</text>
+  <text x="424" y="88" fill="#7f1d1d" font-size="10.5" font-weight="700">1. 結構顯著性變化 (≥ 3% 門檻)</text>
+  <text x="434" y="105" fill="#991b1b" font-size="10">合併、收購/撤資既存在設施、業務外包</text>
+  <text x="424" y="125" fill="#7f1d1d" font-size="10.5" font-weight="700">2. 計算方法顯著變化</text>
+  <text x="434" y="142" fill="#991b1b" font-size="10">改變排放係數 / 改變活動數據種類</text>
+  <text x="424" y="162" fill="#7f1d1d" font-size="10.5" font-weight="700">3. 發現顯著錯誤或小錯誤累積顯著</text>
 
-      <rect x="140" y="286" width="260" height="46" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="270" y="314" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">活動數據蒐集表單化與推動小組分工</text>
-    </svg>
+  <rect x="412" y="188" width="244" height="128" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="534" y="208" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">不可重算基準年之情況</text>
+  <text x="424" y="230" fill="#047857" font-size="10.5">• 產能自然(有機)擴張或萎縮</text>
+  <text x="424" y="250" fill="#047857" font-size="10.5">• 既有產線加班或設備汰舊換新</text>
+  <text x="424" y="270" fill="#047857" font-size="10.5">• 實施節能減碳專案之減量成效</text>
+  <text x="424" y="294" fill="#065f46" font-size="10" font-weight="700">→ 收購「基準年不存在」之設施不重算</text>
+
+  <!-- Bottom: Cross-department Activity Data Collection -->
+  <rect x="24" y="326" width="632" height="74" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="340" y="346" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">跨部門推動小組分工與活動數據表單化蒐集</text>
+  <text x="340" y="368" text-anchor="middle" fill="#0369a1" font-size="11">廠務部 (電力/水/冷媒/消防CO₂) ・ 總務部 (公務車/通勤/化糞池) ・ 資材部 (原燃物料/運輸) ・ 安環部 (廢棄物/污水)</text>
+  <text x="340" y="388" text-anchor="middle" fill="#475569" font-size="10">依可信度優先：現場耗用統計資料 → 採購量＋庫存變化 → 採購金額回推用量</text>
+</svg>
   `,
   "u2_quant": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="30" y="18" width="480" height="54" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
-      <text x="270" y="42" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">核心公式：CO2e = 活動數據 × 排放係數 × GWP</text>
-      <text x="270" y="60" text-anchor="middle" fill="#d1fae5" font-size="10.5">ISO 14064-1:2018 採 AR6；環境部 113 年後清冊採 AR5</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u2q_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#2563eb"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">溫室氣體量化流程、計算方法與 GWP 版本 (Day 1 P78, Day 2 P13, P105)</text>
 
-      <rect x="30" y="98" width="145" height="68" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="102" y="124" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">1. 直接監測法</text>
-      <text x="102" y="144" text-anchor="middle" fill="#047857" font-size="10">CEMS 煙道連續監測</text>
-      <text x="102" y="158" text-anchor="middle" fill="#047857" font-size="10">(精準度最高)</text>
+  <!-- Core Formula Banner -->
+  <rect x="24" y="44" width="632" height="34" rx="6" fill="#059669"/>
+  <text x="340" y="66" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">核心公式：溫室氣體排放量 (CO₂e) ＝ 活動數據 × GHG 排放係數 × 全球暖化潛勢 (GWP)</text>
 
-      <rect x="197" y="98" width="145" height="68" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="269" y="124" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">2. 質量平衡法</text>
-      <text x="269" y="144" text-anchor="middle" fill="#0369a1" font-size="10">進料碳量 − 出料碳量</text>
-      <text x="269" y="158" text-anchor="middle" fill="#0369a1" font-size="10">(如乙炔、電焊條)</text>
+  <!-- Left Box: Activity Data Priority (P78) -->
+  <rect x="24" y="92" width="166" height="114" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="107" y="114" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="700">活動數據優先選用順序</text>
+  <text x="36" y="138" fill="#047857" font-size="11">1. 連續監測數據</text>
+  <text x="36" y="160" fill="#047857" font-size="11">2. 定期量測數據</text>
+  <text x="36" y="182" fill="#047857" font-size="11">3. 自行評估數據</text>
+  <line x1="190" y1="168" x2="220" y2="168" stroke="#2563eb" stroke-width="2" marker-end="url(#arr_u2q_b)"/>
 
-      <rect x="365" y="98" width="145" height="68" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="437" y="124" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">3. 排放係數法</text>
-      <text x="437" y="144" text-anchor="middle" fill="#92400e" font-size="10">活動數據 × 公告係數</text>
-      <text x="437" y="158" text-anchor="middle" fill="#92400e" font-size="10">(最常用於盤查實務)</text>
+  <!-- Center Vertical 5-Step Flow (P78) -->
+  <rect x="224" y="90" width="202" height="28" rx="6" fill="#e7d3b5" stroke="#b45309"/>
+  <text x="325" y="109" text-anchor="middle" fill="#451a03" font-size="11.5" font-weight="700">鑑別溫室氣體排放源</text>
+  <line x1="325" y1="118" x2="325" y2="132" stroke="#2563eb" stroke-width="2" marker-end="url(#arr_u2q_b)"/>
 
-      <path d="M270 166 L270 198" stroke="#059669" stroke-width="2" marker-end="url(#arr6)"/>
+  <rect x="224" y="135" width="202" height="28" rx="6" fill="#bbf7d0" stroke="#16a34a"/>
+  <text x="325" y="154" text-anchor="middle" fill="#14532d" font-size="11.5" font-weight="700">選擇排放量計算方式</text>
+  <line x1="325" y1="163" x2="325" y2="177" stroke="#2563eb" stroke-width="2" marker-end="url(#arr_u2q_b)"/>
 
-      <rect x="45" y="202" width="450" height="125" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
-      <text x="270" y="226" text-anchor="middle" fill="#1e293b" font-size="12.5" font-weight="700">排放係數選用優先順序 (由高至低)</text>
-      <text x="270" y="250" text-anchor="middle" fill="#059669" font-size="11.5" font-weight="600">① 自廠實測/發展 → ② 同製程/設備 → ③ 製造廠提供</text>
-      <text x="270" y="274" text-anchor="middle" fill="#0284c7" font-size="11.5" font-weight="600">④ 區域係數 → ⑤ 國家公告係數 (環境部) → ⑥ 國際文獻 (IPCC)</text>
-      <text x="270" y="302" text-anchor="middle" fill="#64748b" font-size="10.5">原則：優先採用具本地代表性與實測佐證之係數</text>
-    </svg>
+  <rect x="224" y="180" width="202" height="28" rx="6" fill="#bbf7d0" stroke="#16a34a"/>
+  <text x="325" y="199" text-anchor="middle" fill="#14532d" font-size="11.5" font-weight="700">活動數據蒐集</text>
+  <line x1="325" y1="208" x2="325" y2="222" stroke="#2563eb" stroke-width="2" marker-end="url(#arr_u2q_b)"/>
+
+  <rect x="224" y="225" width="202" height="28" rx="6" fill="#bbf7d0" stroke="#16a34a"/>
+  <text x="325" y="244" text-anchor="middle" fill="#14532d" font-size="11.5" font-weight="700">排放係數選用</text>
+  <line x1="325" y1="253" x2="325" y2="267" stroke="#2563eb" stroke-width="2" marker-end="url(#arr_u2q_b)"/>
+
+  <rect x="224" y="270" width="202" height="28" rx="6" fill="#fcd34d" stroke="#d97706"/>
+  <text x="325" y="289" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="700">彙整溫室氣體排放量</text>
+
+  <!-- Right Top: 3 Calculation Methods (P78) -->
+  <rect x="460" y="90" width="196" height="76" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="474" y="112" fill="#dc2626" font-size="11.5" font-weight="700">1. 直接監測法 (CEMS 精準)</text>
+  <text x="474" y="132" fill="#dc2626" font-size="11.5" font-weight="700">2. 質量平衡法 (碳守恆)</text>
+  <text x="474" y="152" fill="#dc2626" font-size="11.5" font-weight="700">3. 排放係數法 (最常用)</text>
+  <path d="M460 128 L442 128 L442 149 L429 149" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arr_u2q_b)"/>
+
+  <!-- Right Bottom: Emission Factor Priority (P78) -->
+  <rect x="460" y="176" width="196" height="128" rx="8" fill="#f5f5f4" stroke="#78716c" stroke-width="1.5"/>
+  <text x="558" y="196" text-anchor="middle" fill="#1c1917" font-size="11.5" font-weight="700">排放係數優先選用順序</text>
+  <text x="472" y="214" fill="#44403c" font-size="10.5">1. 自廠發展係數</text>
+  <text x="472" y="230" fill="#44403c" font-size="10.5">2. 同製程/設備使用係數</text>
+  <text x="472" y="246" fill="#44403c" font-size="10.5">3. 同業製造廠提供係數</text>
+  <text x="472" y="262" fill="#44403c" font-size="10.5">4. 區域公告係數</text>
+  <text x="472" y="278" fill="#44403c" font-size="10.5">5. 國家公告係數 (環境部)</text>
+  <text x="472" y="294" fill="#44403c" font-size="10.5">6. 國際公告係數 (IPCC)</text>
+  <path d="M460 239 L429 239" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arr_u2q_b)"/>
+
+  <!-- Bottom Left: Mass Balance Examples (P105) -->
+  <rect x="24" y="314" width="332" height="96" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="190" y="334" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="700">質量平衡法代表算例 (Day 2 P105)</text>
+  <text x="36" y="356" fill="#1d4ed8" font-size="10.5">• 乙炔 (C₂H₂ + 2.5O₂ → 2CO₂ + H₂O)</text>
+  <text x="46" y="372" fill="#b45309" font-size="10.5" font-weight="700">CO₂ 係數 = 2 × 44 / 26 = 3.385 kg/kg</text>
+  <text x="36" y="390" fill="#1d4ed8" font-size="10.5">• 廢輪胎 (含碳 72.2%)：72.2% × 44 / 12 = 2.647 kg/kg</text>
+
+  <!-- Bottom Right: GWP Table (P13) -->
+  <rect x="368" y="314" width="288" height="96" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="512" y="334" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="700">GWP 版本比較 (環境部113年起採 AR5)</text>
+  <text x="380" y="354" fill="#1e3a8a" font-size="10.5" font-weight="700">氣體　　　AR4(2007)　AR5(2014)　AR6(2021)</text>
+  <text x="380" y="372" fill="#0369a1" font-size="10.5">CO₂　　　　　1　　　　　1　　　　　1</text>
+  <text x="380" y="388" fill="#dc2626" font-size="10.5" font-weight="700">CH₄　　　　 25　　　　 28　　　　27.9</text>
+  <text x="380" y="404" fill="#dc2626" font-size="10.5" font-weight="700">N₂O　　　　298　　　　265　　　　273</text>
+</svg>
   `,
   "u2_cat1": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="30" y="16" width="230" height="72" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="145" y="42" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">E 固定式燃燒 (鍋爐/發電機)</text>
-      <text x="145" y="62" text-anchor="middle" fill="#047857" font-size="10.5">燃料 × 係數 × 低位熱值 × GWP</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u2c1_r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#b91c1c"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">類別 1 直接排放源 (E / T / P / F) 與廢水類別判定流程 (Day 2 P34, P86)</text>
 
-      <rect x="280" y="16" width="230" height="72" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="395" y="42" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">T 移動式燃燒 (公務車/堆高機)</text>
-      <text x="395" y="62" text-anchor="middle" fill="#0369a1" font-size="10.5">採購庫存法 → CO2 + 車型里程 CH4/N2O</text>
+  <!-- 4 Cards for E, T, P, F (P86) -->
+  <rect x="24" y="46" width="310" height="84" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="36" y="66" fill="#065f46" font-size="12" font-weight="700">E 固定式燃燒源 (鍋爐 / 加熱爐 / 緊急發電機)</text>
+  <text x="36" y="85" fill="#047857" font-size="10.5">• 煤炭、重油、天然氣、LPG、柴油</text>
+  <text x="36" y="103" fill="#047857" font-size="10.5">• 排放量 = 燃料量 × 係數 × 低位熱值 × GWP</text>
+  <text x="36" y="121" fill="#065f46" font-size="10">取得：採購庫存法 (採購＋期初−期末) / 操作報表</text>
 
-      <rect x="30" y="106" width="230" height="72" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="145" y="132" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">P 工業製程 (含防制設備)</text>
-      <text x="145" y="152" text-anchor="middle" fill="#92400e" font-size="10.5">× (1 − 破壞率 × 使用率) / 質量平衡</text>
+  <rect x="346" y="46" width="310" height="84" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="358" y="66" fill="#0c4a6e" font-size="12" font-weight="700">T 移動式燃燒源 (公務車 / 堆高機 / 貨車)</text>
+  <text x="358" y="85" fill="#0369a1" font-size="10.5">• 5步驟：油品採購庫存 → 算CO₂ → 鑑別車型</text>
+  <text x="358" y="103" fill="#0369a1" font-size="10.5">　年份里程係數 → 算 CH₄/N₂O → 乘 GWP 加總</text>
+  <text x="358" y="121" fill="#0c4a6e" font-size="10">注意：共用柴油槽須切割固定發電機(E)與堆高機(T)</text>
 
-      <rect x="280" y="106" width="230" height="72" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
-      <text x="395" y="132" text-anchor="middle" fill="#991b1b" font-size="12.5" font-weight="700">F 人為系統逸散 (冷媒/化糞池)</text>
-      <text x="395" y="152" text-anchor="middle" fill="#b91c1c" font-size="10.5">冷媒填充量或逸散率 / 化糞池人年數</text>
+  <rect x="24" y="140" width="310" height="84" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="36" y="160" fill="#78350f" font-size="12" font-weight="700">P 工業製程排放源 (乙炔 / 電焊條 / 化學反應)</text>
+  <text x="36" y="179" fill="#92400e" font-size="10.5">• 含防制設備：活動數據 × 係數 × (1 − 破壞率×使用率)</text>
+  <text x="36" y="197" fill="#92400e" font-size="10.5">• 電焊條質量平衡：焊條重 × 含碳量(%) × 44/12</text>
+  <text x="36" y="215" fill="#78350f" font-size="10">乙炔 CO₂ 排放係數 = 3.385 kg CO₂/kg</text>
 
-      <path d="M270 185 L270 210" stroke="#059669" stroke-width="2" marker-end="url(#arr7)"/>
+  <rect x="346" y="140" width="310" height="84" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="358" y="160" fill="#991b1b" font-size="12" font-weight="700">F 人為系統逸散 (冷媒 / 滅火器 / 化糞池 / SF₆)</text>
+  <text x="358" y="179" fill="#b91c1c" font-size="10.5">• 冷媒：年度實際填充量 或 原始填充量 × 逸散率(%)</text>
+  <text x="358" y="197" fill="#b91c1c" font-size="10.5">• 化糞池 CH₄ = 作業人年數 × 0.00140625 tCH₄/人年</text>
+  <text x="358" y="215" fill="#991b1b" font-size="10">涵蓋：冰水機、商用冰箱、飲水機、變壓器絕緣油</text>
 
-      <rect x="45" y="214" width="450" height="115" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
-      <text x="270" y="238" text-anchor="middle" fill="#1e293b" font-size="12" font-weight="700">生活污水與廢水處理類別判定流程</text>
-      <text x="270" y="264" text-anchor="middle" fill="#0284c7" font-size="11">是否納管污水下水道？ → 【是】歸屬類別 4 (外部處理)</text>
-      <text x="270" y="288" text-anchor="middle" fill="#059669" font-size="11">【否】→ 好氧處理 (無直接 CH4 排放) vs. 厭氧/化糞池 → 歸屬類別 1</text>
-      <text x="270" y="312" text-anchor="middle" fill="#64748b" font-size="10">化糞池 CH4 = 廠內作業人年數 × 0.00140625 (公噸 CH4/人年)</text>
-    </svg>
+  <!-- Wastewater Decision Flowchart (Day 2 P34) -->
+  <rect x="24" y="236" width="632" height="174" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <text x="340" y="256" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="700">生活污水與廢水處理類別判定流程 (Day 2 P34)</text>
+
+  <!-- Diamond 1: 廢水是否有納管 -->
+  <polygon points="118,268 192,300 118,332 44,300" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="118" y="297" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">廢水是否</text>
+  <text x="118" y="312" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">有納管？</text>
+
+  <!-- Yes -> Category 4 -->
+  <line x1="118" y1="332" x2="118" y2="356" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr_u2c1_r)"/>
+  <text x="100" y="348" fill="#b91c1c" font-size="11" font-weight="700">是</text>
+  <rect x="44" y="360" width="148" height="38" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="118" y="377" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="700">Category 4</text>
+  <text x="118" y="392" text-anchor="middle" fill="#0369a1" font-size="10">間接溫室氣體排放</text>
+
+  <!-- No -> Diamond 2: 廢水處理方式 -->
+  <line x1="192" y1="300" x2="232" y2="300" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr_u2c1_r)"/>
+  <text x="210" y="293" fill="#b91c1c" font-size="11" font-weight="700">否</text>
+
+  <polygon points="308,268 380,300 308,332 236,300" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="308" y="297" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">廢水處理</text>
+  <text x="308" y="312" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">方式</text>
+
+  <!-- Right -> 好氧處理 -->
+  <line x1="380" y1="300" x2="412" y2="300" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr_u2c1_r)"/>
+  <rect x="416" y="282" width="224" height="36" rx="6" fill="#84cc16" stroke="#4d7c0f" stroke-width="1.5"/>
+  <text x="528" y="305" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">好氧處理：無直接溫室氣體排放</text>
+
+  <!-- Down -> 厭氧水處理排放 (Cat 1) -->
+  <line x1="308" y1="332" x2="308" y2="356" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr_u2c1_r)"/>
+  <text x="316" y="348" fill="#475569" font-size="10">有加蓋/厭氧</text>
+  <rect x="228" y="360" width="160" height="38" rx="6" fill="#b91c1c"/>
+  <text x="308" y="377" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">厭氧水處理排放 (類別1)</text>
+  <text x="308" y="392" text-anchor="middle" fill="#fecaca" font-size="9.5">CH₄ = Σ((P×W×COD)−S)×B₀×MCF−R</text>
+
+  <!-- Dashed Callout Box -->
+  <rect x="408" y="330" width="232" height="68" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="418" y="348" fill="#0f172a" font-size="10.5">✓ 厭氧污水處理須蒐集：</text>
+  <text x="428" y="364" fill="#334155" font-size="10">• 全年排水總量　• 平均 COD</text>
+  <text x="418" y="384" fill="#dc2626" font-size="10" font-weight="700">✓ 若污泥另外處理 → 歸類至類別 4</text>
+</svg>
   `,
   "u2_cat2": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="130" y="18" width="280" height="54" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
-      <text x="270" y="42" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">類別 2：輸入能源間接排放</text>
-      <text x="270" y="60" text-anchor="middle" fill="#d1fae5" font-size="10.5">外購電力・蒸汽・熱能・冷能 (雙軌報告)</text>
+<svg viewBox="0 0 680 420" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u2c2_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker>
+    <marker id="arr_u2c2_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="404" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">Category 2 輸入能源間接溫室氣體排放 (Day 2 P35)</text>
 
-      <path d="M190 72 L135 112" stroke="#059669" stroke-width="2" marker-end="url(#arr8)"/>
-      <path d="M350 72 L405 112" stroke="#0284c7" stroke-width="2" marker-end="url(#arr8)"/>
+  <!-- Left Table: Input Electricity & Energy (P35) -->
+  <rect x="24" y="46" width="388" height="214" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+  <rect x="24" y="46" width="388" height="26" fill="#fefce8" stroke="#334155"/>
+  <line x1="112" y1="46" x2="112" y2="260" stroke="#94a3b8"/>
+  <line x1="224" y1="46" x2="224" y2="260" stroke="#94a3b8"/>
+  <line x1="298" y1="46" x2="298" y2="260" stroke="#94a3b8"/>
+  <text x="68" y="63" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">類別</text>
+  <text x="168" y="63" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">種類</text>
+  <text x="261" y="63" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">活動數據</text>
+  <text x="355" y="63" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">排放係數取得</text>
 
-      <rect x="30" y="116" width="220" height="105" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="140" y="144" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">地點別 (Location-Based)</text>
-      <text x="140" y="168" text-anchor="middle" fill="#047857" font-size="11">總用電度數 (kWh)</text>
-      <text x="140" y="188" text-anchor="middle" fill="#047857" font-size="11">× 國家電網平均排碳係數</text>
-      <text x="140" y="208" text-anchor="middle" fill="#15803d" font-size="10">(反映電網真實物理排放)</text>
+  <!-- Rows -->
+  <line x1="112" y1="100" x2="412" y2="100" stroke="#cbd5e1"/>
+  <line x1="112" y1="138" x2="412" y2="138" stroke="#cbd5e1"/>
+  <line x1="24" y1="166" x2="412" y2="166" stroke="#334155"/>
+  <line x1="112" y1="190" x2="298" y2="190" stroke="#cbd5e1"/>
+  <line x1="112" y1="214" x2="298" y2="214" stroke="#cbd5e1"/>
+  <line x1="112" y1="238" x2="298" y2="238" stroke="#cbd5e1"/>
 
-      <rect x="290" y="116" width="220" height="105" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="400" y="144" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">市場別 (Market-Based)</text>
-      <text x="400" y="168" text-anchor="middle" fill="#0369a1" font-size="11">扣除綠電/再生能源憑證 (T-REC)</text>
-      <text x="400" y="188" text-anchor="middle" fill="#0369a1" font-size="11">剩餘度數 × 殘餘電力係數</text>
-      <text x="400" y="208" text-anchor="middle" fill="#0284c7" font-size="10">(反映綠電採購契約成效)</text>
+  <text x="68" y="114" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">輸入電力</text>
+  <text x="68" y="130" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">間接排放</text>
+  <text x="168" y="90" text-anchor="middle" fill="#334155" font-size="10.5">外購電網電力</text>
+  <text x="261" y="90" text-anchor="middle" fill="#334155" font-size="10">各月電費單</text>
+  <text x="355" y="90" text-anchor="middle" fill="#334155" font-size="10">公告電力排碳係數</text>
 
-      <path d="M140 221 L140 250 L250 250 L250 264" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr8)"/>
-      <path d="M400 221 L400 250 L290 250 L290 264" stroke="#0284c7" stroke-width="2" fill="none" marker-end="url(#arr8)"/>
+  <text x="168" y="116" text-anchor="middle" fill="#334155" font-size="10">外購非電網電力</text>
+  <text x="168" y="130" text-anchor="middle" fill="#64748b" font-size="9">(如汽電共生直供)</text>
+  <text x="261" y="122" text-anchor="middle" fill="#334155" font-size="10">各月電費單</text>
+  <text x="355" y="116" text-anchor="middle" fill="#334155" font-size="9.5">供應商提供係數</text>
+  <text x="355" y="130" text-anchor="middle" fill="#64748b" font-size="9">(須經第三方查驗)</text>
 
-      <rect x="65" y="268" width="410" height="52" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="291" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">注意：電費跨月帳單須依天數比例拆算至盤查年度</text>
-      <text x="270" y="309" text-anchor="middle" fill="#92400e" font-size="10.5">避免重複計算，再生能源憑證須具備電證合一或合法註銷證明</text>
-    </svg>
+  <text x="168" y="156" text-anchor="middle" fill="#059669" font-size="10" font-weight="700">外購綠電 / T-REC</text>
+  <text x="261" y="156" text-anchor="middle" fill="#059669" font-size="10">購買憑證</text>
+  <text x="355" y="156" text-anchor="middle" fill="#059669" font-size="10" font-weight="700">市場基準 (0 排放)</text>
+
+  <text x="68" y="210" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">輸入能源</text>
+  <text x="68" y="226" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">間接排放</text>
+  <text x="168" y="182" text-anchor="middle" fill="#334155" font-size="10.5">蒸汽</text><text x="261" y="182" text-anchor="middle" fill="#334155" font-size="10">定期帳單</text>
+  <text x="168" y="206" text-anchor="middle" fill="#334155" font-size="10.5">熱能</text><text x="261" y="206" text-anchor="middle" fill="#334155" font-size="10">定期帳單</text>
+  <text x="168" y="230" text-anchor="middle" fill="#334155" font-size="10.5">冷能</text><text x="261" y="230" text-anchor="middle" fill="#334155" font-size="10">定期帳單</text>
+  <text x="168" y="253" text-anchor="middle" fill="#334155" font-size="10">高壓空氣 (CDA)</text><text x="261" y="253" text-anchor="middle" fill="#334155" font-size="10">定期帳單</text>
+  <text x="355" y="208" text-anchor="middle" fill="#334155" font-size="10">供應商提供</text>
+  <text x="355" y="224" text-anchor="middle" fill="#64748b" font-size="9.5">(應經第三方查證)</text>
+
+  <!-- Right Side: Factory Boundary (P35) -->
+  <rect x="424" y="46" width="232" height="214" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+  <text x="540" y="66" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="700">廠區邊界判定：類別 1 vs 類別 2</text>
+
+  <rect x="434" y="76" width="102" height="44" rx="6" fill="#fed7aa" stroke="#ea580c"/><text x="485" y="95" text-anchor="middle" fill="#7c2d12" font-size="10" font-weight="700">自行發電燃料</text><text x="485" y="111" text-anchor="middle" fill="#dc2626" font-size="10.5" font-weight="700">(屬類別 1)</text>
+  <rect x="544" y="76" width="102" height="44" rx="6" fill="#fef3c7" stroke="#d97706"/><text x="595" y="95" text-anchor="middle" fill="#78350f" font-size="10" font-weight="700">外購電網電力</text><text x="595" y="111" text-anchor="middle" fill="#92400e" font-size="10">(類別 2)</text>
+  <rect x="434" y="128" width="102" height="44" rx="6" fill="#bbf7d0" stroke="#16a34a"/><text x="485" y="147" text-anchor="middle" fill="#14532d" font-size="10" font-weight="700">外購非電網電力</text><text x="485" y="163" text-anchor="middle" fill="#166534" font-size="10">(類別 2)</text>
+  <rect x="544" y="128" width="102" height="44" rx="6" fill="#065f46"/><text x="595" y="147" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">外購綠電/憑證</text><text x="595" y="163" text-anchor="middle" fill="#a7f3d0" font-size="10">(市場別扣抵)</text>
+
+  <!-- Factory Steam Box -->
+  <rect x="434" y="182" width="110" height="68" rx="6" fill="#eff6ff" stroke="#60a5fa" stroke-dasharray="4,2"/>
+  <text x="489" y="202" text-anchor="middle" fill="#1e3a8a" font-size="10.5" font-weight="700">本廠組織邊界</text>
+  <text x="489" y="220" text-anchor="middle" fill="#475569" font-size="10">自產蒸汽燃料</text>
+  <text x="489" y="236" text-anchor="middle" fill="#dc2626" font-size="10.5" font-weight="700">(屬類別 1)</text>
+  <rect x="568" y="190" width="78" height="42" rx="6" fill="#ffedd5" stroke="#ea580c"/>
+  <text x="607" y="210" text-anchor="middle" fill="#7c2d12" font-size="10" font-weight="700">外部汽電廠</text>
+  <text x="607" y="224" text-anchor="middle" fill="#9a3412" font-size="9.5">供應蒸汽</text>
+  <line x1="568" y1="212" x2="548" y2="212" stroke="#059669" stroke-width="2" marker-end="url(#arr_u2c2_g)"/>
+  <text x="595" y="246" text-anchor="middle" fill="#059669" font-size="10" font-weight="700">外購蒸汽 (類別2)</text>
+
+  <!-- Bottom Dual-Track Calculation -->
+  <rect x="24" y="272" width="308" height="128" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="178" y="294" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">雙軌 1：地點別 (Location-Based)</text>
+  <text x="178" y="316" text-anchor="middle" fill="#047857" font-size="11">總用電度數 (kWh) × 國家電網平均排碳係數</text>
+  <text x="178" y="336" text-anchor="middle" fill="#15803d" font-size="10.5">(反映電網真實物理排碳，如台電公告係數)</text>
+  <text x="178" y="366" text-anchor="middle" fill="#b45309" font-size="10.5" font-weight="700">※ 跨月電費單 (12/15–1/14) 須依天數比例拆算</text>
+  <text x="178" y="386" text-anchor="middle" fill="#b45309" font-size="10">不可重複計入電費單與自發自用太陽光電</text>
+
+  <rect x="348" y="272" width="308" height="128" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="502" y="294" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">雙軌 2：市場別 (Market-Based)</text>
+  <text x="502" y="316" text-anchor="middle" fill="#0369a1" font-size="11">綠電 (具 T-REC 憑證) × 0 ＋ 剩餘度數 × 殘餘係數</text>
+  <text x="502" y="336" text-anchor="middle" fill="#0284c7" font-size="10.5">(反映企業採購綠電契約與 RE100 減碳成效)</text>
+  <text x="502" y="366" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">憑證要求：電證合一或合法註銷證明</text>
+  <text x="502" y="386" text-anchor="middle" fill="#475569" font-size="10">若無合約/憑證，市場別則套用殘餘電力係數</text>
+</svg>
   `,
   "u2_cat3_6": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="25" y="20" width="235" height="68" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="142" y="45" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">類別 3：運輸間接排放</text>
-      <text x="142" y="65" text-anchor="middle" fill="#047857" font-size="10.5">上下游運輸・員工通勤・商務旅行</text>
-      <text x="142" y="80" text-anchor="middle" fill="#15803d" font-size="10">計量：燃料法 / 延噸公里 tKM / 費用法</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u2c3_s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#475569"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">類別 3～6 排放量分類對照與環境部盤查表單應用 (Day 2 P6–7, P38)</text>
 
-      <rect x="280" y="20" width="235" height="68" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="397" y="45" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">類別 4：組織使用產品</text>
-      <text x="397" y="65" text-anchor="middle" fill="#0369a1" font-size="10.5">原物料・資本財・廢棄物處理・租賃</text>
-      <text x="397" y="80" text-anchor="middle" fill="#0284c7" font-size="10">計量：採購重量 × LCA 搖籃到大門係數</text>
+  <!-- Top Section: 2006 vs 2018 Mapping (Day 2 P6) -->
+  <rect x="24" y="44" width="632" height="196" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="72" y="64" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">2006 範疇</text>
+  <text x="165" y="64" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">直接/間接</text>
+  <text x="415" y="64" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">ISO 14064-1:2018 六大類別 (重大性鑑別)</text>
 
-      <rect x="25" y="110" width="235" height="62" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="142" y="136" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">類別 5：使用組織產品</text>
-      <text x="142" y="156" text-anchor="middle" fill="#92400e" font-size="10.5">下游產品加工、使用、生命終期棄置</text>
+  <rect x="36" y="72" width="72" height="24" rx="5" fill="#d1fae5"/><text x="72" y="88" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">Scope 1</text>
+  <rect x="122" y="72" width="86" height="24" rx="5" fill="#ecfccb"/><text x="165" y="88" text-anchor="middle" fill="#365314" font-size="10.5" font-weight="700">直接</text>
+  <rect x="220" y="72" width="356" height="24" rx="5" fill="#ffedd5"/><text x="232" y="88" fill="#9a3412" font-size="10.5" font-weight="700">Category 1：直接 GHG 排放與移除</text>
 
-      <rect x="280" y="110" width="235" height="62" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
-      <text x="397" y="136" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="700">類別 6：其他來源排放</text>
-      <text x="397" y="156" text-anchor="middle" fill="#5b21b6" font-size="10.5">投資、未歸屬上述類別之間接排放</text>
+  <rect x="36" y="100" width="72" height="24" rx="5" fill="#d1fae5"/><text x="72" y="116" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">Scope 2</text>
+  <rect x="122" y="100" width="86" height="130" rx="5" fill="#ecfccb"/><text x="165" y="170" text-anchor="middle" fill="#365314" font-size="11" font-weight="700">間接</text>
+  <rect x="220" y="100" width="356" height="24" rx="5" fill="#ffedd5"/><text x="232" y="116" fill="#9a3412" font-size="10.5" font-weight="700">Category 2：輸入能源之間接 GHG 排放</text>
 
-      <path d="M270 178 L270 208" stroke="#059669" stroke-width="2" marker-end="url(#arr9)"/>
+  <!-- Scope 3 / Cat 3-6 Red Dashed Boxes -->
+  <rect x="36" y="128" width="72" height="102" rx="8" fill="#d1fae5" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="72" y="182" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">Scope 3</text>
 
-      <rect x="45" y="212" width="450" height="112" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
-      <text x="270" y="238" text-anchor="middle" fill="#1e293b" font-size="12.5" font-weight="700">環境部盤查表單應用 (表一 ～ 表九、附表一 ～ 附表七)</text>
-      <text x="270" y="264" text-anchor="middle" fill="#059669" font-size="11">彙總各類別活動數據 → 套用係數與 GWP → 檢核共用資源切割</text>
-      <text x="270" y="288" text-anchor="middle" fill="#0284c7" font-size="11">實務範例：汽車業 / 金屬箱 / 電子業 (類別 1–4 綜合演練)</text>
-      <text x="270" y="310" text-anchor="middle" fill="#64748b" font-size="10">產出標準化溫室氣體盤查清冊</text>
-    </svg>
+  <rect x="220" y="128" width="356" height="102" rx="10" fill="#fff7ed" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="232" y="146" fill="#1e3a8a" font-size="10.5" font-weight="700">Category 3：運輸間接排放 (上下游貨物/通勤/商旅)</text>
+  <text x="232" y="168" fill="#1e3a8a" font-size="10.5" font-weight="700">Category 4：組織使用產品 (原物料/資本財/廢棄物)</text>
+  <text x="232" y="190" fill="#1e3a8a" font-size="10.5" font-weight="700">Category 5：使用組織產品 (下游加工/使用/棄置)</text>
+  <text x="232" y="212" fill="#1e3a8a" font-size="10.5" font-weight="700">Category 6：其他來源 (投資/未歸屬間接排放)</text>
+
+  <!-- Upstream / Downstream Badges -->
+  <ellipse cx="615" cy="160" rx="28" ry="13" fill="#fca5a5"/><text x="615" y="164" text-anchor="middle" fill="#7f1d1d" font-size="10.5" font-weight="700">上游</text>
+  <ellipse cx="615" cy="192" rx="28" ry="13" fill="#fca5a5"/><text x="615" y="196" text-anchor="middle" fill="#7f1d1d" font-size="10.5" font-weight="700">下游</text>
+
+  <!-- Bottom Left: Calculation Methods for Cat 3-4 (P38) -->
+  <rect x="24" y="252" width="290" height="156" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="169" y="272" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">類別 3～4 量化方法與資料庫 (P38)</text>
+  <text x="36" y="294" fill="#047857" font-size="10.5" font-weight="700">• 類別 3 運輸量化優先序：</text>
+  <text x="44" y="312" fill="#065f46" font-size="10">燃料消耗法 → 運輸距離法 (tKM) → 費用法</text>
+  <text x="36" y="332" fill="#047857" font-size="10.5" font-weight="700">• 運輸距離法公式：</text>
+  <text x="44" y="350" fill="#065f46" font-size="10">重量(噸) × 距離(km) × 係數(kgCO₂e/tKM)</text>
+  <text x="36" y="370" fill="#047857" font-size="10.5" font-weight="700">• 類別 4 原物料與廢棄物：</text>
+  <text x="44" y="388" fill="#065f46" font-size="10">採購重 × 搖籃到大門係數 (Ecoinvent/碳足跡平台)</text>
+
+  <!-- Bottom Right: MOENV Forms Table 1-9 (P7) -->
+  <rect x="326" y="252" width="330" height="156" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="491" y="272" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">環境部盤查表單應用 (表一～表九、附表一～七)</text>
+  <text x="338" y="294" fill="#92400e" font-size="10.5">• 表一～表三：公私場所 / 組織邊界 / 排放源鑑別</text>
+  <text x="338" y="314" fill="#92400e" font-size="10.5">• 表四～表五：活動數據蒐集 / 定量盤查計算</text>
+  <text x="338" y="334" fill="#92400e" font-size="10.5">• 表六～表七：數據品質管理 / 不確定性定量評估</text>
+  <text x="338" y="354" fill="#92400e" font-size="10.5">• 表八～表九：排放量彙總 / 全廠電力蒸汽供需</text>
+  <text x="338" y="374" fill="#b45309" font-size="10" font-weight="700">• 附表一～七：係數管理表/GWP表/行業與設備代碼</text>
+  <text x="338" y="394" fill="#78350f" font-size="10">實務演練：汽車業 / 金屬箱 / 電子業 (類別1–4)</text>
+</svg>
   `,
   "u2_cbam": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#d97706"/></marker></defs>
-      <rect x="115" y="20" width="310" height="50" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-      <text x="270" y="42" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">Step 1：確認使用單位與 CN 代碼</text>
-      <text x="270" y="60" text-anchor="middle" fill="#92400e" font-size="10.5">對應歐盟匯總產品類別 (鋼鐵/鋁/水泥/肥料/電力/氫)</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u2cb_o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#ea580c"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">歐盟 CBAM 產品碳含量計算範疇與 SEEg 公式 (Day 2 P56, P59)</text>
 
-      <path d="M270 70 L270 96" stroke="#d97706" stroke-width="2" marker-end="url(#arr10)"/>
+  <!-- Legend & Unit Note -->
+  <rect x="24" y="44" width="120" height="22" rx="4" fill="#f97316"/><text x="84" y="59" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">✓ CBAM 納入範疇</text>
+  <rect x="152" y="44" width="120" height="22" rx="4" fill="#0e7490"/><text x="212" y="59" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">✕ 非 CBAM 範疇</text>
+  <text x="470" y="59" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">計算範疇以「產品(CN碼)」為單位，非以組織為單位</text>
 
-      <rect x="95" y="100" width="350" height="54" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="270" y="124" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">Step 2：界定 CBAM 系統邊界與前驅物</text>
-      <text x="270" y="143" text-anchor="middle" fill="#047857" font-size="10.5">僅含製程類別 1 (直接) 與類別 2 (間接) ＋ 特定前驅物</text>
+  <!-- P56 Boundary Diagram -->
+  <rect x="24" y="74" width="632" height="176" rx="8" fill="#f0fdf4" stroke="#cbd5e1" stroke-width="1.2"/>
 
-      <path d="M270 154 L270 182" stroke="#d97706" stroke-width="2" marker-end="url(#arr10)"/>
+  <!-- Scope 2 Arrow (Orange) -->
+  <rect x="34" y="114" width="175" height="36" rx="4" fill="#f97316"/>
+  <text x="121" y="136" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">✓ 產品生產之電力消耗</text>
+  <polygon points="209,114 235,114 235,96 218,96 254,76 290,96 273,96 273,140 209,150" fill="#fb923c"/>
+  <text x="254" y="108" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">SCOPE 2</text>
+  <text x="254" y="122" text-anchor="middle" fill="#ffffff" font-size="9.5">間接排放</text>
 
-      <rect x="65" y="186" width="410" height="60" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="270" y="211" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">Step 3：計算比隱含排放量 (SEEg)</text>
-      <text x="270" y="232" text-anchor="middle" fill="#0369a1" font-size="11">SEEg = (製程歸屬直接與間接排放 + 前驅物隱含排放) ÷ 產品總量</text>
+  <!-- Non-CBAM Upstream (Teal) -->
+  <rect x="34" y="168" width="132" height="44" rx="4" fill="#0e7490"/>
+  <text x="100" y="186" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">✕ 原料運輸、分配</text>
+  <text x="100" y="202" text-anchor="middle" fill="#cffafe" font-size="9.5">及 previous waste</text>
 
-      <path d="M270 246 L270 272" stroke="#d97706" stroke-width="2" marker-end="url(#arr10)"/>
+  <!-- CBAM Precursors Scope 3 (Orange) -->
+  <rect x="172" y="168" width="128" height="44" rx="4" fill="#f97316"/>
+  <text x="236" y="186" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">✓ 前驅物 / 投入材料</text>
+  <text x="236" y="202" text-anchor="middle" fill="#ffedd5" font-size="9.5">(複雜產品須納入)</text>
+  <polygon points="300,168 308,168 308,136 294,136 322,116 350,136 336,136 336,212 300,212" fill="#fb923c"/>
+  <text x="322" y="148" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="700">SCOPE 3</text>
+  <text x="322" y="162" text-anchor="middle" fill="#ffffff" font-size="9">間接</text>
 
-      <rect x="115" y="276" width="310" height="46" rx="8" fill="#d97706" stroke="#b45309" stroke-width="2"/>
-      <text x="270" y="304" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">Step 4：提交 CBAM 報告與憑證清繳</text>
-    </svg>
+  <!-- CBAM Scope 1 Direct (Orange) -->
+  <polygon points="376,212 376,104 358,104 402,78 446,104 428,104 428,212" fill="#f97316"/>
+  <text x="402" y="112" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">SCOPE 1</text>
+  <text x="402" y="128" text-anchor="middle" fill="#ffffff" font-size="9.5">直接排放</text>
+  <text x="402" y="146" text-anchor="middle" fill="#ffffff" font-size="9.5">產品生產</text>
+  <text x="402" y="162" text-anchor="middle" fill="#ffffff" font-size="9.5">設施層級</text>
+  <text x="402" y="180" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">✓</text>
+
+  <!-- Non-CBAM Downstream Scope 3 (Teal) -->
+  <polygon points="468,212 468,136 452,136 484,116 516,136 500,136 500,168 516,168 516,212" fill="#0e7490"/>
+  <text x="484" y="148" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="700">SCOPE 3</text>
+  <text x="484" y="162" text-anchor="middle" fill="#ffffff" font-size="9">間接</text>
+  <rect x="516" y="168" width="130" height="44" rx="4" fill="#0e7490"/>
+  <text x="581" y="186" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">✕ 消耗、運輸、分配</text>
+  <text x="581" y="202" text-anchor="middle" fill="#cffafe" font-size="9.5">及最終廢棄處理</text>
+
+  <!-- Lifecycle Stage Arrows -->
+  <polygon points="160,220 278,220 290,232 278,244 160,244" fill="#ffffff" stroke="#84cc16" stroke-width="1.5"/>
+  <text x="222" y="236" text-anchor="middle" fill="#3f6212" font-size="11" font-weight="700">上游</text>
+  <polygon points="310,220 442,220 454,232 442,244 310,244" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="380" y="236" text-anchor="middle" fill="#78350f" font-size="11" font-weight="700">生產製程</text>
+  <polygon points="474,220 594,220 606,232 594,244 474,244" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="538" y="236" text-anchor="middle" fill="#78350f" font-size="11" font-weight="700">下游</text>
+
+  <!-- P59 Formulas Table -->
+  <rect x="24" y="262" width="632" height="148" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="24" y="262" width="632" height="28" rx="6" fill="#0891b2"/>
+  <text x="115" y="281" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">碳關稅 ＝ 產品碳含量 × 碳價</text>
+  <text x="330" y="281" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">簡單產品</text>
+  <text x="540" y="281" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">複雜產品 (含前驅物)</text>
+
+  <line x1="215" y1="290" x2="215" y2="372" stroke="#cbd5e1"/>
+  <line x1="425" y1="290" x2="425" y2="372" stroke="#cbd5e1"/>
+  <line x1="24" y1="332" x2="656" y2="332" stroke="#cbd5e1"/>
+  <line x1="24" y1="372" x2="656" y2="372" stroke="#cbd5e1"/>
+
+  <text x="36" y="316" fill="#0f172a" font-size="11.5" font-weight="700">特定碳含量 SEEg</text>
+  <text x="320" y="316" text-anchor="middle" fill="#0369a1" font-size="12" font-weight="700">SEEg = AttrEmg ÷ ALg</text>
+  <text x="540" y="316" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="700">SEEg = (AttrEmg + EE_InpMat) ÷ ALg</text>
+
+  <text x="36" y="357" fill="#0f172a" font-size="11.5" font-weight="700">歸因排放量 AttrEmg</text>
+  <text x="320" y="357" text-anchor="middle" fill="#0369a1" font-size="11.5" font-weight="700">AttrEmg = DirEm + IndirEm</text>
+  <text x="540" y="357" text-anchor="middle" fill="#dc2626" font-size="11.5" font-weight="700">EE_InpMat = Σ (Mᵢ × SEEᵢ)</text>
+
+  <text x="36" y="394" fill="#475569" font-size="10.5">ALg：產品 g 活動水準(總產量)；EE_InpMat：前驅物(鋼鐵/鋁/水泥/肥料/電/氫 CN代碼)隱含碳含量；同廠非CBAM產品須切割分攤</text>
+</svg>
   `,
   "u3_materiality": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="90" y="18" width="360" height="52" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
-      <text x="270" y="42" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">內部查證 (ISO 14064-1 8.1-8.2) vs. 外部查證 (14064-3)</text>
-      <text x="270" y="60" text-anchor="middle" fill="#d1fae5" font-size="10.5">第一者(自查) ・ 第二者(供應商) ・ 第三者(公正機構)</text>
+<svg viewBox="0 0 680 420" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u3m_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="404" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">推動內部查證：保證等級與定量/定性實質性門檻 (Day 3 P10–11)</text>
 
-      <rect x="25" y="96" width="150" height="92" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="100" y="124" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">0.5% 排除門檻</text>
-      <text x="100" y="148" text-anchor="middle" fill="#047857" font-size="10.5">單一排放源 ≤ 0.5%</text>
-      <text x="100" y="168" text-anchor="middle" fill="#047857" font-size="10.5">且累積排除不超過 5%</text>
+  <!-- Top Banner: Internal vs External -->
+  <rect x="24" y="44" width="632" height="46" rx="8" fill="#059669"/>
+  <text x="340" y="65" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">內部查證 (ISO 14064-1 條文 8.1–8.2) vs. 外部查證 (ISO 14064-3)</text>
+  <text x="340" y="82" text-anchor="middle" fill="#d1fae5" font-size="10.5">第一者(自查) ・ 第二者(供應商查核) ・ 第三者(公正查驗機構)</text>
 
-      <rect x="195" y="96" width="150" height="92" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="124" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">3% 顯著性門檻</text>
-      <text x="270" y="148" text-anchor="middle" fill="#92400e" font-size="10.5">結構變動/誤差 ≥ 3%</text>
-      <text x="270" y="168" text-anchor="middle" fill="#92400e" font-size="10.5">須啟動基準年重新計算</text>
+  <!-- 3 Quantitative Threshold Cards (P11) -->
+  <rect x="24" y="102" width="200" height="122" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="124" y="128" text-anchor="middle" fill="#065f46" font-size="15" font-weight="700">0.5% 排除門檻</text>
+  <text x="124" y="148" text-anchor="middle" fill="#047857" font-size="11" font-weight="700">(簡易量化門檻)</text>
+  <text x="36" y="172" fill="#065f46" font-size="10.5">• 單一排放源 ≤ 0.5%</text>
+  <text x="36" y="190" fill="#065f46" font-size="10.5">• 總和排除不超過 5%</text>
+  <text x="36" y="210" fill="#dc2626" font-size="10" font-weight="700">→ 下年度無需重新計算</text>
 
-      <rect x="365" y="96" width="150" height="92" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
-      <text x="440" y="124" text-anchor="middle" fill="#991b1b" font-size="13" font-weight="700">5% 實質性門檻</text>
-      <text x="440" y="148" text-anchor="middle" fill="#b91c1c" font-size="10.5">查證累積誤差上限</text>
-      <text x="440" y="168" text-anchor="middle" fill="#b91c1c" font-size="10.5">決定是否通過查證聲明</text>
+  <rect x="240" y="102" width="200" height="122" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="340" y="128" text-anchor="middle" fill="#78350f" font-size="15" font-weight="700">3% 顯著性門檻</text>
+  <text x="340" y="148" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">(基準年重算觸發點)</text>
+  <text x="252" y="172" fill="#78350f" font-size="10.5">• 組織結構/方法變動 ≥ 3%</text>
+  <text x="252" y="190" fill="#78350f" font-size="10.5">• 累積誤差達 3% 以上</text>
+  <text x="252" y="210" fill="#dc2626" font-size="10" font-weight="700">→ 涉及基準年重新計算</text>
 
-      <path d="M270 188 L270 218" stroke="#059669" stroke-width="2" marker-end="url(#arr11)"/>
+  <rect x="456" y="102" width="200" height="122" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="556" y="128" text-anchor="middle" fill="#991b1b" font-size="15" font-weight="700">5% 實質性門檻</text>
+  <text x="556" y="148" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="700">(查證關鍵容忍上限)</text>
+  <text x="468" y="172" fill="#7f1d1d" font-size="10.5">• 單一或累積錯誤/遺漏/誤導</text>
+  <text x="468" y="190" fill="#7f1d1d" font-size="10.5">• 影響 GHG 主張與決策</text>
+  <text x="468" y="210" fill="#dc2626" font-size="10" font-weight="700">→ 決定是否通過查證聲明</text>
 
-      <rect x="55" y="222" width="430" height="94" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="270" y="248" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">保證等級 (Level of Assurance)</text>
-      <text x="270" y="274" text-anchor="middle" fill="#0369a1" font-size="11">合理保證 (Reasonable)：肯定語氣聲明「無重大不實」(法規強制多採此級)</text>
-      <text x="270" y="296" text-anchor="middle" fill="#0369a1" font-size="11">有限保證 (Limited)：否定語氣聲明「未發現重大不實」(如類別 3-6)</text>
-    </svg>
+  <!-- Qualitative Materiality -->
+  <rect x="24" y="234" width="632" height="52" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="340" y="255" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="700">定性實質性考量 (P11)</text>
+  <text x="340" y="275" text-anchor="middle" fill="#5b21b6" font-size="10.5">即使量化誤差未達 5%，若涉及「法規強制要求、系統性公式錯誤、資料造假或特定瑕疵」，仍對 GHG 主張造成實質影響！</text>
+
+  <!-- Level of Assurance (P10) -->
+  <rect x="24" y="298" width="308" height="106" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="178" y="320" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">合理保證等級 (Reasonable Assurance)</text>
+  <text x="36" y="342" fill="#0369a1" font-size="11">• 肯定語氣聲明：「GHG 主張無重大不實表述」</text>
+  <text x="36" y="362" fill="#0369a1" font-size="11">• 查證程序嚴謹、證據充分，風險較低</text>
+  <text x="36" y="384" fill="#1d4ed8" font-size="10.5" font-weight="700">→ 我國環境部碳費/擴大盤查多採合理保證</text>
+
+  <rect x="348" y="298" width="308" height="106" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="502" y="320" text-anchor="middle" fill="#14532d" font-size="12.5" font-weight="700">有限保證等級 (Limited Assurance)</text>
+  <text x="360" y="342" fill="#166534" font-size="11">• 否定語氣聲明：「未發現任何重大不實表述」</text>
+  <text x="360" y="362" fill="#166534" font-size="11">• 查證強度次之，成本較低</text>
+  <text x="360" y="384" fill="#15803d" font-size="10.5" font-weight="700">→ 常用於自願性揭露或類別 3～6 間接排放</text>
+</svg>
   `,
   "u3_methods": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="30" y="16" width="225" height="72" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="142" y="42" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">垂直查證 (路徑查證)</text>
-      <text x="142" y="64" text-anchor="middle" fill="#047857" font-size="10.5">邊界 → 盤查 → 量化 → 品質 → 報告</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u3mt_p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#7e22ce"/></marker>
+    <marker id="arr_u3mt_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#2563eb"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">垂直與水平查證路徑、四種測試方法與證據抽樣 (Day 3 P17–18, P23)</text>
 
-      <rect x="285" y="16" width="225" height="72" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="397" y="42" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">水平查證 (部門查證)</text>
-      <text x="397" y="64" text-anchor="middle" fill="#0369a1" font-size="10.5">廠務 / 製造 / 安環 / 品保交叉比對</text>
+  <!-- Vertical Audit Loop (Day 3 P17) -->
+  <rect x="24" y="44" width="388" height="214" rx="8" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="218" y="63" text-anchor="middle" fill="#6b21a8" font-size="12" font-weight="700">垂直查證 － 路徑查證循環 (P17)</text>
 
-      <path d="M142 88 L142 115 L250 115 L250 130" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr12)"/>
-      <path d="M397 88 L397 115 L290 115 L290 130" stroke="#0284c7" stroke-width="2" fill="none" marker-end="url(#arr12)"/>
+  <rect x="36" y="72" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="88" y="88" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">盤查政策或聲明</text>
+  <rect x="166" y="72" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="218" y="88" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">GHG 種類</text>
+  <rect x="296" y="72" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="348" y="88" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">排放源鑑別</text>
 
-      <rect x="55" y="134" width="430" height="82" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="158" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">四種核心查證測試方法</text>
-      <text x="270" y="182" text-anchor="middle" fill="#92400e" font-size="11">1. 單據證據 (Vouching)　　2. 重新計算 (Re-computation)</text>
-      <text x="270" y="202" text-anchor="middle" fill="#92400e" font-size="11">3. 重新追溯 (Re-tracing)　 4. 確認 (Confirmation)</text>
+  <rect x="296" y="122" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="348" y="138" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">選擇計算方法</text>
+  <rect x="296" y="172" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="348" y="188" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">排放係數選用</text>
 
-      <path d="M270 216 L270 242" stroke="#059669" stroke-width="2" marker-end="url(#arr12)"/>
+  <rect x="296" y="222" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="348" y="238" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">排放量量化</text>
+  <rect x="166" y="222" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="218" y="238" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">數據品質管理</text>
+  <rect x="36" y="222" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="88" y="238" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">減量方案</text>
+  <rect x="36" y="172" width="104" height="24" rx="4" fill="#e9d5ff" stroke="#9333ea"/><text x="88" y="188" text-anchor="middle" fill="#581c87" font-size="10.5" font-weight="700">盤查報告書</text>
 
-      <rect x="35" y="246" width="470" height="82" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
-      <text x="270" y="270" text-anchor="middle" fill="#1e293b" font-size="12" font-weight="700">三類證據與抽樣比例</text>
-      <text x="270" y="292" text-anchor="middle" fill="#059669" font-size="11">證據：物理性 (現場儀表) ＋ 文件性 (電費單/發票) ＋ 證詞性 (訪談)</text>
-      <text x="270" y="314" text-anchor="middle" fill="#64748b" font-size="10.5">筆數抽樣參考：50% / 10% / 5% / 1% (依排放占比與風險挑選)</text>
-    </svg>
+  <!-- Loop Arrows -->
+  <line x1="140" y1="84" x2="162" y2="84" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="270" y1="84" x2="292" y2="84" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="348" y1="96" x2="348" y2="118" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="348" y1="146" x2="348" y2="168" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="348" y1="196" x2="348" y2="218" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="296" y1="234" x2="274" y2="234" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="166" y1="234" x2="144" y2="234" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="88" y1="222" x2="88" y2="200" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="88" y1="172" x2="88" y2="100" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arr_u3mt_p)"/>
+
+  <!-- Center Green Core (P17) -->
+  <rect x="176" y="114" width="84" height="20" rx="3" fill="#4ade80" stroke="#16a34a"/><text x="218" y="128" text-anchor="middle" fill="#14532d" font-size="10" font-weight="700">架構與權責</text>
+  <rect x="176" y="137" width="84" height="20" rx="3" fill="#4ade80" stroke="#16a34a"/><text x="218" y="151" text-anchor="middle" fill="#14532d" font-size="10" font-weight="700">認知 / 能力</text>
+  <rect x="176" y="160" width="84" height="20" rx="3" fill="#4ade80" stroke="#16a34a"/><text x="218" y="174" text-anchor="middle" fill="#14532d" font-size="10" font-weight="700">監督量測</text>
+  <rect x="176" y="183" width="84" height="20" rx="3" fill="#4ade80" stroke="#16a34a"/><text x="218" y="197" text-anchor="middle" fill="#14532d" font-size="10" font-weight="700">文件 / 記錄</text>
+
+  <!-- Right: 4 Test Methods (P23) -->
+  <rect x="424" y="44" width="232" height="214" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="540" y="63" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">四種查證測試方法 (P23)</text>
+  <text x="436" y="86" fill="#b91c1c" font-size="11" font-weight="700">1. 單據證據 (Vouching)</text>
+  <text x="446" y="102" fill="#78350f" font-size="10">從清冊往回核對原始憑證/採購單</text>
+  <text x="436" y="124" fill="#b91c1c" font-size="11" font-weight="700">2. 重新計算 (Re-computation)</text>
+  <text x="446" y="140" fill="#78350f" font-size="10">重新驗算清冊公式與數據正確性</text>
+  <text x="436" y="162" fill="#b91c1c" font-size="11" font-weight="700">3. 重新追溯 (Re-tracing)</text>
+  <text x="446" y="178" fill="#78350f" font-size="10">從現場源頭/監測順推至彙報清冊</text>
+  <text x="436" y="200" fill="#b91c1c" font-size="11" font-weight="700">4. 確認 (Confirmation)</text>
+  <text x="446" y="216" fill="#78350f" font-size="10">取得客觀第三方文件 (電錶校正紀錄)</text>
+  <text x="540" y="244" text-anchor="middle" fill="#0369a1" font-size="10" font-weight="700">證據：物理性 ＞ 文件性 ＞ 證詞性</text>
+
+  <!-- Bottom: Horizontal Audit (P18) + Sampling -->
+  <rect x="24" y="270" width="632" height="140" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="340" y="290" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">水平查證 － 部門查證鏈 (P18) 與抽樣比例</text>
+
+  <rect x="42" y="302" width="96" height="30" rx="5" fill="#fed7aa" stroke="#ea580c"/><text x="90" y="322" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">廠務部</text>
+  <rect x="166" y="302" width="96" height="30" rx="5" fill="#fed7aa" stroke="#ea580c"/><text x="214" y="322" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">安環部</text>
+  <rect x="290" y="302" width="96" height="30" rx="5" fill="#fed7aa" stroke="#ea580c"/><text x="338" y="322" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">製造部</text>
+  <rect x="414" y="302" width="96" height="30" rx="5" fill="#fed7aa" stroke="#ea580c"/><text x="462" y="322" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">品保部</text>
+  <rect x="538" y="302" width="96" height="30" rx="5" fill="#fed7aa" stroke="#ea580c"/><text x="586" y="322" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">總經理室</text>
+
+  <line x1="138" y1="317" x2="162" y2="317" stroke="#7e22ce" stroke-width="2" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="262" y1="317" x2="286" y2="317" stroke="#7e22ce" stroke-width="2" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="386" y1="317" x2="410" y2="317" stroke="#7e22ce" stroke-width="2" marker-end="url(#arr_u3mt_p)"/>
+  <line x1="510" y1="317" x2="534" y2="317" stroke="#7e22ce" stroke-width="2" marker-end="url(#arr_u3mt_p)"/>
+
+  <text x="90" y="348" text-anchor="middle" fill="#334155" font-size="10">氣體清查/排放源</text>
+  <text x="214" y="348" text-anchor="middle" fill="#334155" font-size="10">盤查清冊彙整</text>
+  <text x="338" y="348" text-anchor="middle" fill="#334155" font-size="10">製程氣體/活動數據</text>
+  <text x="462" y="348" text-anchor="middle" fill="#334155" font-size="10">內外部查證</text>
+  <text x="586" y="348" text-anchor="middle" fill="#334155" font-size="10">減量聲明簽核</text>
+
+  <rect x="42" y="362" width="592" height="36" rx="5" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="338" y="384" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">抽樣技巧：挑選式 (高排放/高風險) ・ 隨機式 ・ 100% 全查 ｜ 筆數抽樣比例參考：50% / 10% / 5% / 1%</text>
+</svg>
   `,
   "u3_report": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="40" y="20" width="135" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="107" y="45" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">1. 聲明與委員會</text>
-      <text x="107" y="64" text-anchor="middle" fill="#047857" font-size="10">主任委員/秘書/查核</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u3r_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">資訊管理程序書、推行委員會與 7 章報告書建置 (Day 3 P43, P58)</text>
 
-      <rect x="202" y="20" width="135" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="269" y="45" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">2. 邊界與源清查</text>
-      <text x="269" y="64" text-anchor="middle" fill="#047857" font-size="10">組織/報告邊界鑑別</text>
+  <!-- Top: Management Procedure & Committee (P43) -->
+  <rect x="24" y="44" width="632" height="104" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="340" y="64" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">溫室氣體盤查管理程序與推行委員會架構 (P43)</text>
+  <rect x="38" y="74" width="142" height="60" rx="6" fill="#ffffff" stroke="#059669"/><text x="109" y="94" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">(1) 主任委員</text><text x="109" y="112" text-anchor="middle" fill="#047857" font-size="9.5">高階主管指派</text><text x="109" y="126" text-anchor="middle" fill="#047857" font-size="9.5">監督資源與查證小組</text>
+  <rect x="192" y="74" width="142" height="60" rx="6" fill="#ffffff" stroke="#059669"/><text x="263" y="94" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">(2) 執行秘書</text><text x="263" y="112" text-anchor="middle" fill="#047857" font-size="9.5">規劃廠內 GHG 工作</text><text x="263" y="126" text-anchor="middle" fill="#047857" font-size="9.5">協調部門主要窗口</text>
+  <rect x="346" y="74" width="142" height="60" rx="6" fill="#ffffff" stroke="#059669"/><text x="417" y="94" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">(3) 查核小組</text><text x="417" y="112" text-anchor="middle" fill="#047857" font-size="9.5">報告書完成後</text><text x="417" y="126" text-anchor="middle" fill="#047857" font-size="9.5">執行內部查證作業</text>
+  <rect x="500" y="74" width="142" height="60" rx="6" fill="#ffffff" stroke="#059669"/><text x="571" y="94" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">(4) 推行委員</text><text x="571" y="112" text-anchor="middle" fill="#047857" font-size="9.5">能源/採購/儀電/環安</text><text x="571" y="126" text-anchor="middle" fill="#047857" font-size="9.5">數據蒐集與報告書</text>
 
-      <rect x="365" y="20" width="135" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="432" y="45" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">3. 數據品質管理</text>
-      <text x="432" y="64" text-anchor="middle" fill="#047857" font-size="10">保存 6 年 / 儀器校正</text>
+  <!-- Middle: 7-Chapter Report Outline (Day 3 P58) -->
+  <polygon points="240,158 440,158 456,170 440,182 240,182 224,170" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="340" y="175" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">溫室氣體報告書大綱 (7 章參考範本 P58)</text>
 
-      <path d="M175 49 L198 49" stroke="#059669" stroke-width="2" marker-end="url(#arr13)"/>
-      <path d="M337 49 L361 49" stroke="#059669" stroke-width="2" marker-end="url(#arr13)"/>
-      <path d="M432 78 L432 115 L270 115 L270 132" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr13)"/>
+  <rect x="24" y="190" width="200" height="148" rx="14" fill="#fefce8" stroke="#ea580c" stroke-dasharray="4,3" stroke-width="1.5"/>
+  <text x="38" y="212" fill="#0f172a" font-size="11" font-weight="700">第一章 公司簡介與政策聲明</text>
+  <text x="44" y="230" fill="#713f12" font-size="10">▪ 組織描述 / 負責人員</text>
+  <text x="44" y="246" fill="#713f12" font-size="10">▪ 涵蓋期間 / 公開限制</text>
+  <text x="38" y="272" fill="#0f172a" font-size="11" font-weight="700">第二章 盤查邊界設定</text>
+  <text x="44" y="290" fill="#713f12" font-size="10">▪ 公司組織圖 / 邊界範圍圖</text>
+  <text x="44" y="306" fill="#713f12" font-size="10">▪ 組織與報告邊界變更說明</text>
 
-      <rect x="90" y="136" width="360" height="62" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="270" y="162" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">4. 溫室氣體量化、清冊與報告書建置</text>
-      <text x="270" y="182" text-anchor="middle" fill="#0369a1" font-size="10.5">涵蓋 7 章範本大綱：概述、邊界、排放源、量化、品質、減量、附件</text>
+  <rect x="240" y="190" width="200" height="148" rx="14" fill="#fefce8" stroke="#ea580c" stroke-dasharray="4,3" stroke-width="1.5"/>
+  <text x="254" y="212" fill="#0f172a" font-size="11" font-weight="700">第三章 報告溫室氣體排放量</text>
+  <text x="260" y="230" fill="#713f12" font-size="10">▪ 直接 / 能源間接 / 重大間接</text>
+  <text x="260" y="246" fill="#713f12" font-size="10">▪ 生質燃料處理方式</text>
+  <text x="260" y="262" fill="#713f12" font-size="10">▪ 排除門檻與減量措施說明</text>
+  <text x="254" y="288" fill="#0f172a" font-size="11" font-weight="700">第四章 基準年設定與排放量</text>
+  <text x="260" y="306" fill="#713f12" font-size="10">▪ 基準年選擇、調整與排放量</text>
 
-      <path d="M270 198 L270 228" stroke="#059669" stroke-width="2" marker-end="url(#arr13)"/>
+  <rect x="456" y="190" width="200" height="148" rx="14" fill="#fefce8" stroke="#ea580c" stroke-dasharray="4,3" stroke-width="1.5"/>
+  <text x="470" y="212" fill="#0f172a" font-size="11" font-weight="700">第五章 數據品質管理</text>
+  <text x="476" y="230" fill="#713f12" font-size="10">▪ 量化方法 / 係數選用與變更</text>
+  <text x="476" y="246" fill="#713f12" font-size="10">▪ 品質管理與不確定性分析</text>
+  <text x="470" y="272" fill="#0f172a" font-size="11" font-weight="700">第六章 報告書查證</text>
+  <text x="476" y="290" fill="#713f12" font-size="10">▪ 製作依據 / 查證狀況與聲明</text>
+  <text x="470" y="314" fill="#0f172a" font-size="11" font-weight="700">第七章 報告書管理 (發行/保管)</text>
 
-      <rect x="65" y="232" width="410" height="86" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="258" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">5. 內外部查證與管理審查結案</text>
-      <text x="270" y="282" text-anchor="middle" fill="#92400e" font-size="11">不符合事項 → 發出矯正預防通知 (CAR) → 追蹤改善成效</text>
-      <text x="270" y="302" text-anchor="middle" fill="#b45309" font-size="10.5">完成查證聲明書並將所有佐證文件歸檔保存至少 6 年</text>
-    </svg>
+  <!-- Bottom: Retention 6 Years & CAR -->
+  <rect x="24" y="350" width="632" height="60" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="340" y="372" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">矯正預防措施 (CAR) 與法規文件保存 6 年規定</text>
+  <text x="340" y="394" text-anchor="middle" fill="#0369a1" font-size="10.5">不符合事項 → 開立 CAR 矯正追蹤 → 儀器校正與清冊憑證依環境部辦法保存至少 6 年</text>
+</svg>
   `,
   "u3_sim": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="35" y="18" width="225" height="66" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
-      <text x="147" y="43" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="700">常見查證模擬缺失</text>
-      <text x="147" y="64" text-anchor="middle" fill="#b91c1c" font-size="10">商用冰箱冷媒漏盤・跨月電力未拆算</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Microsoft JhengHei', 'PingFang TC', sans-serif">
+  <defs>
+    <marker id="arr_u3s_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker>
+  </defs>
+  <rect x="8" y="8" width="664" height="414" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="32" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">內部查證模擬演練缺失與「碳排金好算」實作流程 (Day 3 P80–88, P99)</text>
 
-      <rect x="280" y="18" width="225" height="66" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="392" y="43" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">共用燃料槽切割</text>
-      <text x="392" y="64" text-anchor="middle" fill="#92400e" font-size="10">固定發電機(E) vs 堆高機(T) 須分算</text>
+  <!-- Top: 3 Classic Audit Defect Cases (P80, P85, P88) -->
+  <rect x="24" y="46" width="200" height="106" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="124" y="66" text-anchor="middle" fill="#991b1b" font-size="11.5" font-weight="700">案例 1-1：商用冰箱冷媒</text>
+  <text x="36" y="86" fill="#7f1d1d" font-size="10.5">• 茶水間/實驗室小型冰箱</text>
+  <text x="36" y="104" fill="#7f1d1d" font-size="10.5">• 不可因體積小未評估即漏盤</text>
+  <text x="36" y="122" fill="#b91c1c" font-size="10" font-weight="700">→ 須依銘牌鑑別 R-134a</text>
+  <text x="36" y="138" fill="#b91c1c" font-size="10">　與填充量/逸散率計算</text>
 
-      <path d="M147 84 L147 112 L250 112 L250 128" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#arr14)"/>
-      <path d="M392 84 L392 112 L290 112 L290 128" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#arr14)"/>
+  <rect x="240" y="46" width="200" height="106" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="340" y="66" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="700">案例 1-2：電力跨月拆算</text>
+  <text x="252" y="86" fill="#78350f" font-size="10.5">• 台電帳單區間跨 12月~1月</text>
+  <text x="252" y="104" fill="#78350f" font-size="10.5">• 不可整張計入或整張剔除</text>
+  <text x="252" y="122" fill="#b45309" font-size="10" font-weight="700">→ 須依計費天數比例拆算</text>
+  <text x="252" y="138" fill="#b45309" font-size="10">　至 1~12 月盤查年度</text>
 
-      <rect x="85" y="132" width="370" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="270" y="158" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">產發署「碳排金好算」數位工具</text>
-      <text x="270" y="179" text-anchor="middle" fill="#047857" font-size="10.5">中小製造業簡易計算器 (訪客試算 vs 會員清冊匯出)</text>
+  <rect x="456" y="46" width="200" height="106" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="556" y="66" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="700">案例 1-3：共用柴油槽</text>
+  <text x="468" y="86" fill="#0c4a6e" font-size="10.5">• 同一柴油槽年購 1 公秉</text>
+  <text x="468" y="104" fill="#0c4a6e" font-size="10.5">• 供應發電機(0.2)＋堆高機(0.8)</text>
+  <text x="468" y="122" fill="#0369a1" font-size="10" font-weight="700">→ 須依領用/時數切割分算</text>
+  <text x="468" y="138" fill="#0369a1" font-size="10">　分別套用固定(E)與移動(T)</text>
 
-      <path d="M270 196 L270 226" stroke="#059669" stroke-width="2" marker-end="url(#arr14)"/>
+  <!-- Middle: 6-Step Carbon Calculator Workflow (P99, P101) -->
+  <rect x="24" y="166" width="632" height="148" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="340" y="188" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">產發署「碳排金好算」數位工具 6 步驟 (Day 3 P99, P101)</text>
 
-      <rect x="65" y="230" width="410" height="82" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="270" y="256" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">ISO 14064-1 查檢表判定結果</text>
-      <text x="270" y="279" text-anchor="middle" fill="#0369a1" font-size="11">依據標準條文 × 受稽部門 → 判定：符合 / 一般缺失 / 重大缺失</text>
-      <text x="270" y="299" text-anchor="middle" fill="#0284c7" font-size="10">確保數據可追溯、計算無誤、架構完整</text>
-    </svg>
+  <rect x="38" y="202" width="184" height="44" rx="6" fill="#ffffff" stroke="#059669"/>
+  <text x="130" y="220" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">① 登入首頁</text>
+  <text x="130" y="236" text-anchor="middle" fill="#047857" font-size="9.5">訪客試算 vs 會員(4類別/匯出)</text>
+
+  <rect x="248" y="202" width="184" height="44" rx="6" fill="#ffffff" stroke="#059669"/>
+  <text x="340" y="220" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">② 閱讀提醒</text>
+  <text x="340" y="236" text-anchor="middle" fill="#047857" font-size="9.5">確認單位 (燃料/電力/冷媒)</text>
+
+  <rect x="458" y="202" width="184" height="44" rx="6" fill="#ffffff" stroke="#059669"/>
+  <text x="550" y="220" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">③ 盤點用能</text>
+  <text x="550" y="236" text-anchor="middle" fill="#047857" font-size="9.5">彙整台電電費單與燃料紀錄</text>
+
+  <line x1="222" y1="224" x2="244" y2="224" stroke="#059669" stroke-width="2" marker-end="url(#arr_u3s_g)"/>
+  <line x1="432" y1="224" x2="454" y2="224" stroke="#059669" stroke-width="2" marker-end="url(#arr_u3s_g)"/>
+
+  <rect x="38" y="258" width="184" height="44" rx="6" fill="#ffffff" stroke="#059669"/>
+  <text x="130" y="276" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">④ 鍵入用量</text>
+  <text x="130" y="292" text-anchor="middle" fill="#047857" font-size="9.5">填入焦炭/天然氣/冷媒/電力</text>
+
+  <rect x="248" y="258" width="184" height="44" rx="6" fill="#ffffff" stroke="#059669"/>
+  <text x="340" y="276" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">⑤ 估算碳排・掌握熱點</text>
+  <text x="340" y="292" text-anchor="middle" fill="#047857" font-size="9.5">產出固定/移動/逸散/電力占比</text>
+
+  <rect x="458" y="258" width="184" height="44" rx="6" fill="#ffffff" stroke="#059669"/>
+  <text x="550" y="276" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">⑥ 採取減碳措施</text>
+  <text x="550" y="292" text-anchor="middle" fill="#047857" font-size="9.5">高效空調/空壓/鍋爐/熱回收</text>
+
+  <line x1="222" y1="280" x2="244" y2="280" stroke="#059669" stroke-width="2" marker-end="url(#arr_u3s_g)"/>
+  <line x1="432" y1="280" x2="454" y2="280" stroke="#059669" stroke-width="2" marker-end="url(#arr_u3s_g)"/>
+
+  <!-- Bottom: ISO 14064-1 Audit Checklist Result -->
+  <rect x="24" y="326" width="632" height="82" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="340" y="348" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">ISO 14064-1 標準條文查檢表判定結果 (P112–122)</text>
+  <text x="340" y="370" text-anchor="middle" fill="#0369a1" font-size="11">依標準條文 × 受稽部門查核 → 判定：【符合】 / 【一般缺失】 / 【重大缺失】</text>
+  <text x="340" y="392" text-anchor="middle" fill="#475569" font-size="10">備註：碳排金好算僅供自行檢視；若須通過正式查證與盤查登錄，仍應依 ISO 規範與環境部指引辦理</text>
+</svg>
   `,
   "u4_compare": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker></defs>
-      <rect x="20" y="20" width="155" height="92" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="97" y="46" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">組織碳盤查</text>
-      <text x="97" y="66" text-anchor="middle" fill="#047857" font-size="10.5">ISO 14064-1</text>
-      <text x="97" y="84" text-anchor="middle" fill="#047857" font-size="10">全廠年度總排碳</text>
-      <text x="97" y="100" text-anchor="middle" fill="#15803d" font-size="10">(類別 1-6)</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u4c_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#1e40af"/>
+    </marker>
+    <marker id="arr_u4c_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#047857"/>
+    </marker>
+    <marker id="arr_u4c_r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">組織盤查、CBAM 與產品碳足跡差異及 ISO 關聯架構 (Day1 p.6-7, 12-13)</text>
 
-      <rect x="192" y="20" width="155" height="92" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="269" y="46" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">產品碳足跡</text>
-      <text x="269" y="66" text-anchor="middle" fill="#0369a1" font-size="10.5">ISO 14067</text>
-      <text x="269" y="84" text-anchor="middle" fill="#0369a1" font-size="10">單一產品全生命週期</text>
-      <text x="269" y="100" text-anchor="middle" fill="#0284c7" font-size="10">(5階段・類別 1-6)</text>
+  <!-- Top comparison: 3 cards -->
+  <rect x="16" y="36" width="198" height="122" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="115" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">① 組織溫室氣體盤查</text>
+  <text x="115" y="71" text-anchor="middle" font-size="10.5" fill="#1e3a8a">ISO 14064-1 (以工廠/組織為單位)</text>
+  <line x1="28" y1="79" x2="202" y2="79" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="26" y="96" font-size="10" fill="#334155">• 盤查對象：全廠年度總排碳量</text>
+  <text x="26" y="112" font-size="10" fill="#334155">• 涵蓋類別：Cat. 1–6 (依重大性鑑別)</text>
+  <text x="26" y="128" font-size="10" fill="#334155">• 產出文件：盤查清冊與報告</text>
+  <text x="26" y="144" font-size="10" font-weight="600" fill="#1d4ed8">→ 看「整座工廠一年排多少」</text>
 
-      <rect x="365" y="20" width="155" height="92" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-      <text x="442" y="46" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">CBAM 碳含量</text>
-      <text x="442" y="66" text-anchor="middle" fill="#92400e" font-size="10.5">歐盟邊境申報</text>
-      <text x="442" y="84" text-anchor="middle" fill="#92400e" font-size="10">製程＋前驅物</text>
-      <text x="442" y="100" text-anchor="middle" fill="#b45309" font-size="10">(僅含類別 1、2)</text>
+  <rect x="228" y="36" width="204" height="122" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="330" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">② CBAM 產品碳含量</text>
+  <text x="330" y="71" text-anchor="middle" font-size="10.5" fill="#78350f">歐盟邊境調整機制 (以產品為單位)</text>
+  <line x1="240" y1="79" x2="420" y2="79" stroke="#fde68a" stroke-width="1"/>
+  <text x="238" y="96" font-size="10" fill="#334155">• 製程範圍：僅含 Cat. 1 (直接)＋Cat. 2 (電力)</text>
+  <text x="238" y="112" font-size="10" fill="#334155">• 原料範圍：前驅物(Cat. 4)僅含其 Cat. 1、2</text>
+  <text x="238" y="128" font-size="10" fill="#334155">• 不含配送、使用與廢棄階段</text>
+  <text x="238" y="144" font-size="10" font-weight="600" fill="#b45309">→ 聚焦「製造製程與前驅物排放」</text>
 
-      <path d="M269 112 L269 148" stroke="#0284c7" stroke-width="2" marker-end="url(#arr15)"/>
+  <rect x="446" y="36" width="218" height="122" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+  <text x="555" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">③ 產品碳足跡 (CFP)</text>
+  <text x="555" y="71" text-anchor="middle" font-size="10.5" fill="#047857">ISO 14067:2018 (以單一產品為單位)</text>
+  <line x1="458" y1="79" x2="652" y2="79" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="456" y="96" font-size="10" fill="#334155">• 涵蓋類別：原料(Cat.3-6)＋製造(Cat.1-2)</text>
+  <text x="456" y="112" font-size="10" fill="#334155">• 係數內涵：含完整生命週期過程</text>
+  <text x="456" y="128" font-size="10" fill="#334155">• 5 階段：原料→製造→配送→使用→廢棄</text>
+  <text x="456" y="144" font-size="10" font-weight="600" fill="#047857">→ 追蹤「搖籃到墳墓 / 大門」總量</text>
 
-      <rect x="30" y="152" width="480" height="82" rx="10" fill="#f8fafc" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="270" y="176" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">產品生命週期 5 階段 (搖籃到墳墓 B2C)</text>
-      <text x="270" y="202" text-anchor="middle" fill="#1e293b" font-size="11.5" font-weight="600">① 原料取得 → ② 製造生產 → ③ 配送銷售 → ④ 使用 → ⑤ 廢棄處理</text>
-      <text x="270" y="222" text-anchor="middle" fill="#64748b" font-size="10">(服務業簡化為 3 階段：原料取得 → 服務提供 → 廢棄處理)</text>
+  <!-- Divider -->
+  <line x1="16" y1="170" x2="664" y2="170" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="340" y="188" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">ISO 1406X 與生命週期評估標準關聯圖 (CNS 14067 圖 1 &amp; 圖 2)</text>
 
-      <rect x="75" y="254" width="390" height="62" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
-      <text x="270" y="280" text-anchor="middle" fill="#14532d" font-size="12" font-weight="700">僅關注「氣候變遷」單一環境衝擊類別</text>
-      <text x="270" y="300" text-anchor="middle" fill="#166534" font-size="10.5">採 IPCC 最新版 100 年 GWP，以 kg CO2e 表示</text>
-    </svg>
+  <!-- Bottom Left: LCA & Communication (CNS14067 Fig 2) -->
+  <rect x="16" y="198" width="368" height="220" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="200" y="216" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">LCA 與足跡溝通關聯 (圖 2)</text>
+
+  <rect x="26" y="226" width="110" height="44" rx="5" fill="#1e3a5f"/>
+  <text x="81" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">ISO 14044</text>
+  <text x="81" y="256" text-anchor="middle" font-size="9" fill="#e2e8f0">對外溝通與關鍵審查</text>
+
+  <rect x="144" y="226" width="96" height="44" rx="5" fill="#1e3a5f"/>
+  <text x="192" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">ISO 14026</text>
+  <text x="192" y="256" text-anchor="middle" font-size="9" fill="#e2e8f0">足跡溝通要求</text>
+
+  <rect x="252" y="226" width="122" height="44" rx="5" fill="#1e3a5f"/>
+  <text x="313" y="241" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fef08a">ISO 14040 / 14044</text>
+  <text x="313" y="255" text-anchor="middle" font-size="9" fill="#e2e8f0">LCA 原則與架構</text>
+  <text x="313" y="266" text-anchor="middle" font-size="8.5" fill="#fde047">+ ISO/TS 14027 (PCR)</text>
+
+  <!-- ISO 14067 yellow box -->
+  <rect x="258" y="286" width="110" height="28" rx="5" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="313" y="304" text-anchor="middle" font-size="11" font-weight="700" fill="#713f12">ISO 14067</text>
+  <line x1="313" y1="270" x2="313" y2="284" stroke="#1e40af" stroke-width="1.5" marker-end="url(#arr_u4c_b)"/>
+
+  <!-- 研究報告 -->
+  <rect x="254" y="328" width="118" height="28" rx="5" fill="#1e40af"/>
+  <text x="313" y="346" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">碳足跡研究報告</text>
+  <line x1="313" y1="314" x2="313" y2="326" stroke="#1e40af" stroke-width="1.5" marker-end="url(#arr_u4c_b)"/>
+
+  <!-- 內部應用 -->
+  <rect x="266" y="378" width="94" height="26" rx="5" fill="#fee2e2" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="313" y="395" text-anchor="middle" font-size="10" font-weight="600" fill="#991b1b">內部應用</text>
+  <line x1="313" y1="356" x2="313" y2="376" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr_u4c_r)"/>
+  <text x="345" y="370" text-anchor="middle" font-size="8.5" fill="#64748b">不對外溝通</text>
+
+  <!-- 環境足跡溝通 -->
+  <rect x="52" y="302" width="128" height="28" rx="5" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="116" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">環境足跡溝通</text>
+  <line x1="254" y1="342" x2="182" y2="320" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr_u4c_r)"/>
+  <text x="215" y="343" text-anchor="middle" font-size="8.5" fill="#b91c1c">對外溝通</text>
+
+  <!-- arrows from 14044 & 14026 to 環境足跡溝通 -->
+  <path d="M81 270 L81 286 L116 286 L116 300" fill="none" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4c_b)"/>
+  <path d="M192 270 L192 286 L116 286" fill="none" stroke="#1e40af" stroke-width="1.3"/>
+
+  <!-- ISO/TS 14071 -->
+  <rect x="44" y="366" width="144" height="38" rx="5" fill="#fdf2f8" stroke="#1e3a5f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="116" y="382" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">ISO/TS 14071</text>
+  <text x="116" y="396" text-anchor="middle" font-size="9" fill="#475569">關鍵性審查額外要求</text>
+  <line x1="116" y1="366" x2="116" y2="332" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4c_b)"/>
+
+  <!-- Bottom Right: ISO 1406X 查證與認證架構 (CNS14067 Fig 1) -->
+  <rect x="396" y="198" width="268" height="220" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="530" y="216" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">ISO 1406X 查證與認證體系 (圖 1)</text>
+
+  <rect x="408" y="226" width="78" height="44" rx="5" fill="#1e3a5f"/>
+  <text x="447" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">組織面</text>
+  <text x="447" y="256" text-anchor="middle" font-size="9" fill="#fde047">14064-1</text>
+
+  <rect x="492" y="226" width="78" height="44" rx="5" fill="#1e3a5f"/>
+  <text x="531" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">技術/專案</text>
+  <text x="531" y="256" text-anchor="middle" font-size="9" fill="#fde047">14064-2</text>
+
+  <rect x="576" y="226" width="78" height="44" rx="5" fill="#047857"/>
+  <text x="615" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">產品面</text>
+  <text x="615" y="256" text-anchor="middle" font-size="9" fill="#fef08a">14067</text>
+
+  <rect x="408" y="284" width="246" height="26" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="531" y="301" text-anchor="middle" font-size="10" font-weight="600" fill="#1e293b">溫室氣體聲明 (與預期使用者一致)</text>
+  <line x1="447" y1="270" x2="447" y2="282" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4c_b)"/>
+  <line x1="531" y1="270" x2="531" y2="282" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4c_b)"/>
+  <line x1="615" y1="270" x2="615" y2="282" stroke="#047857" stroke-width="1.3" marker-end="url(#arr_u4c_g)"/>
+
+  <rect x="408" y="324" width="246" height="28" rx="5" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="531" y="342" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9f1239">ISO 14064-3 聲明之確證與查證規範</text>
+  <line x1="531" y1="324" x2="531" y2="312" stroke="#b91c1c" stroke-width="1.3" marker-end="url(#arr_u4c_r)"/>
+
+  <rect x="408" y="362" width="246" height="44" rx="5" fill="#fecdd3" stroke="#e11d48" stroke-width="1.2"/>
+  <text x="531" y="378" text-anchor="middle" font-size="9.5" font-weight="700" fill="#881337">ISO 14065 (查證機構) &amp; 14066 (適任性)</text>
+  <text x="531" y="394" text-anchor="middle" font-size="9" fill="#9f1239">TAF 評鑑 ⇄ IAF 互認 → 第三方查證機構</text>
+  <line x1="531" y1="362" x2="531" y2="354" stroke="#b91c1c" stroke-width="1.3" marker-end="url(#arr_u4c_r)"/>
+</svg>
   `,
   "u4_verify": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker></defs>
-      <rect x="30" y="18" width="225" height="64" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="142" y="44" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">宣告單位 (不比較)</text>
-      <text x="142" y="65" text-anchor="middle" fill="#0369a1" font-size="10.5">如：1 公噸 H 型鋼 / 1 瓶飲料</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u4v_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#15803d"/>
+    </marker>
+    <marker id="arr_u4v_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#0369a1"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">第三方查證 (兩階段) 與關鍵性審查 (6 步驟) 作業流程 (Day1 p.36, 40)</text>
 
-      <rect x="285" y="18" width="225" height="64" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="397" y="44" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">功能單位與參考流 (比較用)</text>
-      <text x="397" y="65" text-anchor="middle" fill="#047857" font-size="10.5">如：提供 1000 小時照明所需燈泡</text>
+  <!-- Left Panel: 第三方查證流程 (Day1 p.36) -->
+  <rect x="14" y="36" width="388" height="382" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+  <rect x="14" y="36" width="388" height="28" rx="8" fill="#16a34a"/>
+  <text x="208" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">A. 第三方查證流程 (約 1 個月｜5 家認可機構)</text>
 
-      <rect x="30" y="106" width="225" height="108" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="142" y="132" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">第三方查證 (約 1 個月)</text>
-      <text x="142" y="156" text-anchor="middle" fill="#92400e" font-size="10.5">環境部認可 5 家查驗機構：</text>
-      <text x="142" y="176" text-anchor="middle" fill="#92400e" font-size="10.5">BSI, TÜV-Rh, BV, SGS, AFNOR</text>
-      <text x="142" y="198" text-anchor="middle" fill="#b45309" font-size="10">Stage 1 現場數據 → Stage 2 係數合理性</text>
+  <!-- Left column of flow: 申請 -> 決定範圍 -> 簽約 -->
+  <rect x="26" y="76" width="84" height="30" rx="14" fill="#84cc16"/>
+  <text x="68" y="95" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1a2e05">申請查證</text>
 
-      <rect x="285" y="106" width="225" height="108" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
-      <text x="397" y="132" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="700">關鍵性審查 6 步驟</text>
-      <text x="397" y="156" text-anchor="middle" fill="#5b21b6" font-size="10.5">申請 → 文件檢核 → 廠商回覆</text>
-      <text x="397" y="176" text-anchor="middle" fill="#5b21b6" font-size="10.5">→ 專業審查(含現勘) → 回覆 → 核發</text>
-      <text x="397" y="198" text-anchor="middle" fill="#6d28d9" font-size="10">須檢附申請書/報告/清冊等 7 項文件</text>
+  <rect x="26" y="122" width="84" height="30" rx="14" fill="#84cc16"/>
+  <text x="68" y="141" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1a2e05">決定查證範圍</text>
 
-      <rect x="65" y="238" width="410" height="72" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
-      <text x="270" y="266" text-anchor="middle" fill="#1e293b" font-size="12" font-weight="700">數據確證三法：質量平衡 ・ 能量平衡 ・ 相似過程比較</text>
-      <text x="270" y="288" text-anchor="middle" fill="#64748b" font-size="10.5">確認投入產出合理性，通過後即可申請台灣碳標籤 / 減碳標籤</text>
-    </svg>
+  <rect x="26" y="168" width="84" height="34" rx="10" fill="#84cc16"/>
+  <text x="68" y="189" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1a2e05">簽約排時程</text>
+
+  <line x1="68" y1="106" x2="68" y2="120" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+  <line x1="68" y1="152" x2="68" y2="166" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- 文件審查 -->
+  <rect x="132" y="76" width="90" height="30" rx="14" fill="#ffffff" stroke="#84cc16" stroke-width="2"/>
+  <text x="177" y="95" text-anchor="middle" font-size="10.5" font-weight="700" fill="#365314">文件審查</text>
+  <path d="M110 185 L120 185 L120 91 L130 91" fill="none" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <rect x="230" y="72" width="162" height="38" rx="4" fill="#fff7ed" stroke="#fb923c" stroke-width="1"/>
+  <text x="236" y="87" font-size="9" font-weight="700" fill="#c2410c">不到現場</text>
+  <text x="236" y="101" font-size="8.5" fill="#431407">確認清冊與報告完整程度</text>
+
+  <!-- Stage 1 -->
+  <rect x="132" y="122" width="144" height="72" rx="4" fill="#f7fee7" stroke="#65a30d" stroke-width="1.5"/>
+  <text x="204" y="138" text-anchor="middle" font-size="10.5" font-weight="700" fill="#365314">第一階段 (到現場)</text>
+  <text x="138" y="154" font-size="9" fill="#1e293b">• 確認活動數據完整/正確性</text>
+  <text x="138" y="168" font-size="9" fill="#1e293b">• 收集、分配、假設合理性</text>
+  <text x="138" y="182" font-size="9" fill="#1e293b">• 現場核對第一階段疑慮</text>
+  <path d="M177 106 L177 120" fill="none" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- 缺失事項 1 -->
+  <polygon points="310,136 334,158 310,180 286,158" fill="#ffffff" stroke="#84cc16" stroke-width="1.5"/>
+  <text x="310" y="155" text-anchor="middle" font-size="8.5" font-weight="700" fill="#365314">缺失</text>
+  <text x="310" y="167" text-anchor="middle" font-size="8.5" font-weight="700" fill="#365314">事項</text>
+  <line x1="276" y1="158" x2="284" y2="158" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- 修正 1 -->
+  <rect x="342" y="136" width="52" height="44" rx="6" fill="#a3e635"/>
+  <text x="368" y="154" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1a2e05">申請者</text>
+  <text x="368" y="168" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1a2e05">修正/確認</text>
+  <line x1="334" y1="158" x2="340" y2="158" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- Stage 2 -->
+  <rect x="132" y="216" width="144" height="74" rx="4" fill="#f7fee7" stroke="#65a30d" stroke-width="1.5"/>
+  <text x="204" y="232" text-anchor="middle" font-size="10.5" font-weight="700" fill="#365314">第二階段 (不一定到現場)</text>
+  <text x="138" y="248" font-size="9" fill="#1e293b">• 確認係數引用之合理性</text>
+  <text x="138" y="262" font-size="9" fill="#1e293b">• 複核第一階段須現場確認</text>
+  <text x="138" y="276" font-size="9" fill="#1e293b">  之修正事項</text>
+  <path d="M368 180 L368 202 L204 202 L204 214" fill="none" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- 缺失事項 2 -->
+  <polygon points="310,231 334,253 310,275 286,253" fill="#ffffff" stroke="#84cc16" stroke-width="1.5"/>
+  <text x="310" y="250" text-anchor="middle" font-size="8.5" font-weight="700" fill="#365314">缺失</text>
+  <text x="310" y="262" text-anchor="middle" font-size="8.5" font-weight="700" fill="#365314">事項</text>
+  <line x1="276" y1="253" x2="284" y2="253" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- 修正 2 -->
+  <rect x="342" y="231" width="52" height="44" rx="6" fill="#a3e635"/>
+  <text x="368" y="249" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1a2e05">申請者</text>
+  <text x="368" y="263" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1a2e05">修正/確認</text>
+  <line x1="334" y1="253" x2="340" y2="253" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- 發出查證聲明書 -->
+  <rect x="186" y="308" width="144" height="32" rx="14" fill="#65a30d"/>
+  <text x="258" y="328" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">發出查證聲明書</text>
+  <path d="M368 275 L368 324 L332 324" fill="none" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr_u4v_g)"/>
+
+  <!-- 5家認可機構 -->
+  <rect x="24" y="352" width="368" height="56" rx="6" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="34" y="370" font-size="9.5" font-weight="700" fill="#166534">環境部認可 5 家碳標籤查驗機構：</text>
+  <text x="34" y="386" font-size="10" font-weight="600" fill="#14532d">BSI、TÜV-Rh、BV (艾法諾)、SGS、AFNOR</text>
+  <text x="34" y="400" font-size="9" fill="#475569">※ 申請台灣碳標籤 / 減碳標籤 (5年減碳≥3%) 必備</text>
+
+  <!-- Right Panel: 關鍵性審查 6 步驟 (Day1 p.40) -->
+  <rect x="412" y="36" width="254" height="382" rx="8" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <rect x="412" y="36" width="254" height="28" rx="8" fill="#0284c7"/>
+  <text x="539" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">B. 關鍵性審查作業流程 (6 步驟)</text>
+
+  <rect x="424" y="74" width="230" height="46" rx="6" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="434" y="90" font-size="10.5" font-weight="700" fill="#0369a1">01 申請 (檢附 7 項必要文件)</text>
+  <text x="434" y="104" font-size="8.5" fill="#334155">申請書、照片、報告、清冊、製程圖、</text>
+  <text x="434" y="115" font-size="8.5" fill="#334155">補充說明、系列產品重疊檢核表</text>
+
+  <rect x="424" y="130" width="230" height="34" rx="6" fill="#dcfce7" stroke="#4ade80" stroke-width="1.2"/>
+  <text x="434" y="146" font-size="10.5" font-weight="700" fill="#166534">02 文件檢核</text>
+  <text x="434" y="159" font-size="8.5" fill="#334155">檢核數據完整性、合理性及 PCR 吻合度</text>
+  <line x1="539" y1="120" x2="539" y2="128" stroke="#0369a1" stroke-width="1.5" marker-end="url(#arr_u4v_b)"/>
+
+  <rect x="424" y="174" width="230" height="28" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="539" y="192" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">03 廠商回覆與補件</text>
+  <line x1="539" y1="164" x2="539" y2="172" stroke="#0369a1" stroke-width="1.5" marker-end="url(#arr_u4v_b)"/>
+
+  <rect x="424" y="212" width="230" height="62" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="434" y="229" font-size="10.5" font-weight="700" fill="#1e40af">04 專業審查 (透過 3 位委員)</text>
+  <text x="434" y="244" font-size="9" fill="#1e293b">通知委員 → 委員提建議 ⇄ 回覆修正</text>
+  <text x="434" y="258" font-size="9" fill="#1e293b">→ 選擇性現場勘查 → 建議全數釐清</text>
+  <line x1="539" y1="202" x2="539" y2="210" stroke="#0369a1" stroke-width="1.5" marker-end="url(#arr_u4v_b)"/>
+
+  <rect x="424" y="284" width="230" height="28" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="539" y="302" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">05 廠商回覆確認</text>
+  <line x1="539" y1="274" x2="539" y2="282" stroke="#0369a1" stroke-width="1.5" marker-end="url(#arr_u4v_b)"/>
+
+  <rect x="424" y="322" width="230" height="44" rx="6" fill="#fef08a" stroke="#eab308" stroke-width="1.5"/>
+  <text x="539" y="340" text-anchor="middle" font-size="10.5" font-weight="700" fill="#713f12">06 核發總結報告與聲明</text>
+  <text x="539" y="356" text-anchor="middle" font-size="9" fill="#854d0e">主審確認總結報告 → 核發審查聲明書</text>
+  <line x1="539" y1="312" x2="539" y2="320" stroke="#0369a1" stroke-width="1.5" marker-end="url(#arr_u4v_b)"/>
+
+  <rect x="424" y="376" width="230" height="32" rx="6" fill="#fff1f2" stroke="#fda4af" stroke-width="1"/>
+  <text x="539" y="396" text-anchor="middle" font-size="9.5" font-weight="600" fill="#9f1239">國內申請碳標籤的另一替代審查途徑</text>
+</svg>
   `,
   "u4_pcr": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr17" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker></defs>
-      <rect x="130" y="18" width="280" height="50" rx="8" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
-      <text x="270" y="40" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">Step 1：必要性判斷 (ISO/TS 14027)</text>
-      <text x="270" y="58" text-anchor="middle" fill="#e0f2fe" font-size="10.5">查詢環境部產品碳足跡資訊網是否已有適用 PCR</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u4p_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#1e40af"/>
+    </marker>
+    <marker id="arr_u4p_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#15803d"/>
+    </marker>
+    <marker id="arr_u4p_o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">產品類別規則 (PCR) 制定、公開磋商與維護作業流程 (Day1 p.75-84)</text>
 
-      <path d="M270 68 L270 94" stroke="#0284c7" stroke-width="2" marker-end="url(#arr17)"/>
+  <!-- Left: ISO 14027 圖一 (是否需要制定新 PCR) -->
+  <rect x="14" y="36" width="236" height="270" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="14" y="36" width="236" height="26" rx="8" fill="#2563eb"/>
+  <text x="132" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1. 評估是否新建 (ISO 14027 圖一)</text>
 
-      <rect x="85" y="98" width="370" height="54" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="270" y="122" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">Step 2：任務小組提案 → 環境部工作小組審查</text>
-      <text x="270" y="140" text-anchor="middle" fill="#0369a1" font-size="10.5">界定產品敘述、宣告/功能單位、切斷原則與分配原則</text>
+  <rect x="30" y="72" width="84" height="24" rx="4" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="72" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">需要 PCR</text>
 
-      <path d="M270 152 L270 178" stroke="#0284c7" stroke-width="2" marker-end="url(#arr17)"/>
+  <polygon points="72,106 122,128 72,150 22,128" fill="#3b82f6"/>
+  <text x="72" y="125" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">該類別有</text>
+  <text x="72" y="136" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">現成PCR?</text>
+  <line x1="72" y1="96" x2="72" y2="104" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4p_b)"/>
 
-      <rect x="85" y="182" width="370" height="54" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="270" y="206" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">Step 3：草案一/二版公開磋商與專家審查</text>
-      <text x="270" y="224" text-anchor="middle" fill="#047857" font-size="10.5">非碳標籤用 PCR 等待 14 天無異議即定案</text>
+  <polygon points="186,106 238,128 186,150 134,128" fill="#3b82f6"/>
+  <text x="186" y="125" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">現成PCR</text>
+  <text x="186" y="136" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">需改版?</text>
+  <line x1="122" y1="128" x2="132" y2="128" stroke="#15803d" stroke-width="1.3" marker-end="url(#arr_u4p_g)"/>
+  <text x="127" y="122" text-anchor="middle" font-size="8" font-weight="700" fill="#15803d">是</text>
 
-      <path d="M270 236 L270 262" stroke="#0284c7" stroke-width="2" marker-end="url(#arr17)"/>
+  <rect x="142" y="164" width="88" height="32" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="186" y="178" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e40af">否→審查後使用</text>
+  <text x="186" y="190" text-anchor="middle" font-size="8.5" fill="#1e3a8a">是→PCR應予改版</text>
+  <line x1="186" y1="150" x2="186" y2="162" stroke="#15803d" stroke-width="1.3" marker-end="url(#arr_u4p_g)"/>
 
-      <rect x="85" y="266" width="370" height="54" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="290" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">Step 4：公告施行與後續維護 (展延/改版/廢棄)</text>
-      <text x="270" y="308" text-anchor="middle" fill="#92400e" font-size="10.5">區分 B2C (搖籃到墳墓) 與 B2B (搖籃至大門) 系統邊界</text>
-    </svg>
+  <polygon points="72,168 122,192 72,216 22,192" fill="#3b82f6"/>
+  <text x="72" y="189" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">有適用LCA</text>
+  <text x="72" y="200" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">文獻?</text>
+  <line x1="72" y1="150" x2="72" y2="166" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4p_b)"/>
+  <text x="61" y="161" font-size="8" font-weight="700" fill="#b91c1c">否</text>
+
+  <rect x="26" y="232" width="92" height="28" rx="4" fill="#64748b"/>
+  <text x="72" y="244" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">修改文獻 /</text>
+  <text x="72" y="255" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">進行新 LCA</text>
+  <line x1="72" y1="216" x2="72" y2="230" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4p_b)"/>
+
+  <rect x="142" y="232" width="88" height="28" rx="4" fill="#1d4ed8"/>
+  <text x="186" y="249" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">草擬 &amp; 審查 PCR</text>
+  <line x1="118" y1="246" x2="140" y2="246" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4p_b)"/>
+  <path d="M122 192 L134 192 L134 246 L140 246" fill="none" stroke="#1e40af" stroke-width="1.2"/>
+  <text x="128" y="187" font-size="8" font-weight="700" fill="#15803d">是</text>
+
+  <rect x="26" y="268" width="212" height="30" rx="4" fill="#f1f5f9"/>
+  <text x="132" y="281" text-anchor="middle" font-size="8.5" font-weight="600" fill="#334155">分配原則順序：細分製程避免分配</text>
+  <text x="132" y="293" text-anchor="middle" font-size="8.5" fill="#475569">→ 物理關聯(重量/能量) → 經濟價值比例</text>
+
+  <!-- Center: 2. 初始階段 & 發展過程 (p.77, 79, 83) -->
+  <rect x="262" y="36" width="404" height="270" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+  <rect x="262" y="36" width="404" height="26" rx="8" fill="#059669"/>
+  <text x="464" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2. 制定初始階段與公開磋商發展過程 (Day1 p.77, 79, 83)</text>
+
+  <!-- Initial 3 steps -->
+  <rect x="274" y="72" width="116" height="44" rx="5" fill="#f3e8ff" stroke="#9333ea"/>
+  <text x="332" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6b21a8">① 組成任務小組</text>
+  <text x="332" y="101" text-anchor="middle" font-size="8.5" fill="#581c87">起草草案、規劃時程</text>
+
+  <rect x="402" y="72" width="122" height="44" rx="5" fill="#ccfbf1" stroke="#0d9488"/>
+  <text x="463" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#115e59">② 界定利害相關者</text>
+  <text x="463" y="101" text-anchor="middle" font-size="8.5" fill="#134e4a">同業/公協會/學界/主管</text>
+
+  <rect x="536" y="72" width="118" height="44" rx="5" fill="#ffedd5" stroke="#ea580c"/>
+  <text x="595" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9a3412">③ 向環境部提案</text>
+  <text x="595" y="101" text-anchor="middle" font-size="8.5" fill="#7c2d12">(申請碳標籤才需要)</text>
+
+  <line x1="390" y1="94" x2="400" y2="94" stroke="#15803d" stroke-width="1.3" marker-end="url(#arr_u4p_g)"/>
+  <line x1="524" y1="94" x2="534" y2="94" stroke="#15803d" stroke-width="1.3" marker-end="url(#arr_u4p_g)"/>
+
+  <!-- Development vertical/zigzag flow -->
+  <rect x="274" y="132" width="110" height="30" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="329" y="151" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">PCR 草案一版</text>
+
+  <rect x="414" y="132" width="128" height="30" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="478" y="146" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">利害相關者 &amp; 專家</text>
+  <text x="478" y="158" text-anchor="middle" font-size="8.5" fill="#1e3a8a">公開磋商 (≥3位專家)</text>
+  <line x1="384" y1="147" x2="412" y2="147" stroke="#1e40af" stroke-width="1.5" marker-end="url(#arr_u4p_b)"/>
+  <text x="398" y="141" text-anchor="middle" font-size="8.5" font-weight="700" fill="#dc2626">14天</text>
+
+  <rect x="558" y="132" width="96" height="30" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="606" y="151" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">PCR 草案二版</text>
+  <line x1="542" y1="147" x2="556" y2="147" stroke="#1e40af" stroke-width="1.5" marker-end="url(#arr_u4p_b)"/>
+
+  <!-- Branch: 碳標籤用 vs 非碳標籤用 -->
+  <rect x="274" y="180" width="118" height="34" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.3"/>
+  <text x="333" y="195" text-anchor="middle" font-size="9.5" font-weight="700" fill="#854d0e">工作小組會議</text>
+  <text x="333" y="208" text-anchor="middle" font-size="8.5" fill="#713f12">報告磋商與重大變更</text>
+
+  <rect x="406" y="180" width="114" height="34" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.3"/>
+  <text x="463" y="195" text-anchor="middle" font-size="9.5" font-weight="700" fill="#854d0e">草案二版 (修改)</text>
+  <text x="463" y="208" text-anchor="middle" font-size="8.5" fill="#713f12">環境部審核確認</text>
+
+  <rect x="534" y="180" width="120" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="594" y="195" text-anchor="middle" font-size="10" font-weight="700" fill="#14532d">PCR 1.0 版公告</text>
+  <text x="594" y="208" text-anchor="middle" font-size="8.5" fill="#166534">正式版本公開</text>
+
+  <path d="M606 162 L606 171 L333 171 L333 178" fill="none" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4p_b)"/>
+  <line x1="392" y1="197" x2="404" y2="197" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u4p_b)"/>
+  <line x1="520" y1="197" x2="532" y2="197" stroke="#15803d" stroke-width="1.3" marker-end="url(#arr_u4p_g)"/>
+
+  <rect x="274" y="226" width="380" height="68" rx="5" fill="#fff1f2" stroke="#fda4af" stroke-width="1"/>
+  <text x="284" y="243" font-size="9.5" font-weight="700" fill="#be123c">非用於碳標籤申請之 PCR (不需工作小組與環境部審核)：</text>
+  <text x="284" y="259" font-size="9" fill="#334155">1. 確認利害相關者與專家對草案二版與回應已無進一步建議</text>
+  <text x="284" y="274" font-size="9" fill="#334155">2. 再等待 14 天無利害相關者提出異議 → 即可定案公開</text>
+  <text x="284" y="288" font-size="8.5" fill="#64748b">※ 台灣碳標籤 PCR 有效期限：環境部核准後起算 5 年</text>
+
+  <!-- Bottom: 3. 規則制定完成後的維護 (p.84) -->
+  <rect x="14" y="316" width="652" height="102" rx="8" fill="#ffffff" stroke="#fdba74" stroke-width="1.5"/>
+  <rect x="14" y="316" width="652" height="24" rx="8" fill="#ea580c"/>
+  <text x="340" y="332" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">3. PCR 制定完成後的維護作業 (5 年效期屆滿或異動，Day1 p.84)</text>
+
+  <rect x="28" y="350" width="198" height="56" rx="6" fill="#ffedd5" stroke="#f97316"/>
+  <text x="127" y="368" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9a3412">不需要改動原文</text>
+  <text x="127" y="385" text-anchor="middle" font-size="9.5" fill="#7c2d12">→ 展延有效期，變更版次</text>
+  <text x="127" y="399" text-anchor="middle" font-size="8.5" fill="#9a3412">(例如更新效期與版次 2.0)</text>
+
+  <rect x="242" y="350" width="198" height="56" rx="6" fill="#fef3c7" stroke="#eab308"/>
+  <text x="341" y="368" text-anchor="middle" font-size="10.5" font-weight="700" fill="#854d0e">需要改版 (技術/邊界變更)</text>
+  <text x="341" y="385" text-anchor="middle" font-size="9.5" fill="#713f12">→ 所有制定流程再走一次</text>
+  <text x="341" y="399" text-anchor="middle" font-size="8.5" fill="#854d0e">(重新提案/公開磋商/審查)</text>
+
+  <rect x="456" y="350" width="196" height="56" rx="6" fill="#fee2e2" stroke="#ef4444"/>
+  <text x="554" y="368" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">已不存在的產品類別</text>
+  <text x="554" y="385" text-anchor="middle" font-size="9.5" fill="#7f1d1d">→ 廢棄該 PCR</text>
+  <text x="554" y="399" text-anchor="middle" font-size="8.5" fill="#991b1b">(如燃油載具禁售後淘汰)</text>
+</svg>
   `,
   "u4_dqr": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker></defs>
-      <rect x="30" y="18" width="480" height="54" rx="8" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
-      <text x="270" y="42" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">產品碳足跡執行 6 步驟</text>
-      <text x="270" y="60" text-anchor="middle" fill="#e0f2fe" font-size="10.5">目標設定 → 製程流程圖 → 邊界定義 → 數據蒐集與分配 → 計算 → 品質評估</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u4d_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#0369a1"/>
+    </marker>
+    <marker id="arr_u4d_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#047857"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">碳足跡計算程序 (5 步驟) 與半定量系譜矩陣 DQR 評核 (Day1 p.92, 109, 194)</text>
 
-      <path d="M270 72 L270 98" stroke="#0284c7" stroke-width="2" marker-end="url(#arr18)"/>
+  <!-- Left: 5 Steps (p.109) -->
+  <rect x="14" y="36" width="320" height="382" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="14" y="36" width="320" height="26" rx="8" fill="#0284c7"/>
+  <text x="174" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">碳足跡計算 5 步驟 (含啟始與後續階段)</text>
 
-      <rect x="30" y="102" width="230" height="105" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
-      <text x="145" y="128" text-anchor="middle" fill="#991b1b" font-size="12.5" font-weight="700">核心紅線規範</text>
-      <text x="145" y="152" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="600">❌ 禁止使用碳抵換(碳權)</text>
-      <text x="145" y="172" text-anchor="middle" fill="#b91c1c" font-size="10.5">來直接扣減產品碳足跡</text>
-      <text x="145" y="194" text-anchor="middle" fill="#991b1b" font-size="10.5">✔ 查證涵蓋前 75% 累積量</text>
+  <rect x="26" y="72" width="296" height="26" rx="5" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="174" y="89" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0c4a6e">啟始階段：設定目標 → 選擇產品 → 供應商參與</text>
 
-      <rect x="280" y="102" width="230" height="105" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="395" y="128" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">半定量系譜矩陣 5 指標</text>
-      <text x="395" y="152" text-anchor="middle" fill="#047857" font-size="11">可靠性 (Re)・完整性 (Co)</text>
-      <text x="395" y="172" text-anchor="middle" fill="#047857" font-size="11">時間 (Ti)・地理 (Ge)・技術 (Te)</text>
-      <text x="395" y="194" text-anchor="middle" fill="#15803d" font-size="10.5">(每項評分 1-5 分，越低越好)</text>
+  <!-- Step 1 -->
+  <rect x="26" y="108" width="296" height="44" rx="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.2"/>
+  <circle cx="44" cy="130" r="11" fill="#1e3a8a"/>
+  <text x="44" y="134" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">1</text>
+  <text x="64" y="126" font-size="10.5" font-weight="700" fill="#713f12">建立製程流程圖</text>
+  <text x="64" y="142" font-size="9" fill="#475569">原物料至廢棄之原料、能源、廢棄物投入與產出</text>
 
-      <path d="M395 207 L395 235" stroke="#059669" stroke-width="2" marker-end="url(#arr18)"/>
+  <!-- Step 2 -->
+  <rect x="26" y="162" width="296" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+  <circle cx="44" cy="184" r="11" fill="#1e3a8a"/>
+  <text x="44" y="188" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">2</text>
+  <text x="64" y="180" font-size="10.5" font-weight="700" fill="#14532d">界定邊界與優先順序</text>
+  <text x="64" y="196" font-size="9" fill="#475569">依 PCR 決定 B2C/B2B 邊界與數據蒐集優先序</text>
 
-      <rect x="45" y="238" width="450" height="86" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="264" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">數據品質等級 (DQR) 判定標準</text>
-      <text x="270" y="288" text-anchor="middle" fill="#059669" font-size="11.5" font-weight="700">DQR ≤ 1.7：高品質　|　1.7 &lt; DQR ≤ 3.0：基本品質</text>
-      <text x="270" y="310" text-anchor="middle" fill="#b45309" font-size="11">3.0 &lt; DQR ≤ 5.0：初估品質 (應優先改善熱點數據品質)</text>
-    </svg>
+  <line x1="174" y1="152" x2="174" y2="160" stroke="#0369a1" stroke-width="1.4" marker-end="url(#arr_u4d_b)"/>
+
+  <!-- Step 3 -->
+  <rect x="26" y="216" width="296" height="50" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.2"/>
+  <circle cx="44" cy="241" r="11" fill="#1e3a8a"/>
+  <text x="44" y="245" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">3</text>
+  <text x="64" y="234" font-size="10.5" font-weight="700" fill="#065f46">數據收集與分配</text>
+  <text x="64" y="249" font-size="9" fill="#334155">一級/二級數據、質量/能量平衡、禁止碳抵換</text>
+  <text x="64" y="261" font-size="8.5" font-weight="600" fill="#047857">※ 查證取樣廣度至少涵蓋前 75% 碳足跡累積量</text>
+  <line x1="174" y1="206" x2="174" y2="214" stroke="#0369a1" stroke-width="1.4" marker-end="url(#arr_u4d_b)"/>
+
+  <!-- Step 4 -->
+  <rect x="26" y="276" width="296" height="42" rx="6" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+  <circle cx="44" cy="297" r="11" fill="#1e3a8a"/>
+  <text x="44" y="301" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">4</text>
+  <text x="64" y="294" font-size="10.5" font-weight="700" fill="#155e75">計算碳足跡</text>
+  <text x="64" y="309" font-size="9" fill="#475569">Σ(活動數據 × 排放係數) × GWP (100年期)</text>
+  <line x1="174" y1="266" x2="174" y2="274" stroke="#0369a1" stroke-width="1.4" marker-end="url(#arr_u4d_b)"/>
+
+  <!-- Step 5 -->
+  <rect x="26" y="328" width="296" height="44" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+  <circle cx="44" cy="350" r="11" fill="#1e3a8a"/>
+  <text x="44" y="354" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">5</text>
+  <text x="64" y="346" font-size="10.5" font-weight="700" fill="#1e293b">品質評估 (DQR) &amp; 不確定性說明</text>
+  <text x="64" y="362" font-size="9" fill="#475569">敏感度分析、系譜矩陣評分 → 產出報告與溝通</text>
+  <line x1="174" y1="318" x2="174" y2="326" stroke="#0369a1" stroke-width="1.4" marker-end="url(#arr_u4d_b)"/>
+
+  <rect x="26" y="382" width="296" height="26" rx="5" fill="#ecfccb" stroke="#65a30d"/>
+  <text x="174" y="399" text-anchor="middle" font-size="9.5" font-weight="700" fill="#365314">後續階段：確認結果 → 碳足跡報告 → 對外溝通</text>
+
+  <!-- Right: DQR 半定量系譜矩陣 (p.194-196) -->
+  <rect x="346" y="36" width="320" height="382" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+  <rect x="346" y="36" width="320" height="26" rx="8" fill="#047857"/>
+  <text x="506" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">環境部半定量系譜矩陣 (DQR) 評分方法</text>
+
+  <text x="358" y="80" font-size="10" font-weight="700" fill="#0f172a">5 大數據品質指標 (每項評分 1～5 分，越低越好)：</text>
+
+  <rect x="358" y="88" width="296" height="28" rx="4" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="106" font-size="9.5" font-weight="700" fill="#166534">1. 可靠性 (Re)</text>
+  <text x="456" y="106" font-size="9" fill="#334155">基於量測且經查證 (1分) ～ 非合格估計 (5分)</text>
+
+  <rect x="358" y="120" width="296" height="28" rx="4" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="138" font-size="9.5" font-weight="700" fill="#166534">2. 完整性 (Co)</text>
+  <text x="456" y="138" font-size="9" fill="#334155">足量代表性場址與期間 (1分) ～ 未知 (5分)</text>
+
+  <rect x="358" y="152" width="296" height="28" rx="4" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="170" font-size="9.5" font-weight="700" fill="#166534">3. 時間相關性 (Ti)</text>
+  <text x="456" y="170" font-size="9" fill="#334155">與研究年差距 &lt;3年 (1分) ～ &gt;15年 (5分)</text>
+
+  <rect x="358" y="184" width="296" height="28" rx="4" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="202" font-size="9.5" font-weight="700" fill="#166534">4. 地理相關性 (Ge)</text>
+  <text x="456" y="202" font-size="9" fill="#334155">相同研究區域數據 (1分) ～ 未知區域 (5分)</text>
+
+  <rect x="358" y="216" width="296" height="28" rx="4" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="234" font-size="9.5" font-weight="700" fill="#166534">5. 技術相關性 (Te)</text>
+  <text x="456" y="234" font-size="9" fill="#334155">相同公司與製程技術 (1分) ～ 相關技術 (5分)</text>
+
+  <!-- Platform Calculation Box -->
+  <rect x="358" y="254" width="296" height="36" rx="5" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="506" y="270" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">平台 Step 2：點選各項目分數 → 按「計算」</text>
+  <text x="506" y="284" text-anchor="middle" font-size="8.5" fill="#334155">廠內活動數據通常為 1~2 分；係數分數視引用適合度而定</text>
+  <line x1="506" y1="244" x2="506" y2="252" stroke="#047857" stroke-width="1.4" marker-end="url(#arr_u4d_g)"/>
+
+  <!-- DQR Score Tiers (p.194) -->
+  <text x="358" y="308" font-size="10" font-weight="700" fill="#0f172a">數據品質評分標準 (DQR 落點等級)：</text>
+
+  <rect x="358" y="316" width="296" height="30" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="430" y="335" text-anchor="middle" font-size="10.5" font-weight="700" fill="#14532d">0 &lt; DQR ≤ 1.7</text>
+  <text x="572" y="335" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">高品質 (High Quality)</text>
+
+  <rect x="358" y="350" width="296" height="30" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="430" y="369" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0c4a6e">1.7 &lt; DQR ≤ 3.0</text>
+  <text x="572" y="369" text-anchor="middle" font-size="10" font-weight="700" fill="#0369a1">基本品質 (Basic Quality)</text>
+
+  <rect x="358" y="384" width="296" height="30" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="430" y="403" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7c2d12">3.0 &lt; DQR ≤ 5.0</text>
+  <text x="572" y="403" text-anchor="middle" font-size="10" font-weight="700" fill="#c2410c">初估品質 (須改善熱點)</text>
+</svg>
   `,
   "u4_ef": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr19" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker></defs>
-      <rect x="45" y="16" width="450" height="175" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="270" y="42" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">排放係數引用來源 6 層優先順序</text>
-      <text x="270" y="70" text-anchor="middle" fill="#059669" font-size="11.5" font-weight="700">① 供應商實際盤查數據 (一級數據)</text>
-      <text x="270" y="94" text-anchor="middle" fill="#0369a1" font-size="11.5" font-weight="600">② 環境部碳足跡平台公用係數 (30 種類別)</text>
-      <text x="270" y="118" text-anchor="middle" fill="#0369a1" font-size="11">③ 國內碳標籤產品 → ④ 經第三方查證產品</text>
-      <text x="270" y="142" text-anchor="middle" fill="#475569" font-size="11">⑤ 國際/國家/區域公告係數 → ⑥ LCA 軟體資料庫/文獻</text>
-      <text x="270" y="172" text-anchor="middle" fill="#b45309" font-size="10.5" font-weight="600">⚠ 注意：若引用 5 階段碳標籤數值，須拆解轉換為所需階段</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u4e_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">排放係數引用優先順序 (6 層) 與碳足跡研究報告架構 (Day1 p.223, 235-236)</text>
 
-      <path d="M270 191 L270 218" stroke="#0284c7" stroke-width="2" marker-end="url(#arr19)"/>
+  <!-- Left: 6-tier EF Priority (Day1 p.223) -->
+  <rect x="14" y="36" width="356" height="382" rx="8" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <rect x="14" y="36" width="356" height="26" rx="8" fill="#0284c7"/>
+  <text x="192" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">引用排放係數之來源優先順序 (管理要點附件三)</text>
 
-      <rect x="45" y="222" width="450" height="96" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="270" y="248" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">碳足跡研究報告 (19 項必備 + 5 項須分開描述)</text>
-      <text x="270" y="272" text-anchor="middle" fill="#047857" font-size="11">分開描述：① 各主要生命週期階段　② 化石淨排放/移除</text>
-      <text x="270" y="294" text-anchor="middle" fill="#047857" font-size="11">③ 生物淨排放/移除　④ dLUC 直接土地利用變更　⑤ 飛機運輸</text>
-    </svg>
+  <!-- Top Red Priority -->
+  <rect x="28" y="72" width="328" height="42" rx="6" fill="#dc2626"/>
+  <text x="192" y="90" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">★ 最優先：供應商實際盤查 / 實測資料</text>
+  <text x="192" y="106" text-anchor="middle" font-size="9" fill="#fee2e2">直接來自上游供應商之第一手盤查係數</text>
+
+  <!-- 1..5 stepped blue bars -->
+  <rect x="40" y="124" width="316" height="44" rx="6" fill="#0ea5e9"/>
+  <circle cx="58" cy="146" r="12" fill="#ffffff"/>
+  <text x="58" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#0284c7">1</text>
+  <text x="80" y="142" font-size="10" font-weight="700" fill="#ffffff">環境部產品碳足跡資訊網資料庫</text>
+  <text x="80" y="158" font-size="9.5" fill="#e0f2fe">碳足跡計算服務平台公用碳排放係數</text>
+
+  <rect x="40" y="176" width="316" height="42" rx="6" fill="#0284c7"/>
+  <circle cx="58" cy="197" r="12" fill="#ffffff"/>
+  <text x="58" y="201" text-anchor="middle" font-size="11" font-weight="700" fill="#0284c7">2</text>
+  <text x="80" y="201" font-size="10" font-weight="700" fill="#ffffff">取得國內產品碳足跡標籤之產品</text>
+
+  <rect x="40" y="226" width="316" height="42" rx="6" fill="#0369a1"/>
+  <circle cx="58" cy="247" r="12" fill="#ffffff"/>
+  <text x="58" y="251" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">3</text>
+  <text x="80" y="251" font-size="10" font-weight="700" fill="#ffffff">經第三方外部查證之產品</text>
+
+  <rect x="40" y="276" width="316" height="44" rx="6" fill="#1d4ed8"/>
+  <circle cx="58" cy="298" r="12" fill="#ffffff"/>
+  <text x="58" y="302" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">4</text>
+  <text x="80" y="294" font-size="10" font-weight="700" fill="#ffffff">國際、國家或區域公告之</text>
+  <text x="80" y="310" font-size="9.5" fill="#dbeafe">碳足跡生命週期排放係數</text>
+
+  <rect x="40" y="328" width="316" height="44" rx="6" fill="#1e3a8a"/>
+  <circle cx="58" cy="350" r="12" fill="#ffffff"/>
+  <text x="58" y="354" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">5</text>
+  <text x="80" y="346" font-size="10" font-weight="700" fill="#ffffff">生命週期評估軟體資料庫</text>
+  <text x="80" y="362" font-size="9.5" fill="#dbeafe">或具有公信力文獻 (如 Ecoinvent / GaBi)</text>
+
+  <rect x="28" y="382" width="328" height="26" rx="4" fill="#f1f5f9"/>
+  <text x="192" y="399" text-anchor="middle" font-size="9" font-weight="600" fill="#334155">※ 計算電力碳足跡須採含上游生命週期之係數，不可用組織盤查係數</text>
+
+  <!-- Right: 碳足跡研究報告架構 (Day1 p.234-236) -->
+  <rect x="382" y="36" width="284" height="382" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+  <rect x="382" y="36" width="284" height="26" rx="8" fill="#059669"/>
+  <text x="524" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">ISO 14067 碳足跡研究報告架構</text>
+
+  <rect x="394" y="72" width="260" height="36" rx="5" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="404" y="88" font-size="9.5" font-weight="700" fill="#166534">報告種類區分 (p.234)：</text>
+  <text x="404" y="102" font-size="8.5" fill="#334155">• 研究報告 (符合14067) / 揭露報告 (未經查證對外)</text>
+
+  <rect x="394" y="116" width="260" height="122" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="404" y="133" font-size="10" font-weight="700" fill="#1e40af">報告一定要包含的 19 項內容 (p.235)：</text>
+  <text x="404" y="149" font-size="8.5" fill="#1e293b">1-3. 功能單位與參考流、系統界限、重要單元過程</text>
+  <text x="404" y="164" font-size="8.5" fill="#1e293b">4-6. 數據蒐集與來源、GHG清單、特徵化因子</text>
+  <text x="404" y="179" font-size="8.5" fill="#1e293b">7-10. 截斷準則、分配方法、時間期間、數據說明</text>
+  <text x="404" y="194" font-size="8.5" fill="#1e293b">11-13. 敏感度/不確定性、電力處理、闡釋結果</text>
+  <text x="404" y="209" font-size="8.5" fill="#1e293b">14-16. 價值選擇、範圍修改理由、使用/廢棄情境</text>
+  <text x="404" y="224" font-size="8.5" fill="#1e293b">17-19. 替代情境影響、代表時間期間、PCR 參照</text>
+
+  <rect x="394" y="248" width="260" height="160" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="404" y="266" font-size="10" font-weight="700" fill="#065f46">一定要「分開描述」的 5 項內容 (p.236)：</text>
+  <text x="404" y="286" font-size="9" font-weight="600" fill="#047857">① 各主要生命週期階段 GHG 排放與移除</text>
+  <text x="416" y="299" font-size="8.5" fill="#334155">(含各階段絕對與相對貢獻比例)</text>
+  <text x="404" y="317" font-size="9" font-weight="600" fill="#047857">② 源自化石之淨 GHG 排放量與移除量</text>
+  <text x="404" y="335" font-size="9" font-weight="600" fill="#047857">③ 源自生物之淨 GHG 排放量與移除量</text>
+  <text x="404" y="353" font-size="9" font-weight="600" fill="#047857">④ 直接土地利用變更 (dLUC) GHG 排放量</text>
+  <text x="404" y="371" font-size="9" font-weight="600" fill="#047857">⑤ 來自飛機運輸之 GHG 排放量</text>
+  <text x="404" y="395" font-size="8.5" fill="#64748b">※ 採 IPCC 最新版 100 年 GWP，以 kg CO2e 表示</text>
+</svg>
   `,
   "u5_hbeam": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker></defs>
-      <rect x="90" y="18" width="360" height="60" rx="10" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
-      <text x="270" y="44" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">靜玲鋼鐵 H 型鋼實務案例 (B2B 搖籃到大門)</text>
-      <text x="270" y="64" text-anchor="middle" fill="#e0f2fe" font-size="11">宣告單位：350×350 mm・135 kg/m・7.4 m = 1 公噸 H 型鋼</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u5h_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#1e40af"/>
+    </marker>
+    <marker id="arr_u5h_r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr_u5h_o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#d97706"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">靜玲鋼鐵 H 型鋼：宣告單位、製程地圖與 4 步驟實務演練 (Day2 p.7, 10-11)</text>
 
-      <path d="M270 78 L270 106" stroke="#0284c7" stroke-width="2" marker-end="url(#arr20)"/>
+  <!-- Top Specs Banner (p.10-11) -->
+  <rect x="14" y="36" width="652" height="48" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="26" y="55" font-size="10.5" font-weight="700" fill="#1e40af">適用 PCR：碳鋼及碳鋼產品 (PCR 2011:1.0)</text>
+  <text x="330" y="55" font-size="10.5" font-weight="700" fill="#047857">系統邊界：B2B 搖籃至大門 (原料＋製造)</text>
+  <text x="26" y="74" font-size="10.5" font-weight="700" fill="#0f172a">宣告單位 (Declared Unit)：1 個 350×350 mm，135 kg/m，長 7.4 m ＝ 1 公噸 (1,000 kg) H 型鋼</text>
 
-      <rect x="35" y="110" width="215" height="92" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="142" y="136" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">階段一：盤查整理與表單</text>
-      <text x="142" y="158" text-anchor="middle" fill="#047857" font-size="10.5">主輔料、來料運輸距離與單位轉換</text>
-      <text x="142" y="178" text-anchor="middle" fill="#047857" font-size="10.5">台電分攤、廢棄物、化糞池逸散</text>
+  <!-- Middle: 製程地圖 (System boundaries, Day2 p.10) -->
+  <rect x="14" y="94" width="652" height="202" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="112" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">鋼鐵產品系統界限與 H 型鋼製程地圖 (Day2 p.10)</text>
 
-      <rect x="290" y="110" width="215" height="92" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="397" y="136" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">階段二：係數匹配與平台</text>
-      <text x="397" y="158" text-anchor="middle" fill="#0369a1" font-size="10.5">檢核匯入表 G 欄與 J 欄單位一致</text>
-      <text x="397" y="178" text-anchor="middle" fill="#0369a1" font-size="10.5">拆解搖籃到墳墓係數 → 上傳分析</text>
+  <!-- Outer dashed red boundary: 碳鋼產品製造界限 -->
+  <rect x="26" y="120" width="628" height="166" rx="6" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="580" y="133" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">碳鋼產品製造界限</text>
 
-      <path d="M250 156 L286 156" stroke="#0284c7" stroke-width="2" marker-end="url(#arr20)"/>
-      <path d="M142 202 L142 232 L250 232 L250 246" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr20)"/>
-      <path d="M397 202 L397 232 L290 232 L290 246" stroke="#0284c7" stroke-width="2" fill="none" marker-end="url(#arr20)"/>
+  <!-- Inner dotted blue boundary: 碳鋼製造界限 -->
+  <rect x="38" y="138" width="446" height="138" rx="4" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="2 3"/>
+  <text x="260" y="151" text-anchor="middle" font-size="9" font-weight="700" fill="#1d4ed8">電弧爐煉鋼程序 / 一貫作業煉鋼程序 (碳鋼製造界限)</text>
 
-      <rect x="85" y="250" width="370" height="62" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="276" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">產出：環境部碳足跡資訊網熱點報表</text>
-      <text x="270" y="296" text-anchor="middle" fill="#92400e" font-size="10.5">辨識高排碳原料/製程熱點，支持低碳鋼胚採購與節能改善</text>
-    </svg>
+  <!-- Stage label: 原料開採階段 -->
+  <rect x="46" y="160" width="64" height="44" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="78" y="178" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">原料開採</text>
+  <text x="78" y="192" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">階段</text>
+
+  <rect x="132" y="160" width="108" height="44" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+  <text x="186" y="178" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">電弧爐鋼胚 / 廢鋼</text>
+  <text x="186" y="193" text-anchor="middle" font-size="8.5" fill="#475569">輔料：自來水/油漆/焊條</text>
+  <line x1="110" y1="182" x2="130" y2="182" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u5h_b)"/>
+
+  <!-- 製造階段 -->
+  <rect x="46" y="218" width="64" height="46" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="78" y="236" text-anchor="middle" font-size="9" font-weight="700" fill="#1e40af">製造階段</text>
+  <text x="78" y="250" text-anchor="middle" font-size="8.5" fill="#1e3a8a">(煉鋼/鑄造)</text>
+
+  <rect x="132" y="218" width="108" height="46" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+  <text x="186" y="237" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">電弧爐煉鋼 / 鑄造</text>
+  <text x="186" y="252" text-anchor="middle" font-size="8.5" fill="#475569">產出鋼胚 (大/小鋼胚)</text>
+  <line x1="186" y1="204" x2="186" y2="216" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u5h_b)"/>
+  <text x="202" y="213" font-size="8" font-weight="600" fill="#0369a1">Trpt</text>
+
+  <!-- 能源資源 & 排放副產品 -->
+  <rect x="272" y="162" width="198" height="42" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="371" y="179" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">廠內投入：電力、柴油、輔料</text>
+  <text x="371" y="194" text-anchor="middle" font-size="8.5" fill="#475569">廠內產出：廢水、D-0902 廢棄物、CH4</text>
+
+  <rect x="272" y="218" width="198" height="46" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+  <text x="371" y="237" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">熱軋鋼胚 / 型鋼軋延製程</text>
+  <text x="371" y="252" text-anchor="middle" font-size="8.5" fill="#475569">能源/資源投入 → 排放/廢鋼產出</text>
+  <line x1="240" y1="241" x2="270" y2="241" stroke="#1e40af" stroke-width="1.3" marker-end="url(#arr_u5h_b)"/>
+  <text x="255" y="235" text-anchor="middle" font-size="8" font-weight="600" fill="#0369a1">Trpt</text>
+
+  <!-- Output H-beam -->
+  <rect x="502" y="214" width="138" height="54" rx="6" fill="#1e3a8a"/>
+  <text x="571" y="236" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">H 型鋼成品</text>
+  <text x="571" y="252" text-anchor="middle" font-size="9" fill="#fde047">350×350 (1 公噸)</text>
+  <line x1="470" y1="241" x2="500" y2="241" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr_u5h_r)"/>
+
+  <!-- Bottom: 4-step Workshop Flow (Day2 p.7) -->
+  <rect x="14" y="306" width="652" height="112" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+  <text x="340" y="325" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">兩階段實務演練 4 步驟流程 (Day2 p.7)</text>
+
+  <rect x="26" y="336" width="144" height="70" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="98" y="354" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">STEP 1</text>
+  <text x="98" y="370" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1e293b">取得原始資料</text>
+  <text x="98" y="385" text-anchor="middle" font-size="8.5" fill="#475569">填寫盤查表：基本資料</text>
+  <text x="98" y="398" text-anchor="middle" font-size="8.5" fill="#475569">(廠址、產品、宣告單位)</text>
+
+  <rect x="186" y="336" width="148" height="70" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="260" y="354" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">STEP 2</text>
+  <text x="260" y="370" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1e293b">整理一單位活動數據</text>
+  <text x="260" y="385" text-anchor="middle" font-size="8.5" fill="#475569">材料表 → 能源 → 製造排放</text>
+  <text x="260" y="398" text-anchor="middle" font-size="8.5" fill="#475569">填入資訊網匯入表 (A-G欄)</text>
+
+  <rect x="350" y="336" width="146" height="70" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="423" y="354" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">STEP 3</text>
+  <text x="423" y="370" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1e293b">匹配排放係數</text>
+  <text x="423" y="385" text-anchor="middle" font-size="8.5" fill="#475569">找出每項活動數據對應</text>
+  <text x="423" y="398" text-anchor="middle" font-size="8.5" fill="#475569">之排碳係數 (H-K欄)</text>
+
+  <rect x="512" y="336" width="142" height="70" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="583" y="354" text-anchor="middle" font-size="10.5" font-weight="700" fill="#047857">STEP 4</text>
+  <text x="583" y="370" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1e293b">平台計算與分析</text>
+  <text x="583" y="385" text-anchor="middle" font-size="8.5" fill="#475569">使用環境部碳足跡資訊網</text>
+  <text x="583" y="398" text-anchor="middle" font-size="8.5" fill="#475569">算出碳足跡、熱點與報告</text>
+
+  <line x1="170" y1="371" x2="184" y2="371" stroke="#d97706" stroke-width="1.6" marker-end="url(#arr_u5h_o)"/>
+  <line x1="334" y1="371" x2="348" y2="371" stroke="#d97706" stroke-width="1.6" marker-end="url(#arr_u5h_o)"/>
+  <line x1="496" y1="371" x2="510" y2="371" stroke="#1e40af" stroke-width="1.6" marker-end="url(#arr_u5h_b)"/>
+</svg>
   `,
   "u5_forms": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#059669"/></marker></defs>
-      <rect x="25" y="18" width="235" height="118" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-      <text x="142" y="44" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">原料階段 (Raw Material)</text>
-      <text x="142" y="68" text-anchor="middle" fill="#047857" font-size="10.5">• 主料：電弧爐碳鋼鋼胚</text>
-      <text x="142" y="88" text-anchor="middle" fill="#047857" font-size="10.5">• 輔料：自來水、油漆、焊條</text>
-      <text x="142" y="108" text-anchor="middle" fill="#047857" font-size="10.5">• 來料運輸：Google Map 距離 × 重量</text>
-      <text x="142" y="126" text-anchor="middle" fill="#15803d" font-size="10">佐證：領用單扣減庫存 + 體積轉重量</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u5f_g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">原料與製造階段活動數據整理及匯入表建置流程 (Day2 p.13-27)</text>
 
-      <rect x="280" y="18" width="235" height="118" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="397" y="44" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">製造階段 (Manufacturing)</text>
-      <text x="397" y="68" text-anchor="middle" fill="#0369a1" font-size="10.5">• 能源：台電按重量/跨月天數分攤</text>
-      <text x="397" y="88" text-anchor="middle" fill="#0369a1" font-size="10.5">• 廢棄物：D-0902 焚化與清運</text>
-      <text x="397" y="108" text-anchor="middle" fill="#0369a1" font-size="10.5">• 化糞池：249天×35人×8h 計算</text>
-      <text x="397" y="126" text-anchor="middle" fill="#0284c7" font-size="10">緊急發電機柴油須轉重量算運輸</text>
+  <!-- 3 Input Columns -->
+  <!-- Col 1: 原料階段 -->
+  <rect x="14" y="38" width="208" height="222" rx="8" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="14" y="38" width="208" height="26" rx="8" fill="#2563eb"/>
+  <text x="118" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1. 原料階段-原物料與運輸</text>
+  <text x="24" y="80" font-size="9.5" font-weight="700" fill="#1e40af">• 主要原料 (專用於該產品)：</text>
+  <text x="30" y="95" font-size="9" fill="#334155">電弧爐碳鋼鋼胚 (1,236 公噸)</text>
+  <text x="24" y="115" font-size="9.5" font-weight="700" fill="#1e40af">• 輔助物料 (依重量比例分攤)：</text>
+  <text x="30" y="130" font-size="9" fill="#334155">自來水 (23,610 m³)、油漆 (20加侖)、</text>
+  <text x="30" y="144" font-size="9" fill="#334155">焊條 (經驗值估算)</text>
+  <text x="24" y="164" font-size="9.5" font-weight="700" fill="#1e40af">• 來料運輸計算：</text>
+  <text x="30" y="179" font-size="9" fill="#334155">供應商地址→廠址 (Google Map距離)</text>
+  <text x="30" y="193" font-size="9" fill="#334155">重量(t) × 距離(km) ＝ 延噸公里 (tKM)</text>
+  <rect x="24" y="206" width="188" height="44" rx="4" fill="#eff6ff"/>
+  <text x="118" y="223" text-anchor="middle" font-size="9" font-weight="700" fill="#1d4ed8">領用單扣減庫存 (非採購量)</text>
+  <text x="118" y="238" text-anchor="middle" font-size="8.5" fill="#475569">極大/極小值以科學記號呈現 (2.88×10⁸)</text>
 
-      <path d="M142 136 L142 175 L250 175 L250 192" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr21)"/>
-      <path d="M397 136 L397 175 L290 175 L290 192" stroke="#0284c7" stroke-width="2" fill="none" marker-end="url(#arr21)"/>
+  <!-- Col 2: 製造階段 - 能源 -->
+  <rect x="236" y="38" width="208" height="222" rx="8" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="236" y="38" width="208" height="26" rx="8" fill="#d97706"/>
+  <text x="340" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2. 製造階段-能源與運輸</text>
+  <text x="246" y="80" font-size="9.5" font-weight="700" fill="#b45309">• 外購電力 (台電)：</text>
+  <text x="252" y="95" font-size="9" fill="#334155">全廠用電 570,000 度 (kWh)</text>
+  <text x="252" y="110" font-size="9" fill="#334155">依產品「重量比例」分攤</text>
+  <text x="252" y="125" font-size="9" fill="#334155">跨月電費單須按「天數比例」拆算</text>
+  <text x="246" y="148" font-size="9.5" font-weight="700" fill="#b45309">• 燃料 (緊急發電機柴油)：</text>
+  <text x="252" y="163" font-size="9" fill="#334155">盤查表填寫實際用量</text>
+  <text x="252" y="178" font-size="9" fill="#334155">算燃料運輸時須轉換為重量 (t)</text>
+  <rect x="246" y="206" width="188" height="44" rx="4" fill="#fffbeb"/>
+  <text x="340" y="223" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">可與組織碳盤查 (14064-1) 比對</text>
+  <text x="340" y="238" text-anchor="middle" font-size="8.5" fill="#475569">確認全廠能源總量與分配合理性</text>
 
-      <rect x="75" y="196" width="390" height="58" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="222" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">質能平衡檢核與科學記號標準化</text>
-      <text x="270" y="242" text-anchor="middle" fill="#92400e" font-size="10.5">確認投入產出無遺漏，依宣告單位 1 公噸標準化</text>
+  <!-- Col 3: 製造階段 - 排放與廢棄物 -->
+  <rect x="458" y="38" width="208" height="222" rx="8" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="458" y="38" width="208" height="26" rx="8" fill="#059669"/>
+  <text x="562" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">3. 製造階段-排放與廢棄物</text>
+  <text x="468" y="80" font-size="9.5" font-weight="700" fill="#047857">• 廢水排放 (p.23)：</text>
+  <text x="474" y="95" font-size="9" fill="#334155">共 82 m³，自設處理後納管回收中心</text>
+  <text x="468" y="115" font-size="9.5" font-weight="700" fill="#047857">• 廢棄物清除處理 (p.24)：</text>
+  <text x="474" y="130" font-size="9" fill="#334155">一般事業廢棄物 D-0902 (6 公噸)</text>
+  <text x="474" y="144" font-size="9" fill="#334155">永康焚化廠處理 (含清運距離)</text>
+  <text x="468" y="164" font-size="9.5" font-weight="700" fill="#047857">• 化糞池逸散甲烷 CH4 (p.25)：</text>
+  <text x="474" y="179" font-size="9" fill="#334155">249 天 × 35 員工 × 8 小時</text>
+  <text x="474" y="193" font-size="9" fill="#334155">換算人年數後依重量比例分攤</text>
+  <rect x="468" y="206" width="188" height="44" rx="4" fill="#ecfdf5"/>
+  <text x="562" y="223" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">注意空/水/廢申報單據 (EMS)</text>
+  <text x="562" y="238" text-anchor="middle" font-size="8.5" fill="#475569">需註明最終處置方式與處理廠址</text>
 
-      <path d="M270 254 L270 278" stroke="#059669" stroke-width="2" marker-end="url(#arr21)"/>
+  <!-- Arrows down to 匯入表 -->
+  <line x1="118" y1="260" x2="118" y2="288" stroke="#059669" stroke-width="2" marker-end="url(#arr_u5f_g)"/>
+  <line x1="340" y1="260" x2="340" y2="288" stroke="#059669" stroke-width="2" marker-end="url(#arr_u5f_g)"/>
+  <line x1="562" y1="260" x2="562" y2="288" stroke="#059669" stroke-width="2" marker-end="url(#arr_u5f_g)"/>
 
-      <rect x="95" y="282" width="350" height="46" rx="8" fill="#059669" stroke="#047857" stroke-width="2"/>
-      <text x="270" y="310" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">匯出《環境部產品碳足跡資訊網匯入表》</text>
-    </svg>
+  <!-- Bottom: 環境部產品碳足跡資訊網匯入表 (Day2 p.27) -->
+  <rect x="14" y="294" width="652" height="124" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <rect x="14" y="294" width="652" height="28" rx="8" fill="#047857"/>
+  <text x="340" y="313" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">匯出《環境部產品碳足跡資訊網匯入表》— 活動數據整理區 (A～G 欄，Day2 p.27)</text>
+
+  <!-- Table preview -->
+  <rect x="28" y="332" width="624" height="24" fill="#d1fae5" stroke="#10b981"/>
+  <line x1="118" y1="332" x2="118" y2="380" stroke="#10b981"/>
+  <line x1="186" y1="332" x2="186" y2="380" stroke="#10b981"/>
+  <line x1="316" y1="332" x2="316" y2="380" stroke="#10b981"/>
+  <line x1="406" y1="332" x2="406" y2="380" stroke="#10b981"/>
+  <line x1="476" y1="332" x2="476" y2="380" stroke="#10b981"/>
+  <line x1="574" y1="332" x2="574" y2="380" stroke="#10b981"/>
+
+  <text x="73" y="348" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">A 生命週期階段</text>
+  <text x="152" y="348" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">B 群組</text>
+  <text x="251" y="348" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">C 項目名稱</text>
+  <text x="361" y="348" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">D 總活動量</text>
+  <text x="441" y="348" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">E 單位</text>
+  <text x="525" y="348" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">F 每單位數量</text>
+  <text x="613" y="348" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">G 單位</text>
+
+  <rect x="28" y="356" width="624" height="24" fill="#ffffff" stroke="#10b981"/>
+  <text x="73" y="372" text-anchor="middle" font-size="9" fill="#334155">原料取得 / 製造</text>
+  <text x="152" y="372" text-anchor="middle" font-size="9" fill="#334155">原物料/能源</text>
+  <text x="251" y="372" text-anchor="middle" font-size="9" fill="#334155">電弧爐鋼胚 / 台電電力</text>
+  <text x="361" y="372" text-anchor="middle" font-size="9" fill="#334155">1,236 / 570,000</text>
+  <text x="441" y="372" text-anchor="middle" font-size="9" fill="#334155">t / kWh</text>
+  <text x="525" y="372" text-anchor="middle" font-size="9" fill="#334155">換算為每 1 t H型鋼</text>
+  <text x="613" y="372" text-anchor="middle" font-size="9" font-weight="700" fill="#b91c1c">kg / kWh</text>
+
+  <text x="340" y="402" text-anchor="middle" font-size="9.5" font-weight="600" fill="#065f46">✓ 完成活動數據整理並通過質能平衡檢核後，即可進入下一步「查找排放係數與填入 H～K 欄」</text>
+</svg>
   `,
   "u5_platform": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#0284c7"/></marker></defs>
-      <rect x="85" y="18" width="370" height="54" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="270" y="42" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">Step 1：關鍵字與材質檢索技巧</text>
-      <text x="270" y="60" text-anchor="middle" fill="#0369a1" font-size="10.5">依 30 種類別或材質名稱查詢 (如：塑膠袋改查 HDPE)</text>
+<svg viewBox="0 0 680 430" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Microsoft JhengHei', sans-serif">
+  <defs>
+    <marker id="arr_u5p_b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr_u5p_r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" rx="10" fill="#f8fafc"/>
+  <text x="340" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">環境部碳足跡資訊網：找係數、拆解檢核與匯入計算流程 (Day2 p.29-38)</text>
 
-      <path d="M270 72 L270 98" stroke="#0284c7" stroke-width="2" marker-end="url(#arr22)"/>
+  <!-- Step 1: 找係數管道 (p.31, 33, 37) -->
+  <rect x="14" y="38" width="206" height="214" rx="8" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="14" y="38" width="206" height="26" rx="8" fill="#1d4ed8"/>
+  <text x="117" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1. 找尋排放係數 (p.31-37)</text>
 
-      <rect x="85" y="102" width="370" height="58" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-      <text x="270" y="127" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">Step 2：檢視係數揭露表與階段拆解</text>
-      <text x="270" y="147" text-anchor="middle" fill="#92400e" font-size="10.5">若為「搖籃到墳墓」係數，須拆解出原料與製造階段數值</text>
+  <rect x="26" y="74" width="182" height="36" rx="5" fill="#dc2626"/>
+  <text x="117" y="90" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">最優先：供應商直接提供</text>
+  <text x="117" y="103" text-anchor="middle" font-size="8.5" fill="#fee2e2">或上網檢索官方/第三方報告</text>
 
-      <path d="M270 160 L270 186" stroke="#0284c7" stroke-width="2" marker-end="url(#arr22)"/>
+  <rect x="26" y="120" width="182" height="62" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="117" y="137" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">環境部碳足跡資訊網查詢：</text>
+  <text x="34" y="153" font-size="8.5" fill="#334155">註冊會員 → 碳足跡資料庫 →</text>
+  <text x="34" y="167" font-size="8.5" fill="#334155">平台資料庫 (類別挑選 / 關鍵字)</text>
 
-      <rect x="85" y="190" width="370" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="270" y="215" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">Step 3：單位一致性檢查 (G 欄 vs J 欄)</text>
-      <text x="270" y="235" text-anchor="middle" fill="#047857" font-size="10.5">確保匯入表「活動數據單位 (G)」與「係數單位 (J)」完全一致</text>
+  <rect x="26" y="192" width="182" height="48" rx="5" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="117" y="209" text-anchor="middle" font-size="9" font-weight="700" fill="#166534">查詢技巧：改以「材質」搜尋</text>
+  <text x="117" y="224" text-anchor="middle" font-size="8.5" fill="#334155">例：查無「塑膠袋」→ 改查「HDPE」</text>
 
-      <path d="M270 248 L270 274" stroke="#0284c7" stroke-width="2" marker-end="url(#arr22)"/>
+  <!-- Step 2: 係數使用前 4 檢核 (p.34-35) -->
+  <rect x="236" y="38" width="212" height="214" rx="8" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="236" y="38" width="212" height="26" rx="8" fill="#059669"/>
+  <text x="342" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2. 使用前 4 大檢核與拆解</text>
 
-      <rect x="115" y="278" width="310" height="44" rx="8" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
-      <text x="270" y="305" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">Step 4：平台上傳計算與熱點視覺化</text>
-    </svg>
+  <text x="248" y="82" font-size="9.5" font-weight="700" fill="#065f46">① 揭露項目：</text>
+  <text x="316" y="82" font-size="9" fill="#334155">品名、技術描述與製程</text>
+  <text x="248" y="102" font-size="9.5" font-weight="700" fill="#065f46">② 單位與範圍：</text>
+  <text x="326" y="102" font-size="9" fill="#334155">宣告單位 &amp; 系統邊界</text>
+  <text x="248" y="122" font-size="9.5" font-weight="700" fill="#065f46">③ 數據品質：</text>
+  <text x="316" y="122" font-size="9" fill="#334155">檢視係數之 Re / Co 分數</text>
+  <text x="248" y="142" font-size="9.5" font-weight="700" fill="#065f46">④ 留意備註資訊：</text>
+  <text x="344" y="142" font-size="9" fill="#334155">階段占比明細</text>
+
+  <rect x="248" y="156" width="188" height="84" rx="6" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.3"/>
+  <text x="342" y="174" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9f1239">⚠ 搖籃到墳墓係數須「拆解」</text>
+  <text x="256" y="191" font-size="8.5" fill="#334155">若引用之原料係數包含 5 階段：</text>
+  <text x="256" y="205" font-size="8.5" font-weight="700" fill="#be123c">只須取「原料取得＋製造」階段比例</text>
+  <text x="256" y="219" font-size="8.5" fill="#334155">排除配送/使用/廢棄，避免重複多算</text>
+  <text x="256" y="232" font-size="8" fill="#64748b">(例：85.27% + 0.44% = 85.71%)</text>
+
+  <!-- Step 3: 匯入表 G/J 欄對齊 (p.29) -->
+  <rect x="464" y="38" width="202" height="214" rx="8" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="464" y="38" width="202" height="26" rx="8" fill="#d97706"/>
+  <text x="565" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">3. 填入匯入表與單位對齊</text>
+
+  <text x="474" y="82" font-size="9.5" font-weight="700" fill="#92400e">填入排放係數區 (H～K 欄)：</text>
+  <text x="474" y="98" font-size="8.5" fill="#334155">H: 係數名稱 | I: 數值(kgCO2e/單位)</text>
+  <text x="474" y="112" font-size="8.5" fill="#334155">J: 係數單位 | K: 數據來源</text>
+
+  <rect x="474" y="126" width="182" height="72" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="565" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">⚠ 關鍵檢核：單位必須一致</text>
+  <text x="565" y="162" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">活動數據單位 (G 欄)</text>
+  <text x="565" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">＝＝ 必須等於 ＝＝</text>
+  <text x="565" y="190" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">排放係數單位 (J 欄)</text>
+
+  <text x="565" y="216" text-anchor="middle" font-size="8.5" font-weight="600" fill="#b45309">若 t 與 kg 未對齊，結果將差 1,000 倍！</text>
+  <text x="565" y="232" text-anchor="middle" font-size="8.5" fill="#475569">建議統一換算為 kg 後再匯入</text>
+
+  <line x1="220" y1="145" x2="234" y2="145" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arr_u5p_b)"/>
+  <line x1="448" y1="145" x2="462" y2="145" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arr_u5p_b)"/>
+
+  <!-- Bottom: Step 4 上平台操作與輸出 (p.7, p.38, Day1 p.230) -->
+  <rect x="14" y="274" width="652" height="144" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="14" y="274" width="652" height="26" rx="8" fill="#0369a1"/>
+  <text x="340" y="292" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4. 上傳環境部產品碳足跡資訊網計算與報表輸出</text>
+
+  <line x1="565" y1="252" x2="565" y2="272" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arr_u5p_b)"/>
+
+  <rect x="30" y="314" width="136" height="58" rx="6" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="98" y="335" text-anchor="middle" font-size="10" font-weight="700" fill="#0c4a6e">登入盤查專區</text>
+  <text x="98" y="351" text-anchor="middle" font-size="8.5" fill="#334155">建立專案 / 產品資訊</text>
+  <text x="98" y="364" text-anchor="middle" font-size="8.5" fill="#334155">上傳 Excel 匯入表</text>
+
+  <rect x="190" y="314" width="136" height="58" rx="6" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="258" y="335" text-anchor="middle" font-size="10" font-weight="700" fill="#0c4a6e">系統自動計算</text>
+  <text x="258" y="351" text-anchor="middle" font-size="8.5" fill="#334155">Σ(每單位數量 × 係數)</text>
+  <text x="258" y="364" text-anchor="middle" font-size="8.5" fill="#334155">自動彙整各階段排碳</text>
+
+  <rect x="350" y="314" width="144" height="58" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="422" y="335" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">DQR 評核與熱點分析</text>
+  <text x="422" y="351" text-anchor="middle" font-size="8.5" fill="#334155">評定系譜矩陣品質等級</text>
+  <text x="422" y="364" text-anchor="middle" font-size="8.5" fill="#334155">辨識高排碳原料/製程熱點</text>
+
+  <rect x="518" y="314" width="134" height="58" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="585" y="335" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">匯出 7 大報表</text>
+  <text x="585" y="351" text-anchor="middle" font-size="8.5" fill="#334155">盤查清單、熱點排名、</text>
+  <text x="585" y="364" text-anchor="middle" font-size="8.5" fill="#334155">敏感度、簡表與報告</text>
+
+  <line x1="166" y1="343" x2="188" y2="343" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr_u5p_b)"/>
+  <line x1="326" y1="343" x2="348" y2="343" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr_u5p_b)"/>
+  <line x1="494" y1="343" x2="516" y2="343" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr_u5p_b)"/>
+
+  <text x="340" y="398" text-anchor="middle" font-size="9.5" font-weight="600" fill="#0369a1">✓ 支援企業識別低碳鋼胚採購、製程節能改善與申請碳標籤 / 關鍵性審查文件產出</text>
+</svg>
   `
 };
 
