@@ -278,6 +278,7 @@
                                         <span style="background: rgba(16, 185, 129, 0.2); border: 1px solid rgba(52, 211, 153, 0.5); color: #6ee7b7; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px;">⚙️ 中級 4 科（200 題・含複選與題組）</span>
                                         <span style="background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.5); color: #7dd3fc; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px;">🎓 初級 6 科（300 題）</span>
                                         <span style="background: rgba(234, 179, 8, 0.2); border: 1px solid rgba(234, 179, 8, 0.5); color: #fde047; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px;">📘 11 大核心考點百科 + 勘誤修正</span>
+                                        <span title="全站累計瀏覽人次" style="background: rgba(244, 63, 94, 0.2); border: 1px solid rgba(251, 113, 133, 0.55); color: #fecdd3; font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 6px; display: inline-flex; align-items: center; gap: 0.3rem;">👁️ 累計瀏覽：<strong id="site-visit-count" style="color: #fbbf24; font-variant-numeric: tabular-nums;">--</strong> 人次</span>
                                     </div>
                                 </div>
                             </div>
@@ -1485,6 +1486,68 @@
                     wikiRelatedQuestions.appendChild(moreNote);
                 }
             };
+
+            // 網站累計瀏覽人次統計（使用 abacus.jasoncameron.dev，file:// 本機預覽時改用 localStorage）
+            async function initVisitCounter() {
+                const countEl = document.getElementById("site-visit-count");
+                if (!countEl) return;
+
+                const animateCount = (target) => {
+                    const duration = 650;
+                    const start = performance.now();
+                    const step = (now) => {
+                        const progress = Math.min((now - start) / duration, 1);
+                        const current = Math.max(1, Math.floor(progress * target));
+                        countEl.textContent = current.toLocaleString("zh-TW");
+                        if (progress < 1) requestAnimationFrame(step);
+                        else countEl.textContent = target.toLocaleString("zh-TW");
+                    };
+                    requestAnimationFrame(step);
+                };
+
+                const fallbackLocalCount = () => {
+                    const storageKey = "ipas_netzero_local_visits";
+                    let localCount = parseInt(localStorage.getItem(storageKey) || "0", 10);
+                    if (!sessionStorage.getItem("ipas_netzero_visited")) {
+                        localCount += 1;
+                        localStorage.setItem(storageKey, String(localCount));
+                        sessionStorage.setItem("ipas_netzero_visited", "1");
+                    }
+                    animateCount(Math.max(1, localCount));
+                };
+
+                if (window.location.protocol === "file:") {
+                    fallbackLocalCount();
+                    return;
+                }
+
+                const namespace = "echomanrido.github.io-ipas-net_zero";
+                const key = "visits";
+                const hasVisited = sessionStorage.getItem("ipas_netzero_visited");
+                const action = hasVisited ? "get" : "hit";
+
+                try {
+                    const res = await fetch(`https://abacus.jasoncameron.dev/${action}/${namespace}/${key}`);
+                    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                    const data = await res.json();
+                    if (typeof data.value === "number") {
+                        sessionStorage.setItem("ipas_netzero_visited", "1");
+                        localStorage.setItem("ipas_netzero_last_online_visits", String(data.value));
+                        animateCount(data.value);
+                    } else {
+                        throw new Error("Invalid counter payload");
+                    }
+                } catch (err) {
+                    const cached = parseInt(localStorage.getItem("ipas_netzero_last_online_visits") || "0", 10);
+                    if (cached > 0) {
+                        animateCount(cached);
+                    } else {
+                        fallbackLocalCount();
+                    }
+                }
+            }
+
+            initVisitCounter();
         });
     </script>
 
