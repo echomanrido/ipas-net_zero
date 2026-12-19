@@ -1,4 +1,4 @@
-// 淨零碳規劃管理師 5日課程互動簡報資料 (GHG 3日 + CFP 2日 + 數位孿生專題)
+// 淨零碳規劃管理師 5日課程互動簡報資料 (GHG 3日 + CFP 2日)
 // 依課程講義內容結構化整理，支援簡報大綱、全域心智圖、詳細說明、流程圖、生活比喻與工業應用
 
 window.NETZERO_CHAPTERS = [
@@ -7,18 +7,16 @@ window.NETZERO_CHAPTERS = [
   { id: 3, name: "第 3 章：單元二 溫室氣體盤查 Day 2（量化實務與 CBAM）" },
   { id: 4, name: "第 4 章：單元三 溫室氣體盤查 Day 3（內部查證與報告書）" },
   { id: 5, name: "第 5 章：單元四 產品碳足跡 Day 1（ISO 14067、PCR 與 LCA）" },
-  { id: 6, name: "第 6 章：單元五 產品碳足跡 Day 2（H 型鋼實作與係數平台）" },
-  { id: 7, name: "第 7 章：專題 機電整合丙級二數位孿生 (C# VS2026)" }
+  { id: 6, name: "第 6 章：單元五 產品碳足跡 Day 2（H 型鋼實作與係數平台）" }
 ];
 
 window.NETZERO_MINDMAP_INFO = {
-  "1": "全篇總結：串聯《溫室氣體盤查 3 日》與《產品碳足跡 2 日》五大單元，建立從組織邊界、產品生命週期到數位孿生即時碳排的完整知識地圖。",
+  "1": "全篇總結：串聯《溫室氣體盤查 3 日》與《產品碳足跡 2 日》五大單元，建立從組織邊界、產品生命週期到碳中和的完整知識地圖。",
   "2": "單元一 GHG Day 1：國際淨零趨勢（COP29、CBAM、碳費）、ISO 14064-1:2018 條文架構（邊源算報查減品）、組織/報告邊界與基準年重算。",
   "3": "單元二 GHG Day 2：類別 1-6 量化實務（固定/移動燃燒、製程/冷媒/化糞池逸散、電力地點別與市場別）、排放係數優先序、GWP 版本與 CBAM SEEg。",
   "4": "單元三 GHG Day 3：內部查證技巧（0.5%/3%/5% 門檻、垂直與水平查證、四種測試方法）、資訊管理程序書（保存 6 年）、報告書與碳排金好算。",
   "5": "單元四 CFP Day 1：ISO 14067:2018 條文、PCR 制定與切斷/分配原則、LCA 六步驟、半定量系譜矩陣 (DQR ≤ 1.7) 與 6 層係數挑選優先序。",
   "6": "單元五 CFP Day 2：靜玲鋼鐵 H 型鋼（1 公噸）實作演練、原料/製造階段表單填寫、化糞池分攤、環境部碳足跡資訊網匯入與係數拆解。",
-  "7": "實際應用專題：C# (Visual Studio 2026) 機電整合丙級第二站數位孿生，擷取 PLC 電力、氣壓流量與週期計數，即時運算 Scope 2 與單位產品 CFP。",
   "iso14068": "ISO 14068-1:2023 碳中和標準：先透過 ISO 14064-1 / 14067 盤查與減量，殘餘排放再以高品質碳權抵換達成碳中和承諾。",
   "cbam": "歐盟 CBAM 碳邊境調整機制：聚焦製程類別 1 與類別 2 隱含排放（含特定前驅物），需依 CN 代碼計算比隱含排放量 SEEg。"
 };
@@ -84,26 +82,19 @@ const GLOBAL_MINDMAP_SVG = `
       <text x="157" y="505" text-anchor="middle" fill="#15803d" font-size="10.5">程序書(6年)・報告書・碳排金好算</text>
     </g>
 
-    <!-- 右側群：CFP 產品碳足跡 2 日 (ISO 14067) + 數位孿生 -->
+    <!-- 右側群：CFP 產品碳足跡 2 日 (ISO 14067) -->
     <g class="ch-node-group" data-ch="5" data-links="link-ch5" style="cursor:pointer;">
-      <rect x="845" y="95" width="240" height="82" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="965" y="122" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Ch.5 單元四：碳足跡 Day 1</text>
-      <text x="965" y="142" text-anchor="middle" fill="#0369a1" font-size="11">ISO 14067:2018・PCR・LCA 盤查</text>
-      <text x="965" y="160" text-anchor="middle" fill="#0284c7" font-size="10.5">系譜矩陣 DQR・75%查證・禁止抵換</text>
+      <rect x="845" y="135" width="240" height="82" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+      <text x="965" y="162" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Ch.5 單元四：碳足跡 Day 1</text>
+      <text x="965" y="182" text-anchor="middle" fill="#0369a1" font-size="11">ISO 14067:2018・PCR・LCA 盤查</text>
+      <text x="965" y="200" text-anchor="middle" fill="#0284c7" font-size="10.5">系譜矩陣 DQR・75%查證・禁止抵換</text>
     </g>
 
     <g class="ch-node-group" data-ch="6" data-links="link-ch6" style="cursor:pointer;">
-      <rect x="855" y="268" width="235" height="84" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="972" y="295" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Ch.6 單元五：碳足跡 Day 2</text>
-      <text x="972" y="315" text-anchor="middle" fill="#0369a1" font-size="11">靜玲鋼鐵 H 型鋼 (1公噸) 實作</text>
-      <text x="972" y="334" text-anchor="middle" fill="#0284c7" font-size="10.5">匯入表填寫・平台係數拆解檢核</text>
-    </g>
-
-    <g class="ch-node-group" data-ch="7" data-links="link-ch7" style="cursor:pointer;">
-      <rect x="835" y="440" width="250" height="86" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-      <text x="960" y="467" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Ch.7 機電整合丙級二數位孿生</text>
-      <text x="960" y="487" text-anchor="middle" fill="#5b21b6" font-size="11">C# Visual Studio 2026 + PLC 遙測</text>
-      <text x="960" y="506" text-anchor="middle" fill="#6d28d9" font-size="10.5">即時電力/氣壓/週期 → Scope 2 &amp; CFP</text>
+      <rect x="845" y="345" width="240" height="84" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+      <text x="965" y="372" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Ch.6 單元五：碳足跡 Day 2</text>
+      <text x="965" y="392" text-anchor="middle" fill="#0369a1" font-size="11">靜玲鋼鐵 H 型鋼 (1公噸) 實作</text>
+      <text x="965" y="411" text-anchor="middle" fill="#0284c7" font-size="10.5">匯入表填寫・平台係數拆解檢核</text>
     </g>
 
     <!-- 下方整合：CBAM 與 ISO 14068-1 -->
@@ -144,8 +135,8 @@ window.NETZERO_FLOWCHARTS = {
       <path d="M462 84 L462 130 L300 130 L300 148" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr1)"/>
 
       <rect x="130" y="152" width="300" height="62" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-      <text x="280" y="178" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">數位孿生即時監測 (C# VS2026)</text>
-      <text x="280" y="198" text-anchor="middle" fill="#5b21b6" font-size="11">PLC 電力 / 氣壓流量 / 週期 → 即時碳排儀表板</text>
+      <text x="280" y="178" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">ISO 14064-3 內外部查證與確信</text>
+      <text x="280" y="198" text-anchor="middle" fill="#5b21b6" font-size="11">實質性門檻 (0.5%/3%/5%)・系譜矩陣 DQR</text>
 
       <path d="M280 214 L280 250" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr1)"/>
 
@@ -765,66 +756,6 @@ window.NETZERO_FLOWCHARTS = {
       <rect x="115" y="278" width="310" height="44" rx="8" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
       <text x="270" y="305" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">Step 4：平台上傳計算與熱點視覺化</text>
     </svg>
-  `,
-  "dt_arch": `
-    <svg viewBox="0 0 540 350" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr23" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#7c3aed"/></marker></defs>
-      <rect x="30" y="20" width="150" height="72" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="105" y="47" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">實體設備層</text>
-      <text x="105" y="66" text-anchor="middle" fill="#047857" font-size="10">機電整合丙級第二站</text>
-      <text x="105" y="82" text-anchor="middle" fill="#047857" font-size="10">氣壓缸・分揀機構・馬達</text>
-
-      <rect x="195" y="20" width="150" height="72" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="270" y="47" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">PLC &amp; 感測遙測</text>
-      <text x="270" y="66" text-anchor="middle" fill="#0369a1" font-size="10">電流錶 (kW)・氣壓流量計</text>
-      <text x="270" y="82" text-anchor="middle" fill="#0369a1" font-size="10">光電計數器 (週期產量)</text>
-
-      <rect x="360" y="20" width="150" height="72" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-      <text x="435" y="47" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="700">C# VS2026 數位孿生</text>
-      <text x="435" y="66" text-anchor="middle" fill="#5b21b6" font-size="10">Modbus/OPC-UA 採集</text>
-      <text x="435" y="82" text-anchor="middle" fill="#5b21b6" font-size="10">3D/2D 狀態同步與資料庫</text>
-
-      <path d="M180 56 L193 56" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr23)"/>
-      <path d="M345 56 L358 56" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr23)"/>
-      <path d="M435 92 L435 128 L270 128 L270 144" stroke="#7c3aed" stroke-width="2" fill="none" marker-end="url(#arr23)"/>
-
-      <rect x="75" y="148" width="390" height="74" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-      <text x="270" y="174" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="700">即時碳排計算引擎 (Scope 2 + 氣動能耗)</text>
-      <text x="270" y="196" text-anchor="middle" fill="#92400e" font-size="11">即時電力 (kWh) × 台電電力排碳係數 + 空壓機耗氣等效電能</text>
-      <text x="270" y="213" text-anchor="middle" fill="#b45309" font-size="10">依工單與週期計數 (Cycle Count) 自動分攤至每件工件</text>
-
-      <path d="M270 222 L270 248" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr23)"/>
-
-      <rect x="95" y="252" width="350" height="68" rx="10" fill="#7c3aed" stroke="#5b21b6" stroke-width="2"/>
-      <text x="270" y="280" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">智慧減碳儀表板 &amp; 數位產品護照</text>
-      <text x="270" y="302" text-anchor="middle" fill="#ede9fe" font-size="11">輸出單位 CFP、空轉異常告警、自動匯出盤查佐證紀錄</text>
-    </svg>
-  `,
-  "dt_calc": `
-    <svg viewBox="0 0 540 340" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-      <defs><marker id="arr24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9z" fill="#7c3aed"/></marker></defs>
-      <rect x="45" y="18" width="450" height="62" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-      <text x="270" y="44" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="700">1. C# 遙測採集迴圈 (Sampling Loop 100ms-1s)</text>
-      <text x="270" y="64" text-anchor="middle" fill="#5b21b6" font-size="10.5">讀取 I_power (kW)、Q_air (L/min)、N_cycle (件數)、Status (運轉/待機)</text>
-
-      <path d="M270 80 L270 106" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr24)"/>
-
-      <rect x="45" y="110" width="450" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-      <text x="270" y="135" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="700">2. 即時 Scope 2 與氣動能源積分</text>
-      <text x="270" y="156" text-anchor="middle" fill="#047857" font-size="11">E_total = Σ(P_motor × Δt) + Σ(Q_air × k_compressor × Δt)</text>
-      <text x="270" y="171" text-anchor="middle" fill="#15803d" font-size="10">CO2e_Scope2 = E_total (kWh) × EF_Taipower (kg CO2e/kWh)</text>
-
-      <path d="M270 178 L270 204" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr24)"/>
-
-      <rect x="45" y="208" width="450" height="58" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-      <text x="270" y="233" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">3. 單位產品碳足跡 (Unit CFP) 即時分攤</text>
-      <text x="270" y="253" text-anchor="middle" fill="#0369a1" font-size="11">Unit_CFP = (CO2e_Scope2 + CO2e_Material) ÷ N_cycle</text>
-
-      <path d="M270 266 L270 284" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr24)"/>
-
-      <rect x="75" y="288" width="390" height="38" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-      <text x="270" y="312" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="700">4. 偵測待機漏氣/空轉熱點 → 觸發節能最佳化建議</text>
-    </svg>
   `
 };
 
@@ -835,16 +766,16 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "chapter_name": "全課程麥肯錫 SCQA 總覽",
     "page_num": "O-1",
     "title": "淨零碳規劃管理師 5 日課程總覽 (SCQA)",
-    "subtitle": "串聯組織溫室氣體盤查 (ISO 14064-1)、產品碳足跡 (ISO 14067) 與數位孿生減碳實務",
-    "takeaway": "企業面對碳費、CBAM 與供應鏈減碳壓力，須建立「盤查 → 足跡 → 查證 → 數位化即時減碳」閉環。",
+    "subtitle": "串聯組織溫室氣體盤查 (ISO 14064-1) 與產品碳足跡 (ISO 14067) 實務",
+    "takeaway": "企業面對碳費、CBAM 與供應鏈減碳壓力，須建立「盤查 → 足跡 → 查證 → 減碳」閉環。",
     "details": [
       "<strong>Situation (背景)</strong>：全球淨零浪潮（COP29、EU CBAM、IFRS S2）與台灣碳費徵收啟動，碳排數據已成為企業第二張財務報表。",
-      "<strong>Complication (衝突)</strong>：企業常混淆組織盤查、產品碳足跡與 CBAM 邊界，且缺乏系統化表單、係數挑選準則與自動化數據採集。",
-      "<strong>Question (核心問題)</strong>：如何從零建置符合 ISO 14064-1 與 ISO 14067 之可查證清冊，並以數位工具即時追蹤產線單位碳排？",
-      "<strong>Answer (解答)</strong>：透過本 5 日課程「邊源算報查減品」七字訣、LCA 系譜矩陣與 C# VS2026 數位孿生遙測整合，打造可落地的企業淨零能力。"
+      "<strong>Complication (衝突)</strong>：企業常混淆組織盤查、產品碳足跡與 CBAM 邊界，且缺乏系統化表單、係數挑選準則與查證經驗。",
+      "<strong>Question (核心問題)</strong>：如何從零建置符合 ISO 14064-1 與 ISO 14067 之可查證清冊，並精準掌握熱點進行減碳？",
+      "<strong>Answer (解答)</strong>：透過本 5 日課程「邊源算報查減品」七字訣、LCA 系譜矩陣與環境部平台實作，打造可落地的企業淨零能力。"
     ],
-    "metaphor": "就像個人理財要先記帳（組織碳盤查）、算出每筆消費成本（產品碳足跡）、請會計師核對帳本（內外部查證），再裝上智慧記帳 App 即時監控開銷（數位孿生）。",
-    "industry": "製造業（鋼鐵、電子、汽車零組件）導入雙軌碳管理：廠區年度申報採用 ISO 14064-1，外銷歐盟與品牌客戶採用 ISO 14067 與 CBAM，並以產線數位孿生降低人工作業成本。",
+    "metaphor": "就像個人理財要先記帳（組織碳盤查）、算出每筆消費成本（產品碳足跡）、請會計師核對帳本（內外部查證），才能精準節流省錢。",
+    "industry": "製造業（鋼鐵、電子、汽車零組件）導入雙軌碳管理：廠區年度申報採用 ISO 14064-1，外銷歐盟與品牌客戶採用 ISO 14067 與 CBAM。",
     "flowchart_id": "exec_summary",
     "layout": "SCQA 結構化總覽與 5 日課程全景路徑圖",
     "related_questions": [
@@ -873,9 +804,9 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "chapter_name": "全域架構導覽",
     "page_num": "O-2",
     "title": "淨零碳規劃管理師：全域架構互動心智圖",
-    "subtitle": "涵蓋 ISO 14064-1、ISO 14067、ISO 14068-1、EU CBAM 與機電數位孿生（點擊節點可直接跳轉章節）",
+    "subtitle": "涵蓋 ISO 14064-1、ISO 14067、ISO 14068-1 與 EU CBAM（點擊節點可直接跳轉章節）",
     "is_mindmap": true,
-    "svg_content": "\n<svg viewBox=\"0 0 1120 620\" width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"mm-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\"/>\n    </marker>\n    <linearGradient id=\"mm-center-grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#059669\"/>\n      <stop offset=\"100%\" stop-color=\"#0d9488\"/>\n    </linearGradient>\n  </defs>\n  <g id=\"mindmap-container\">\n    <!-- 連線群組 -->\n    <path id=\"link-ch1\" d=\"M 560 310 C 560 220, 560 175, 560 120\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-dasharray=\"5,4\"/>\n    <path id=\"link-ch2\" d=\"M 465 290 C 370 250, 310 190, 230 145\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch3\" d=\"M 455 310 C 350 310, 290 310, 210 310\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch4\" d=\"M 465 330 C 370 375, 310 435, 230 480\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch5\" d=\"M 655 290 C 750 250, 810 190, 890 145\" stroke=\"#0284c7\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch6\" d=\"M 665 310 C 770 310, 830 310, 910 310\" stroke=\"#0284c7\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch7\" d=\"M 655 330 C 750 385, 810 445, 885 490\" stroke=\"#7c3aed\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-cbam\" d=\"M 210 340 C 270 420, 410 515, 480 535\" stroke=\"#d97706\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4,3\"/>\n    <path id=\"link-14068\" d=\"M 560 355 C 560 425, 560 465, 560 510\" stroke=\"#0d9488\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4,3\"/>\n\n    <!-- 中心節點 -->\n    <g class=\"ch-node-group\" data-ch=\"1\" data-links=\"link-ch1,link-ch2,link-ch3,link-ch4,link-ch5,link-ch6,link-ch7\" style=\"cursor:pointer;\">\n      <rect x=\"445\" y=\"265\" width=\"230\" height=\"90\" rx=\"16\" fill=\"url(#mm-center-grad)\" stroke=\"#047857\" stroke-width=\"2.5\"/>\n      <text x=\"560\" y=\"302\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"700\">淨零碳規劃管理師</text>\n      <text x=\"560\" y=\"324\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\" font-weight=\"600\">5日課程全域架構圖</text>\n      <text x=\"560\" y=\"343\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"10.5\">GHG + CFP + Digital Twin</text>\n    </g>\n\n    <!-- 上方：第 1 章 全篇總結 -->\n    <g class=\"ch-node-group\" data-ch=\"1\" data-links=\"link-ch1\" style=\"cursor:pointer;\">\n      <rect x=\"440\" y=\"45\" width=\"240\" height=\"72\" rx=\"12\" class=\"mm-node-box\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\"/>\n      <text x=\"560\" y=\"74\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"13.5\" font-weight=\"700\">Ch.1 全篇內容總結</text>\n      <text x=\"560\" y=\"96\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\">組織盤查 × 產品足跡 × 數位減碳</text>\n    </g>\n\n    <!-- 左側群：GHG 溫室氣體盤查 3 日 (ISO 14064-1) -->\n    <g class=\"ch-node-group\" data-ch=\"2\" data-links=\"link-ch2\" style=\"cursor:pointer;\">\n      <rect x=\"40\" y=\"95\" width=\"235\" height=\"82\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"157\" y=\"122\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.2 單元一：盤查 Day 1</text>\n      <text x=\"157\" y=\"142\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">ISO 14064-1:2018 條文架構</text>\n      <text x=\"157\" y=\"160\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">邊界設定・基準年・重大間接排放</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"3\" data-links=\"link-ch3,link-cbam\" style=\"cursor:pointer;\">\n      <rect x=\"30\" y=\"268\" width=\"235\" height=\"84\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"147\" y=\"295\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.3 單元二：盤查 Day 2</text>\n      <text x=\"147\" y=\"315\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">類別 1-6 量化・GWP・係數優先序</text>\n      <text x=\"147\" y=\"334\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">固定/移動/冷媒/化糞池・CBAM</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"4\" data-links=\"link-ch4\" style=\"cursor:pointer;\">\n      <rect x=\"40\" y=\"440\" width=\"235\" height=\"82\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"157\" y=\"467\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.4 單元三：盤查 Day 3</text>\n      <text x=\"157\" y=\"487\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">內部查證技巧・0.5%/3%/5%門檻</text>\n      <text x=\"157\" y=\"505\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">程序書(6年)・報告書・碳排金好算</text>\n    </g>\n\n    <!-- 右側群：CFP 產品碳足跡 2 日 (ISO 14067) + 數位孿生 -->\n    <g class=\"ch-node-group\" data-ch=\"5\" data-links=\"link-ch5\" style=\"cursor:pointer;\">\n      <rect x=\"845\" y=\"95\" width=\"240\" height=\"82\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n      <text x=\"965\" y=\"122\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"13\" font-weight=\"700\">Ch.5 單元四：碳足跡 Day 1</text>\n      <text x=\"965\" y=\"142\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"11\">ISO 14067:2018・PCR・LCA 盤查</text>\n      <text x=\"965\" y=\"160\" text-anchor=\"middle\" fill=\"#0284c7\" font-size=\"10.5\">系譜矩陣 DQR・75%查證・禁止抵換</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"6\" data-links=\"link-ch6\" style=\"cursor:pointer;\">\n      <rect x=\"855\" y=\"268\" width=\"235\" height=\"84\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n      <text x=\"972\" y=\"295\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"13\" font-weight=\"700\">Ch.6 單元五：碳足跡 Day 2</text>\n      <text x=\"972\" y=\"315\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"11\">靜玲鋼鐵 H 型鋼 (1公噸) 實作</text>\n      <text x=\"972\" y=\"334\" text-anchor=\"middle\" fill=\"#0284c7\" font-size=\"10.5\">匯入表填寫・平台係數拆解檢核</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"7\" data-links=\"link-ch7\" style=\"cursor:pointer;\">\n      <rect x=\"835\" y=\"440\" width=\"250\" height=\"86\" rx=\"12\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n      <text x=\"960\" y=\"467\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"13\" font-weight=\"700\">Ch.7 機電整合丙級二數位孿生</text>\n      <text x=\"960\" y=\"487\" text-anchor=\"middle\" fill=\"#5b21b6\" font-size=\"11\">C# Visual Studio 2026 + PLC 遙測</text>\n      <text x=\"960\" y=\"506\" text-anchor=\"middle\" fill=\"#6d28d9\" font-size=\"10.5\">即時電力/氣壓/週期 → Scope 2 &amp; CFP</text>\n    </g>\n\n    <!-- 下方整合：CBAM 與 ISO 14068-1 -->\n    <g class=\"ch-node-group\" data-ch=\"3\" data-links=\"link-cbam\" style=\"cursor:pointer;\">\n      <rect x=\"360\" y=\"515\" width=\"160\" height=\"62\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n      <text x=\"440\" y=\"541\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"12\" font-weight=\"700\">EU CBAM 碳含量</text>\n      <text x=\"440\" y=\"560\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"10.5\">CN代碼・SEEg (Cat.1+2)</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"2\" data-links=\"link-14068\" style=\"cursor:pointer;\">\n      <rect x=\"545\" y=\"515\" width=\"175\" height=\"62\" rx=\"10\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.8\"/>\n      <text x=\"632\" y=\"541\" text-anchor=\"middle\" fill=\"#134e4a\" font-size=\"12\" font-weight=\"700\">ISO 14068-1 碳中和</text>\n      <text x=\"632\" y=\"560\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"10.5\">盤查 → 減量 → 殘餘抵換</text>\n    </g>\n  </g>\n</svg>\n",
+    "svg_content": "\n<svg viewBox=\"0 0 1120 620\" width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"mm-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\"/>\n    </marker>\n    <linearGradient id=\"mm-center-grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#059669\"/>\n      <stop offset=\"100%\" stop-color=\"#0d9488\"/>\n    </linearGradient>\n  </defs>\n  <g id=\"mindmap-container\">\n    <!-- 連線群組 -->\n    <path id=\"link-ch1\" d=\"M 560 310 C 560 220, 560 175, 560 120\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-dasharray=\"5,4\"/>\n    <path id=\"link-ch2\" d=\"M 465 290 C 370 250, 310 190, 230 145\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch3\" d=\"M 455 310 C 350 310, 290 310, 210 310\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch4\" d=\"M 465 330 C 370 375, 310 435, 230 480\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch5\" d=\"M 655 290 C 750 250, 810 215, 890 175\" stroke=\"#0284c7\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch6\" d=\"M 655 330 C 750 365, 810 385, 890 390\" stroke=\"#0284c7\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-cbam\" d=\"M 210 340 C 270 420, 410 515, 480 535\" stroke=\"#d97706\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4,3\"/>\n    <path id=\"link-14068\" d=\"M 560 355 C 560 425, 560 465, 560 510\" stroke=\"#0d9488\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4,3\"/>\n\n    <!-- 中心節點 -->\n    <g class=\"ch-node-group\" data-ch=\"1\" data-links=\"link-ch1,link-ch2,link-ch3,link-ch4,link-ch5,link-ch6\" style=\"cursor:pointer;\">\n      <rect x=\"445\" y=\"265\" width=\"230\" height=\"90\" rx=\"16\" fill=\"url(#mm-center-grad)\" stroke=\"#047857\" stroke-width=\"2.5\"/>\n      <text x=\"560\" y=\"302\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"700\">淨零碳規劃管理師</text>\n      <text x=\"560\" y=\"324\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\" font-weight=\"600\">5日課程全域架構圖</text>\n      <text x=\"560\" y=\"343\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"10.5\">GHG + CFP + NetZero</text>\n    </g>\n\n    <!-- 上方：第 1 章 全篇總結 -->\n    <g class=\"ch-node-group\" data-ch=\"1\" data-links=\"link-ch1\" style=\"cursor:pointer;\">\n      <rect x=\"440\" y=\"45\" width=\"240\" height=\"72\" rx=\"12\" class=\"mm-node-box\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\"/>\n      <text x=\"560\" y=\"74\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"13.5\" font-weight=\"700\">Ch.1 全篇內容總結</text>\n      <text x=\"560\" y=\"96\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\">組織盤查 × 產品足跡 × 查證減碳</text>\n    </g>\n\n    <!-- 左側群：GHG 溫室氣體盤查 3 日 (ISO 14064-1) -->\n    <g class=\"ch-node-group\" data-ch=\"2\" data-links=\"link-ch2\" style=\"cursor:pointer;\">\n      <rect x=\"40\" y=\"95\" width=\"235\" height=\"82\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"157\" y=\"122\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.2 單元一：盤查 Day 1</text>\n      <text x=\"157\" y=\"142\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">ISO 14064-1:2018 條文架構</text>\n      <text x=\"157\" y=\"160\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">邊界設定・基準年・重大間接排放</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"3\" data-links=\"link-ch3,link-cbam\" style=\"cursor:pointer;\">\n      <rect x=\"30\" y=\"268\" width=\"235\" height=\"84\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"147\" y=\"295\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.3 單元二：盤查 Day 2</text>\n      <text x=\"147\" y=\"315\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">類別 1-6 量化・GWP・係數優先序</text>\n      <text x=\"147\" y=\"334\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">固定/移動/冷媒/化糞池・CBAM</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"4\" data-links=\"link-ch4\" style=\"cursor:pointer;\">\n      <rect x=\"40\" y=\"440\" width=\"235\" height=\"82\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"157\" y=\"467\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.4 單元三：盤查 Day 3</text>\n      <text x=\"157\" y=\"487\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">內部查證技巧・0.5%/3%/5%門檻</text>\n      <text x=\"157\" y=\"505\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">程序書(6年)・報告書・碳排金好算</text>\n    </g>\n\n    <!-- 右側群：CFP 產品碳足跡 2 日 (ISO 14067) -->\n    <g class=\"ch-node-group\" data-ch=\"5\" data-links=\"link-ch5\" style=\"cursor:pointer;\">\n      <rect x=\"845\" y=\"135\" width=\"240\" height=\"82\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n      <text x=\"965\" y=\"162\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"13\" font-weight=\"700\">Ch.5 單元四：碳足跡 Day 1</text>\n      <text x=\"965\" y=\"182\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"11\">ISO 14067:2018・PCR・LCA 盤查</text>\n      <text x=\"965\" y=\"200\" text-anchor=\"middle\" fill=\"#0284c7\" font-size=\"10.5\">系譜矩陣 DQR・75%查證・禁止抵換</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"6\" data-links=\"link-ch6\" style=\"cursor:pointer;\">\n      <rect x=\"845\" y=\"345\" width=\"240\" height=\"84\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n      <text x=\"965\" y=\"372\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"13\" font-weight=\"700\">Ch.6 單元五：碳足跡 Day 2</text>\n      <text x=\"965\" y=\"392\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"11\">靜玲鋼鐵 H 型鋼 (1公噸) 實作</text>\n      <text x=\"965\" y=\"411\" text-anchor=\"middle\" fill=\"#0284c7\" font-size=\"10.5\">匯入表填寫・平台係數拆解檢核</text>\n    </g>\n\n    <!-- 下方整合：CBAM 與 ISO 14068-1 -->\n    <g class=\"ch-node-group\" data-ch=\"3\" data-links=\"link-cbam\" style=\"cursor:pointer;\">\n      <rect x=\"360\" y=\"515\" width=\"160\" height=\"62\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n      <text x=\"440\" y=\"541\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"12\" font-weight=\"700\">EU CBAM 碳含量</text>\n      <text x=\"440\" y=\"560\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"10.5\">CN代碼・SEEg (Cat.1+2)</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"2\" data-links=\"link-14068\" style=\"cursor:pointer;\">\n      <rect x=\"545\" y=\"515\" width=\"175\" height=\"62\" rx=\"10\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.8\"/>\n      <text x=\"632\" y=\"541\" text-anchor=\"middle\" fill=\"#134e4a\" font-size=\"12\" font-weight=\"700\">ISO 14068-1 碳中和</text>\n      <text x=\"632\" y=\"560\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"10.5\">盤查 → 減量 → 殘餘抵換</text>\n    </g>\n  </g>\n</svg>\n",
     "related_questions": [
       {
         "subj": "middle_115_2_2",
@@ -1053,19 +984,19 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "chapter_id": 6,
     "chapter_name": "單元五：CFP Day 2 大綱",
     "page_num": "O-7",
-    "title": "單元五：產品碳足跡 Day 2 實務與數位孿生總結",
-    "subtitle": "H 型鋼實務講習演練 ＋ C# VS2026 機電整合丙級二數位孿生應用",
-    "takeaway": "從靜玲鋼鐵 1 公噸 H 型鋼手工填表，進一步升級為 C# 數位孿生即時自動化碳排計算。",
+    "title": "單元五：產品碳足跡 Day 2 實務講習總結",
+    "subtitle": "靜玲鋼鐵 H 型鋼實務演練 ＋ 環境部碳足跡平台係數操作",
+    "takeaway": "透過靜玲鋼鐵 1 公噸 H 型鋼實作，掌握原料/製造表單分攤、化糞池計算與平台係數拆解檢核。",
     "details": [
       "<strong>H 型鋼宣告單位</strong>：350×350 mm、135 kg/m、7.4 m（1 公噸），採 B2B 搖籃至大門邊界。",
       "<strong>盤查整理表單</strong>：電弧爐鋼胚、輔料與來料運輸（Google Map 距離）；台電重量/天數分攤、D-0902 廢棄物與化糞池分攤。",
       "<strong>平台係數操作</strong>：檢核匯入表 G 欄與 J 欄單位一致，並將搖籃到墳墓係數拆解出原料與製造階段。",
-      "<strong>數位孿生專題</strong>：C# (Visual Studio 2026) 串接機電整合丙級第二站 PLC 電力、氣壓流量與週期計數，即時產出 Scope 2 與單位 CFP。"
+      "<strong>質能平衡與佐證</strong>：保留領用單、電費單與運輸距離佐證，確保活動數據與係數引用皆可追溯。"
     ],
-    "metaphor": "H 型鋼表單演練是學會「手算會計總帳」，而 C# 數位孿生則是把工廠的每一度電、每一口氣壓變成「即時跳表的電子計程車」，每完成一個工件就立刻算出碳排。",
-    "industry": "鋼鐵加工廠與智慧自動化產線結合，透過 C# 工業物聯網平台直接匯出符合環境部匯入表格式的活動數據，消除人工抄表誤差並即時抓出空轉漏氣熱點。",
-    "flowchart_id": "dt_arch",
-    "layout": "實作表單與數位孿生即時碳排整合架構",
+    "metaphor": "H 型鋼表單演練就像「開餐廳的食材與水電成本拆帳」，把整廠水電、原料運費與廢棄物精準分攤到每一份餐點上。",
+    "industry": "鋼鐵與金屬加工廠執行客戶碳足跡盤查時，依此標準化匯入表作業流程，可大幅縮短跨部門蒐集電費、原料領用單與係數比對的時間。",
+    "flowchart_id": "u5_platform",
+    "layout": "產品碳足跡實作表單與平台係數檢核流程",
     "related_questions": [
       {
         "subj": "middle_115_1_2",
@@ -1089,7 +1020,7 @@ window.NETZERO_OVERVIEW_SLIDES = [
   }
 ];
 
-// 詳細說明模式 (Detailed Slides - 25 Slides)
+// 詳細說明模式 (Detailed Slides - 23 Slides)
 window.NETZERO_DETAILED_SLIDES = [
   {
     "chapter_id": 1,
@@ -1107,7 +1038,7 @@ window.NETZERO_DETAILED_SLIDES = [
     "metaphor": "就像一家餐廳：組織碳盤查是算出「整間店一年用掉多少水電瓦斯」，產品碳足跡則是算出「每一碗牛肉麵從牧場到上桌共消耗多少能量」。",
     "industry": "台灣出口導向製造業（如鋼鐵扣件、PCB 電路板）同時面臨環境部碳費盤查與歐盟/品牌客戶碳足跡要求，雙軌建置可共用電費、燃料與原物料底層數據，避免重複作業。",
     "flowchart_id": "exec_summary",
-    "layout": "五大單元與數位孿生整合全景流程圖",
+    "layout": "五大單元整合全景流程圖",
     "related_questions": [
       {
         "subj": "middle_115_1_1",
@@ -1133,19 +1064,19 @@ window.NETZERO_DETAILED_SLIDES = [
     "chapter_id": 1,
     "chapter_name": "第 1 章：全篇內容總結",
     "page_num": "2",
-    "title": "淨零標準生態系與數位減碳閉環",
-    "subtitle": "ISO 14064-1、ISO 14067、ISO 14068-1、CBAM 與數位孿生關聯",
-    "takeaway": "先盤查（14064-1 / 14067）、再查證（14064-3）、接著數位即時減碳，最後才以碳權抵換達成 ISO 14068-1 碳中和。",
+    "title": "淨零標準生態系與減碳查證閉環",
+    "subtitle": "ISO 14064-1、ISO 14067、ISO 14068-1 與 CBAM 關聯",
+    "takeaway": "先盤查（14064-1 / 14067）、再查證（14064-3）、執行熱點減碳，最後才以碳權抵換達成 ISO 14068-1 碳中和。",
     "details": [
       "<strong>標準家族互補</strong>：ISO 14064-1（組織）、14064-2（減量專案）、14067（產品足跡）皆須透過 ISO 14064-3 進行查證，並由符合 14065 的機構執行。",
       "<strong>碳中和路徑 (ISO 14068-1:2023)</strong>：強調「減量優先、抵換在後」，不可未減量就直接購買碳權宣稱碳中和。",
       "<strong>碳足跡紅線</strong>：ISO 14067 明確禁止使用碳抵換來扣減產品碳足跡數值，必須真實反映供應鏈與製程排放。",
-      "<strong>數位孿生賦能</strong>：透過 C# VS2026 擷取機電產線 PLC 遙測數據，將年度靜態盤查升級為秒級動態監測，精準找出節能與減碳熱點。"
+      "<strong>熱點減碳與查證</strong>：透過 ISO 50001、ESCO 節能與再生能源（CPPA / T-REC）降低實質排放，並維持完整佐證文件以通過第三方查證。"
     ],
-    "metaphor": "健康管理不能只靠買營養品（碳權抵換），必須先做全身健檢（盤查）、看營養標示（碳足跡）、由醫生複檢（查證），再戴上智慧手錶即時監測心率（數位孿生）。",
-    "industry": "高科技園區與精密機械廠導入智慧電錶與氣壓感測器串接 ERP/MES，不僅滿足 ISO 14064-1 查證的可追溯性要求，更能即時降低 10%–15% 待機能耗。",
+    "metaphor": "健康管理不能只靠買營養品（碳權抵換），必須先做全身健檢（盤查）、看營養標示（碳足跡）、由醫生複檢（查證），再搭配規律運動與飲食控制（實質減碳）。",
+    "industry": "高科技園區與精密機械廠導入智慧電錶串接能源管理系統，不僅滿足 ISO 14064-1 查證的可追溯性要求，更能即時降低 10%–15% 待機能耗。",
     "flowchart_id": "exec_summary",
-    "layout": "ISO 標準群與數位減碳閉環流程",
+    "layout": "ISO 標準群與減碳查證閉環流程",
     "related_questions": [
       {
         "subj": "middle_115_1_2",
@@ -1962,82 +1893,6 @@ window.NETZERO_DETAILED_SLIDES = [
         "id": 36,
         "label": "115年第二次初級 - 第二科 Q36",
         "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（PC…"
-      }
-    ]
-  },
-  {
-    "chapter_id": 7,
-    "chapter_name": "第 7 章：機電整合數位孿生專題",
-    "page_num": "24",
-    "title": "機電整合丙級二數位孿生架構 (C# VS2026)",
-    "subtitle": "串接 PLC 與感測器遙測（電力 / 氣壓流量 / 週期計數）實現產線碳排可視化",
-    "takeaway": "運用 C# (Visual Studio 2026) 建立機電整合丙級第二站數位孿生，將離線盤查升級為即時自動化數據採集。",
-    "details": [
-      "<strong>應用背景與開發環境</strong>：針對「機電整合丙級第二站」（含氣壓缸推料、分揀機構、直流/步進馬達與光電感測），於 <strong>Visual Studio 2026</strong> 使用 <strong>C# (.NET)</strong> 建置 2D/3D 數位孿生監控平台。",
-      "<strong>PLC 與感測器遙測採集</strong>：透過 Modbus TCP / OPC-UA / 序列埠即時讀取 PLC 暫存器與外掛感測器：包含<strong>電流電壓模組 (kW)</strong>、<strong>氣壓流量計 (L/min)</strong> 與<strong>光電計數器 (Cycle Count)</strong>。",
-      "<strong>物理與數位狀態同步</strong>：當實體機台執行夾取、推料或分揀動作時，C# 數位孿生同步更新氣壓缸行程、馬達轉速與工單狀態（運轉中 / 待機 / 異常）。",
-      "<strong>對接碳盤查痛點</strong>：取代傳統人工抄寫電錶與估計氣壓能耗的方式，自動留存帶時間戳記 (Timestamp) 的一級實測數據，直接滿足 ISO 14064-1 與 ISO 14067 查證可追溯性。"
-    ],
-    "metaphor": "傳統碳盤查是年底才去翻電費單「看結果」，而 C# 數位孿生就像幫機電設備裝上「運動手錶與行車紀錄器」，每推一次氣壓缸、每轉一圈馬達都即時記下能耗。",
-    "industry": "自動化產線與智慧工廠導入此架構後，可將空壓機漏氣、馬達空轉等隱形能源浪費即時視覺化，並自動彙整成符合環境部規範的每日/每批生產活動數據清冊。",
-    "flowchart_id": "dt_arch",
-    "layout": "C# VS2026 機電整合數位孿生系統架構圖",
-    "related_questions": [
-      {
-        "subj": "middle_115_1_1",
-        "id": 36,
-        "label": "115年第一次中級 - 第一科 Q36",
-        "preview": "未來的「智慧電網（Smart Grid）」與傳統電網相比，具備哪些顯著特徵？（複 選）"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 14,
-        "label": "115年第二次中級 - 第一科 Q14",
-        "preview": "某造紙廠已取得 ISO 50001 能源管理系統認證 2 年，同時受《氣候變遷因應法》 規管（2023 年起納入），…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時，需確保該 計畫可被…"
-      }
-    ]
-  },
-  {
-    "chapter_id": 7,
-    "chapter_name": "第 7 章：機電整合數位孿生專題",
-    "page_num": "25",
-    "title": "即時 Scope 2 碳排與單位產品 CFP 運算閉環",
-    "subtitle": "從電力/氣壓積分到每件工件碳足跡 (Unit CFP) 與節能異常預警",
-    "takeaway": "將即時 kWh 與等效氣動能耗乘以台電排碳係數，並除以週期計數 (Cycle Count)，即時產出單位產品碳足跡。",
-    "details": [
-      "<strong>即時能源積分公式</strong>：C# 背景採集執行緒 (100ms–1s) 累加馬達電能與氣動等效電能：<code>E_total = Σ(P_motor × Δt) + Σ(Q_air × k_comp × Δt)</code>。",
-      "<strong>Scope 2 即時計算</strong>：將累計耗電量乘上環境部/台電最新電力排碳係數 <code>EF_grid</code>（例如 0.494 kg CO2e/kWh），即時計算當前工單之 <code>CO2e_Scope2</code>。",
-      "<strong>單位產品 CFP 分攤</strong>：結合光電感測器回傳之合格週期數 <code>N_cycle</code> 與原料端鋼材/塑膠件係數，即時計算單件工件碳足跡：<code>Unit_CFP = (CO2e_Scope2 + CO2e_Material) ÷ N_cycle</code>。",
-      "<strong>智慧節能閉環</strong>：當 C# 系統偵測「待機狀態下氣壓流量異常偏高（管路漏氣）」或「單件碳排超過基準值」，立即於儀表板發出告警並輸出改善建議。"
-    ],
-    "metaphor": "就像電動車儀表板即時顯示「每公里消耗幾度電 (Wh/km)」，一旦發現胎壓不足（氣壓管路漏氣）導致能耗飆高，駕駛立刻就會收到提醒並進廠檢修。",
-    "industry": "智慧機械與精密零件廠可藉此自動生成每批訂單的「數位碳足跡標籤」，不僅能快速回應歐盟 CBAM 與品牌客戶的一級數據要求，更能透過即時預警降低 8%–15% 氣動系統電力成本。",
-    "flowchart_id": "dt_calc",
-    "layout": "即時 Scope 2 與單位產品 CFP 運算流程圖",
-    "related_questions": [
-      {
-        "subj": "middle_115_1_1",
-        "id": 12,
-        "label": "115年第一次中級 - 第一科 Q12",
-        "preview": "某企業導入 ISO 50001 能源管理系統後，設立年度能源使用基準為 500 千瓦時 （kWh）。若年度能源消耗量…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 14,
-        "label": "115年第一次中級 - 第一科 Q14",
-        "preview": "在智慧電網與智慧能源管理中，「需量反應（Demand Response, DR）」的主要目的 為何？"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 萬千瓦時（kWh），碳排放係數為…"
       }
     ]
   }
