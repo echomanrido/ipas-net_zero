@@ -32,10 +32,10 @@
       <div class="cs-hero-badge-row">
         <span class="cs-hero-badge">🤖 機電整合丙級實例 2 / 2</span>
         <span class="cs-hero-badge">第二站：顏色判別與加工裝配站</span>
-        <span class="cs-hero-badge">完整貫穿五大單元</span>
+        <span class="cs-hero-badge">完整貫穿五大單元・含 3 張圖解與完整手算</span>
       </div>
       <h1>機電整合丙級第二站（顏色判別與加工裝配）：從原料入站到平台匯入表</h1>
-      <p>針對「機電整合丙級第二站」（顏色光纖感測、分度圓盤步進馬達、夾緊／推料氣壓缸、鑽孔／裝配執行頭與不良品剔除），完整示範 ISO 14064-1 盤查、廢料與不良品分配原則、DQR 數據品質評分，以及環境部碳足跡匯入表對照與節拍最佳化。</p>
+      <p>針對「機電整合丙級第二站」（顏色光纖感測、分度圓盤步進馬達、夾緊／推料氣壓缸、鑽孔／裝配執行頭與不良品剔除），完整示範「報告邊界與製程流程圖 → 良品與不良品質量平衡手算 → 垂直查證與常見缺失 → DQR 半定量系譜矩陣 → 節拍與良率雙重減碳試算」。</p>
     </section>
 
     <section class="cs-kpi-grid">
@@ -46,23 +46,24 @@
       </div>
       <div class="cs-kpi-card">
         <div class="cs-kpi-label">年度類別 2 排放（2,000 hr）</div>
-        <div class="cs-kpi-value">1.21 tCO₂e</div>
+        <div class="cs-kpi-value">1,205 kgCO₂e</div>
         <div class="cs-kpi-note">2,440 kWh × 0.494 kgCO₂e/kWh</div>
       </div>
       <div class="cs-kpi-card">
         <div class="cs-kpi-label">宣告單位（1,000 件良品）</div>
         <div class="cs-kpi-value">2.48 kgCO₂e</div>
-        <div class="cs-kpi-note">含製程電力＋加工廢屑處理分攤</div>
+        <div class="cs-kpi-note">含 6% 不良品承擔之無效加工電力</div>
       </div>
       <div class="cs-kpi-card">
-        <div class="cs-kpi-label">不良率改善效益（6%→1%）</div>
+        <div class="cs-kpi-label">良率提升效益（6%→1%）</div>
         <div class="cs-kpi-value">-5.1% CFP</div>
-        <div class="cs-kpi-note">減少重複加工與廢料報廢排碳</div>
+        <div class="cs-kpi-note">同時節省原料採購與廢屑處理費</div>
       </div>
     </section>
 
+    <!-- 圖 1 -->
     <section class="cs-diagram-card">
-      <h2 class="cs-diagram-title">🗺️ 第二站顏色判別與加工裝配——全生命週期盤查流程圖</h2>
+      <h2 class="cs-diagram-title">🗺️ 圖 1：第二站顏色判別與加工裝配——全生命週期盤查流程圖</h2>
       <div class="cs-svg-wrap">
         <svg viewBox="0 0 920 215" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -116,6 +117,58 @@
       </div>
     </section>
 
+    <!-- 圖 2 + 圖 3 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">⚖️ 圖 2：第二站質量平衡（投入＝良品＋不良品）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18" y="62" width="120" height="74" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+            <text x="78" y="92" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="700">投入原料</text>
+            <text x="78" y="114" text-anchor="middle" fill="#0369a1" font-size="13" font-weight="700">1,064 件</text>
+
+            <line x1="138" y1="99" x2="178" y2="99" stroke="#4c1d95" stroke-width="2.2"/>
+            <rect x="178" y="54" width="110" height="90" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+            <text x="233" y="84" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="700">第二站加工</text>
+            <text x="233" y="106" text-anchor="middle" fill="#5b21b6" font-size="10.5">色彩判別＋鑽孔</text>
+            <text x="233" y="124" text-anchor="middle" fill="#5b21b6" font-size="10.5">1.22 kW 負載</text>
+
+            <line x1="288" y1="78" x2="322" y2="56" stroke="#059669" stroke-width="2.2"/>
+            <rect x="322" y="24" width="122" height="62" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+            <text x="383" y="50" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">合格良品</text>
+            <text x="383" y="70" text-anchor="middle" fill="#047857" font-size="12" font-weight="700">1,000 件 (94%)</text>
+
+            <line x1="288" y1="120" x2="322" y2="142" stroke="#e11d48" stroke-width="2.2"/>
+            <rect x="322" y="112" width="122" height="62" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+            <text x="383" y="138" text-anchor="middle" fill="#881337" font-size="12" font-weight="700">不良品剔除</text>
+            <text x="383" y="158" text-anchor="middle" fill="#be123c" font-size="12" font-weight="700">64 件 (6%)</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📉 圖 3：不良率對 1,000 件良品碳排影響</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg">
+            <text x="16" y="34" fill="#334155" font-size="12" font-weight="700">不良率 10%（需投入 1,111 件）</text>
+            <rect x="16" y="42" width="320" height="26" rx="5" fill="#e2e8f0"/>
+            <rect x="16" y="42" width="310" height="26" rx="5" fill="#e11d48"/>
+            <text x="344" y="60" fill="#881337" font-size="12" font-weight="700">2.82 kg</text>
+
+            <text x="16" y="98" fill="#334155" font-size="12" font-weight="700">不良率 6%（目前基準，投入 1,064 件）</text>
+            <rect x="16" y="106" width="320" height="26" rx="5" fill="#e2e8f0"/>
+            <rect x="16" y="106" width="272" height="26" rx="5" fill="#d97706"/>
+            <text x="344" y="124" fill="#78350f" font-size="12" font-weight="700">2.63 kg</text>
+
+            <text x="16" y="162" fill="#334155" font-size="12" font-weight="700">不良率 1%（改善目標，投入 1,010 件）</text>
+            <rect x="16" y="170" width="320" height="24" rx="5" fill="#e2e8f0"/>
+            <rect x="16" y="170" width="246" height="24" rx="5" fill="#059669"/>
+            <text x="344" y="187" fill="#065f46" font-size="12" font-weight="700">2.39 kg</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
     <article class="cs-step-card">
       <div class="cs-step-head">
         <h2 class="cs-step-title">Step 1：依「製程流程圖 5 步驟」繪製第二站邊界</h2>
@@ -126,25 +179,34 @@
 
     <article class="cs-step-card u2">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 2：關鍵計算——把「不良品」也算進質量平衡</h2>
+        <h2 class="cs-step-title">Step 2：關鍵手算——把「不良品」也算進質量平衡</h2>
         <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 對應：單元二 GHG Day 2（P.18–53）</a>
       </div>
-      <p>假設第二站投入 <code>1,060 件</code> 原料，產出 <code>1,000 件</code> 良品與 <code>60 件</code> 不良品（不良率 6%）：計算單件良品碳足跡時，<strong>整批加工耗用的電力與氣壓必須全數由 1,000 件良品分攤</strong>！因此每減少 1% 不良率，就等於直接減少 1% 無效排碳。</p>
+      <ol class="cs-walk-list">
+        <li><strong>需投入總件數</strong>：目標產出 1,000 件良品、不良率 6% → <code>1,000 ÷ (1 − 0.06) ＝ 1,064 件</code>。</li>
+        <li><strong>總加工時數</strong>：單件節拍 14 秒 → <code>1,064 × 14 ÷ 3,600 ＝ 4.138 小時</code>。</li>
+        <li><strong>製程電力碳排</strong>：<code>1.22 kW × 4.138 hr × 0.494 kgCO₂e/kWh ＝ 2.49 kgCO₂e</code>。</li>
+        <li><strong>不良品廢料處理</strong>：64 件報廢工件委外焚化／回收處理，假設 <code>0.002 kgCO₂e/件</code> → 增加 <code>0.13 kgCO₂e</code>，合計全數由 <strong>1,000 件良品</strong>分攤！</li>
+      </ol>
     </article>
 
     <article class="cs-step-card u3">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 3：內部查證——從電費單垂直追溯到機台分電錶</h2>
+        <h2 class="cs-step-title">Step 3：內部查證路徑與常見缺失剖析</h2>
         <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 對應：單元三 GHG Day 3（P.9–51）</a>
       </div>
-      <div class="cs-grid-2">
-        <div class="cs-box purple">
-          <h4>🔎 垂直查證路徑</h4>
-          台電總電費單 → 工場總分電盤 → 第二站獨立電錶（<code>2,440 kWh</code>）→ 對照 <code>1,000 件/批</code> 工單紀錄。
+      <div class="cs-mistake-grid">
+        <div class="cs-mistake-card">
+          <strong>❌ 缺失 1：分母用「投入件數」而非「合格良品數」</strong>
+          <div class="fix">✅ 修正：產品碳足跡必須對齊宣告單位（1,000 件良品），不得把報廢品算入合格產出分母而低估 CFP。</div>
         </div>
-        <div class="cs-box amber">
-          <h4>⚖️ 排除門檻判斷</h4>
-          若站內僅每年使用少許滑軌潤滑油（排放量 &lt; 0.5% 排除門檻），可文件化說明理由並於清冊備註，不可無故漏列。
+        <div class="cs-mistake-card">
+          <strong>❌ 缺失 2：漏列滑軌潤滑油與冷媒檢修紀錄</strong>
+          <div class="fix">✅ 修正：即使金額低或未達 0.5% 排除門檻，仍應將保養紀錄列入清冊備註，證明已完成完整性篩選。</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>❌ 缺失 3：垂直查證斷鏈（缺少分電錶抄表紀錄）</strong>
+          <div class="fix">✅ 修正：建立「台電總電費單 → 工場總盤 → 第二站分電錶 → 工單日誌」完整追溯鏈並保存 6 年。</div>
         </div>
       </div>
     </article>
@@ -157,29 +219,13 @@
       <div class="cs-table-wrap">
         <table class="cs-table">
           <thead>
-            <tr>
-              <th>項目</th>
-              <th>可靠性 Re</th>
-              <th>完整性 Co</th>
-              <th>時間相關 Ti</th>
-              <th>地理相關 Ge</th>
-              <th>技術相關 Te</th>
-              <th>品質等級</th>
-            </tr>
+            <tr><th>項目</th><th>可靠性 Re</th><th>完整性 Co</th><th>時間相關 Ti</th><th>地理相關 Ge</th><th>技術相關 Te</th><th>品質等級</th></tr>
           </thead>
           <tbody>
-            <tr>
-              <td>獨立電錶電力（一級實測）</td>
-              <td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>高品質（1.0）</td>
-            </tr>
-            <tr>
-              <td>氣壓等效電力（流量計推算）</td>
-              <td>2</td><td>2</td><td>1</td><td>1</td><td>2</td><td>高品質（1.6）</td>
-            </tr>
-            <tr>
-              <td>塑膠工件原料係數（平台公用）</td>
-              <td>2</td><td>2</td><td>3</td><td>1</td><td>2</td><td>基本品質（2.0）</td>
-            </tr>
+            <tr><td>獨立電錶電力（一級實測）</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td><strong>高品質（1.0）</strong></td></tr>
+            <tr><td>氣壓等效電力（流量計推算）</td><td>2</td><td>2</td><td>1</td><td>1</td><td>2</td><td><strong>高品質（1.6）</strong></td></tr>
+            <tr><td>塑膠工件原料係數（平台公用）</td><td>2</td><td>2</td><td>3</td><td>1</td><td>2</td><td><strong>基本品質（2.0）</strong></td></tr>
+            <tr><td>切屑焚化係數（文獻次級數據）</td><td>3</td><td>3</td><td>3</td><td>2</td><td>3</td><td><strong>基本品質（2.8）</strong></td></tr>
           </tbody>
         </table>
       </div>
@@ -205,12 +251,16 @@
         <div class="cs-calc-result" id="m2-result">計算中...</div>
       </div>
 
-      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（點擊直達刷題）</h3>
+      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（8 題完整對應，點擊直達刷題）</h3>
       <div class="cs-exam-links">
         <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=28" target="_blank">115-2 初級二 Q28｜數據品質管理原則檢核 ↗</a>
         <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=30" target="_blank">115-2 初級二 Q30｜ISO 14067 分配原則優先序 ↗</a>
         <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=27" target="_blank">115-3 初級二 Q27｜自廠係數可追溯性要求 ↗</a>
         <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=44" target="_blank">115-3 初級二 Q44｜伺服衝床 PCR 系統邊界 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=37" target="_blank">115-2 初級二 Q37｜CNS 14027 PCR 必備內容 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=29" target="_blank">115-3 初級二 Q29｜ISO 14067 CFP-PCR 規範 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=36" target="_blank">115-2 初級二 Q36｜CCC Code 與國內 PCR 查詢 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=35" target="_blank">115-3 初級二 Q35｜LCA 公開對外比較之關鍵性審查 ↗</a>
       </div>
     </article>
 
@@ -232,7 +282,7 @@
         var inputQty = 1000 / Math.max(0.1, (1 - defPct));
         var totalHrs = inputQty * cyc / 3600;
         var elecEm = 1.22 * totalHrs * 0.494;
-        var wasteEm = (inputQty - 1000) * 0.002; // 不良品廢料處理示意 kgCO2e
+        var wasteEm = (inputQty - 1000) * 0.002;
         var totalEm = elecEm + wasteEm;
         outEl.innerHTML =
           "<span>📦 需投入原料：" + Math.round(inputQty) + " 件</span>" +

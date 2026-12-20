@@ -32,37 +32,38 @@
       <div class="cs-hero-badge-row">
         <span class="cs-hero-badge">🤖 機電整合丙級實例 1 / 2</span>
         <span class="cs-hero-badge">第一站：形狀判別與分揀站</span>
-        <span class="cs-hero-badge">完整貫穿五大單元</span>
+        <span class="cs-hero-badge">完整貫穿五大單元・含 3 張圖解與完整手算</span>
       </div>
       <h1>機電整合丙級第一站（形狀判別與分揀）：從單機量測到單件工件碳足跡</h1>
-      <p>把技檢「機電整合丙級第一站」當成一座小型自動化產線單元（供料氣壓缸＋輸送帶直流馬達＋光電／電感形狀感測器＋PLC＋空壓機），完整示範如何將機電實作轉換為符合 <strong>ISO 14064-1</strong> 與 <strong>ISO 14067</strong> 的盤查數據與節能改善方案。</p>
+      <p>把技檢「機電整合丙級第一站」當成一座小型自動化產線單元（供料氣壓缸＋輸送帶直流馬達＋光電／電感形狀感測器＋PLC＋共用空壓機），完整示範「單站邊界切割 → 鉤錶與氣壓流量計量化 → PLC 交叉查證 → 100 件分揀 CFP 手算 → 氣壓抓漏與降壓 ISO 50001 改善路線圖」。</p>
     </section>
 
     <section class="cs-kpi-grid">
       <div class="cs-kpi-card">
         <div class="cs-kpi-label">單站運作功率（含等效空壓）</div>
         <div class="cs-kpi-value">0.85 kW</div>
-        <div class="cs-kpi-note">空壓機等效耗電佔 70%（最大熱點）</div>
+        <div class="cs-kpi-note">空壓機等效耗電佔 70.6%（最大熱點）</div>
       </div>
       <div class="cs-kpi-card">
         <div class="cs-kpi-label">年度類別 2 排放（2,000 hr）</div>
-        <div class="cs-kpi-value">0.84 tCO₂e</div>
+        <div class="cs-kpi-value">839.8 kgCO₂e</div>
         <div class="cs-kpi-note">1,700 kWh × 0.494 kgCO₂e/kWh</div>
       </div>
       <div class="cs-kpi-card">
         <div class="cs-kpi-label">功能單位（100 件分揀）</div>
-        <div class="cs-kpi-value">0.12 kgCO₂e</div>
-        <div class="cs-kpi-note">僅製程電力分攤（不含工件原料）</div>
+        <div class="cs-kpi-value">0.117 kgCO₂e</div>
+        <div class="cs-kpi-note">僅製程電力分攤（週期 10 秒/件）</div>
       </div>
       <div class="cs-kpi-card">
-        <div class="cs-kpi-label">抓漏減碳效益</div>
+        <div class="cs-kpi-label">抓漏＋降壓節能潛力</div>
         <div class="cs-kpi-value">-24% kWh</div>
-        <div class="cs-kpi-note">修復氣壓管路微漏＋待機卸載</div>
+        <div class="cs-kpi-note">修復接頭微漏＋6→5 bar 降壓</div>
       </div>
     </section>
 
+    <!-- 圖 1 -->
     <section class="cs-diagram-card">
-      <h2 class="cs-diagram-title">🗺️ 第一站形狀判別與分揀——碳盤查與能源流向圖</h2>
+      <h2 class="cs-diagram-title">🗺️ 圖 1：第一站形狀判別與分揀——碳盤查與能源流向圖</h2>
       <div class="cs-svg-wrap">
         <svg viewBox="0 0 920 215" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -116,81 +117,129 @@
       </div>
     </section>
 
+    <!-- 圖 2 + 圖 3 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📊 圖 2：第一站各元件年碳排佔比（839.8 kgCO₂e）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg">
+            <text x="16" y="34" fill="#334155" font-size="12" font-weight="700">氣壓缸分攤空壓機電力（含微漏）</text>
+            <rect x="16" y="42" width="320" height="26" rx="5" fill="#e2e8f0"/>
+            <rect x="16" y="42" width="226" height="26" rx="5" fill="#e11d48"/>
+            <text x="344" y="60" fill="#881337" font-size="12" font-weight="700">592.8 kg (70.6%)</text>
+
+            <text x="16" y="98" fill="#334155" font-size="12" font-weight="700">輸送帶直流馬達＋電磁閥線圈</text>
+            <rect x="16" y="106" width="320" height="26" rx="5" fill="#e2e8f0"/>
+            <rect x="16" y="106" width="64" height="26" rx="5" fill="#0284c7"/>
+            <text x="344" y="124" fill="#0c4a6e" font-size="12" font-weight="700">168.0 kg (20.0%)</text>
+
+            <text x="16" y="162" fill="#334155" font-size="12" font-weight="700">PLC 主機＋IO＋光電/電感感測器</text>
+            <rect x="16" y="170" width="320" height="24" rx="5" fill="#e2e8f0"/>
+            <rect x="16" y="170" width="30" height="24" rx="5" fill="#059669"/>
+            <text x="344" y="187" fill="#065f46" font-size="12" font-weight="700">79.0 kg (9.4%)</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔧 圖 3：第一站物理邊界與量測點配置圖</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="16" width="432" height="168" rx="12" fill="none" stroke="#6d28d9" stroke-width="2" stroke-dasharray="6,4"/>
+            <text x="26" y="34" fill="#4c1d95" font-size="11" font-weight="700">ISO 14064-1 第一站盤查邊界</text>
+
+            <rect x="30" y="50" width="118" height="58" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="89" y="75" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="700">電箱輸入端</text>
+            <text x="89" y="94" text-anchor="middle" fill="#0369a1" font-size="10">⚡ 鉤錶/分電錶</text>
+
+            <rect x="171" y="50" width="118" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="230" y="75" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="700">PLC＋輸送帶</text>
+            <text x="230" y="94" text-anchor="middle" fill="#047857" font-size="10">📊 週期計數 C0</text>
+
+            <rect x="312" y="50" width="118" height="58" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="371" y="75" text-anchor="middle" fill="#881337" font-size="11.5" font-weight="700">FRL 三點組合</text>
+            <text x="371" y="94" text-anchor="middle" fill="#be123c" font-size="10">💨 氣壓流量計</text>
+
+            <rect x="95" y="124" width="270" height="44" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="230" y="143" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="700">輸出功能單位：100 件分揀完成</text>
+            <text x="230" y="160" text-anchor="middle" fill="#92400e" font-size="10">圓柱 / 方形分流 → 計入工單與時間戳記</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
     <article class="cs-step-card">
       <div class="cs-step-head">
         <h2 class="cs-step-title">Step 1：劃定訓練工場內「第一站」邊界與共用空壓機切割</h2>
         <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 對應：單元一 GHG Day 1（P.76–130）</a>
       </div>
-      <p>實習工場往往一台中央空壓機同時供應 6–10 組檢定機台。依 ISO 14064-1 邊界原則，不能把整台空壓機的電費全算在第一站頭上！應在第一站的氣壓三點組合（FRL）前端加裝氣壓流量計，按「<strong>第一站實際耗氣量 ÷ 全場總耗氣量</strong>」分攤空壓機電力排放。</p>
+      <p>實習工場往往一台中央空壓機同時供應 6–10 組檢定機台。依 ISO 14064-1 邊界原則，不能把整台空壓機電費全算在第一站頭上！應在第一站氣壓三點組合（FRL）前端加裝氣壓流量計，按「<strong>第一站實際耗氣量 ÷ 全場總耗氣量</strong>」分攤空壓機電力排放。</p>
     </article>
 
     <article class="cs-step-card u2">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 2：第一站各元件耗電與等效碳排量化</h2>
+        <h2 class="cs-step-title">Step 2：元件耗電量化表與氣動等效電能手算</h2>
         <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 對應：單元二 GHG Day 2（P.18–36）</a>
       </div>
       <div class="cs-table-wrap">
         <table class="cs-table">
           <thead>
-            <tr>
-              <th>機電元件</th>
-              <th>平均功率 / 換算</th>
-              <th>年度運轉 2,000 小時耗電</th>
-              <th>年碳排 (kgCO₂e)</th>
-            </tr>
+            <tr><th>機電元件</th><th>平均功率 / 換算</th><th>年度運轉 2,000 小時耗電</th><th>年碳排 (kgCO₂e)</th></tr>
           </thead>
           <tbody>
-            <tr>
-              <td>PLC 主機＋IO＋感測器（光電/電感/磁簧）</td>
-              <td>0.08 kW（實測直流電源輸入）</td>
-              <td>160 kWh</td>
-              <td>79.0</td>
-            </tr>
-            <tr>
-              <td>輸送帶直流馬達＋電磁閥線圈</td>
-              <td>0.17 kW（運轉率 80%）</td>
-              <td>340 kWh</td>
-              <td>168.0</td>
-            </tr>
-            <tr>
-              <td>供料與推料氣壓缸（分攤空壓機電力）</td>
-              <td>0.60 kW 等效（含管路洩漏）</td>
-              <td>1,200 kWh</td>
-              <td>592.8</td>
-            </tr>
-            <tr class="total-row">
-              <td colspan="2">第一站合計（類別 2 外購電力）</td>
-              <td>1,700 kWh</td>
-              <td>839.8 kgCO₂e</td>
-            </tr>
+            <tr><td>PLC 主機＋IO＋感測器（光電/電感/磁簧）</td><td>0.08 kW（實測直流電源輸入）</td><td>160 kWh</td><td>79.0</td></tr>
+            <tr><td>輸送帶直流馬達＋電磁閥線圈</td><td>0.17 kW（運轉率 80%）</td><td>340 kWh</td><td>168.0</td></tr>
+            <tr><td>供料與推料氣壓缸（分攤空壓機電力）</td><td>0.60 kW 等效（含管路洩漏）</td><td>1,200 kWh</td><td>592.8</td></tr>
+            <tr class="total-row"><td colspan="2">第一站合計（類別 2 外購電力）</td><td>1,700 kWh</td><td>839.8 kgCO₂e</td></tr>
           </tbody>
         </table>
+      </div>
+      <div class="cs-box blue" style="margin-top: 12px;">
+        <h4>✏️ 逐步手算示範：為什麼空壓機耗氣要折算 kWh？</h4>
+        <ol class="cs-walk-list">
+          <li><strong>量測氣壓流量</strong>：假設單站動作＋微漏平均耗氣 <code>60 L/min</code>（<code>0.06 m³/min</code>）。</li>
+          <li><strong>套用空壓機比功率</strong>：小型往復/螺旋空壓機約需 <code>0.10 kWh / m³ 壓縮空氣</code>（視壓力與效率而定）。</li>
+          <li><strong>計算等效功率</strong>：<code>0.06 × 60 (min/hr) × 0.10 ≒ 0.36–0.60 kW</code>（含管路洩漏與卸載空轉損耗）。</li>
+        </ol>
       </div>
     </article>
 
     <article class="cs-step-card u3">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 3：內部查證——用 PLC 計數器交叉驗證活動數據</h2>
+        <h2 class="cs-step-title">Step 3：內部查證——用 PLC 計數器交叉驗證與常見缺失</h2>
         <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 對應：單元三 GHG Day 3（P.17–48）</a>
       </div>
-      <p>在進行水平查證時，查核員把「<strong>PLC 內建的計數器（分揀完成總件數）</strong>」與「<strong>班級實習日誌（上機時數）</strong>」做交叉比對；如果待機時數很長但氣壓缸沒動作、氣壓流量計卻持續顯示有流量，就代表存在<strong>氣壓管路漏氣</strong>，這正是數據分析能抓出的節能異常！</p>
+      <div class="cs-mistake-grid">
+        <div class="cs-mistake-card">
+          <strong>❌ 缺失 1：待機不動作卻仍維持高耗氣</strong>
+          <div class="fix">✅ 查證發現：流量計在待機時仍有 12 L/min 讀值 → 代表快插接頭或電磁閥排氣口有微漏，立刻列為矯正改善項！</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>❌ 缺失 2：量測鉤錶未保留校驗報告</strong>
+          <div class="fix">✅ 修正：量測儀器須有年度校正貼紙或校驗紀錄，以符合 ISO 14064-1 準確性與可追溯性要求。</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>❌ 缺失 3：共用電費直接平均除以台數</strong>
+          <div class="fix">✅ 修正：不同站別馬達與氣壓缸負載不同，應依實測功率與運轉時數加權分攤。</div>
+        </div>
+      </div>
     </article>
 
     <article class="cs-step-card u4">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 4：計算「每 100 件分揀工件」單位碳足跡（CFP）</h2>
+        <h2 class="cs-step-title">Step 4：計算「每 100 件分揀工件」單位碳足跡與 DQR 評分</h2>
         <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 對應：單元四 CFP Day 1（P.14–198）</a>
       </div>
-      <p>設定功能單位為「<strong>完成 100 件圓柱／方形工件判別與分揀</strong>」。若平均每件循環週期為 <code>10 秒</code>，100 件需耗時 <code>1,000 秒 ＝ 0.278 小時</code>。依時間比例分攤製程電力：<code>0.85 kW × 0.278 hr × 0.494 kgCO₂e/kWh ≒ 0.117 kgCO₂e / 100 件</code>。若要含工件本體，須另加鋁合金與塑膠工件原料端係數。</p>
+      <p>設定功能單位為「<strong>完成 100 件圓柱／方形工件判別與分揀</strong>」。單件週期 <code>10 秒</code> → 100 件耗時 <code>1,000 秒 ＝ 0.278 hr</code> → <code>0.85 kW × 0.278 hr × 0.494 kgCO₂e/kWh ＝ 0.117 kgCO₂e / 100 件</code>。因為採用實測分電錶與 PLC 計數器，DQR 數據品質達 <strong>高品質（1.2）</strong>！</p>
     </article>
 
     <article class="cs-step-card u5">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 5：互動試算——調降空壓系統壓力與修復漏氣</h2>
+        <h2 class="cs-step-title">Step 5：ISO 50001 節能改善路線圖與互動試算器</h2>
         <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 對應：單元五 CFP Day 2（P.1–41）</a>
       </div>
       <div class="cs-box green">
-        <h4>🧮 即時試算：第一站空壓節能改善效果（經驗法則：氣壓每降 1 bar 可省約 6%–8% 空壓電耗）</h4>
+        <h4>🧮 即時試算：第一站空壓節能改善效果（經驗法則：氣壓每降 1 bar 可省約 7% 空壓電耗）</h4>
         <div class="cs-calc-grid">
           <div class="cs-calc-field">
             <label for="m1-cycle">單件分揀週期（秒/件）</label>
@@ -208,12 +257,16 @@
         <div class="cs-calc-result" id="m1-result">計算中...</div>
       </div>
 
-      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（點擊直達刷題）</h3>
+      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（8 題完整對應，點擊直達刷題）</h3>
       <div class="cs-exam-links">
         <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=12" target="_blank">115-1 中級一 Q12｜ISO 50001 能源基準計算 ↗</a>
         <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=17" target="_blank">115-1 中級一 Q17｜能源盤查 vs 碳盤查差異 ↗</a>
         <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=24" target="_blank">115-1 中級一 Q24｜能源改善行動計畫驗證 ↗</a>
         <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=43" target="_blank">115-3 初級二 Q43｜製程流程圖完整性避免錯漏 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_2_1&q=14" target="_blank">115-2 中級一 Q14｜ISO 50001 與氣候法規整合 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=36" target="_blank">115-1 中級一 Q36｜智慧電網顯著特徵 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=7" target="_blank">115-2 初級二 Q7｜盤查六步驟作業流程 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=27" target="_blank">115-3 初級二 Q27｜自廠係數可追溯性 ↗</a>
       </div>
     </article>
 

@@ -486,3 +486,69 @@ code {
   .cs-hero { padding: 20px 18px; }
   .cs-step-card { padding: 16px; }
 }
+
+/* Rich Visual & Walkthrough Additions */
+.cs-svg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.cs-svg-grid .cs-diagram-card {
+  margin-bottom: 0;
+}
+
+.cs-svg-wrap.compact svg {
+  min-width: 340px;
+}
+
+.cs-walk-list {
+  margin: 10px 0 0;
+  padding-left: 20px;
+}
+
+.cs-walk-list li {
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.cs-walk-list li strong {
+  color: var(--text-main);
+}
+
+.cs-mistake-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.cs-mistake-card {
+  background: var(--accent-rose-bg);
+  border: 1px solid rgba(225, 29, 72, 0.3);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.89rem;
+}
+
+.cs-mistake-card .fix {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(225, 29, 72, 0.3);
+  color: var(--text-main);
+}
+
+.cs-roadmap-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  margin-right: 4px;
+}
+
+.cs-roadmap-tag.short { background: var(--primary-light); color: var(--primary); }
+.cs-roadmap-tag.mid { background: var(--accent-blue-bg); color: var(--accent-blue); }
+.cs-roadmap-tag.long { background: var(--accent-purple-bg); color: var(--accent-purple); }
+
