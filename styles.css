@@ -1881,7 +1881,35 @@ div[style*="border-left: 4px solid #8e44ad"] ul li::before {
 /* =================================================== */
 @media (max-width: 768px) {
     html, body {
-        overflow-x: hidden;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    .app-container {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .ext-portal-box,
+    .ext-card-link,
+    .question-card,
+    .card,
+    .subject-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        padding: 1rem !important;
+    }
+
+    .ext-portal-box *,
+    .landing-panel * {
+        max-width: 100%;
+        overflow-wrap: anywhere;
     }
 
     header {

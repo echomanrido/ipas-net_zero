@@ -483,7 +483,6 @@ code {
 }
 
 @media (max-width: 720px) {
-  html, body { overflow-x: hidden; }
   .cs-topbar {
     position: static;
   }
