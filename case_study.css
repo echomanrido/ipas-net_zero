@@ -747,4 +747,172 @@ code {
 .cs-status-pill.warn { background: var(--accent-amber-bg); color: var(--accent-amber); }
 .cs-status-pill.fail { background: var(--accent-rose-bg); color: var(--accent-rose); }
 
+/* Dedicated Audit Focus Callout Box (另一框框圈出稽查重點) */
+.cs-audit-box {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--accent-rose-bg);
+  border: 2px dashed rgba(225, 29, 72, 0.55);
+  box-shadow: 0 3px 10px rgba(225, 29, 72, 0.08);
+  font-size: 0.91rem;
+  color: var(--text-main);
+}
+
+.cs-audit-box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed rgba(225, 29, 72, 0.35);
+}
+
+.cs-audit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #e11d48;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  letter-spacing: 0.02em;
+}
+
+.cs-audit-sub {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-rose);
+}
+
+.cs-audit-box ul {
+  margin: 4px 0 0;
+  padding-left: 1.25rem;
+}
+
+.cs-audit-box li {
+  margin-bottom: 5px;
+  line-height: 1.55;
+}
+
+.cs-clause-box {
+  margin-top: 10px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-blue);
+  font-size: 0.92rem;
+}
+
+.cs-clause-box h4 {
+  margin: 0 0 6px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--accent-blue);
+}
+
+.cs-quote-doc {
+  margin-top: 12px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--bg-soft);
+  border: 2px solid var(--primary-border);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+
+/* Dedicated Audit Focus Box (稽查重點獨立框框) */
+.cs-audit-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--accent-rose-bg);
+  border: 2px dashed rgba(225, 29, 72, 0.55);
+  border-left: 6px solid var(--accent-rose);
+  font-size: 0.91rem;
+  color: var(--text-main);
+}
+
+.cs-audit-box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--accent-rose);
+}
+
+.cs-audit-tag {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: var(--accent-rose);
+  color: #ffffff;
+}
+
+.cs-audit-list {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.cs-audit-list li {
+  margin-bottom: 5px;
+  line-height: 1.55;
+}
+
+/* Clause Explanation Box */
+.cs-clause-box {
+  margin-top: 10px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-blue);
+  font-size: 0.92rem;
+}
+
+.cs-clause-box h4 {
+  margin: 0 0 6px;
+  font-size: 0.93rem;
+  font-weight: 800;
+  color: var(--accent-blue);
+}
+
+.cs-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.cs-qa-item {
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-top: 10px;
+}
+
+.cs-qa-q {
+  font-weight: 800;
+  color: var(--accent-rose);
+  margin-bottom: 4px;
+}
+
+.cs-qa-a {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+
 

@@ -65,6 +65,8 @@
                 <a href="iso_lead_verifier.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #6d28d9; font-weight: 700;">🎓 主導查證員</a>
                 <a href="iso_internal_audit.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #059669; font-weight: 700;">🔍 內稽重點</a>
                 <a href="iso_external_audit.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #0284c7; font-weight: 700;">🏢 外稽重點</a>
+                <a href="report_ghg_sample.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #047857; font-weight: 700;">📄 碳盤查報告書</a>
+                <a href="report_cfp_sample.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #0369a1; font-weight: 700;">📋 碳足跡報告書</a>
                 <a href="case_life_cafe.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #059669; font-weight: 700;">🧋 生活1:手搖飲店</a>
                 <a href="case_life_home.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #059669; font-weight: 700;">🏡 生活2:家庭碳帳本</a>
                 <a href="case_ind_steel.html" class="btn btn-secondary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; color: #0284c7; font-weight: 700;">🏗️ 工業1:H型鋼廠</a>
@@ -307,6 +309,201 @@
                                 </div>
                                 <span style="font-size: 0.75rem; color: #a7f3d0;">支援背題模式 • 錯題篩選 • 互動式碳費試算與公式圖解</span>
                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 淨零課程・ISO 標準・查證與報告書實例專區 -->
+                <div style="width: 100%; margin: 0 0 2rem 0;">
+                    <style>
+                        .iso-hub-box {
+                            background: linear-gradient(135deg, #062c2b 0%, #0a3642 52%, #13223e 100%);
+                            border: 1.5px solid rgba(52, 211, 153, 0.55);
+                            border-radius: 20px;
+                            padding: 1.4rem 1.65rem;
+                            box-shadow: 0 16px 36px rgba(2, 6, 23, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+                            color: #f8fafc;
+                            position: relative;
+                            overflow: hidden;
+                            text-align: left;
+                        }
+                        .iso-hub-box::before {
+                            content: '';
+                            position: absolute;
+                            top: 0; left: 0; right: 0; height: 3px;
+                            background: linear-gradient(90deg, #10b981, #06b6d4, #6366f1, #f59e0b);
+                        }
+                        .iso-hub-hdr {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            flex-wrap: wrap;
+                            gap: 0.85rem;
+                            margin-bottom: 1.15rem;
+                        }
+                        .iso-hub-grid {
+                            display: grid;
+                            grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+                            gap: 0.95rem;
+                            width: 100%;
+                        }
+                        .iso-hub-card {
+                            background: linear-gradient(145deg, rgba(15, 35, 56, 0.9) 0%, rgba(18, 48, 68, 0.92) 100%);
+                            border: 1.5px solid rgba(52, 211, 153, 0.32);
+                            border-radius: 14px;
+                            padding: 1rem 1.1rem;
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: space-between;
+                            gap: 0.55rem;
+                            text-decoration: none;
+                            color: inherit;
+                            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+                            box-shadow: 0 4px 14px rgba(2, 6, 23, 0.28);
+                        }
+                        .iso-hub-card:hover {
+                            transform: translateY(-3px);
+                            border-color: #34d399;
+                            box-shadow: 0 10px 24px rgba(2, 6, 23, 0.45), 0 0 18px rgba(16, 185, 129, 0.28);
+                        }
+                        .iso-hub-card.accent-blue { border-color: rgba(56, 189, 248, 0.38); }
+                        .iso-hub-card.accent-blue:hover { border-color: #38bdf8; box-shadow: 0 10px 24px rgba(2, 6, 23, 0.45), 0 0 18px rgba(56, 189, 248, 0.28); }
+                        .iso-hub-card.accent-purple { border-color: rgba(167, 139, 250, 0.38); }
+                        .iso-hub-card.accent-purple:hover { border-color: #a78bfa; box-shadow: 0 10px 24px rgba(2, 6, 23, 0.45), 0 0 18px rgba(167, 139, 250, 0.28); }
+                        .iso-hub-card.accent-amber { border-color: rgba(251, 191, 36, 0.42); }
+                        .iso-hub-card.accent-amber:hover { border-color: #fbbf24; box-shadow: 0 10px 24px rgba(2, 6, 23, 0.45), 0 0 18px rgba(251, 191, 36, 0.28); }
+                        .iso-hub-card-top {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            gap: 0.5rem;
+                        }
+                        .iso-hub-title {
+                            font-size: 1rem;
+                            font-weight: 800;
+                            color: #ffffff;
+                            display: inline-flex;
+                            align-items: center;
+                            gap: 0.4rem;
+                        }
+                        .iso-hub-tag {
+                            font-size: 0.7rem;
+                            font-weight: 800;
+                            padding: 2px 8px;
+                            border-radius: 999px;
+                            white-space: nowrap;
+                            background: rgba(16, 185, 129, 0.2);
+                            border: 1px solid rgba(52, 211, 153, 0.5);
+                            color: #a7f3d0;
+                        }
+                        .iso-hub-tag.blue { background: rgba(14, 165, 233, 0.2); border-color: rgba(56, 189, 248, 0.5); color: #bae6fd; }
+                        .iso-hub-tag.purple { background: rgba(139, 92, 246, 0.22); border-color: rgba(167, 139, 250, 0.55); color: #ddd6fe; }
+                        .iso-hub-tag.amber { background: rgba(245, 158, 11, 0.22); border-color: rgba(251, 191, 36, 0.55); color: #fde68a; }
+                        .iso-hub-desc {
+                            font-size: 0.82rem;
+                            color: #cbd5e1;
+                            line-height: 1.5;
+                        }
+                        .iso-hub-foot {
+                            display: flex;
+                            justify-content: flex-end;
+                            font-size: 0.76rem;
+                            font-weight: 700;
+                            color: #6ee7b7;
+                        }
+                        .iso-hub-card.accent-blue .iso-hub-foot { color: #7dd3fc; }
+                        .iso-hub-card.accent-purple .iso-hub-foot { color: #c4b5fd; }
+                        .iso-hub-card.accent-amber .iso-hub-foot { color: #fcd34d; }
+                    </style>
+
+                    <div class="iso-hub-box">
+                        <div class="iso-hub-hdr">
+                            <div>
+                                <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 3px;">
+                                    <span style="font-size: 1.18rem; font-weight: 800; color: #ffffff;">🧭 ISO 標準・內外稽查證與報告書實例專區</span>
+                                    <span style="background: rgba(16, 185, 129, 0.25); border: 1px solid #34d399; color: #a7f3d0; font-size: 0.74rem; font-weight: 800; padding: 2px 9px; border-radius: 999px;">實戰導航</span>
+                                </div>
+                                <div style="font-size: 0.85rem; color: #cbd5e1;">從 ISO 條文圖解、主導查證員與內外稽核重點，一路串聯到完整碳盤查／碳足跡報告書實例</div>
+                            </div>
+                        </div>
+
+                        <div class="iso-hub-grid">
+                            <a href="iso_14064_1.html" class="iso-hub-card">
+                                <div>
+                                    <div class="iso-hub-card-top">
+                                        <span class="iso-hub-title">📘 ISO 14064-1</span>
+                                        <span class="iso-hub-tag">組織盤查</span>
+                                    </div>
+                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">第 1～10 章全條文圖解指南，單一企業範例貫通組織邊界與六大類別。</div>
+                                </div>
+                                <div class="iso-hub-foot">閱讀條文 ➔</div>
+                            </a>
+
+                            <a href="iso_14067.html" class="iso-hub-card accent-blue">
+                                <div>
+                                    <div class="iso-hub-card-top">
+                                        <span class="iso-hub-title">📗 ISO 14067</span>
+                                        <span class="iso-hub-tag blue">產品碳足跡</span>
+                                    </div>
+                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">LCA 五階段邊界、PCR 規則、數據品質 DQR 與 7.3 條分開揭露規範。</div>
+                                </div>
+                                <div class="iso-hub-foot">閱讀條文 ➔</div>
+                            </a>
+
+                            <a href="iso_lead_verifier.html" class="iso-hub-card accent-purple">
+                                <div>
+                                    <div class="iso-hub-card-top">
+                                        <span class="iso-hub-title">🎓 主導查證員</span>
+                                        <span class="iso-hub-tag purple">ISO 14064-3</span>
+                                    </div>
+                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">查證規劃、實質性門檻（5%）、風險評估、抽樣策略與保證等級判定。</div>
+                                </div>
+                                <div class="iso-hub-foot">進入攻略 ➔</div>
+                            </a>
+
+                            <a href="iso_internal_audit.html" class="iso-hub-card">
+                                <div>
+                                    <div class="iso-hub-card-top">
+                                        <span class="iso-hub-title">🔍 內稽重點</span>
+                                        <span class="iso-hub-tag">內部稽核</span>
+                                    </div>
+                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">盤查清冊自檢、活動數據溯源、係數版本與常見內部不符合事項排查。</div>
+                                </div>
+                                <div class="iso-hub-foot">查看重點 ➔</div>
+                            </a>
+
+                            <a href="iso_external_audit.html" class="iso-hub-card accent-blue">
+                                <div>
+                                    <div class="iso-hub-card-top">
+                                        <span class="iso-hub-title">🏢 外稽重點</span>
+                                        <span class="iso-hub-tag blue">外部查證</span>
+                                    </div>
+                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">第三方查證機構書審與現場訪談流程、CAR 矯正回覆與聲明書取得。</div>
+                                </div>
+                                <div class="iso-hub-foot">查看重點 ➔</div>
+                            </a>
+
+                            <a href="report_ghg_sample.html" class="iso-hub-card accent-amber">
+                                <div>
+                                    <div class="iso-hub-card-top">
+                                        <span class="iso-hub-title">📄 碳盤查報告書</span>
+                                        <span class="iso-hub-tag amber">完整實例</span>
+                                    </div>
+                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">綠鋁科技 2024 年度完整 7 章報告書實例：含逐項計算表、重大性與減碳計畫。</div>
+                                </div>
+                                <div class="iso-hub-foot">開啟實例 ➔</div>
+                            </a>
+
+                            <a href="report_cfp_sample.html" class="iso-hub-card accent-amber">
+                                <div>
+                                    <div class="iso-hub-card-top">
+                                        <span class="iso-hub-title">📋 碳足跡報告書</span>
+                                        <span class="iso-hub-tag amber">完整實例</span>
+                                    </div>
+                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">6061 鋁合金自行車車架 B2C 完整研究報告：含 LCI 計算、DQR 與敏感度分析。</div>
+                                </div>
+                                <div class="iso-hub-foot">開啟實例 ➔</div>
+                            </a>
                         </div>
                     </div>
                 </div>

@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ISO 14064-1 & ISO 14067 內稽重點全攻略｜淨零碳規劃管理師</title>
+  <title>ISO 14064-1 & ISO 14067 內稽重點全攻略｜查檢手法與缺失實例</title>
   <link rel="stylesheet" href="case_study.css">
 </head>
 <body>
   <header class="cs-topbar">
     <div class="cs-topbar-inner">
-      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">ISO</span><span>查證實戰攻略</span></a>
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">IA</span><span>內稽重點全攻略</span></a>
       <nav class="cs-nav-links">
         <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
         <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
@@ -17,6 +17,8 @@
         <a class="cs-nav-link" href="iso_lead_verifier.html">🎓 主導查證員</a>
         <a class="cs-nav-link active" href="iso_internal_audit.html">🔍 內稽重點</a>
         <a class="cs-nav-link" href="iso_external_audit.html">🏢 外稽重點</a>
+        <a class="cs-nav-link" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <a class="cs-nav-link" href="report_cfp_sample.html">📋 碳足跡報告書</a>
         <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
       </nav>
     </div>
@@ -25,69 +27,166 @@
   <main class="cs-container">
     <section class="cs-hero life">
       <div class="cs-hero-badge-row">
-        <span class="cs-hero-badge">🔍 第一方查證（內部稽核）</span>
+        <span class="cs-hero-badge">🔍 第一方查證（內部稽核）實戰手冊</span>
         <span class="cs-hero-badge">ISO 14064-1:2018 × ISO 14067:2018</span>
-        <span class="cs-hero-badge">對應單元三 Day 3（P.5–122）</span>
+        <span class="cs-hero-badge">外稽前自我抓漏防線</span>
       </div>
       <h1>ISO 14064-1 &amp; ISO 14067 內部稽核（內稽）重點全攻略</h1>
-      <p>內稽是在外部第三方查證前「<strong>自己先抓漏</strong>」的關鍵防線！一次掌握 0.5%/3%/5% 三大定量門檻、垂直 vs 水平查證技巧、四種測試方法、三類證據與兩大標準專屬內稽查檢表。</p>
+      <p>內部稽核是企業迎接第三方查證前「<strong>自己先抓漏、先修錯</strong>」的關鍵演練！本頁完整整理 <strong>0.5% / 3% / 5% 三大定量門檻</strong>、<strong>垂直追溯 vs 水平比對</strong>雙軸稽核手法、<strong>4 種測試方法 × 3 類客觀證據</strong>、現場高頻 8 大地雷缺失實例，以及開立矯正預防單（CAR）標準寫法！</p>
     </section>
 
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">單一排除門檻</div><div class="cs-kpi-value">0.5%</div><div class="cs-kpi-note">低於 0.5% 可評估排除，累計須 &lt; 5%</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">基準年重算門檻</div><div class="cs-kpi-value">3% – 5%</div><div class="cs-kpi-note">結構或方法變更達顯著門檻須重算</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">實質性紅線門檻</div><div class="cs-kpi-value">5%</div><div class="cs-kpi-note">總誤差超過 5% 即屬重大不實表達</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">內稽黃金原則</div><div class="cs-kpi-value">獨立公正</div><div class="cs-kpi-note">不可「自己查自己編的清冊」</div></div>
+    </section>
+
+    <!-- Visual Pair 1 -->
     <section class="cs-svg-grid">
       <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">🎯 圖 1：三大定量門檻（0.5% / 3% / 5%）</h2>
+        <h2 class="cs-diagram-title">🎯 圖 1：三大定量門檻防線（0.5% / 3% / 5%）</h2>
         <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg">
-            <rect x="16" y="20" width="428" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
-            <text x="30" y="40" fill="#065f46" font-size="12.5" font-weight="800">0.5% 排除門檻（單一排放源）</text>
-            <text x="30" y="56" fill="#047857" font-size="10.5">低於 0.5% 可評估排除，但所有排除總和不得超過 5%</text>
-            <rect x="16" y="74" width="428" height="44" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
-            <text x="30" y="94" fill="#78350f" font-size="12.5" font-weight="800">3% 顯著性門檻（基準年重算）</text>
-            <text x="30" y="110" fill="#92400e" font-size="10.5">結構性變化或方法修正影響達 3%–5%，須重算基準年</text>
-            <rect x="16" y="128" width="428" height="44" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
-            <text x="30" y="148" fill="#881337" font-size="12.5" font-weight="800">5% 實質性門檻（查證結論紅線）</text>
-            <text x="30" y="164" fill="#be123c" font-size="10.5">總誤差超過 5% 即屬重大不實表達，無法通過合理保證</text>
+          <svg viewBox="0 0 460 195" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="16" width="432" height="48" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="28" y="38" fill="#065f46" font-size="12.5" font-weight="800">0.5% 排除門檻（單一排放源 De Minimis）</text>
+            <text x="28" y="55" fill="#047857" font-size="10.2">單源 &lt; 0.5% 可評估排除（如滅火器），但所有排除總和不得超過 5%</text>
+
+            <rect x="14" y="74" width="432" height="48" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="28" y="96" fill="#78350f" font-size="12.5" font-weight="800">3% 顯著性門檻（基準年重新計算觸發線）</text>
+            <text x="28" y="113" fill="#92400e" font-size="10.2">併購、出售設備或係數修正影響達 3%–5%，須重算基準年並揭露</text>
+
+            <rect x="14" y="132" width="432" height="48" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="28" y="154" fill="#881337" font-size="12.5" font-weight="800">5% 實質性門檻（查證成敗最終紅線）</text>
+            <text x="28" y="171" fill="#be123c" font-size="10.2">累積誤差（含漏算＋算錯＋係數誤用）≥ 5% 無法通過合理保證！</text>
           </svg>
         </div>
       </div>
 
       <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">🔎 圖 2：查證 4 種測試方法與 3 類證據</h2>
+        <h2 class="cs-diagram-title">🔎 圖 2：查證 4 種測試方法（ISO 14064-3）</h2>
         <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg">
-            <rect x="14" y="18" width="210" height="72" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
-            <text x="119" y="42" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">1. 單據證據 (Vouching)</text>
-            <text x="119" y="64" text-anchor="middle" fill="#0369a1" font-size="10.5">核對發票、電費單、工單</text>
-            <rect x="236" y="18" width="210" height="72" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
-            <text x="341" y="42" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">2. 重新計算 (Re-compute)</text>
-            <text x="341" y="64" text-anchor="middle" fill="#5b21b6" font-size="10.5">驗證 Excel 公式/單位換算</text>
-            <rect x="14" y="102" width="210" height="72" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
-            <text x="119" y="126" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">3. 重新追溯 (Re-tracing)</text>
-            <text x="119" y="148" text-anchor="middle" fill="#047857" font-size="10.5">從報告數字反推至原始抄表</text>
-            <rect x="236" y="102" width="210" height="72" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
-            <text x="341" y="126" text-anchor="middle" fill="#78350f" font-size="12" font-weight="800">4. 確認 (Confirmation)</text>
-            <text x="341" y="148" text-anchor="middle" fill="#92400e" font-size="10.5">向供應商/憑證中心函證</text>
+          <svg viewBox="0 0 460 195" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="16" width="210" height="74" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="119" y="40" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">1. 憑證核對 (Vouching)</text>
+            <text x="119" y="60" text-anchor="middle" fill="#0369a1" font-size="10.2">由清冊往下核對原始發票、</text>
+            <text x="119" y="76" text-anchor="middle" fill="#0369a1" font-size="10.2">台電電費單、冷媒維修工單</text>
+
+            <rect x="236" y="16" width="210" height="74" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="341" y="40" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">2. 獨立重算 (Re-compute)</text>
+            <text x="341" y="60" text-anchor="middle" fill="#5b21b6" font-size="10.2">逐格檢查 Excel 公式、單位</text>
+            <text x="341" y="76" text-anchor="middle" fill="#5b21b6" font-size="10.2">換算、跨月天數與 GWP 乘積</text>
+
+            <rect x="14" y="104" width="210" height="74" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="119" y="128" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">3. 源頭追溯 (Re-tracing)</text>
+            <text x="119" y="148" text-anchor="middle" fill="#047857" font-size="10.2">從現場電表／油槽抄表紀錄</text>
+            <text x="119" y="164" text-anchor="middle" fill="#047857" font-size="10.2">一路往上追到報告書總表</text>
+
+            <rect x="236" y="104" width="210" height="74" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="341" y="128" text-anchor="middle" fill="#78350f" font-size="12" font-weight="800">4. 外部函證 (Confirmation)</text>
+            <text x="341" y="148" text-anchor="middle" fill="#92400e" font-size="10.2">向供應商、能源署或再生能源</text>
+            <text x="341" y="164" text-anchor="middle" fill="#92400e" font-size="10.2">憑證中心確認數據與註銷狀態</text>
           </svg>
         </div>
       </div>
     </section>
 
+    <!-- Visual 3: Vertical vs Horizontal Audit -->
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🧭 圖 3：內稽雙軸戰法——「垂直追溯」×「水平比對」示意圖</h2>
+      <div class="cs-svg-wrap">
+        <svg viewBox="0 0 900 175" xmlns="http://www.w3.org/2000/svg">
+          <rect x="14" y="14" width="420" height="146" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+          <text x="224" y="38" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="800">⬇️ 垂直查證（單一排放源到底層佐證）</text>
+          <rect x="34" y="52" width="110" height="36" rx="7" fill="#ffffff" stroke="#0284c7"/>
+          <text x="89" y="74" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">報告書總數</text>
+          <text x="156" y="75" fill="#0284c7" font-size="14" font-weight="900">→</text>
+          <rect x="170" y="52" width="110" height="36" rx="7" fill="#ffffff" stroke="#0284c7"/>
+          <text x="225" y="74" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">Excel 計算清冊</text>
+          <text x="292" y="75" fill="#0284c7" font-size="14" font-weight="900">→</text>
+          <rect x="306" y="52" width="110" height="36" rx="7" fill="#ffffff" stroke="#0284c7"/>
+          <text x="361" y="74" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">12 期原始帳單</text>
+          <text x="224" y="114" text-anchor="middle" fill="#0369a1" font-size="10.5" font-weight="700">範例：報告書 8,630 t → 清冊 17,469,636 kWh → 核對 12 張台電電費單</text>
+          <text x="224" y="138" text-anchor="middle" fill="#475569" font-size="10">目的：抓出「公式錯誤、鍵入筆誤、係數誤用、單位漏除 1,000」</text>
+
+          <rect x="466" y="14" width="420" height="146" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+          <text x="676" y="38" text-anchor="middle" fill="#065f46" font-size="13" font-weight="800">↔️ 水平查證（跨部門／跨年度合理性比對）</text>
+          <rect x="486" y="52" width="115" height="36" rx="7" fill="#ffffff" stroke="#059669"/>
+          <text x="543" y="74" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">廠務能源統計</text>
+          <text x="613" y="75" fill="#059669" font-size="14" font-weight="900">⇄</text>
+          <rect x="626" y="52" width="110" height="36" rx="7" fill="#ffffff" stroke="#059669"/>
+          <text x="681" y="74" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">財務總帳費用</text>
+          <text x="748" y="75" fill="#059669" font-size="14" font-weight="900">⇄</text>
+          <rect x="760" y="52" width="110" height="36" rx="7" fill="#ffffff" stroke="#059669"/>
+          <text x="815" y="74" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">產量／去年趨勢</text>
+          <text x="676" y="114" text-anchor="middle" fill="#047857" font-size="10.5" font-weight="700">範例：今年產量增 15%，為何天然氣反降 20%？比對 ERP 採購總帳！</text>
+          <text x="676" y="138" text-anchor="middle" fill="#475569" font-size="10">目的：抓出「漏列某個電號、遺漏某廠區油料、少計某個月帳單」</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Dual Standard Comparison -->
     <article class="cs-step-card">
-      <div class="cs-step-head"><h2 class="cs-step-title">📘 ISO 14064-1 vs 📗 ISO 14067 內稽重點對照表</h2></div>
-      <div class="cs-table-wrap"><table class="cs-table">
-        <thead><tr><th>稽核面向</th><th>ISO 14064-1:2018 內稽重點</th><th>ISO 14067:2018 內稽重點</th></tr></thead>
-        <tbody>
-          <tr><td><strong>邊界核對</strong></td><td>工廠登記證範圍、租賃資產判斷、重大間接準則是否落實</td><td>PCR 適用性、宣告/功能單位、B2B vs B2C 邊界、切斷原則</td></tr>
-          <tr><td><strong>數據與分配</strong></td><td>共用柴油槽/電錶切割、採購庫存法公式、跨月電費天數拆算</td><td>製程質量平衡（投入＝良品＋不良）、物理/經濟分配合理性</td></tr>
-          <tr><td><strong>係數與 GWP</strong></td><td>AR5/AR6 版本一致、場所別/市場別雙軌電力、T-REC 註銷證明</td><td>6 層係數優先序、G/J 欄單位一致、搖籃到墳墓係數拆解</td></tr>
-          <tr><td><strong>品質與紀錄</strong></td><td>不確定性評估、資訊管理程序書、<strong>保存 6 年</strong>佐證檔案</td><td>DQR 5 指標矩陣評分、75% 累積排放量抽樣涵蓋檢查</td></tr>
-          <tr><td><strong>紅線檢查</strong></td><td>生物源 CO₂ 分開揭露、無重複計算</td><td><strong>禁止使用碳權扣減 CFP</strong>、5 項必須分開描述項目</td></tr>
-        </tbody>
-      </table></div>
+      <div class="cs-step-head"><h2 class="cs-step-title">📘 ISO 14064-1 vs 📗 ISO 14067 內稽重點深度對照表</h2><span class="cs-ch-tag">雙標準內稽矩陣</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>稽核面向</th><th>ISO 14064-1:2018 內稽重點</th><th>ISO 14067:2018 內稽重點</th></tr></thead>
+          <tbody>
+            <tr><td><strong>邊界與文件核對</strong></td><td>核對工廠登記證地號、平面圖、所有台電電號、租賃合約與類別 3–6 重大性評分表</td><td>核對適用 PCR 有效期限、宣告／功能單位、B2B vs B2C 系統邊界與切斷準則（&lt;1%）</td></tr>
+            <tr><td><strong>活動數據與分配</strong></td><td>共用柴油槽切割、期初+採購-期末庫存公式、1/12 月跨月電費按天數拆算</td><td>製程質量平衡（投入＝良品＋不良＋下腳料）、物理質量分配計算、包裝含重噸公里</td></tr>
+            <tr><td><strong>係數與 GWP</strong></td><td>環境部係數表 6.0.4 版、能源署最新電力係數、IPCC AR5 一致性、T-REC 註銷證明</td><td>6 層係數選用順序、單位換算（kg vs 噸）、次級係數是否已含上游運輸（防重複計算）</td></tr>
+            <tr><td><strong>品管與紀錄</strong></td><td>定量不確定性（誤差傳遞）、內部計量儀表 TAF 校正報告、<strong>保存 6 年</strong>佐證檔案</td><td>DQR 五大系譜矩陣評分合理性、前 75% 累積排放源是否皆有一級數據或充分佐證</td></tr>
+            <tr><td><strong>最高紅線檢查</strong></td><td>七大氣體分項揭露、生物源 CO₂ 分開列示、碳權不扣減組織總排</td><td><strong>嚴禁碳權抵換扣減 CFP</strong>、第 7.3 條「5 項必須分開描述項目」完整揭露</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Top 8 Internal Audit Landmines -->
+    <article class="cs-step-card u2">
+      <div class="cs-step-head"><h2 class="cs-step-title">💣 企業內稽最常抓到的 8 大地雷缺失（與立即修正法）</h2><span class="cs-ch-tag">實務抓漏 TOP 8</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>編號</th><th>常見缺失現象</th><th>違反條文／原則</th><th>內稽立即矯正做法</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1</strong></td><td>緊急發電機、消防幫浦柴油或乙炔鋼瓶未列入清冊</td><td>14064-1 §4.3 完整性</td><td>拿財產清冊與現場繞廠比對，補建排放源並留存試運轉紀錄</td></tr>
+            <tr><td><strong>2</strong></td><td>冷媒逸散未看維修工單，或將 R-22 誤算進京都七大氣體</td><td>14064-1 §6.2 準確性</td><td>盤點全廠冰水機／冷氣銘牌與保養單；R-22 移至備註不計入總量</td></tr>
+            <tr><td><strong>3</strong></td><td>12 月台電電費單（12/16–1/15）整張計入今年未按天拆算</td><td>14064-1 §4.4 一致性</td><td>建立跨月天數拆算表，按當年度實際天數比例分攤</td></tr>
+            <tr><td><strong>4</strong></td><td>化糞池人數直接填年底員工數，未扣除休假日與外勤人員</td><td>14064-1 §4.5 準確性</td><td>向人資取得「全年實際出勤人日」或按實際工作日數計算</td></tr>
+            <tr><td><strong>5</strong></td><td>產品 BOM 只填成品淨重（1.8 kg），漏算 10% 裁切損耗</td><td>14067 §6.4 質量平衡</td><td>調閱領料單與廢料回收單，改以實際投入毛重（1.98 kg）計量</td></tr>
+            <tr><td><strong>6</strong></td><td>運輸噸公里未除以 1,000（把 kg·km 當 t·km）造成暴增千倍</td><td>14067 §6.4.5 驗算</td><td>在 Excel 增設「重量(kg)→重量(t)」獨立換算欄位並雙人覆核</td></tr>
+            <tr><td><strong>7</strong></td><td>報告書摘要數字與 Excel 清冊因四捨五入差 0.5 噸</td><td>14064-1 §9.3 / 14067 §7</td><td>統一規範清冊計算至小數點第三位，報告書表格由清冊直接連結</td></tr>
+            <tr><td><strong>8</strong></td><td>Excel 係數寫死在儲存格公式裡，未標註來源與公告年份</td><td>14064-1 §4.6 透明度</td><td>獨立建立「係數引用總表」分頁，附來源網址、年份與查詢日期</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- CAR Writing Guide & Checklist -->
+    <article class="cs-step-card u3">
+      <div class="cs-step-head"><h2 class="cs-step-title">📝 三類客觀證據與矯正預防單（CAR）撰寫示範</h2><span class="cs-ch-tag">PDCA 結案閉環</span></div>
+      <div class="cs-grid-3">
+        <div class="cs-box green"><h4>🏭 1. 物理性證據</h4>現場設備銘牌照片（冷媒量/馬力）、台電電表實拍、儲油槽液位計、氣體鋼瓶現場盤點紀錄。</div>
+        <div class="cs-box blue"><h4>📄 2. 文件性證據</h4>電費單、天然氣帳單、加油卡明細、冷媒維修工單、TAF 校正報告、ERP 總帳與報關提單。</div>
+        <div class="cs-box purple"><h4>🗣️ 3. 證詞性證據</h4>與廠務、環安、採購、倉管、品保人員現場訪談紀錄（須再以物理或文件證據交叉佐證）。</div>
+      </div>
+
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>✍️ 標準 CAR（不符合事項矯正單）撰寫範例</span><span class="cs-audit-tag">事實＋條文＋佐證</span></div>
+        <ul class="cs-audit-list">
+          <li><strong>缺失描述（客觀事實）</strong>：抽查 2024 年廠務冷媒保養工單（單號 M-2024-0812），發現 2 號冰水主機曾補充 R-410A 冷媒 18.5 kg，惟盤查清冊 V1.2 未列入該筆補充量，低估類別 1 逸散排放 38.628 tCO₂e。</li>
+          <li><strong>違反條文</strong>：ISO 14064-1:2018 §4.3 完整性、§6.3 溫室氣體量化。</li>
+          <li><strong>原因分析與矯正措施</strong>：原因廠務維修單未同步副知環安課所致；已即時補登入清冊 V1.3 並重算總量，同時修訂《盤查資訊管理程序書》，規定未來所有空調冷媒保養單須於結案時強制會簽環安課。</li>
+        </ul>
+      </div>
+
+      <h3 style="margin:18px 0 8px;font-size:1rem;">✅ 內稽執行前中後自檢清單（可勾選存檔）</h3>
       <ul class="cs-checklist">
-        <label class="cs-check-item"><input type="checkbox" id="ia_1"><span>已同時執行「垂直查證（源頭追溯）」與「水平查證（跨部門比對）」</span></label>
-        <label class="cs-check-item"><input type="checkbox" id="ia_2"><span>已收集三類證據：物理性（現場銘牌/電錶）、文件性（發票/工單）、證詞性（訪談）</span></label>
-        <label class="cs-check-item"><input type="checkbox" id="ia_3"><span>所有不符合事項均已開立矯正預防單（CAR）並追蹤結案</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ia_1"><span>已指派「非清冊編製者」之獨立人員（如品保課）擔任內部稽核員</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ia_2"><span>已同時執行「垂直查證（源頭追溯）」與「水平查證（跨部門／跨年比對）」</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ia_3"><span>已備妥三類客觀證據：物理性（現場銘牌）、文件性（帳單工單）、證詞性（訪談）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ia_4"><span>已核對 0.5% 排除、3%–5% 基準年與 5% 實質性三大定量門檻</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ia_5"><span>所有內稽發現均已開立 CAR、完成根因分析、修正清冊並召開管理審查會議結案</span></label>
       </ul>
     </article>
 

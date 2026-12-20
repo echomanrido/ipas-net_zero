@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>產品碳足跡研究報告書完整實例｜ISO 14067:2018（6061 鋁合金自行車車架）</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">CFP</span><span>碳足跡報告書實例</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="iso_lead_verifier.html">🎓 主導查證員</a>
+        <a class="cs-nav-link" href="iso_internal_audit.html">🔍 內稽重點</a>
+        <a class="cs-nav-link" href="iso_external_audit.html">🏢 外稽重點</a>
+        <a class="cs-nav-link" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <a class="cs-nav-link active" href="report_cfp_sample.html">📋 碳足跡報告書</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <!-- Hero Banner -->
+    <section class="cs-hero industry">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">📋 產品碳足跡（CFP）研究報告書完整實例（詳盡版）</span>
+        <span class="cs-hero-badge">ISO 14067:2018 第 7.3 條必要內容</span>
+        <span class="cs-hero-badge">文件編號：CFP-2024-B01（Rev 1.0）</span>
+      </div>
+      <h1>6061 鋁合金自行車車架（1.80 kg）｜產品碳足跡研究報告書（完整實例）</h1>
+      <p>本頁以綠鋁科技主力外銷產品「<strong>GA-6061-M 鋁合金自行車車架（單支淨重 1.80 kg）</strong>」為貫通範例，完整示範符合 ISO 14067:2018 與台灣碳標籤規範的 B2C「<strong>搖籃到墳墓</strong>」正式研究報告，涵蓋 4 張視覺化圖表、BOM 質量平衡驗算、物理 vs 經濟分配比較、運輸噸公里逐段實算、6 層係數來源表、DQR 評分準則、查證聲明書範本與再生鋁敏感度模擬器。</p>
+    </section>
+
+    <!-- Document Control Metadata -->
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">📑 報告書封面與產品基本資料</h2>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <tbody>
+            <tr>
+              <th style="width:18%;">製造組織與廠區</th>
+              <td style="width:32%;">綠鋁科技股份有限公司（桃園觀音主廠）</td>
+              <th style="width:18%;">文件編號 / 版次</th>
+              <td style="width:32%;"><code>CFP-2024-B01</code> / Rev 1.0（2025/04/10 發行）</td>
+            </tr>
+            <tr>
+              <th>研究產品與型號</th>
+              <td>6061 鋁合金自行車車架（型號 GA-6061-M，淨重 1.80 kg）</td>
+              <th>宣告單位（DU）</th>
+              <td><strong>1 支</strong>完整塗裝與包裝之自行車車架（毛重 2.50 kg）</td>
+            </tr>
+            <tr>
+              <th>系統邊界與標準</th>
+              <td>B2C 搖籃到墳墓（ISO 14067:2018 / ISO 14040 &amp; 14044）</td>
+              <th>適用 PCR 規則</th>
+              <td>環境部公告《自行車零組件產品類別規則（CFP-PCR）》</td>
+            </tr>
+            <tr>
+              <th>一級數據收集期間</th>
+              <td>2024 年 1 月 1 日至 2024 年 12 月 31 日（完整 12 個月）</td>
+              <th>碳權抵換使用聲明</th>
+              <td><strong>0.00 kgCO₂e</strong>（依 ISO 14067 §6.3.4.1 嚴禁納入抵換）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- KPI Strip -->
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">產品碳足跡總值（B2C）</div>
+        <div class="cs-kpi-value">21.40 kgCO₂e</div>
+        <div class="cs-kpi-note">宣告單位：1 支 1.80 kg 塗裝車架</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">最大排放熱點階段</div>
+        <div class="cs-kpi-value">原料 71.0%</div>
+        <div class="cs-kpi-note">鋁管與烤漆原料 15.20 kgCO₂e</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">加權 DQR 數據品質</div>
+        <div class="cs-kpi-value">1.65 高品質</div>
+        <div class="cs-kpi-note">標準門檻 ≤ 1.70 為高品質等級</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">50% 再生鋁減碳潛力</div>
+        <div class="cs-kpi-value">-28.6%</div>
+        <div class="cs-kpi-note">可由 21.40 降至 15.28 kgCO₂e/支</div>
+      </div>
+    </section>
+
+    <!-- TOC & Progress -->
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 報告書章節目錄與查證自檢進度</h2>
+      <div class="cs-progress-wrap">
+        <span>ISO 14067 §7.3 查核完成度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#cfp1">第 1 章｜目的、範疇與截斷準則</a>
+        <a class="cs-toc-link" href="#cfp2">第 2 章｜BOM 質量平衡與分配比較</a>
+        <a class="cs-toc-link" href="#cfp3">第 3 章｜五階段 LCI、運輸與係數表</a>
+        <a class="cs-toc-link" href="#cfp4">第 4 章｜5 項必須分開描述項目</a>
+        <a class="cs-toc-link" href="#cfp5">第 5 章｜DQR 評分標準與系譜矩陣</a>
+        <a class="cs-toc-link" href="#cfp6">第 6 章｜敏感度分析與低碳模擬器</a>
+        <a class="cs-toc-link" href="#cfp7">第 7 章｜查證聲明、7 項附件與自檢</a>
+      </div>
+    </section>
+
+    <!-- Visual Pair 1 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔄 圖 1：B2C「搖籃到墳墓」五階段系統邊界</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="20" width="84" height="120" rx="9" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="50" y="45" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">1. 原料取得</text>
+            <text x="50" y="68" text-anchor="middle" fill="#475569" font-size="9.5">6061 鋁管</text>
+            <text x="50" y="84" text-anchor="middle" fill="#475569" font-size="9.5">粉體烤漆</text>
+            <text x="50" y="100" text-anchor="middle" fill="#475569" font-size="9.5">瓦楞紙箱</text>
+            <text x="50" y="126" text-anchor="middle" fill="#e11d48" font-size="11" font-weight="800">15.20 kg</text>
+
+            <text x="97" y="84" fill="#64748b" font-size="13" font-weight="900">→</text>
+
+            <rect x="108" y="20" width="84" height="120" rx="9" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="150" y="45" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">2. 製造階段</text>
+            <text x="150" y="68" text-anchor="middle" fill="#475569" font-size="9.5">TIG 焊接電力</text>
+            <text x="150" y="84" text-anchor="middle" fill="#475569" font-size="9.5">T6 熱處理氣</text>
+            <text x="150" y="100" text-anchor="middle" fill="#475569" font-size="9.5">製程廢鋁料</text>
+            <text x="150" y="126" text-anchor="middle" fill="#0284c7" font-size="11" font-weight="800">4.30 kg</text>
+
+            <text x="197" y="84" fill="#64748b" font-size="13" font-weight="900">→</text>
+
+            <rect x="208" y="20" width="84" height="120" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="250" y="45" text-anchor="middle" fill="#78350f" font-size="11" font-weight="800">3. 配送銷售</text>
+            <text x="250" y="68" text-anchor="middle" fill="#475569" font-size="9.5">台中→鹿特丹</text>
+            <text x="250" y="84" text-anchor="middle" fill="#475569" font-size="9.5">貨櫃海運</text>
+            <text x="250" y="100" text-anchor="middle" fill="#475569" font-size="9.5">歐陸卡車配送</text>
+            <text x="250" y="126" text-anchor="middle" fill="#d97706" font-size="11" font-weight="800">1.20 kg</text>
+
+            <text x="297" y="84" fill="#64748b" font-size="13" font-weight="900">→</text>
+
+            <rect x="308" y="20" width="74" height="120" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="345" y="45" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="800">4. 使用</text>
+            <text x="345" y="72" text-anchor="middle" fill="#475569" font-size="9.5">10 年壽命</text>
+            <text x="345" y="88" text-anchor="middle" fill="#475569" font-size="9.5">清潔保養劑</text>
+            <text x="345" y="126" text-anchor="middle" fill="#7c3aed" font-size="11" font-weight="800">0.20 kg</text>
+
+            <text x="387" y="84" fill="#64748b" font-size="13" font-weight="900">→</text>
+
+            <rect x="398" y="20" width="74" height="120" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="435" y="45" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">5. 廢棄</text>
+            <text x="435" y="72" text-anchor="middle" fill="#475569" font-size="9.5">鋁框回收</text>
+            <text x="435" y="88" text-anchor="middle" fill="#475569" font-size="9.5">紙箱焚化</text>
+            <text x="435" y="126" text-anchor="middle" fill="#059669" font-size="11" font-weight="800">0.50 kg</text>
+
+            <rect x="8" y="156" width="464" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+            <text x="240" y="182" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="800">全生命週期總碳足跡 ＝ 15.20 + 4.30 + 1.20 + 0.20 + 0.50 ＝ 21.40 kgCO₂e / 支</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📊 圖 2：五階段碳足跡佔比分析</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <text x="12" y="26" fill="#334155" font-size="11.5" font-weight="700">1. 原料取得階段（鋁管、焊絲、烤漆、紙箱）</text>
+            <rect x="12" y="33" width="330" height="20" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="33" width="234" height="20" rx="5" fill="#e11d48"/>
+            <text x="350" y="48" fill="#881337" font-size="11.5" font-weight="800">15.20 kg (71.0%)</text>
+
+            <text x="12" y="74" fill="#334155" font-size="11.5" font-weight="700">2. 製造階段（焊接電力、T6 熱處理天然氣）</text>
+            <rect x="12" y="81" width="330" height="20" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="81" width="66" height="20" rx="5" fill="#0284c7"/>
+            <text x="350" y="96" fill="#0c4a6e" font-size="11.5" font-weight="800">4.30 kg (20.1%)</text>
+
+            <text x="12" y="122" fill="#334155" font-size="11.5" font-weight="700">3. 配送銷售階段（海運 18,500 km＋陸運）</text>
+            <rect x="12" y="129" width="330" height="20" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="129" width="19" height="20" rx="5" fill="#d97706"/>
+            <text x="350" y="144" fill="#78350f" font-size="11.5" font-weight="800">1.20 kg (5.6%)</text>
+
+            <text x="12" y="170" fill="#334155" font-size="11.5" font-weight="700">4–5. 使用保養（0.20）＋廢棄回收處理（0.50）</text>
+            <rect x="12" y="177" width="330" height="20" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="177" width="11" height="20" rx="5" fill="#059669"/>
+            <text x="350" y="192" fill="#065f46" font-size="11.5" font-weight="800">0.70 kg (3.3%)</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Pair 2: Mass Balance Flow & DQR/75% Coverage -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">⚖️ 圖 3：單元製程質量平衡圖（單支車架投入＝產出）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="18" width="142" height="176" rx="9" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+            <text x="81" y="40" text-anchor="middle" fill="#881337" font-size="11.5" font-weight="800">投入物料 (Inputs)</text>
+            <text x="20" y="64" fill="#334155" font-size="10">• 6061 鋁管：1.98 kg</text>
+            <text x="20" y="84" fill="#334155" font-size="10">• 焊絲＋烤漆：0.12 kg</text>
+            <text x="20" y="104" fill="#334155" font-size="10">• 紙箱＋PE 膜：0.70 kg</text>
+            <text x="20" y="128" fill="#0284c7" font-size="10" font-weight="700">⚡ 電力：5.75 kWh</text>
+            <text x="20" y="148" fill="#059669" font-size="10" font-weight="700">🔥 天然氣：0.78 m³</text>
+            <text x="81" y="178" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="800">總投入質量：2.80 kg</text>
+
+            <text x="160" y="110" fill="#64748b" font-size="14" font-weight="900">→</text>
+
+            <rect x="176" y="46" width="122" height="118" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+            <text x="237" y="76" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">車架製造單元</text>
+            <text x="237" y="98" text-anchor="middle" fill="#0369a1" font-size="9.8">裁切→TIG 焊接</text>
+            <text x="237" y="116" text-anchor="middle" fill="#0369a1" font-size="9.8">T6 熱處理→烤漆</text>
+            <text x="237" y="142" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="800">良率 90.9%</text>
+
+            <text x="306" y="110" fill="#64748b" font-size="14" font-weight="900">→</text>
+
+            <rect x="322" y="18" width="148" height="176" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="396" y="40" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">產出與廢料 (Outputs)</text>
+            <text x="332" y="64" fill="#065f46" font-size="10" font-weight="700">• 塗裝車架：1.80 kg</text>
+            <text x="332" y="84" fill="#334155" font-size="10">• 含包裝出貨：2.50 kg</text>
+            <text x="332" y="108" fill="#d97706" font-size="10">• 裁切鋁屑：0.18 kg</text>
+            <text x="332" y="128" fill="#64748b" font-size="10">• 噴漆逸散/損耗：0.12 kg</text>
+            <text x="396" y="156" text-anchor="middle" fill="#047857" font-size="9.8">鋁屑全數交合法回收商</text>
+            <text x="396" y="178" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">總產出平衡：2.80 kg ✅</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🎯 圖 4：加權 DQR 品質評分與前 75% 抽樣覆蓋</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <text x="14" y="24" fill="#334155" font-size="11" font-weight="800">各項目 DQR 分數（1.0 最佳 ～ 5.0 最差；門檻 ≤ 1.70 高品質）</text>
+            <line x1="158" y1="34" x2="158" y2="162" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="158" y="176" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="800">1.70 高品質線</text>
+
+            <text x="14" y="54" fill="#334155" font-size="10">製程電氣 (20.1%)</text>
+            <rect x="114" y="42" width="52" height="16" rx="4" fill="#059669"/>
+            <text x="172" y="54" fill="#065f46" font-size="10" font-weight="800">1.00</text>
+
+            <text x="14" y="84" fill="#334155" font-size="10">6061 鋁管 (65.0%)</text>
+            <rect x="114" y="72" width="73" height="16" rx="4" fill="#0284c7"/>
+            <text x="193" y="84" fill="#0c4a6e" font-size="10" font-weight="800">1.40</text>
+
+            <text x="14" y="114" fill="#334155" font-size="10">配送與包材 (11.1%)</text>
+            <rect x="114" y="102" width="104" height="16" rx="4" fill="#d97706"/>
+            <text x="224" y="114" fill="#78350f" font-size="10" font-weight="800">2.00</text>
+
+            <text x="14" y="144" fill="#334155" font-size="10">使用與廢棄 (3.3%)</text>
+            <rect x="114" y="132" width="135" height="16" rx="4" fill="#7c3aed"/>
+            <text x="255" y="144" fill="#4c1d95" font-size="10" font-weight="800">2.60</text>
+
+            <rect x="308" y="40" width="160" height="122" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="388" y="64" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">全案加權總評</text>
+            <text x="388" y="96" text-anchor="middle" fill="#059669" font-size="22" font-weight="900">1.65</text>
+            <text x="388" y="118" text-anchor="middle" fill="#047857" font-size="10.5" font-weight="700">高品質（≤ 1.70）</text>
+            <text x="388" y="142" text-anchor="middle" fill="#334155" font-size="9.5">前兩大熱點涵蓋 85.1%</text>
+            <text x="388" y="156" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="700">超越 75% 抽樣門檻 ✅</text>
+
+            <text x="240" y="202" text-anchor="middle" fill="#64748b" font-size="9.8">※ DQR 計算公式：DQR = (Re + Co + Ti + Ge + Te) ÷ 5，並依碳排佔比加權平均</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 1 -->
+    <article class="cs-step-card" id="cfp1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 1 章：研究目的、範疇與截斷準則（Goal &amp; Scope）</h2>
+        <span class="cs-ch-tag">ISO 14067 §6.3</span>
+      </div>
+      <p><strong>1.1 研究目的</strong>：量化 1 支「GA-6061-M 鋁合金自行車車架」完整生命週期之溫室氣體排放，供申請台灣環境部「產品碳足跡標籤」及回應歐盟品牌客戶綠色採購揭露，同時鑑別原料與製程熱點以規劃低碳設計。本報告<strong>不用於</strong>對外公開宣稱優於特定競爭品牌之比較性主張。</p>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>✂️ 截斷準則（Cut-off Criteria）與排除記錄</h4>
+          依適用 PCR 規定，單一物質或能源投入貢獻度小於產品總重量或總排放量之 <strong>1%</strong> 且累計不超過 <strong>5%</strong> 者得予截斷。本案經初估後排除：防鬆螺絲膠（0.002 kg）、品牌水轉印貼紙油墨（0.003 kg）、焊接治具耗損（合計貢獻 &lt; 0.3%）；資本財（廠房機台）與員工通勤依 PCR 規定不納入。
+        </div>
+        <div class="cs-box rose">
+          <h4>🚫 碳權抵換禁用聲明（ISO 14067 鐵律）</h4>
+          依據 ISO 14067:2018 第 6.3.4.1 條，任何形式之碳權抵換（Carbon Offsetting）<strong>均不得納入</strong>產品碳足跡量化結果扣減。本案報告值 <code>21.40 kgCO₂e</code> 為純粹實測與次級係數量化之真實排放。
+        </div>
+      </div>
+    </article>
+
+    <!-- Chapter 2 -->
+    <article class="cs-step-card u2" id="cfp2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 2 章：產品 BOM 質量平衡與分配原則（Allocation）實算</h2>
+        <span class="cs-ch-tag">ISO 14067 §6.4.6</span>
+      </div>
+      <p><strong>2.1 產品 BOM 物料清單與製程損耗表（每支宣告單位）</strong>：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>組件／物料名稱</th><th>投入毛重 (kg)</th><th>成品淨重 (kg)</th><th>製程損耗 (kg)</th><th>損耗去向</th><th>供應商產地</th></tr></thead>
+          <tbody>
+            <tr><td>6061-T6 抽製鋁合金管材</td><td><strong>1.980</strong></td><td>1.800</td><td>0.180 (9.1%)</td><td>合法回收熔煉</td><td>台灣／澳洲原錠</td></tr>
+            <tr><td>4043 鋁焊絲＋防鏽底漆／粉體烤漆</td><td><strong>0.120</strong></td><td>0.060（漆膜）</td><td>0.060（噴塗損耗）</td><td>集塵濾材委外處理</td><td>台灣本土供應商</td></tr>
+            <tr><td>五層 AB 浪瓦楞紙箱（外包裝）</td><td><strong>0.650</strong></td><td>0.650</td><td>0.000</td><td>隨產品出貨</td><td>台灣桃園紙器廠</td></tr>
+            <tr><td>PE 氣泡保護膜（內緩衝包材）</td><td><strong>0.050</strong></td><td>0.050</td><td>0.000</td><td>隨產品出貨</td><td>台灣彰化塑膠廠</td></tr>
+            <tr class="total-row"><td>單支投入／出貨質量平衡合計</td><td>2.800 kg</td><td>2.560 kg（含漆膜）</td><td>0.240 kg</td><td colspan="2">出貨含包裝毛重實秤 2.50 kg</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:16px;"><strong>2.2 物理質量分配 vs 經濟價值分配比較（說明為何採物理分配）</strong>：桃園主廠年產 8,000 公噸鋁材，車架產線年產 <strong>60,000 支</strong>（投入鋁材 120 公噸）。對無法加裝分表的全廠公用系統（2,400,000 kWh），依 ISO 14067 優先順序採第 3 層「<strong>物理質量分配</strong>」：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>分配方式</th><th>ISO 14067 優先序</th><th>分攤比例計算</th><th>單支分攤公用電量</th><th>本案採用與否</th></tr></thead>
+          <tbody>
+            <tr><td><strong>物理質量分配</strong></td><td><strong>第 3 優先（優先採）</strong></td><td><code>120 噸 ÷ 8,000 噸 ＝ 1.50%</code></td><td><strong>0.60 kWh / 支</strong></td><td><span class="cs-status-pill pass">✅ 採用</span></td></tr>
+            <tr><td>經濟價值分配</td><td>第 4 優先（僅次選）</td><td>車架營收 9,600 萬 ÷ 全廠 24 億 ＝ 4.00%</td><td>1.60 kWh / 支（偏差大）</td><td><span class="cs-status-pill fail">❌ 不採（避免跳階）</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-box blue" style="margin-top:10px;">
+        <h4>⚡ 單支總製造用電與天然氣彙算</h4>
+        • <strong>電力</strong>：車架專線獨立電表實測 <code>5.15 kWh/支</code> ＋ 公用分攤 <code>0.60 kWh/支</code> ＝ <strong>5.75 kWh/支</strong>。<br>
+        • <strong>天然氣</strong>：T6 時效熱處理爐獨立流量計依批次重量實測 ＝ <strong>0.78 m³/支</strong>。
+      </div>
+    </article>
+
+    <!-- Chapter 3 -->
+    <article class="cs-step-card u3" id="cfp3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 3 章：五階段 LCI 量化明細、運輸噸公里實算與係數來源表</h2>
+        <span class="cs-ch-tag">ISO 14067 §6.4–6.5</span>
+      </div>
+      <p><strong>3.1 五階段生命週期盤查量化明細表</strong>：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr>
+              <th>生命週期階段</th>
+              <th>投入 / 排放項目</th>
+              <th>單支活動數據</th>
+              <th>採用排放係數（來源層級）</th>
+              <th>排放量 (kgCO₂e)</th>
+              <th>佔比</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="4"><strong>1. 原料取得</strong><br><span style="color:var(--text-muted);font-size:12px;">小計 15.20 kg</span></td>
+              <td>6061 鋁合金管材（含損耗）</td>
+              <td>1.98 kg</td>
+              <td>7.020 kgCO₂e/kg（第 1 層：供應商實測）</td>
+              <td>13.90</td><td>64.95%</td>
+            </tr>
+            <tr>
+              <td>4043 焊絲與防鏽／粉體烤漆</td>
+              <td>0.12 kg</td>
+              <td>4.583 kgCO₂e/kg（第 4 層：Ecoinvent 3.9）</td>
+              <td>0.55</td><td>2.57%</td>
+            </tr>
+            <tr>
+              <td>外包裝瓦楞紙箱＋PE 保護膜</td>
+              <td>0.65 kg + 0.05 kg</td>
+              <td>第 2 層：環境部資訊網（含生質 0.50）</td>
+              <td>0.62</td><td>2.90%</td>
+            </tr>
+            <tr>
+              <td>原料進廠陸運（台中／彰化→桃園）</td>
+              <td>0.38 t·km</td>
+              <td>0.342 kgCO₂e/t·km（第 2 層：環境部）</td>
+              <td>0.13</td><td>0.61%</td>
+            </tr>
+            <tr>
+              <td rowspan="3"><strong>2. 製造階段</strong><br><span style="color:var(--text-muted);font-size:12px;">小計 4.30 kg</span></td>
+              <td>製程專線＋公用分攤電力</td>
+              <td>5.75 kWh</td>
+              <td>0.494 kgCO₂e/kWh（第 2 層：能源署）</td>
+              <td>2.84</td><td>13.27%</td>
+            </tr>
+            <tr>
+              <td>T6 熱處理爐天然氣燃燒</td>
+              <td>0.78 m³</td>
+              <td>1.879 kgCO₂e/m³（第 2 層：環境部）</td>
+              <td>1.46</td><td>6.82%</td>
+            </tr>
+            <tr>
+              <td>製程裁切鋁屑回收（閉環不重複計）</td>
+              <td>0.18 kg 鋁屑</td>
+              <td>按 PCR 截斷法僅計廠外回收運程（已含）</td>
+              <td>0.00</td><td>0.00%</td>
+            </tr>
+            <tr>
+              <td rowspan="2"><strong>3. 配送銷售</strong><br><span style="color:var(--text-muted);font-size:12px;">小計 1.20 kg</span></td>
+              <td>國際貨櫃海運（台中港→鹿特丹）</td>
+              <td>46.25 t·km</td>
+              <td>0.016 kgCO₂e/t·km（第 4 層：Ecoinvent）</td>
+              <td>0.74</td><td>3.46%</td>
+            </tr>
+            <tr>
+              <td>歐洲港區至成車廠／零售倉陸運</td>
+              <td>1.35 t·km</td>
+              <td>0.341 kgCO₂e/t·km（第 4 層：歐陸卡車）</td>
+              <td>0.46</td><td>2.15%</td>
+            </tr>
+            <tr>
+              <td><strong>4. 使用階段</strong></td>
+              <td>10 年使用期清潔保養（中性清潔劑）</td>
+              <td>0.10 kg 清潔劑</td>
+              <td>2.000 kgCO₂e/kg（PCR 預設次級係數）</td>
+              <td>0.20</td><td>0.93%</td>
+            </tr>
+            <tr>
+              <td><strong>5. 廢棄處理</strong></td>
+              <td>車架回收拆解運輸＋包材焚化掩埋</td>
+              <td>鋁 90% / 紙 80% 回收</td>
+              <td>第 2 層：環境部廢棄物處理係數</td>
+              <td>0.50</td><td>2.34%</td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="4">全生命週期產品碳足跡總計（CFP，宣告單位：1 支車架）</td>
+              <td>21.40 kgCO₂e</td>
+              <td>100.0%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:16px;"><strong>3.2 配送階段「噸公里（t·km）」逐段實算驗算表</strong>（含包裝毛重 <code>2.50 kg = 0.0025 噸</code>）：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>運輸區段</th><th>運具類型</th><th>運送毛重 (t)</th><th>單程距離 (km)</th><th>噸公里 (t·km)</th><th>係數 (kg/t·km)</th><th>排碳 (kgCO₂e)</th></tr></thead>
+          <tbody>
+            <tr><td>台中港 → 荷蘭鹿特丹港</td><td>大型貨櫃輪</td><td>0.0025</td><td>18,500 km</td><td><strong>46.25</strong></td><td>0.016</td><td><strong>0.74</strong></td></tr>
+            <tr><td>鹿特丹港 → 德國組車廠</td><td>16–32 噸重型卡車</td><td>0.0025</td><td>540 km</td><td><strong>1.35</strong></td><td>0.341</td><td><strong>0.46</strong></td></tr>
+            <tr><td style="color:var(--accent-rose);">（對照）急件國際空運</td><td>大型貨機（不納常規）</td><td>0.0025</td><td>9,500 km</td><td><strong>23.75</strong></td><td>0.611</td><td style="color:var(--accent-rose);"><strong>14.50（海運 20 倍！）</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Chapter 4 -->
+    <article class="cs-step-card u4" id="cfp4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 4 章：ISO 14067 第 7.3 條「5 項必須分開描述項目」</h2>
+        <span class="cs-ch-tag">考試＋外稽必查核心</span>
+      </div>
+      <p>ISO 14067:2018 第 7.3 條明文規定，產品碳足跡研究報告中<strong>必須將下列 5 項排放與移除分開獨立列示</strong>，即使數值為 0 亦須明確揭露：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th style="width:7%;">項次</th><th style="width:36%;">ISO 14067 §7.3 條文強制揭露項目</th><th>本案計算結果與佐證說明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1</strong></td><td>各主要生命週期階段之 GHG 排放與移除</td><td>原料 <strong>15.20</strong> / 製造 <strong>4.30</strong> / 配送 <strong>1.20</strong> / 使用 <strong>0.20</strong> / 廢棄 <strong>0.50</strong> kgCO₂e</td></tr>
+            <tr><td><strong>2</strong></td><td>化石來源（Fossil）淨 GHG 排放與移除</td><td><strong>20.90 kgCO₂e</strong>（鋁冶煉、台電電力、天然氣、海陸運輸燃料與 PE 膜）</td></tr>
+            <tr><td><strong>3</strong></td><td>生物來源（Biogenic）淨 GHG 排放與移除</td><td><strong>0.50 kgCO₂e</strong>（外包裝 0.65 kg 瓦楞紙箱木漿纖維生質碳排放與廢棄處理）</td></tr>
+            <tr><td><strong>4</strong></td><td>直接土地利用變化（dLUC）產生之排放</td><td><strong>0.00 kgCO₂e</strong>（鋁土礦場與 FSC 紙漿林地均無 20 年內土地轉用紀錄）</td></tr>
+            <tr><td><strong>5</strong></td><td>飛機運輸（Aircraft Transportation）排放</td><td><strong>0.00 kgCO₂e</strong>（常規出貨 100% 採海運；若偶發急件空運須於本欄獨立揭露）</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Chapter 5 -->
+    <article class="cs-step-card" id="cfp5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 5 章：數據品質評估（DQR 評分標準與系譜矩陣）</h2>
+        <span class="cs-ch-tag">ISO 14067 §6.3.5</span>
+      </div>
+      <p><strong>5.1 DQR 1–5 分系譜評分準則</strong>（1 分最佳～5 分最差）：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>評分</th><th>可靠性 (Re)</th><th>完整性 (Co)</th><th>時間相關 (Ti)</th><th>地理相關 (Ge)</th><th>技術相關 (Te)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1 分</strong></td><td>經查證之量測數據</td><td>代表性 ≥ 80% 全年</td><td>差異 ≤ 3 年</td><td>同國家／同廠區</td><td>完全相同製程技術</td></tr>
+            <tr><td><strong>2 分</strong></td><td>部分量測／供應商提供</td><td>代表性 50–80%</td><td>差異 ≤ 6 年</td><td>相近區域平均值</td><td>相似製程與材料</td></tr>
+            <tr><td><strong>3 分</strong></td><td>未查證推估或資料庫</td><td>代表性 20–50%</td><td>差異 ≤ 10 年</td><td>同洲／國際平均</td><td>相關技術近似替代</td></tr>
+            <tr><td><strong>4–5 分</strong></td><td>粗略經驗估算</td><td>未知或極低</td><td>超過 10–15 年</td><td>未知地理範圍</td><td>不同技術推估</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:16px;"><strong>5.2 本案關鍵盤查項目 DQR 評分明細表</strong>：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>關鍵盤查項目</th><th>碳排佔比</th><th>數據來源等級</th><th>Re</th><th>Co</th><th>Ti</th><th>Ge</th><th>Te</th><th>單項 DQR</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>6061 鋁管原料</td><td>64.95%</td><td>一級供應商實測數據</td><td>2</td><td>2</td><td>1</td><td>1</td><td>1</td><td><strong>1.40</strong></td></tr>
+            <tr><td>製程電力與天然氣</td><td>20.09%</td><td>廠區電表／帳單一級實測</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td><strong>1.00</strong></td></tr>
+            <tr><td>配送海運與陸運</td><td>5.61%</td><td>報關提單＋次級係數</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td><strong>2.00</strong></td></tr>
+            <tr><td>烤漆與外包裝紙箱</td><td>5.47%</td><td>環境部資訊網 / Ecoinvent</td><td>2</td><td>2</td><td>3</td><td>1</td><td>2</td><td><strong>2.00</strong></td></tr>
+            <tr><td>使用與廢棄處理</td><td>3.27%</td><td>PCR 預設情境次級數據</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td><strong>2.60</strong></td></tr>
+            <tr class="total-row">
+              <td colspan="8">全案排放加權 DQR 總評（門檻 ≤ 1.70 為「高品質」；前 85.0% 排放均具一級實測依據）</td>
+              <td>1.65（高品質）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Chapter 6: Sensitivity Analysis + Interactive Simulator -->
+    <article class="cs-step-card u2" id="cfp6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 6 章：敏感度分析（Sensitivity Analysis）與低碳設計模擬器</h2>
+        <span class="cs-ch-tag">熱點減碳決策</span>
+      </div>
+      <p>因「6061 鋁管原料」單項即佔全生命週期碳排 <strong>64.95%</strong>，本公司針對「導入再生鋁（Secondary Aluminum，冶煉能耗僅原生鋁之 12%）」與「廠區製程導入 100% 綠電」進行敏感度情境評估：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>減碳情境方案</th><th>原料階段 (kg)</th><th>製造階段 (kg)</th><th>其餘階段 (kg)</th><th>總 CFP (kgCO₂e)</th><th>較基準降幅</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>基準情境</strong>（100% 原生鋁＋台電電網）</td><td>15.20</td><td>4.30</td><td>1.90</td><td><strong>21.40</strong></td><td>—</td></tr>
+            <tr><td><strong>情境 A</strong>（導入 50% 再生鋁錠）</td><td>9.08</td><td>4.30</td><td>1.90</td><td><strong>15.28</strong></td><td><strong style="color:var(--primary);">-28.6%</strong></td></tr>
+            <tr><td><strong>情境 B</strong>（50% 再生鋁＋製程 100% 綠電）</td><td>9.08</td><td>1.46</td><td>1.90</td><td><strong>12.44</strong></td><td><strong style="color:var(--primary);">-41.9%</strong></td></tr>
+            <tr><td><strong>情境 C</strong>（75% 再生鋁＋100% 綠電）</td><td>6.03</td><td>1.46</td><td>1.90</td><td><strong>9.39</strong></td><td><strong style="color:var(--primary);">-56.1%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Interactive Simulator -->
+      <div class="cs-box green" style="margin-top:14px;">
+        <h4>🎛️ 互動模擬器：調整再生鋁比例、製程綠電與急件空運，即時預覽產品碳足跡</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="cfp-recycled">再生鋁摻配比例（0% – 85%）</label>
+            <input type="number" id="cfp-recycled" value="50" min="0" max="85" step="5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="cfp-green">製造階段綠電替代比例（0% – 100%）</label>
+            <input type="number" id="cfp-green" value="50" min="0" max="100" step="10">
+          </div>
+          <div class="cs-calc-field">
+            <label for="cfp-air">緊急空運出貨比例（0% – 100%）</label>
+            <input type="number" id="cfp-air" value="0" min="0" max="100" step="10">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="cfp-calc-out">
+          <span>模擬總碳足跡：<strong>13.86 kgCO₂e / 支</strong></span>
+          <span>較基準變化：<strong>-35.2%</strong></span>
+          <span>空運獨立揭露項：<strong>0.00 kgCO₂e</strong></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Chapter 7: Limitations, Verification Statement & 7 Attachments -->
+    <article class="cs-step-card u5" id="cfp7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 7 章：研究限制、查證聲明書範本與台灣碳標籤 7 項附件清單</h2>
+        <span class="cs-ch-tag">ISO 14067 §7.3 &amp; 碳標籤</span>
+      </div>
+      <p><strong>7.1 研究限制</strong>：使用階段與廢棄處理階段係依據歐洲市場平均情境與 PCR 預設回收率（鋁材 90%）推估；本報告僅適用於 2024 年度 GA-6061-M 規格，若未來更換鋁管供應商或大幅變更製程，須重新盤查。</p>
+
+      <div class="cs-box blue" style="border:2px solid var(--accent-blue); margin:12px 0;">
+        <h4>📜 ISO 14067:2018 產品碳足跡查證聲明書（模擬範例摘要）</h4>
+        <p style="margin:4px 0;"><strong>聲明書編號</strong>：<code>CFP-VER-2025-0192</code> ｜ <strong>認可機構</strong>：OO 國際驗證股份有限公司（環境部 5 家認可機構之一）<br>
+        <strong>產品名稱與宣告單位</strong>：6061 鋁合金自行車車架（GA-6061-M）／ 1 支（淨重 1.80 kg）<br>
+        <strong>系統邊界與查證結果</strong>：B2C 搖籃到墳墓，產品碳足跡為 <strong>21.40 kgCO₂e / 支</strong>（合理保證・無保留意見；取樣覆蓋累計前 85.1% 排放量，符合 ≥ 75% 規定，且未納入任何碳權抵換）。</p>
+      </div>
+
+      <p><strong>7.2 申請台灣環境部「產品碳足跡標籤」7 項必備檢附文件核對</strong>：</p>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          1. 碳足跡標籤使用權申請書<br>
+          2. 產品彩色外觀實體照片與規格型錄<br>
+          3. 產品碳足跡盤查報告書（本文件）<br>
+          4. 產品碳足跡盤查清冊（Excel 計算底稿）
+        </div>
+        <div class="cs-box purple">
+          5. 產品製造流程圖（含投入產出標示）<br>
+          6. 計算補充說明（分配、切斷與係數佐證）<br>
+          7. 公司登記／工廠登記證明與 5 家認可機構查證聲明書
+        </div>
+      </div>
+
+      <h3 style="margin:18px 0 8px; font-size:1rem;">✅ ISO 14067:2018 報告書必備項目自檢表（可勾選存檔）</h3>
+      <ul class="cs-checklist">
+        <label class="cs-check-item"><input type="checkbox" id="rc_1"><span>已明確界定宣告單位（1 支 1.80 kg 車架）、B2C 系統邊界與有效 PCR</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rc_2"><span>已完成 BOM 質量平衡驗算（含 10% 鋁屑損耗）與物理質量分配公式</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rc_3"><span>已獨立分開揭露第 7.3 條「5 項必須分開描述項目」（含生物源 0.50 與空運 0.00）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rc_4"><span>已完成 DQR 數據品質評估（1.65 高品質）與再生鋁敏感度分析</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rc_5"><span>確認未納入任何碳權抵換，完成前 75% 以上抽樣並備妥碳標籤 7 項文件</span></label>
+      </ul>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="report_ghg_sample.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一篇：碳盤查報告書完整實例</a></span>
+      <span><a href="index.html" style="color:var(--primary);font-weight:700;text-decoration:none;">返回考古題主頁 →</a></span>
+    </footer>
+  </main>
+
+  <script>
+    window.initCaseCalc = function () {
+      var recEl = document.getElementById("cfp-recycled");
+      var grnEl = document.getElementById("cfp-green");
+      var airEl = document.getElementById("cfp-air");
+      var outEl = document.getElementById("cfp-calc-out");
+      if (!recEl || !grnEl || !airEl || !outEl) return;
+
+      function recalc() {
+        var recPct = Math.max(0, Math.min(85, parseFloat(recEl.value) || 0)) / 100;
+        var grnPct = Math.max(0, Math.min(100, parseFloat(grnEl.value) || 0)) / 100;
+        var airPct = Math.max(0, Math.min(100, parseFloat(airEl.value) || 0)) / 100;
+
+        var rawAlu = 13.90 * (1 - 0.88 * recPct);
+        var rawOther = 1.30;
+        var mfgElec = 2.84 * (1 - grnPct);
+        var mfgGas = 1.46;
+        var airExtra = 14.50 * airPct;
+        var seaPart = 0.74 * (1 - airPct);
+        var distLand = 0.46;
+        var useEnd = 0.70;
+
+        var total = rawAlu + rawOther + mfgElec + mfgGas + seaPart + distLand + airExtra + useEnd;
+        var diffPct = ((total - 21.40) / 21.40) * 100;
+        var sign = diffPct > 0 ? "+" : "";
+        outEl.innerHTML =
+          '<span>模擬總碳足跡：<strong>' + total.toFixed(2) + ' kgCO₂e / 支</strong></span>' +
+          '<span>較基準變化：<strong>' + sign + diffPct.toFixed(1) + '%</strong></span>' +
+          '<span>空運獨立揭露項：<strong>' + airExtra.toFixed(2) + ' kgCO₂e</strong></span>';
+      }
+      [recEl, grnEl, airEl].forEach(function (i) { i.addEventListener("input", recalc); });
+      recalc();
+    };
+  </script>
+  <script src="case_study.js"></script>
+</body>
+</html>

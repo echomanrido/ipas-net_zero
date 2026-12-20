@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>如何成為 ISO 14064-1 & ISO 14067 主導查證員｜淨零碳規劃管理師</title>
+  <title>如何成為 ISO 14064-1 & ISO 14067 主導查證員｜完整養成與實戰指南</title>
   <link rel="stylesheet" href="case_study.css">
 </head>
 <body>
   <header class="cs-topbar">
     <div class="cs-topbar-inner">
-      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">ISO</span><span>查證實戰攻略</span></a>
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">LV</span><span>主導查證員指南</span></a>
       <nav class="cs-nav-links">
         <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
         <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
@@ -17,6 +17,8 @@
         <a class="cs-nav-link active" href="iso_lead_verifier.html">🎓 主導查證員</a>
         <a class="cs-nav-link" href="iso_internal_audit.html">🔍 內稽重點</a>
         <a class="cs-nav-link" href="iso_external_audit.html">🏢 外稽重點</a>
+        <a class="cs-nav-link" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <a class="cs-nav-link" href="report_cfp_sample.html">📋 碳足跡報告書</a>
         <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
       </nav>
     </div>
@@ -25,83 +27,201 @@
   <main class="cs-container">
     <section class="cs-hero mecha">
       <div class="cs-hero-badge-row">
-        <span class="cs-hero-badge">🎓 職涯進階指南</span>
+        <span class="cs-hero-badge">🎓 淨零職涯進階攻略</span>
         <span class="cs-hero-badge">雙軌對照：ISO 14064-1 × ISO 14067</span>
-        <span class="cs-hero-badge">對應 ISO 14065 / ISO 14066</span>
+        <span class="cs-hero-badge">對應 ISO 14064-3 / ISO 14065 / ISO 14066</span>
       </div>
       <h1>如何成為 ISO 14064-1 &amp; ISO 14067 主導查證員（Lead Verifier）</h1>
-      <p>從零開始了解取得「主導查證員」資格的完整 5 步驟：先備條件、官方訓練課程時數、筆試與實作演練、累積觀察員／實習查證人日（Mandays），以及台灣環境部認可查驗機構的執業規範。</p>
+      <p>完整拆解從零到獨立帶隊查證的 <strong>5 步驟養成路線</strong>、<strong>ISO 14066 適任性能力矩陣</strong>、<strong>查證團隊 4 大角色分工</strong>、<strong>風險評估與抽樣計畫設計實務</strong>、利益迴避紅線，以及台灣環境部許可查驗機構登錄與職涯發展路徑！</p>
     </section>
 
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">主導培訓課程時數</div><div class="cs-kpi-value">24–40 小時</div><div class="cs-kpi-note">通常 3–5 天，含筆試與案例演練</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">適任性國際標準</div><div class="cs-kpi-value">ISO 14066</div><div class="cs-kpi-note">規範查證員產業經驗、專業與溝通能力</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">台灣碳標籤認可機構</div><div class="cs-kpi-value">5 家機構</div><div class="cs-kpi-note">BSI、SGS、TÜV-Rh、BV、AFNOR</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">公正性最高紅線</div><div class="cs-kpi-value">利益迴避</div><div class="cs-kpi-note">2 年內曾輔導之企業不得接案第三方查證</div></div>
+    </section>
+
+    <!-- Diagram 1: 5-step roadmap -->
     <section class="cs-diagram-card">
-      <h2 class="cs-diagram-title">🗺️ 成為主導查證員 5 步驟養成路線圖</h2>
+      <h2 class="cs-diagram-title">🗺️ 圖 1：成為主導查證員 5 步驟養成路線圖（含關鍵里程碑）</h2>
       <div class="cs-svg-wrap">
-        <svg viewBox="0 0 920 175" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 920 185" xmlns="http://www.w3.org/2000/svg">
           <defs><marker id="arr_lv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#6d28d9"/></marker></defs>
-          <rect x="12" y="24" width="164" height="126" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-          <text x="94" y="54" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="800">1. 先備學經歷</text>
-          <text x="94" y="78" text-anchor="middle" fill="#5b21b6" font-size="11">環工/化工/電機/管理</text>
-          <text x="94" y="98" text-anchor="middle" fill="#5b21b6" font-size="11">產業經驗 2–4 年佳</text>
-          <text x="94" y="124" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">ISO 14066 適任性</text>
-          <line x1="176" y1="87" x2="196" y2="87" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
+          <rect x="12" y="20" width="164" height="140" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="94" y="48" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="800">1. 先備學經歷</text>
+          <text x="94" y="72" text-anchor="middle" fill="#5b21b6" font-size="11">環工/化工/電機/資工</text>
+          <text x="94" y="92" text-anchor="middle" fill="#5b21b6" font-size="11">產業經驗 2–4 年佳</text>
+          <text x="94" y="114" text-anchor="middle" fill="#5b21b6" font-size="10.5">建議先考 iPAS 淨零</text>
+          <text x="94" y="140" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="800">對應 ISO 14066</text>
+          <line x1="176" y1="90" x2="196" y2="90" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
 
-          <rect x="198" y="24" width="164" height="126" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-          <text x="280" y="54" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="800">2. 主導查證員培訓</text>
-          <text x="280" y="78" text-anchor="middle" fill="#0369a1" font-size="11">14064-1 / 14067 課程</text>
-          <text x="280" y="98" text-anchor="middle" fill="#0369a1" font-size="11">通常 3–5 天（24–40hr）</text>
-          <text x="280" y="124" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">需通過測驗取證</text>
-          <line x1="362" y1="87" x2="382" y2="87" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
+          <rect x="198" y="20" width="164" height="140" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="280" y="48" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="800">2. 主導查證培訓</text>
+          <text x="280" y="72" text-anchor="middle" fill="#0369a1" font-size="11">14064-1 / 14067 課程</text>
+          <text x="280" y="92" text-anchor="middle" fill="#0369a1" font-size="11">3–5 天（24–40 小時）</text>
+          <text x="280" y="114" text-anchor="middle" fill="#0369a1" font-size="10.5">涵蓋 ISO 14064-3 實務</text>
+          <text x="280" y="140" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">通過筆試取訓練證書</text>
+          <line x1="362" y1="90" x2="382" y2="90" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
 
-          <rect x="384" y="24" width="164" height="126" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-          <text x="466" y="54" text-anchor="middle" fill="#065f46" font-size="13" font-weight="800">3. 實習查證累積</text>
-          <text x="466" y="78" text-anchor="middle" fill="#047857" font-size="11">加入認可查驗機構</text>
-          <text x="466" y="98" text-anchor="middle" fill="#047857" font-size="11">擔任觀察員/查證員</text>
-          <text x="466" y="124" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">累積實戰人日與案件</text>
-          <line x1="548" y1="87" x2="568" y2="87" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
+          <rect x="384" y="20" width="164" height="140" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="466" y="48" text-anchor="middle" fill="#065f46" font-size="13" font-weight="800">3. 實習查證累積</text>
+          <text x="466" y="72" text-anchor="middle" fill="#047857" font-size="11">加入認可查驗機構</text>
+          <text x="466" y="92" text-anchor="middle" fill="#047857" font-size="11">觀察員→實習查證員</text>
+          <text x="466" y="114" text-anchor="middle" fill="#047857" font-size="10.5">累計案件數與人日</text>
+          <text x="466" y="140" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">熟悉各行業製程代碼</text>
+          <line x1="548" y1="90" x2="568" y2="90" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
 
-          <rect x="570" y="24" width="164" height="126" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-          <text x="652" y="54" text-anchor="middle" fill="#78350f" font-size="13" font-weight="800">4. 見證評鑑通過</text>
-          <text x="652" y="78" text-anchor="middle" fill="#92400e" font-size="11">資深主導現場見證</text>
-          <text x="652" y="98" text-anchor="middle" fill="#92400e" font-size="11">評估提問/判斷/報告</text>
-          <text x="652" y="124" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="700">獨立簽核查證能力</text>
-          <line x1="734" y1="87" x2="754" y2="87" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
+          <rect x="570" y="20" width="164" height="140" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="652" y="48" text-anchor="middle" fill="#78350f" font-size="13" font-weight="800">4. 現場見證評鑑</text>
+          <text x="652" y="72" text-anchor="middle" fill="#92400e" font-size="11">資深主導全程見證</text>
+          <text x="652" y="92" text-anchor="middle" fill="#92400e" font-size="11">評核啟閉會與訪談</text>
+          <text x="652" y="114" text-anchor="middle" fill="#92400e" font-size="10.5">評核抽樣與缺失判準</text>
+          <text x="652" y="140" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="800">通過機構資格審議</text>
+          <line x1="734" y1="90" x2="754" y2="90" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr_lv)"/>
 
-          <rect x="756" y="24" width="152" height="126" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
-          <text x="832" y="54" text-anchor="middle" fill="#881337" font-size="13" font-weight="800">5. 正式登錄與回訓</text>
-          <text x="832" y="78" text-anchor="middle" fill="#be123c" font-size="11">成為機構登錄主導</text>
-          <text x="832" y="98" text-anchor="middle" fill="#be123c" font-size="11">配合環境部/TAF登錄</text>
-          <text x="832" y="124" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="700">每年 CPD 持續進修</text>
+          <rect x="756" y="20" width="152" height="140" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="832" y="48" text-anchor="middle" fill="#881337" font-size="13" font-weight="800">5. 登錄執業回訓</text>
+          <text x="832" y="72" text-anchor="middle" fill="#be123c" font-size="11">機構正式授權帶隊</text>
+          <text x="832" y="92" text-anchor="middle" fill="#be123c" font-size="11">環境部／TAF 登錄</text>
+          <text x="832" y="114" text-anchor="middle" fill="#be123c" font-size="10.5">每年持續教育訓練</text>
+          <text x="832" y="140" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="800">定期再見證維持資格</text>
         </svg>
       </div>
     </section>
 
+    <!-- Diagram 2 & 3: Roles & Risk Matrix -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">👥 圖 2：查證專案 4 大核心角色分工（ISO 14065/14066）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="14" width="210" height="86" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="119" y="38" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">1. 主導查證員（Team Leader）</text>
+            <text x="119" y="58" text-anchor="middle" fill="#5b21b6" font-size="10">統籌查證計畫、主持啟閉會議</text>
+            <text x="119" y="75" text-anchor="middle" fill="#5b21b6" font-size="10">判定實質性與撰寫查證報告</text>
+            <text x="119" y="91" text-anchor="middle" fill="#7c3aed" font-size="9.5" font-weight="700">對案件結論負最終專業責任</text>
+
+            <rect x="236" y="14" width="210" height="86" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="341" y="38" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">2. 查證員（Verifier）</text>
+            <text x="341" y="58" text-anchor="middle" fill="#0369a1" font-size="10">執行原始單據抽核、公式驗算</text>
+            <text x="341" y="75" text-anchor="middle" fill="#0369a1" font-size="10">現場設備巡檢與人員訪談</text>
+            <text x="341" y="91" text-anchor="middle" fill="#0284c7" font-size="9.5" font-weight="700">依抽樣計畫蒐集客觀證據</text>
+
+            <rect x="14" y="114" width="210" height="86" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="119" y="138" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">3. 技術專家（Technical Expert）</text>
+            <text x="119" y="158" text-anchor="middle" fill="#047857" font-size="10">提供特殊行業製程知識（如半導體</text>
+            <text x="119" y="175" text-anchor="middle" fill="#047857" font-size="10">PFCs、石化裂解、水泥窯爐）</text>
+            <text x="119" y="191" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="700">不單獨執行查證，輔助團隊判斷</text>
+
+            <rect x="236" y="114" width="210" height="86" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="341" y="138" text-anchor="middle" fill="#881337" font-size="12" font-weight="800">4. 獨立技術審查員（IR）</text>
+            <text x="341" y="158" text-anchor="middle" fill="#be123c" font-size="10">全程「未參與」該案現場查證</text>
+            <text x="341" y="175" text-anchor="middle" fill="#be123c" font-size="10">獨立覆核證據充分性與結論</text>
+            <text x="341" y="191" text-anchor="middle" fill="#e11d48" font-size="9.5" font-weight="700">核准放行查證聲明書之最後防線</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">⚖️ 圖 3：主導查證員「風險評估模型」（ISO 14064-3）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="16" width="132" height="106" rx="9" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="80" y="40" text-anchor="middle" fill="#881337" font-size="11.5" font-weight="800">固有風險 (IR)</text>
+            <text x="80" y="60" text-anchor="middle" fill="#334155" font-size="9.5">排放源本身複雜度</text>
+            <text x="80" y="76" text-anchor="middle" fill="#334155" font-size="9.5">如：製程逸散、冷媒</text>
+            <text x="80" y="92" text-anchor="middle" fill="#334155" font-size="9.5">多廠分攤、人工估算</text>
+            <text x="80" y="112" text-anchor="middle" fill="#e11d48" font-size="9.5" font-weight="700">先天易出錯程度</text>
+
+            <text x="155" y="72" text-anchor="middle" fill="#475569" font-size="16" font-weight="900">×</text>
+
+            <rect x="164" y="16" width="132" height="106" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="230" y="40" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="800">控制風險 (CR)</text>
+            <text x="230" y="60" text-anchor="middle" fill="#334155" font-size="9.5">企業內部品管能力</text>
+            <text x="230" y="76" text-anchor="middle" fill="#334155" font-size="9.5">如：有無 ERP 勾稽</text>
+            <text x="230" y="92" text-anchor="middle" fill="#334155" font-size="9.5">儀表有無定期校正</text>
+            <text x="230" y="112" text-anchor="middle" fill="#d97706" font-size="9.5" font-weight="700">內控抓漏失敗機率</text>
+
+            <text x="305" y="72" text-anchor="middle" fill="#475569" font-size="16" font-weight="900">×</text>
+
+            <rect x="314" y="16" width="132" height="106" rx="9" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="380" y="40" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">偵測風險 (DR)</text>
+            <text x="380" y="60" text-anchor="middle" fill="#334155" font-size="9.5">查證員沒抓到錯誤</text>
+            <text x="380" y="76" text-anchor="middle" fill="#334155" font-size="9.5">IR 與 CR 越高 →</text>
+            <text x="380" y="92" text-anchor="middle" fill="#334155" font-size="9.5">須擴大抽樣壓低 DR</text>
+            <text x="380" y="112" text-anchor="middle" fill="#0284c7" font-size="9.5" font-weight="700">靠抽樣強度控制</text>
+
+            <rect x="14" y="138" width="432" height="62" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="230" y="160" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">查證風險 ＝ 固有風險 (IR) × 控制風險 (CR) × 偵測風險 (DR)</text>
+            <text x="230" y="182" text-anchor="middle" fill="#047857" font-size="10">實戰口訣：風險越高、排放佔比越大的源（如鋁加熱爐、電力），抽樣比例越高（甚至 100% 全查）！</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
     <article class="cs-step-card">
-      <div class="cs-step-head"><h2 class="cs-step-title">📘 vs 📗 雙標準主導查證員資格對照表</h2><a class="cs-ch-tag" href="iso_14064_1.html">回看 ISO 14064-1</a></div>
-      <div class="cs-table-wrap"><table class="cs-table">
-        <thead><tr><th>比較面向</th><th>ISO 14064-1:2018 主導查證員</th><th>ISO 14067:2018 主導查證員</th></tr></thead>
-        <tbody>
-          <tr><td><strong>查證對象</strong></td><td>組織全廠年度溫室氣體清冊與報告書</td><td>單一產品／服務生命週期碳足跡（CFP）報告</td></tr>
-          <tr><td><strong>核心知識重點</strong></td><td>組織邊界三法、類別 1–6、基準年重算、不確定性、ISO 14064-3</td><td>LCA（14040/44）、PCR（14027）、切斷與分配原則、DQR 矩陣、dLUC</td></tr>
-          <tr><td><strong>常見培訓單位</strong></td><td>BSI、SGS、TÜV-Rh、BV、AFNOR、金屬中心、工研院等</td><td>BSI、SGS、TÜV-Rh、BV、AFNOR、環境部委託培訓機構</td></tr>
-          <tr><td><strong>加值搭配證照</strong></td><td>iPAS 淨零碳規劃管理師、ISO 50001 主導稽核員</td><td>LCA 軟體（SimaPro / GaBi）實作經驗、EPD 查證資格</td></tr>
-          <tr><td><strong>法規登錄要求</strong></td><td>欲執行台灣強制盤查查證，須隸屬<strong>環境部許可查驗機構</strong>並具相關行業經驗</td><td>欲執行台灣碳標籤查證，須隸屬環境部認可之 5 家查驗機構</td></tr>
-        </tbody>
-      </table></div>
+      <div class="cs-step-head"><h2 class="cs-step-title">📘 vs 📗 雙標準主導查證員資格與能力對照表</h2><a class="cs-ch-tag" href="iso_14064_1.html">對照 ISO 14064-1</a></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>比較面向</th><th>ISO 14064-1:2018 主導查證員</th><th>ISO 14067:2018 主導查證員</th></tr></thead>
+          <tbody>
+            <tr><td><strong>查證對象</strong></td><td>組織全廠年度溫室氣體清冊與盤查報告書</td><td>單一產品／服務生命週期碳足跡（CFP）研究報告</td></tr>
+            <tr><td><strong>核心專業技能</strong></td><td>組織邊界三法、類別 1–6、重大性準則、基準年重算、誤差傳遞不確定性、ISO 14064-3</td><td>LCA（ISO 14040/44）、PCR（ISO 14027）、4 層分配原則、質量平衡、DQR 矩陣、dLUC</td></tr>
+            <tr><td><strong>常見培訓單位</strong></td><td>BSI、SGS、TÜV-Rh、BV、AFNOR、金屬中心、工研院、商研院等</td><td>BSI、SGS、TÜV-Rh、BV、AFNOR、環境部委託碳足跡培訓機構</td></tr>
+            <tr><td><strong>實務加值技能</strong></td><td>iPAS 淨零碳規劃管理師、ISO 50001 能源管理主導稽核員、熟悉工廠能源帳務與 ERP</td><td>LCA 軟體（SimaPro / GaBi / OpenLCA）建模經驗、Ecoinvent 資料庫檢索、EPD 查證</td></tr>
+            <tr><td><strong>台灣法規登錄</strong></td><td>執行環境部強制盤查查證，須隸屬<strong>環境部許可查驗機構</strong>並具對應行業代碼資格</td><td>執行台灣碳標籤查證，須隸屬環境部認可之 <strong>5 家查驗機構</strong></td></tr>
+            <tr><td><strong>主要職涯出路</strong></td><td>第三方查驗機構全職/兼職主導、上市櫃企業永續長/環安主管、碳盤查輔導顧問</td><td>跨國品牌供應鏈碳足跡專案經理、LCA 顧問、外銷歐盟 CBAM/電池法合規專家</td></tr>
+          </tbody>
+        </table>
+      </div>
     </article>
 
+    <!-- Lead Verifier Practical Workflow -->
     <article class="cs-step-card u2">
-      <div class="cs-step-head"><h2 class="cs-step-title">✅ 常見迷思破解與自我檢核清單</h2></div>
-      <div class="cs-tip-box">⚠️ <strong>重要觀念</strong>：上完 3–5 天課程拿到「<strong>主導查證員訓練合格證書</strong>」，<strong>不等於</strong>可以獨立對外簽發合法查證聲明！還必須經過查驗機構的資格評鑑、實習案件累積與現場見證（Witness Audit），並維持<strong>獨立性與公正性</strong>（不可對自己輔導過的企業進行第三方查證！）。</div>
+      <div class="cs-step-head"><h2 class="cs-step-title">🧠 主導查證員實戰核心：開會、抽樣、撰寫不符合報告（CAR）</h2><span class="cs-ch-tag">ISO 14064-3 核心技術</span></div>
+      <div class="cs-grid-3">
+        <div class="cs-box blue">
+          <h4>1️⃣ 策略分析與查證計畫</h4>
+          進場前須先審閱企業清冊、製程流程圖與組織架構，辨識前 80% 高排放熱點，設計「查證計畫（Verification Plan）」與「數據抽樣計畫（Sampling Plan）」，決定人日與現場動線。
+        </div>
+        <div class="cs-box purple">
+          <h4>2️⃣ 現場訪談與三角驗證</h4>
+          不單聽盤查窗口一面之詞，須跨部門交叉驗證：對財務查能源發票總帳、對廠務查電表與冷媒工單、對倉管查油料與鋁錠進出庫紀錄，落實「人、機、料、帳」四方勾稽。
+        </div>
+        <div class="cs-box rose">
+          <h4>3️⃣ 缺失分級與意見書簽核</h4>
+          依影響程度開立「重大不符合（Major NC / 達實質性）」、「一般不符合（Minor NC）」或「觀察建議（OBS）」。確認所有重大缺失關閉且累計誤差 &lt; 5% 後，方能提送獨立技術審查。
+        </div>
+      </div>
+    </article>
+
+    <!-- Ethical Redlines & Self-check -->
+    <article class="cs-step-card u3">
+      <div class="cs-step-head"><h2 class="cs-step-title">⚠️ 公正性紅線、常見迷思破解與職涯行動清單</h2><span class="cs-ch-tag">ISO 14065 公正性要求</span></div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>🚫 主導查證員絕對禁止觸碰的 4 大公正性紅線</span><span class="cs-audit-tag">違反即撤銷資格</span></div>
+        <ul class="cs-audit-list">
+          <li><strong>自我審查禁止（利益迴避）</strong>：凡曾替該企業執行碳盤查輔導、建立清冊、設計系統或擔任內部稽核者，依 ISO 14065 規定（實務通常為 2 年內）<strong>不得</strong>擔任該企業之第三方外部查證員。</li>
+          <li><strong>訓練證書 ≠ 合法簽證資格</strong>：完成 3–5 天課程取得「訓練合格證書」僅代表具備知識基礎，必須經查驗機構評鑑、實習累積與現場見證通過後，始能以機構名義帶隊查證。</li>
+          <li><strong>不可替受查者「代寫」矯正內容</strong>：查證員可以清楚指出不符合的條文與客觀事實，但<strong>不可直接幫企業修改 Excel 清冊或撰寫程序書</strong>，否則喪失第三方獨立性。</li>
+          <li><strong>保密義務</strong>：查證過程接觸之產量、BOM 配方、供應商報價與電費單均屬企業營業機密，嚴禁外流或作為他案參考。</li>
+        </ul>
+      </div>
+
+      <h3 style="margin:18px 0 8px;font-size:1rem;">✅ 我的主導查證員養成進度清單（可勾選存檔）</h3>
       <ul class="cs-checklist">
-        <label class="cs-check-item"><input type="checkbox" id="lv_1"><span>已先取得 iPAS 淨零碳規劃管理師或完成盤查基礎培訓</span></label>
-        <label class="cs-check-item"><input type="checkbox" id="lv_2"><span>已報名認可單位之 ISO 14064-1 / 14067 主導查證員課程並通過測驗</span></label>
-        <label class="cs-check-item"><input type="checkbox" id="lv_3"><span>清楚區分「顧問輔導（第一/二方）」與「第三方查證（須利益迴避）」</span></label>
-        <label class="cs-check-item"><input type="checkbox" id="lv_4"><span>已規劃加入環境部許可／TAF 認證查驗機構累積實習人日</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="lv_1"><span>已先取得 iPAS 淨零碳規劃管理師（初級／中級）或完成基礎盤查訓練</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="lv_2"><span>已熟悉 ISO 14064-1 / 14067 條文與 14064-3 風險評估、抽樣設計觀念</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="lv_3"><span>已報名認可單位之主導查證員 3–5 天培訓課程並通過筆試</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="lv_4"><span>已清楚區分「企業內部／顧問輔導」與「第三方外部查證」之利益迴避規範</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="lv_5"><span>已規劃加入環境部許可／TAF 認證查驗機構累積實習人日與見證評鑑</span></label>
       </ul>
     </article>
 
     <footer class="cs-footer">
-      <span><a href="iso_14067.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← ISO 14067:2018 全條文圖解</a></span>
+      <span><a href="iso_14067.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一篇：ISO 14067:2018 條文與稽查重點</a></span>
       <span><a href="iso_internal_audit.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一篇：內稽重點全攻略 →</a></span>
     </footer>
   </main>

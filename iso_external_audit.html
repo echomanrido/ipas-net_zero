@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ISO 14064-1 & ISO 14067 外稽（第三方查證）重點全攻略｜淨零碳規劃管理師</title>
+  <title>ISO 14064-1 &amp; ISO 14067 外稽（第三方查證）重點全攻略｜攻防與發證實務</title>
   <link rel="stylesheet" href="case_study.css">
 </head>
 <body>
@@ -17,6 +17,8 @@
         <a class="cs-nav-link" href="iso_lead_verifier.html">🎓 主導查證員</a>
         <a class="cs-nav-link" href="iso_internal_audit.html">🔍 內稽重點</a>
         <a class="cs-nav-link active" href="iso_external_audit.html">🏢 外稽重點</a>
+        <a class="cs-nav-link" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <a class="cs-nav-link" href="report_cfp_sample.html">📋 碳足跡報告書</a>
         <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
       </nav>
     </div>
@@ -25,84 +27,258 @@
   <main class="cs-container">
     <section class="cs-hero industry">
       <div class="cs-hero-badge-row">
-        <span class="cs-hero-badge">🏢 第三方外部查證（外稽）</span>
+        <span class="cs-hero-badge">🏢 第三方外部查證（外稽實戰手冊）</span>
         <span class="cs-hero-badge">ISO 14064-3:2019 × 關鍵性審查</span>
-        <span class="cs-hero-badge">台灣 5 家認可查驗機構</span>
+        <span class="cs-hero-badge">台灣環境部許可查驗機構規範</span>
       </div>
       <h1>ISO 14064-1 &amp; ISO 14067 外部稽核（外稽）重點全攻略</h1>
-      <p>從「第一階段文件審查 → 第二階段現場查證 → 不符合事項回覆 → 獨立技術審查 → 核發查證聲明書」，完整掌握<strong>合理保證 vs 有限保證</strong>差異與台灣碳標籤<strong>75% 取樣覆蓋門檻</strong>！</p>
+      <p>從「Stage 1 文件審查 → Stage 2 現場查證 → CAR 缺失回覆 → 獨立技術審查 → 核發查證聲明書」，完整掌握<strong>合理保證 vs 有限保證</strong>、4 種查證結論意見、台灣碳標籤 <strong>前 75% 取樣覆蓋門檻與 7 項送審文件</strong>，以及外稽現場攻防實戰話術！</p>
     </section>
 
-    <section class="cs-diagram-card">
-      <h2 class="cs-diagram-title">🗺️ 第三方查證標準兩階段作業流程（ISO 14064-3）</h2>
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">強制盤查保證等級</div><div class="cs-kpi-value">合理保證</div><div class="cs-kpi-note">正向結論・實質性誤差門檻 5%</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">碳標籤取樣門檻</div><div class="cs-kpi-value">前 75%</div><div class="cs-kpi-note">須覆蓋產品累積碳足跡前 75% 排放</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">碳標籤認可機構</div><div class="cs-kpi-value">5 家機構</div><div class="cs-kpi-note">BSI、SGS、TÜV-Rh、BV、AFNOR</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">CAR 矯正黃金期限</div><div class="cs-kpi-value">14 – 30 天</div><div class="cs-kpi-note">逾期未結案將影響發證或重計人日</div></div>
+    </section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 外稽實戰攻略章節導覽</h2>
+      <div class="cs-progress-wrap">
+        <span>外稽備戰自檢進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#ea-flow">1｜兩階段查證與現場動線圖</a>
+        <a class="cs-toc-link" href="#ea-level">2｜合理 vs 有限保證與 4 種結論</a>
+        <a class="cs-toc-link" href="#ea-diff">3｜14064-1 vs 14067 外稽與 7 項文件</a>
+        <a class="cs-toc-link" href="#ea-car">4｜外稽 Top 6 常見缺失與標準回覆</a>
+        <a class="cs-toc-link" href="#ea-qa">5｜現場訪談攻防 Q&amp;A 與備戰清單</a>
+      </div>
+    </section>
+
+    <!-- Diagram 1: Full Stage 1 -> Stage 2 -> IR -> Statement -->
+    <section class="cs-diagram-card" id="ea-flow">
+      <h2 class="cs-diagram-title">🗺️ 圖 1：第三方查證標準兩階段作業流程（ISO 14064-3:2019）</h2>
       <div class="cs-svg-wrap">
-        <svg viewBox="0 0 920 165" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 920 175" xmlns="http://www.w3.org/2000/svg">
           <defs><marker id="arr_ex" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#0369a1"/></marker></defs>
-          <rect x="12" y="22" width="164" height="120" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-          <text x="94" y="50" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="800">Stage 1｜文件審查</text>
-          <text x="94" y="76" text-anchor="middle" fill="#0369a1" font-size="11">邊界/清冊/報告書</text>
-          <text x="94" y="96" text-anchor="middle" fill="#0369a1" font-size="11">抽樣計畫與風險評估</text>
-          <line x1="176" y1="82" x2="196" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+          <rect x="12" y="18" width="164" height="136" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="94" y="46" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="800">Stage 1｜文件審查</text>
+          <text x="94" y="70" text-anchor="middle" fill="#0369a1" font-size="10.5">審查邊界/清冊/報告書</text>
+          <text x="94" y="90" text-anchor="middle" fill="#0369a1" font-size="10.5">風險評估與抽樣計畫</text>
+          <text x="94" y="110" text-anchor="middle" fill="#0369a1" font-size="10.5">核對內稽與程序書</text>
+          <text x="94" y="136" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">約 0.5–1 人日</text>
+          <line x1="176" y1="86" x2="196" y2="86" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
 
-          <rect x="198" y="22" width="164" height="120" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-          <text x="280" y="50" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">Stage 2｜現場查證</text>
-          <text x="280" y="76" text-anchor="middle" fill="#047857" font-size="11">設備現勘/銘牌核對</text>
-          <text x="280" y="96" text-anchor="middle" fill="#047857" font-size="11">原始單據抽樣與訪談</text>
-          <line x1="362" y1="82" x2="382" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+          <rect x="198" y="18" width="164" height="136" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="280" y="46" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">Stage 2｜現場查證</text>
+          <text x="280" y="70" text-anchor="middle" fill="#047857" font-size="10.5">開場會議＋廠區現勘</text>
+          <text x="280" y="90" text-anchor="middle" fill="#047857" font-size="10.5">設備銘牌/電錶/儀表</text>
+          <text x="280" y="110" text-anchor="middle" fill="#047857" font-size="10.5">單據抽樣、重算與訪談</text>
+          <text x="280" y="136" text-anchor="middle" fill="#065f46" font-size="10" font-weight="700">約 1.5–4 人日</text>
+          <line x1="362" y1="86" x2="382" y2="86" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
 
-          <rect x="384" y="22" width="164" height="120" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-          <text x="466" y="50" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="800">缺失回覆與矯正</text>
-          <text x="466" y="76" text-anchor="middle" fill="#92400e" font-size="11">重大/一般缺失修正</text>
-          <text x="466" y="96" text-anchor="middle" fill="#92400e" font-size="11">補附佐證重算確認</text>
-          <line x1="548" y1="82" x2="568" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+          <rect x="384" y="18" width="164" height="136" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="466" y="46" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="800">缺失回覆與矯正</text>
+          <text x="466" y="70" text-anchor="middle" fill="#92400e" font-size="10.5">回覆 CAR / CL 澄清單</text>
+          <text x="466" y="90" text-anchor="middle" fill="#92400e" font-size="10.5">補附原始憑證與照片</text>
+          <text x="466" y="110" text-anchor="middle" fill="#92400e" font-size="10.5">修正清冊並同步報告</text>
+          <text x="466" y="136" text-anchor="middle" fill="#78350f" font-size="10" font-weight="700">限期 14–30 日內</text>
+          <line x1="548" y1="86" x2="568" y2="86" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
 
-          <rect x="570" y="22" width="164" height="120" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-          <text x="652" y="50" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="800">獨立技術審查</text>
-          <text x="652" y="76" text-anchor="middle" fill="#5b21b6" font-size="11">未參與查證之審查員</text>
-          <text x="652" y="96" text-anchor="middle" fill="#5b21b6" font-size="11">獨立覆核公正性</text>
-          <line x1="734" y1="82" x2="754" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+          <rect x="570" y="18" width="164" height="136" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="652" y="46" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="800">獨立技術審查</text>
+          <text x="652" y="70" text-anchor="middle" fill="#5b21b6" font-size="10.5">未參與查證之獨立人員</text>
+          <text x="652" y="90" text-anchor="middle" fill="#5b21b6" font-size="10.5">覆核證據充分性</text>
+          <text x="652" y="110" text-anchor="middle" fill="#5b21b6" font-size="10.5">把關查證意見公正性</text>
+          <text x="652" y="136" text-anchor="middle" fill="#4c1d95" font-size="10" font-weight="700">雙重品保機制</text>
+          <line x1="734" y1="86" x2="754" y2="86" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
 
-          <rect x="756" y="22" width="152" height="120" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
-          <text x="832" y="58" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">核發查證聲明</text>
-          <text x="832" y="84" text-anchor="middle" fill="#d1fae5" font-size="11">合理保證 / 有限保證</text>
-          <text x="832" y="106" text-anchor="middle" fill="#d1fae5" font-size="10.5">供申報或申請碳標籤</text>
+          <rect x="756" y="18" width="152" height="136" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
+          <text x="832" y="54" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">核發查證聲明</text>
+          <text x="832" y="82" text-anchor="middle" fill="#d1fae5" font-size="10.5">合理保證 / 有限保證</text>
+          <text x="832" y="104" text-anchor="middle" fill="#d1fae5" font-size="10.5">無保留意見聲明書</text>
+          <text x="832" y="132" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">登錄申報 / 碳標籤</text>
         </svg>
       </div>
     </section>
 
-    <article class="cs-step-card">
-      <div class="cs-step-head"><h2 class="cs-step-title">⚖️ 合理保證 vs 有限保證（高頻必考題）</h2></div>
-      <div class="cs-table-wrap"><table class="cs-table">
-        <thead><tr><th>項目</th><th>合理保證（Reasonable Assurance）</th><th>有限保證（Limited Assurance）</th></tr></thead>
-        <tbody>
-          <tr><td><strong>結論語氣</strong></td><td><strong>正向結論</strong>（「數據在所有重大方面係屬允當」）</td><td><strong>負向結論</strong>（「未發現重大不實表達之跡象」）</td></tr>
-          <tr><td><strong>抽樣與測試</strong></td><td>嚴格現場測試、高度實證與獨立重算</td><td>著重文件檢視、詢問與分析性程序</td></tr>
-          <tr><td><strong>常見適用情境</strong></td><td>台灣環境部強制盤查申報、碳費與碳標籤</td><td>早期 ESG 永續報告書、自願揭露</td></tr>
-        </tbody>
-      </table></div>
+    <!-- Dual Diagrams: Site Tour Route & Critical Review -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🏭 圖 2：Stage 2 現場查證必走五大動線</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 195" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="14" width="206" height="50" rx="7" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="26" y="34" fill="#0c4a6e" font-size="11" font-weight="800">1. 高壓變電站 / 配電室</text>
+            <text x="26" y="52" fill="#0369a1" font-size="9.5">核對電號、台電電錶與 SF₆ GIS 開關</text>
+
+            <rect x="240" y="14" width="206" height="50" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="252" y="34" fill="#065f46" font-size="11" font-weight="800">2. 鍋爐 / 加熱爐 / 氣體錶</text>
+            <text x="252" y="52" fill="#047857" font-size="9.5">核對天然氣總錶、分表與燃料種類</text>
+
+            <rect x="14" y="74" width="206" height="50" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="26" y="94" fill="#4c1d95" font-size="11" font-weight="800">3. 冰水主機房 / 屋頂冷氣</text>
+            <text x="26" y="112" fill="#5b21b6" font-size="9.5">拍冷媒種類銘牌（R-410A vs R-22）</text>
+
+            <rect x="240" y="74" width="206" height="50" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="252" y="94" fill="#78350f" font-size="11" font-weight="800">4. 緊急發電機 / 儲油槽</text>
+            <text x="252" y="112" fill="#92400e" font-size="9.5">核對運轉時數錶、油尺盤點與堆高機</text>
+
+            <rect x="14" y="134" width="432" height="48" rx="7" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+            <text x="230" y="155" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">5. 廢水場 / 化糞池 / 氣體鋼瓶區 / 廢棄物暫存區</text>
+            <text x="230" y="172" text-anchor="middle" fill="#be123c" font-size="9.5">抓漏重點：CO₂ 焊接氣瓶、乙炔鋼瓶、滅火器與未列管廢棄物清運聯單</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔍 圖 3：ISO 14067 關鍵性審查（6 步驟）vs 查證</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 195" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="14" width="436" height="34" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="230" y="36" text-anchor="middle" fill="#4c1d95" font-size="11.5" font-weight="800">ISO/TS 14071 關鍵性審查（對外比較主張時強制要求）</text>
+
+            <rect x="12" y="58" width="138" height="54" rx="7" fill="#eff6ff" stroke="#0284c7"/>
+            <text x="81" y="80" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">1. 組成獨立小組</text>
+            <text x="81" y="98" text-anchor="middle" fill="#0369a1" font-size="9.5">主席＋至少 2 名專家</text>
+
+            <rect x="161" y="58" width="138" height="54" rx="7" fill="#ecfdf5" stroke="#059669"/>
+            <text x="230" y="80" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">2. 審查方法與數據</text>
+            <text x="230" y="98" text-anchor="middle" fill="#047857" font-size="9.5">檢視 PCR、邊界、模型</text>
+
+            <rect x="310" y="58" width="138" height="54" rx="7" fill="#fffbeb" stroke="#d97706"/>
+            <text x="379" y="80" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="800">3. 提出審查意見</text>
+            <text x="379" y="98" text-anchor="middle" fill="#92400e" font-size="9.5">技術/編輯性修改建議</text>
+
+            <rect x="12" y="122" width="138" height="54" rx="7" fill="#fff1f2" stroke="#e11d48"/>
+            <text x="81" y="144" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="800">4. 研究方修正回覆</text>
+            <text x="81" y="162" text-anchor="middle" fill="#be123c" font-size="9.5">逐條答覆並更新報告</text>
+
+            <rect x="161" y="122" width="138" height="54" rx="7" fill="#f5f3ff" stroke="#7c3aed"/>
+            <text x="230" y="144" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="800">5. 審查小組確認</text>
+            <text x="230" y="162" text-anchor="middle" fill="#5b21b6" font-size="9.5">確認意見均已妥適處理</text>
+
+            <rect x="310" y="122" width="138" height="54" rx="7" fill="#059669"/>
+            <text x="379" y="144" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">6. 出具審查聲明</text>
+            <text x="379" y="162" text-anchor="middle" fill="#d1fae5" font-size="9.5">併附於最終 CFP 報告</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Reasonable vs Limited & 4 Opinion Types -->
+    <article class="cs-step-card" id="ea-level">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">⚖️ 合理保證 vs 有限保證與 4 種查證意見類型（高頻必考）</h2>
+        <span class="cs-ch-tag">ISO 14064-3 核心</span>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>比較面向</th><th>合理保證（Reasonable Assurance）</th><th>有限保證（Limited Assurance）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>結論陳述語氣</strong></td><td><strong>正向結論</strong>（「經查證，該清冊在所有重大方面係屬允當」）</td><td><strong>負向結論</strong>（「未發現任何跡象顯示該清冊存有重大不實表達」）</td></tr>
+            <tr><td><strong>查證程序深度</strong></td><td>高強度：深入現場測試、大量原始憑證抽樣、獨立重算與實質性測試</td><td>中強度：著重高層次文件檢視、管理層訪談與趨勢分析性程序</td></tr>
+            <tr><td><strong>查證風險與人日</strong></td><td>查證風險壓至最低；查證人日較長、費用較高</td><td>查證風險較合理保證高；人日較精簡</td></tr>
+            <tr><td><strong>常見適用情境</strong></td><td>台灣環境部強制盤查登錄、碳費申報、台灣碳標籤、Cat.1+2 盤查</td><td>自願性 ESG 永續報告書、供應鏈初期盤查、Cat.3–6 間接排放</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="margin:16px 0 8px;font-size:1rem;">📜 查證聲明書 4 種意見類型（Verification Opinions）</h3>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>1. 無保留意見（Unmodified）✅ 過關</h4>
+          清冊符合標準且未發現超過實質性門檻（5%）之未修正錯誤，為企業追求之最佳結果。
+        </div>
+        <div class="cs-box amber">
+          <h4>2. 保留意見（Modified / Qualified）⚠️ 有條件</h4>
+          存在局部範圍受限（例如某偏遠分廠無法取得單據）或局部誤差，但未遍及整體報告，聲明書須載明保留事項。
+        </div>
+        <div class="cs-box rose">
+          <h4>3. 否定意見（Adverse）❌ 不通過</h4>
+          存在重大且廣泛之不實表達（如漏報主要鍋爐且拒絕修正），明確聲明清冊<strong>不符合</strong>標準。
+        </div>
+        <div class="cs-box purple">
+          <h4>4. 無法表示意見（Disclaimer）🚫 無法驗證</h4>
+          證據嚴重缺失或受查方阻撓查核，查證員無法取得足夠適切證據以形成結論。
+        </div>
+      </div>
     </article>
 
-    <article class="cs-step-card u2">
-      <div class="cs-step-head"><h2 class="cs-step-title">📘 ISO 14064-1 vs 📗 ISO 14067 外稽重點差異</h2></div>
-      <div class="cs-table-wrap"><table class="cs-table">
-        <thead><tr><th>外稽項目</th><th>ISO 14064-1:2018 外稽</th><th>ISO 14067:2018 外稽</th></tr></thead>
-        <tbody>
-          <tr><td><strong>台灣認可查驗機構</strong></td><td>環境部許可查驗機構名單</td><td>申請台灣碳標籤限 <strong>5 家認可機構</strong>（BSI、TÜV-Rh、BV、SGS、AFNOR）</td></tr>
-          <tr><td><strong>另一種審查選項</strong></td><td>依 ISO 14064-3 進行第三方查證</td><td>除兩階段查證外，亦可選擇<strong>關鍵性審查（6 步驟）</strong></td></tr>
-          <tr><td><strong>取樣覆蓋要求</strong></td><td>依實質性門檻（5%）與高風險源抽樣</td><td>須涵蓋至少 <strong>前 75% 碳足跡累積排放量</strong></td></tr>
-          <tr><td><strong>外稽必備文件</strong></td><td>清冊、報告書、程序書、6 年單據與冷媒/電錶照片</td><td>申請書、產品照片、盤查報告/清冊、製程流程圖、計算補充說明等 <strong>7 項</strong></td></tr>
-        </tbody>
-      </table></div>
-      <ul class="cs-checklist">
-        <label class="cs-check-item"><input type="checkbox" id="ea_1"><span>已先完成內稽並關閉所有重大/一般缺失</span></label>
-        <label class="cs-check-item"><input type="checkbox" id="ea_2"><span>現場查證動線已確認（變電站、鍋爐、冷氣銘牌、廢棄物區）</span></label>
-        <label class="cs-check-item"><input type="checkbox" id="ea_3"><span>已備妥全部原始電子檔與發票掃描供查證員即時抽查</span></label>
+    <!-- Section 3: 14064-1 vs 14067 External Audit & 7 Required Docs -->
+    <article class="cs-step-card u2" id="ea-diff">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">📘 ISO 14064-1 vs 📗 ISO 14067 外稽重點差異與台灣送審 7 項文件</h2>
+        <span class="cs-ch-tag">送審準備清單</span>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>外稽項目</th><th>ISO 14064-1:2018 組織盤查外稽</th><th>ISO 14067:2018 產品碳足跡外稽</th></tr></thead>
+          <tbody>
+            <tr><td><strong>台灣認可查驗機構</strong></td><td>環境部許可之溫室氣體查驗機構（可於環境部平台查詢最新名單）</td><td>申請台灣碳標籤限環境部認可 <strong>5 家機構</strong>（BSI、SGS、TÜV-Rh、BV、AFNOR）</td></tr>
+            <tr><td><strong>審查機制選項</strong></td><td>依 ISO 14064-3 執行兩階段第三方查證</td><td>兩階段第三方查證，或採 ISO/TS 14071 <strong>關鍵性審查（6 步驟）</strong></td></tr>
+            <tr><td><strong>取樣覆蓋要求</strong></td><td>依風險評估與 5% 實質性門檻抽樣高排熱點</td><td>須強制涵蓋至少 <strong>前 75% 產品累積碳足跡排放量</strong></td></tr>
+            <tr><td><strong>必備送審文件</strong></td><td>盤查報告書、排放清冊、管理程序書、6 年單據、儀器校正與內稽紀錄</td><td>台灣碳標籤 <strong>7 項必備文件</strong>：申請書、產品外觀照片、盤查報告、清冊、製程流程圖、計算補充說明、PCR 對照表</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Section 4: Top 6 External CARs & Standard Replies -->
+    <article class="cs-step-card u3" id="ea-car">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">🛠️ 外稽 Top 6 常見開立缺失（CAR）與高分標準回覆範本</h2>
+        <span class="cs-ch-tag">CAR 快速結案技巧</span>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>常見缺失項目</th><th>查證員開單理由</th><th>✅ 標準結案回覆方式</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. 跨月帳單未拆算</strong></td><td>1 月／12 月電費涵蓋跨年度日期未按天數切分</td><td>檢附天數拆算計算表，更新清冊與報告書並截圖對比修正前後差異</td></tr>
+            <tr><td><strong>2. 冷媒銘牌漏盤</strong></td><td>現場巡檢發現辦公區冰水機或飲水機未列於清冊</td><td>補拍銘牌照片、確認冷媒種類與充填量，補算逸散量或記錄 0.5% 排除依據</td></tr>
+            <tr><td><strong>3. 儀器校正逾期</strong></td><td>天然氣分表或地磅校正報告已過 1 年效期</td><td>立即委外送 TAF 校正並補附新校正報告，同步修訂 SOP 加入到期前 30 天提醒</td></tr>
+            <tr><td><strong>4. 係數出處不明</strong></td><td>清冊係數未註明公告年份、版本或下載日期</td><td>補附環境部係數管理表／能源署公告截圖，於清冊新增「係數來源與年份」欄位</td></tr>
+            <tr><td><strong>5. 重大性排除無據</strong></td><td>類別 3–6 未納入項目缺乏評分表與排除說明</td><td>補附經主管核准之《重大性準則評分表》，載明評分權重、門檻與各項分數</td></tr>
+            <tr><td><strong>6. CFP 遺漏包材載重</strong></td><td>海運噸公里僅計車架 1.8 kg，漏計紙箱 0.7 kg</td><td>改以含包材毛重 2.5 kg 重新計算海陸運 t·km，並同步更新敏感度與 §7.3 表</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Section 5: Field Q&A & Checklist -->
+    <article class="cs-step-card u4" id="ea-qa">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">🎙️ 外稽現場攻防 Q&amp;A 與迎戰自檢清單</h2>
+        <span class="cs-ch-tag">現場應對心法</span>
+      </div>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>💡 現場應對三不原則</h4>
+          1. <strong>不搶答、不猜測</strong>：聽清楚問題再回答，不確定就說「我調出原始單據確認後回覆您」。<br>
+          2. <strong>不多扯題外話</strong>：問電費單就給電費單，避免隨口提及未經確認的推測，徒增額外追查。<br>
+          3. <strong>不當場爭辯條文</strong>：對發現事項有疑義，請冷靜拿出客觀證據與法規原文討論，必要時留待收尾會議前補充佐證。
+        </div>
+        <div class="cs-box blue">
+          <h4>📂 查證當天「戰情室」必備資料夾</h4>
+          建議於電腦建立 <code>01_報告書與清冊</code>、<code>02_法規與邊界圖</code>、<code>03_12期原始帳單掃描</code>、<code>04_儀器校正與銘牌照片</code>、<code>05_內稽與係數截圖</code> 五大資料夾，查證員一問 10 秒內調出，專業度滿分！
+        </div>
+      </div>
+
+      <ul class="cs-checklist" style="margin-top:14px;">
+        <label class="cs-check-item"><input type="checkbox" id="ea_1"><span>已先完成內部稽核並關閉所有重大／一般不符合事項</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ea_2"><span>已預先試走 Stage 2 現場查證動線（變電站、鍋爐、冰水機銘牌、發電機、廢棄物區）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ea_3"><span>已建立 5 大電子佐證資料夾（帳單、工單、校正、照片、係數截圖）供即時調閱</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ea_4"><span>已對廠務、財務、採購受訪窗口完成事前行前演練，確認口徑與數據一致</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ea_5"><span>確認報告書摘要表、圖表與鎖定版 Excel 清冊數字 100% 吻合</span></label>
       </ul>
     </article>
 
     <footer class="cs-footer">
       <span><a href="iso_internal_audit.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一篇：內稽重點全攻略</a></span>
-      <span><a href="index.html" style="color:var(--primary);font-weight:700;text-decoration:none;">返回考古題主頁 →</a></span>
+      <span><a href="report_ghg_sample.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一篇：碳盤查報告書完整實例 →</a></span>
     </footer>
   </main>
   <script src="case_study.js"></script>

@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>溫室氣體盤查報告書完整實例｜ISO 14064-1:2018（綠鋁科技 2024 年度）</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">GHG</span><span>碳盤查報告書實例</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="iso_lead_verifier.html">🎓 主導查證員</a>
+        <a class="cs-nav-link" href="iso_internal_audit.html">🔍 內稽重點</a>
+        <a class="cs-nav-link" href="iso_external_audit.html">🏢 外稽重點</a>
+        <a class="cs-nav-link active" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <a class="cs-nav-link" href="report_cfp_sample.html">📋 碳足跡報告書</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <!-- Hero Banner -->
+    <section class="cs-hero life">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">📄 組織型碳盤查報告書完整實例（詳盡版）</span>
+        <span class="cs-hero-badge">ISO 14064-1:2018（CNS 14064-1:2021）</span>
+        <span class="cs-hero-badge">文件編號：GHG-2024-R01（Rev 1.0）</span>
+      </div>
+      <h1>綠鋁科技股份有限公司｜2024 年度溫室氣體盤查報告書（完整實例）</h1>
+      <p>本頁以製造業真實情境「<strong>綠鋁科技股份有限公司（桃園觀音鋁擠型材廠，年產 8,000 公噸）</strong>」為貫通範例，完整示範符合 ISO 14064-1:2018 第 9.3 條與環境部盤查登錄辦法之 <strong>7 章正式報告書全文</strong>，包含 4 張視覺化圖表、RACI 權責表、跨月電費拆算勾稽、係數總表、誤差傳遞不確定性明細、內稽 CAR 結案紀錄與第三方查證聲明書範本。</p>
+    </section>
+
+    <!-- Document Control Metadata -->
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">📑 報告書封面與文件管制資訊</h2>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <tbody>
+            <tr>
+              <th style="width:18%;">報告組織名稱</th>
+              <td style="width:32%;">綠鋁科技股份有限公司（桃園觀音主廠）</td>
+              <th style="width:18%;">文件編號 / 版次</th>
+              <td style="width:32%;"><code>GHG-2024-R01</code> / Rev 1.0（2025/03/20 發行）</td>
+            </tr>
+            <tr>
+              <th>工廠地址與管制編號</th>
+              <td>桃園市觀音區觀音工業區經建一路 88 號（H45A0888）</td>
+              <th>盤查涵蓋期間</th>
+              <td>2024 年 1 月 1 日至 2024 年 12 月 31 日</td>
+            </tr>
+            <tr>
+              <th>引用盤查標準</th>
+              <td>ISO 14064-1:2018、環境部《溫室氣體排放量盤查登錄及查驗管理辦法》</td>
+              <th>基準年與設定理由</th>
+              <td><strong>2024 年</strong>（首年導入完整 6 類別盤查與智慧電表計量）</td>
+            </tr>
+            <tr>
+              <th>編製 / 審查 / 核准</th>
+              <td>編製：環安課 林工程師｜審查：環安室 陳經理｜核准：王總經理</td>
+              <th>第三方查證等級</th>
+              <td>類別 1–2：<strong>合理保證</strong>（實質性 5%）｜類別 3–4：<strong>有限保證</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- KPI Strip -->
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">類別 1 直接排放（Scope 1）</div>
+        <div class="cs-kpi-value">4,050.000 tCO₂e</div>
+        <div class="cs-kpi-note">佔類別 1+2 之 31.94%（固定＋移動＋逸散）</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">類別 2 能源間接（地點別）</div>
+        <div class="cs-kpi-value">8,630.000 tCO₂e</div>
+        <div class="cs-kpi-note">佔類別 1+2 之 68.06%（17,469,636 kWh）</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">重大間接排放（類別 3＋4）</div>
+        <div class="cs-kpi-value">46,820.000 tCO₂e</div>
+        <div class="cs-kpi-note">上游原鋁錠採購為主（45,600 tCO₂e）</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">單位產品碳排強度（Cat.1+2）</div>
+        <div class="cs-kpi-value">1.585 tCO₂e/噸</div>
+        <div class="cs-kpi-note">總排放 12,680 ÷ 年產 8,000 公噸鋁材</div>
+      </div>
+    </section>
+
+    <!-- TOC & Progress -->
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 報告書章節目錄與查證前自檢進度</h2>
+      <div class="cs-progress-wrap">
+        <span>第 9.3 條查核完成度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#ch1">第 1 章｜組織概況與 RACI 分工</a>
+        <a class="cs-toc-link" href="#ch2">第 2 章｜組織邊界與重大性鑑別</a>
+        <a class="cs-toc-link" href="#ch3">第 3 章｜排放清冊與跨月電費拆算</a>
+        <a class="cs-toc-link" href="#ch4">第 4 章｜係數總表與誤差傳遞計算</a>
+        <a class="cs-toc-link" href="#ch5">第 5 章｜基準年政策與減量倡議</a>
+        <a class="cs-toc-link" href="#ch6">第 6 章｜品質管理、內稽 CAR 與保存</a>
+        <a class="cs-toc-link" href="#ch7">第 7 章｜查證聲明書與互動模擬器</a>
+      </div>
+    </section>
+
+    <!-- Visual Pair 1 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📊 圖 1：類別 1＋2 排放結構（12,680.000 tCO₂e）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg">
+            <text x="12" y="24" fill="#334155" font-size="11.5" font-weight="700">類別 2｜台電外購電力（地點別 17,469.6 MWh）</text>
+            <rect x="12" y="31" width="330" height="22" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="31" width="225" height="22" rx="5" fill="#0284c7"/>
+            <text x="350" y="47" fill="#0c4a6e" font-size="11.5" font-weight="800">8,630.0 t (68.1%)</text>
+
+            <text x="12" y="76" fill="#334155" font-size="11.5" font-weight="700">類別 1 固定｜鋁錠加熱爐天然氣＋緊急發電機</text>
+            <rect x="12" y="83" width="330" height="22" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="83" width="79" height="22" rx="5" fill="#059669"/>
+            <text x="350" y="99" fill="#065f46" font-size="11.5" font-weight="800">3,040.0 t (24.0%)</text>
+
+            <text x="12" y="128" fill="#334155" font-size="11.5" font-weight="700">類別 1 移動｜廠內柴油堆高機＋公務車隊</text>
+            <rect x="12" y="135" width="330" height="22" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="135" width="16" height="22" rx="5" fill="#d97706"/>
+            <text x="350" y="151" fill="#78350f" font-size="11.5" font-weight="800">620.0 t (4.9%)</text>
+
+            <text x="12" y="180" fill="#334155" font-size="11.5" font-weight="700">類別 1 逸散｜冰水主機 R-410A 冷媒＋化糞池</text>
+            <rect x="12" y="187" width="330" height="22" rx="5" fill="#e2e8f0"/>
+            <rect x="12" y="187" width="11" height="22" rx="5" fill="#7c3aed"/>
+            <text x="350" y="203" fill="#4c1d95" font-size="11.5" font-weight="800">390.0 t (3.1%)</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🗺️ 圖 2：組織與報告邊界涵蓋示意（類別 1～6）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="12" width="136" height="194" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="78" y="34" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">上游價值鏈（納入）</text>
+            <rect x="20" y="48" width="116" height="62" rx="7" fill="#ffffff" stroke="#38bdf8"/>
+            <text x="78" y="70" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="800">類別 4 採購原料</text>
+            <text x="78" y="88" text-anchor="middle" fill="#334155" font-size="10">原鋁錠 8,200 噸</text>
+            <text x="78" y="102" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="700">45,600 tCO₂e</text>
+            <rect x="20" y="122" width="116" height="62" rx="7" fill="#ffffff" stroke="#38bdf8"/>
+            <text x="78" y="144" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="800">類別 3 上游運輸</text>
+            <text x="78" y="162" text-anchor="middle" fill="#334155" font-size="10">海運＋港區貨運</text>
+            <text x="78" y="176" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="700">1,220 tCO₂e</text>
+
+            <rect x="164" y="12" width="160" height="194" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+            <text x="244" y="34" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">廠區營運控制權內</text>
+            <rect x="174" y="48" width="140" height="66" rx="7" fill="#ffffff" stroke="#10b981"/>
+            <text x="244" y="70" text-anchor="middle" fill="#047857" font-size="11" font-weight="800">類別 1 直接排放</text>
+            <text x="244" y="88" text-anchor="middle" fill="#334155" font-size="10">加熱爐/堆高機/冷媒</text>
+            <text x="244" y="104" text-anchor="middle" fill="#059669" font-size="10.5" font-weight="800">4,050.000 tCO₂e</text>
+            <rect x="174" y="124" width="140" height="66" rx="7" fill="#ffffff" stroke="#10b981"/>
+            <text x="244" y="146" text-anchor="middle" fill="#047857" font-size="11" font-weight="800">類別 2 外購電力</text>
+            <text x="244" y="164" text-anchor="middle" fill="#334155" font-size="10">台電電網（地點別）</text>
+            <text x="244" y="180" text-anchor="middle" fill="#059669" font-size="10.5" font-weight="800">8,630.000 tCO₂e</text>
+
+            <rect x="342" y="12" width="128" height="194" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="406" y="34" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="800">其餘間接（未納）</text>
+            <text x="406" y="74" text-anchor="middle" fill="#64748b" font-size="10.5" font-weight="700">類別 5 產品使用</text>
+            <text x="406" y="92" text-anchor="middle" fill="#64748b" font-size="9.5">屬工業中間材</text>
+            <text x="406" y="106" text-anchor="middle" fill="#64748b" font-size="9.5">下游應用無法追蹤</text>
+            <text x="406" y="144" text-anchor="middle" fill="#64748b" font-size="10.5" font-weight="700">類別 6 其他間接</text>
+            <text x="406" y="162" text-anchor="middle" fill="#64748b" font-size="9.5">經重大性評分</text>
+            <text x="406" y="176" text-anchor="middle" fill="#64748b" font-size="9.5">低於門檻故排除</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Pair 2: Process Map & Monthly Trend -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🏭 圖 3：鋁擠型材製程與排放源鑑別對應圖</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="18" width="102" height="72" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="61" y="42" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">原鋁錠進料</text>
+            <text x="61" y="60" text-anchor="middle" fill="#334155" font-size="9.5">堆高機搬運</text>
+            <text x="61" y="77" text-anchor="middle" fill="#d97706" font-size="9.5" font-weight="700">Cat.1 柴油 / Cat.4</text>
+            <text x="118" y="58" fill="#64748b" font-size="13" font-weight="900">→</text>
+
+            <rect x="130" y="18" width="104" height="72" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+            <text x="182" y="42" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">均質加熱爐</text>
+            <text x="182" y="60" text-anchor="middle" fill="#334155" font-size="9.5">480°C 預熱</text>
+            <text x="182" y="77" text-anchor="middle" fill="#e11d48" font-size="9.5" font-weight="700">Cat.1 天然氣 (最大)</text>
+            <text x="240" y="58" fill="#64748b" font-size="13" font-weight="900">→</text>
+
+            <rect x="252" y="18" width="104" height="72" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="304" y="42" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">液壓擠型/CNC</text>
+            <text x="304" y="60" text-anchor="middle" fill="#334155" font-size="9.5">2,200 噸主機</text>
+            <text x="304" y="77" text-anchor="middle" fill="#0284c7" font-size="9.5" font-weight="700">Cat.2 台電電力</text>
+            <text x="362" y="58" fill="#64748b" font-size="13" font-weight="900">→</text>
+
+            <rect x="374" y="18" width="96" height="72" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="422" y="42" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="800">陽極/品檢出貨</text>
+            <text x="422" y="60" text-anchor="middle" fill="#334155" font-size="9.5">冰水降溫/出貨</text>
+            <text x="422" y="77" text-anchor="middle" fill="#7c3aed" font-size="9.5" font-weight="700">Cat.2 / Cat.1 冷媒</text>
+
+            <rect x="10" y="114" width="460" height="84" rx="9" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3"/>
+            <text x="240" y="136" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="800">廠區共用公用支援設施（全數納入 Cat.1 &amp; Cat.2）</text>
+            <text x="240" y="158" text-anchor="middle" fill="#334155" font-size="10.2">• 空壓機房與冷卻水塔（Cat.2 電力） • 冰水主機與辦公空調（Cat.1 R-410A 冷媒逸散）</text>
+            <text x="240" y="178" text-anchor="middle" fill="#334155" font-size="10.2">• 緊急柴油發電機（Cat.1 固定） • 員工化糞池（Cat.1 CH₄ 逸散） • 公務車隊（Cat.1 移動）</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📈 圖 4：2024 年各季度電力＋天然氣碳排趨勢（tCO₂e）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <!-- Grid lines -->
+            <line x1="48" y1="30" x2="460" y2="30" stroke="#e2e8f0" stroke-width="1"/>
+            <line x1="48" y1="80" x2="460" y2="80" stroke="#e2e8f0" stroke-width="1"/>
+            <line x1="48" y1="130" x2="460" y2="130" stroke="#e2e8f0" stroke-width="1"/>
+            <line x1="48" y1="172" x2="460" y2="172" stroke="#94a3b8" stroke-width="1.5"/>
+            <text x="42" y="34" text-anchor="end" fill="#64748b" font-size="9.5">3,500</text>
+            <text x="42" y="84" text-anchor="end" fill="#64748b" font-size="9.5">2,300</text>
+            <text x="42" y="134" text-anchor="end" fill="#64748b" font-size="9.5">1,100</text>
+            <text x="42" y="175" text-anchor="end" fill="#64748b" font-size="9.5">0</text>
+
+            <!-- Q1: Elec 2010 + NG 720 = 2730 -->
+            <rect x="78" y="88" width="56" height="84" rx="3" fill="#0284c7"/>
+            <rect x="78" y="58" width="56" height="30" rx="3" fill="#059669"/>
+            <text x="106" y="52" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="800">2,730 t</text>
+            <text x="106" y="190" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="700">2024 Q1</text>
+
+            <!-- Q2: Elec 2180 + NG 765 = 2945 -->
+            <rect x="178" y="81" width="56" height="91" rx="3" fill="#0284c7"/>
+            <rect x="178" y="49" width="56" height="32" rx="3" fill="#059669"/>
+            <text x="206" y="43" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="800">2,945 t</text>
+            <text x="206" y="190" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="700">2024 Q2</text>
+
+            <!-- Q3: Elec 2340 + NG 805 = 3145 (Summer peak) -->
+            <rect x="278" y="74" width="56" height="98" rx="3" fill="#0284c7"/>
+            <rect x="278" y="40" width="56" height="34" rx="3" fill="#059669"/>
+            <text x="306" y="34" text-anchor="middle" fill="#e11d48" font-size="10" font-weight="800">3,145 t (夏峰)</text>
+            <text x="306" y="190" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="700">2024 Q3</text>
+
+            <!-- Q4: Elec 2100 + NG 741 = 2841 -->
+            <rect x="378" y="84" width="56" height="88" rx="3" fill="#0284c7"/>
+            <rect x="378" y="53" width="56" height="31" rx="3" fill="#059669"/>
+            <text x="406" y="47" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="800">2,841 t</text>
+            <text x="406" y="190" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="700">2024 Q4</text>
+
+            <!-- Legend -->
+            <rect x="130" y="199" width="12" height="10" rx="2" fill="#0284c7"/>
+            <text x="147" y="208" fill="#334155" font-size="10" font-weight="700">類別 2 外購電力</text>
+            <rect x="260" y="199" width="12" height="10" rx="2" fill="#059669"/>
+            <text x="277" y="208" fill="#334155" font-size="10" font-weight="700">類別 1 加熱爐天然氣</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 1 -->
+    <article class="cs-step-card" id="ch1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 1 章：組織概況、製程說明與盤查推動組織（RACI）</h2>
+        <span class="cs-ch-tag">ISO 14064-1 §9.3.1 (a)–(d)</span>
+      </div>
+      <p><strong>1.1 組織簡介</strong>：綠鋁科技股份有限公司成立於 2008 年，為台灣專業工業鋁擠型材製造商，主要生產 6061/6063 鋁合金擠型管材與自行車車架專用鋁管。廠區位於桃園市觀音工業區，佔地 12,500 平方公尺，員工人數 240 人，2024 年度總產量為 <strong>8,000 公噸</strong>（較 2023 年成長 6.5%）。</p>
+      <p><strong>1.2 盤查目的與預期使用者</strong>：回應歐盟品牌客戶供應鏈碳揭露與 CBAM 鋁製品申報需求，並提前對齊我國環境部《溫室氣體排放量盤查登錄及查驗管理辦法》；預期使用者涵蓋公司董事會、歐盟下游客戶、第三方查證機構及綠色授信銀行。</p>
+      <p><strong>1.3 盤查推動組織與跨部門權責矩陣（RACI）</strong>：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>部門單位</th><th>核心職責內容</th><th>提供之原始佐證資料</th></tr></thead>
+          <tbody>
+            <tr><td><strong>總經理室</strong></td><td>擔任主任委員，核定組織邊界、基準年與減碳資本預算</td><td>管理審查會議紀錄、報告書簽核版</td></tr>
+            <tr><td><strong>環安室（主責）</strong></td><td>編製盤查清冊與報告書、維護係數表、統籌外稽應對</td><td>Excel 盤查清冊、係數引用截圖、重大性評分表</td></tr>
+            <tr><td><strong>廠務課</strong></td><td>彙整全廠電力、天然氣、緊急發電機與冷媒保養紀錄</td><td>12 期台電／欣桃帳單、冷媒工單、流量計校正報告</td></tr>
+            <tr><td><strong>總務／人資</strong></td><td>提供公務車加油明細、員工實際出勤人日與廢棄物清運</td><td>中油車隊卡帳單、出勤人日表、聯單明細</td></tr>
+            <tr><td><strong>採購／財務</strong></td><td>提供原鋁錠採購重量、海陸運提單與能源費用總帳勾稽</td><td>ERP 能源科目總帳、進口報關單、供應商碳排聲明</td></tr>
+            <tr><td><strong>品保課（內稽）</strong></td><td>獨立執行內部稽核（不參與清冊編製），開立並追蹤 CAR</td><td>內部稽核計畫、查核表、CAR 矯正結案單</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Chapter 2 -->
+    <article class="cs-step-card u2" id="ch2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 2 章：組織邊界、報告邊界與重大性鑑別實例</h2>
+        <span class="cs-ch-tag">ISO 14064-1 §5.1–5.2</span>
+      </div>
+      <p><strong>2.1 組織邊界設定</strong>：採<strong>營運控制權法（Operational Control Approach）</strong>，100% 納入桃園觀音主廠工廠登記證範圍內所有生產線、公用設施（空壓機、冰水主機、廢水場）、辦公大樓與自有車輛（含 2 組台電電號：<code>04-28-1122-01-5</code> 主廠動力電、<code>04-28-1122-02-8</code> 辦公照明電）。委外租賃之員工宿舍（無營運控制權）與外部物流車隊不計入類別 1。</p>
+      <p><strong>2.2 類別 3–6 間接排放重大性鑑別實例</strong>：依 ISO 14064-1 附錄 H，本公司建立 4 項評分準則（排放量規模 40%、數據可得性 25%、利害關係人關注度 20%、組織減量影響力 15%，滿分 5 分），凡<strong>加權總分 ≥ 3.50 分</strong>者判定為「重大間接排放」並納入量化：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr>
+              <th>ISO 類別</th>
+              <th>間接排放項目</th>
+              <th>規模 (40%)</th>
+              <th>數據可得 (25%)</th>
+              <th>利害關注 (20%)</th>
+              <th>影響力 (15%)</th>
+              <th>加權總分</th>
+              <th>判定結果</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>類別 4</td>
+              <td>外購原鋁錠原料（8,200 噸）</td>
+              <td>5</td><td>4</td><td>5</td><td>4</td>
+              <td><strong>4.60</strong></td>
+              <td><strong style="color:var(--primary);">✅ 納入量化</strong></td>
+            </tr>
+            <tr>
+              <td>類別 3</td>
+              <td>原物料進口海運與港區陸運</td>
+              <td>4</td><td>4</td><td>4</td><td>3</td>
+              <td><strong>3.85</strong></td>
+              <td><strong style="color:var(--primary);">✅ 納入量化</strong></td>
+            </tr>
+            <tr>
+              <td>類別 3</td>
+              <td>員工通勤（240 人）</td>
+              <td>2</td><td>3</td><td>2</td><td>2</td>
+              <td>2.25</td>
+              <td>排除（未達門檻）</td>
+            </tr>
+            <tr>
+              <td>類別 4</td>
+              <td>一般事業廢棄物委外清運</td>
+              <td>2</td><td>3</td><td>3</td><td>2</td>
+              <td>2.45</td>
+              <td>排除（未達門檻）</td>
+            </tr>
+            <tr>
+              <td>類別 5</td>
+              <td>售出鋁材下游加工與使用</td>
+              <td>3</td><td>1</td><td>2</td><td>1</td>
+              <td>2.00</td>
+              <td>排除（中間材無法追蹤）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-box amber" style="margin-top:12px;">
+        <h4>⚠️ 實質性排除清單（De Minimis，單源 &lt; 0.5% ＝ 63.4 tCO₂e）</h4>
+        1. 廠內手提式 CO₂ 滅火器（12 支，2024 年全數壓力正常無擊發填充，估算 <code>0.000 tCO₂e</code>）。<br>
+        2. 茶水間小型冰箱（3 台，採 R-600a 冷媒，GWP=3，估算 <code>&lt; 0.01 tCO₂e</code>）。<br>
+        3. 警衛室分離式舊型冷氣（R-22 屬蒙特婁議定書 HCFCs，依規範不計入京都七大氣體，僅於清冊備註列管）。
+      </div>
+    </article>
+
+    <!-- Chapter 3 -->
+    <article class="cs-step-card u3" id="ch3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 3 章：溫室氣體排放清冊明細與跨月電費拆算實例</h2>
+        <span class="cs-ch-tag">ISO 14064-1 §6 & §9.3.1 (g)–(i)</span>
+      </div>
+      <p><strong>3.1 七大溫室氣體分項彙整清冊</strong>：依環境部規定計算至<strong>小數點後第三位（tCO₂e）</strong>，GWP 統一採用 <strong>IPCC AR5</strong>（CO₂=1、CH₄=28、N₂O=265、R-410A=2,088）。</p>
+
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr>
+              <th>類別</th>
+              <th>排放源與設施</th>
+              <th>2024 活動數據（佐證來源）</th>
+              <th>CO₂</th>
+              <th>CH₄</th>
+              <th>N₂O</th>
+              <th>HFCs</th>
+              <th>小計 (tCO₂e)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cat.1 固定</td>
+              <td>鋁錠加熱爐（天然氣）</td>
+              <td>1,613,500 m³（欣桃天然氣帳單）</td>
+              <td>3,025.600</td><td>3.550</td><td>2.150</td><td>0.000</td>
+              <td><strong>3,031.300</strong></td>
+            </tr>
+            <tr>
+              <td>Cat.1 固定</td>
+              <td>緊急發電機（柴油試運轉）</td>
+              <td>3,300 L（領油紀錄與運轉日誌）</td>
+              <td>8.600</td><td>0.050</td><td>0.050</td><td>0.000</td>
+              <td><strong>8.700</strong></td>
+            </tr>
+            <tr>
+              <td>Cat.1 移動</td>
+              <td>柴油堆高機（8 台）</td>
+              <td>185,400 L（期初+採購-期末庫存）</td>
+              <td>483.200</td><td>1.800</td><td>3.800</td><td>0.000</td>
+              <td><strong>488.800</strong></td>
+            </tr>
+            <tr>
+              <td>Cat.1 移動</td>
+              <td>公務小客車（汽油 6 台）</td>
+              <td>57,400 L（中油車隊卡帳單）</td>
+              <td>129.600</td><td>0.600</td><td>1.000</td><td>0.000</td>
+              <td><strong>131.200</strong></td>
+            </tr>
+            <tr>
+              <td>Cat.1 逸散</td>
+              <td>冰水主機與空調冷媒（R-410A）</td>
+              <td>年度實際補充量 134.10 kg（工單）</td>
+              <td>0.000</td><td>0.000</td><td>0.000</td><td>280.000</td>
+              <td><strong>280.000</strong></td>
+            </tr>
+            <tr>
+              <td>Cat.1 逸散</td>
+              <td>員工化糞池（240 人 × 250 工作日）</td>
+              <td>60,000 人日（人資出勤統計）</td>
+              <td>0.000</td><td>110.000</td><td>0.000</td><td>0.000</td>
+              <td><strong>110.000</strong></td>
+            </tr>
+            <tr>
+              <td>Cat.2 能源</td>
+              <td>台電外購電力（地點別，2 電號）</td>
+              <td>17,469,636 kWh（12 期電費單拆算）</td>
+              <td>8,630.000</td><td>—</td><td>—</td><td>—</td>
+              <td><strong>8,630.000</strong></td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="3">類別 1 ＋ 類別 2 總計（PFCs、SF₆、NF₃ 均為 0.000；生物源 CO₂ ＝ 0.000 t）</td>
+              <td>12,277.000</td><td>116.000</td><td>7.000</td><td>280.000</td>
+              <td>12,680.000</td>
+            </tr>
+            <tr>
+              <td>Cat.3 運輸</td>
+              <td>進口鋁錠海運＋台中港陸運</td>
+              <td>海運 12,300 萬噸公里＋陸運 45 萬噸公里</td>
+              <td colspan="4" style="color:var(--text-muted);">（次級排放係數以 CO₂e 合併計量）</td>
+              <td><strong>1,220.000</strong></td>
+            </tr>
+            <tr>
+              <td>Cat.4 採購</td>
+              <td>外購 6061 原鋁錠（含 2.5% 製程損耗）</td>
+              <td>8,200 公噸 × 5.561 tCO₂e/噸（供應商數據）</td>
+              <td colspan="4" style="color:var(--text-muted);">（供應商提供搖籃到大門係數）</td>
+              <td><strong>45,600.000</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:16px;"><strong>3.2 台電電費單跨月天數拆算與 ERP 總帳勾稽實例</strong>（查證員最常抽核項目）：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>計費期別</th><th>台電抄表起迄日</th><th>帳單總度數 (kWh)</th><th>總天數</th><th>屬 2024 天數</th><th>2024 認列度數 (kWh)</th></tr></thead>
+          <tbody>
+            <tr><td>2024 年 1 月帳單（跨年）</td><td>2023/12/16 – 2024/01/15</td><td>1,380,000</td><td>31 天</td><td><strong>15 天</strong></td><td><code>667,742</code></td></tr>
+            <tr><td>2024 年 2–12 月帳單（完整）</td><td>2024/01/16 – 2024/12/15</td><td>16,052,217</td><td>335 天</td><td><strong>335 天</strong></td><td><code>16,052,217</code></td></tr>
+            <tr><td>2025 年 1 月帳單（跨年）</td><td>2024/12/16 – 2025/01/15</td><td>1,452,500</td><td>31 天</td><td><strong>16 天</strong></td><td><code>749,677</code></td></tr>
+            <tr class="total-row"><td colspan="5">2024 全年精確認列總用電量（與 ERP 財務水電費總帳勾稽差異 0.04%）</td><td>17,469,636 kWh</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Chapter 4 -->
+    <article class="cs-step-card u4" id="ch4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 4 章：排放係數總表與定量不確定性（誤差傳遞法）計算</h2>
+        <span class="cs-ch-tag">ISO 14064-1 §6.2 & §8.3</span>
+      </div>
+      <p><strong>4.1 排放係數與 GWP 引用來源明細表</strong>：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>排放源項目</th><th>引用排放係數（CO₂e 合併 / 分項）</th><th>係數單位</th><th>來源出處與版本</th><th>GWP 版本</th></tr></thead>
+          <tbody>
+            <tr><td>外購電力（地點別）</td><td><strong>0.494</strong></td><td>kgCO₂e / kWh</td><td>經濟部能源署公告最新電力排碳係數</td><td>IPCC AR5</td></tr>
+            <tr><td>天然氣（固定燃燒）</td><td><strong>1.879</strong>（CO₂ 1.875 + CH₄ + N₂O）</td><td>kgCO₂e / m³</td><td>環境部《溫室氣體排放係數管理表 6.0.4》</td><td>IPCC AR5</td></tr>
+            <tr><td>柴油（移動／固定）</td><td><strong>2.636</strong>（移動）/ <strong>2.636</strong>（固定）</td><td>kgCO₂e / L</td><td>環境部《溫室氣體排放係數管理表 6.0.4》</td><td>IPCC AR5</td></tr>
+            <tr><td>車用汽油（移動）</td><td><strong>2.286</strong></td><td>kgCO₂e / L</td><td>環境部《溫室氣體排放係數管理表 6.0.4》</td><td>IPCC AR5</td></tr>
+            <tr><td>冷媒 R-410A 逸散</td><td><strong>2,088</strong>（50% R-32 + 50% R-125）</td><td>kgCO₂e / kg</td><td>IPCC AR5（50%×677 + 50%×3,500）</td><td>IPCC AR5</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:16px;"><strong>4.2 定量不確定性評估（95% 信賴區間誤差傳遞合成明細）</strong>：單項合成公式 <code>U_i = √(U_AD² + U_EF²)</code>，全廠加權合成 <code>U_total = √(Σ(E_i × U_i)²) ÷ E_total</code>：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>主要排放源</th><th>排放量 E_i (t)</th><th>活動數據誤差 U_AD</th><th>係數誤差 U_EF</th><th>單項合成誤差 U_i</th><th>誤差貢獻 (E_i × U_i)</th></tr></thead>
+          <tbody>
+            <tr><td>Cat.2 外購電力</td><td>8,630.0</td><td>±1.50%（台電電表）</td><td>±2.00%（官方係數）</td><td><strong>±2.50%</strong></td><td>215.75 t</td></tr>
+            <tr><td>Cat.1 加熱爐天然氣</td><td>3,031.3</td><td>±2.00%（氣體表）</td><td>±5.00%（係數表）</td><td><strong>±5.39%</strong></td><td>163.39 t</td></tr>
+            <tr><td>Cat.1 汽柴油移動源</td><td>620.0</td><td>±2.50%（加油卡/庫存）</td><td>±5.00%（係數表）</td><td><strong>±5.59%</strong></td><td>34.66 t</td></tr>
+            <tr><td>Cat.1 冷媒與化糞池</td><td>390.0</td><td>±5.00%（磅秤/人日）</td><td>±10.00%（文獻值）</td><td><strong>±11.18%</strong></td><td>43.60 t</td></tr>
+            <tr class="total-row">
+              <td colspan="5">全廠類別 1＋2 綜合不確定性區間（<code>√(215.75²+163.39²+34.66²+43.60²) ÷ 12,680</code>）</td>
+              <td>±2.18%（優於 5% 門檻）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Chapter 5 -->
+    <article class="cs-step-card" id="ch5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 5 章：基準年重新計算政策與短中期減量倡議</h2>
+        <span class="cs-ch-tag">ISO 14064-1 §6.4 & §7</span>
+      </div>
+      <p><strong>5.1 基準年重算政策</strong>：設定 <strong>2024 年</strong>為組織基準年。未來若發生下列情形且累計影響基準年總排放量達 <strong>±5%（顯著門檻）</strong>，須啟動基準年重算並於下年度報告書揭露前後差異：① 組織邊界變更（併購、分割、關停）；② 量化方法、係數或 GWP 重大修正；③ 發現重大歷史計算錯誤。（<strong>產能自然成長或減產不觸發重算</strong>。）</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>減量專案名稱</th><th>對應類別</th><th>預估年減碳量</th><th>投資金額（估）</th><th>回收期</th><th>預計完成時程</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>加熱爐煙道廢熱回收預熱助燃空氣</td><td>類別 1（天然氣）</td><td><strong>376.0 tCO₂e / 年</strong></td><td>NT$ 420 萬</td><td>2.4 年</td><td>2025 Q4</td></tr>
+            <tr><td>廠房屋頂建置 600 kWp 太陽光電自發自用</td><td>類別 2（外購電力）</td><td><strong>345.8 tCO₂e / 年</strong></td><td>NT$ 1,950 萬</td><td>5.8 年</td><td>2026 Q2</td></tr>
+            <tr><td>空壓系統汰換永磁變頻＋管路超音波抓漏</td><td>類別 2（外購電力）</td><td><strong>218.5 tCO₂e / 年</strong></td><td>NT$ 260 萬</td><td>1.9 年</td><td>2025 Q3</td></tr>
+            <tr><td>柴油堆高機分批汰換為鋰電電動堆高機（4 台）</td><td>類別 1（柴油）</td><td><strong>162.4 tCO₂e / 年</strong></td><td>NT$ 480 萬</td><td>4.2 年</td><td>2026 Q4</td></tr>
+            <tr class="total-row"><td colspan="2">2025–2026 減碳專案合計（佔類別 1+2 之 8.70%）</td><td colspan="4">1,102.7 tCO₂e / 年</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Chapter 6 -->
+    <article class="cs-step-card u2" id="ch6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 6 章：品質管理、內稽 CAR 結案紀錄與 6 年文件保存</h2>
+        <span class="cs-ch-tag">ISO 14064-1 §8 & 氣候法</span>
+      </div>
+      <p><strong>6.1 2024 年度內部稽核發現與矯正（CAR）結案紀錄實例</strong>（品保課於 2025/01/18 執行獨立內稽）：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>CAR 單號</th><th>內稽發現缺失事實</th><th>矯正措施與佐證</th><th>狀態</th></tr></thead>
+          <tbody>
+            <tr><td><code>CAR-2024-01</code></td><td>2 號冰水主機 8 月維修工單曾補充 R-410A 冷媒 18.5 kg，初版清冊漏登</td><td>補登至清冊 V1.3（增 38.628 t），修訂程序書規定冷媒工單強制會簽環安課</td><td><span class="cs-status-pill pass">已驗證結案</span></td></tr>
+            <tr><td><code>CAR-2024-02</code></td><td>12 月台電電費單（12/16–1/15）初版整張認列於 2024 年，未按天數拆算</td><td>改採天數比例法（16/31 天）重新拆算，並與財務總帳完成交叉勾稽</td><td><span class="cs-status-pill pass">已驗證結案</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-grid-2" style="margin-top:12px;">
+        <div class="cs-box green">
+          <h4>🛠️ 儀表校準與數據鎖定</h4>
+          廠內天然氣分表與冷媒磅秤均於 2024 年完成 TAF 認證實驗室校正（有效期限至 2025/10）；最終清冊 Excel 設為唯讀鎖定版（V1.4）。
+        </div>
+        <div class="cs-box amber">
+          <h4>🗄️ 法規 6 年文件保存宣告</h4>
+          依《氣候變遷因應法》規定，全部原始電費單、氣費單、加油明細、冷媒工單、係數截圖、內稽報告與外稽聲明書均建置紙本＋雲端雙備份<strong>保存至少 6 年</strong>。
+        </div>
+      </div>
+    </article>
+
+    <!-- Chapter 7 & Interactive Calculator + Verification Statement -->
+    <article class="cs-step-card u5" id="ch7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">第 7 章：第三方查證聲明書範本、互動減碳模擬器與查核表</h2>
+        <span class="cs-ch-tag">ISO 14064-1 §9–10</span>
+      </div>
+
+      <div class="cs-box green" style="border:2px solid var(--primary); margin-bottom:14px;">
+        <h4>📜 第三方溫室氣體查證聲明書（模擬範例摘要）</h4>
+        <p style="margin:4px 0;"><strong>聲明書編號</strong>：<code>VER-TW-2025-0388</code> ｜ <strong>查證機構</strong>：OO 國際驗證股份有限公司（環境部許可）<br>
+        <strong>受查組織</strong>：綠鋁科技股份有限公司（桃園觀音主廠） ｜ <strong>涵蓋期間</strong>：2024/01/01 – 2024/12/31<br>
+        <strong>查證意見（無保留意見・合理保證）</strong>：本機構依 <strong>ISO 14064-3:2019</strong> 執行兩階段查證，確認貴公司 2024 年度類別 1 直接排放（<strong>4,050.000 tCO₂e</strong>）與類別 2 能源間接排放（<strong>8,630.000 tCO₂e</strong>，地點別）在所有重大方面均依 <strong>ISO 14064-1:2018</strong> 允當表達，無超過 5% 實質性門檻之不實陳述；類別 3 與類別 4（合計 46,820.000 tCO₂e）採有限保證查證，未發現重大異常跡象。</p>
+      </div>
+
+      <!-- Interactive Calculator -->
+      <div class="cs-box blue" style="margin-top:12px;">
+        <h4>🧮 互動試算：綠鋁科技減碳情境與排放強度模擬器</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="ghg-output">年度鋁材產量（公噸）</label>
+            <input type="number" id="ghg-output" value="8000" min="1000" max="50000" step="500">
+          </div>
+          <div class="cs-calc-field">
+            <label for="ghg-save-ng">加熱爐天然氣節能幅度（%）</label>
+            <input type="number" id="ghg-save-ng" value="12.4" min="0" max="50" step="0.5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="ghg-green-elec">綠電／光電替代電力比例（%）</label>
+            <input type="number" id="ghg-green-elec" value="10" min="0" max="100" step="5">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="ghg-calc-out">
+          <span>模擬後類別 1+2 總排：<strong>11,440.04 tCO₂e</strong></span>
+          <span>總減碳量：<strong>-1,239.96 tCO₂e (-9.8%)</strong></span>
+          <span>單位排放強度：<strong>1.430 tCO₂e / 噸</strong></span>
+        </div>
+      </div>
+
+      <h3 style="margin:18px 0 8px; font-size:1rem;">✅ ISO 14064-1:2018 第 9.3 條報告書必備項目自檢表（可勾選存檔）</h3>
+      <ul class="cs-checklist">
+        <label class="cs-check-item"><input type="checkbox" id="rg_1"><span>【§9.3.1 a–d】已載明報告組織、負責人員、涵蓋期間與組織邊界（營運控制權法）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rg_2"><span>【§9.3.1 e–f】已說明類別 3–6 重大性準則，並詳列重大間接排放與排除項目理由</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rg_3"><span>【§9.3.1 g–i】已按 7 大溫室氣體分別量化（精確至小數點第三位），並將生物源 CO₂ 分開揭露</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rg_4"><span>【§9.3.1 j–n】已附基準年政策、係數來源總表、IPCC AR5 GWP 版本與定量不確定性明細</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="rg_5"><span>【§9.3.1 o–q】已完成內稽 CAR 結案、附查證聲明書摘要並落實佐證文件 6 年保存</span></label>
+      </ul>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="iso_external_audit.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 外稽重點全攻略</a></span>
+      <span><a href="report_cfp_sample.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一篇：產品碳足跡報告書完整實例 →</a></span>
+    </footer>
+  </main>
+
+  <script>
+    window.initCaseCalc = function () {
+      var outEl = document.getElementById("ghg-output");
+      var ngEl = document.getElementById("ghg-save-ng");
+      var elEl = document.getElementById("ghg-green-elec");
+      var resEl = document.getElementById("ghg-calc-out");
+      if (!outEl || !ngEl || !elEl || !resEl) return;
+
+      function recalc() {
+        var prod = Math.max(1, parseFloat(outEl.value) || 8000);
+        var ngPct = Math.max(0, Math.min(100, parseFloat(ngEl.value) || 0)) / 100;
+        var elPct = Math.max(0, Math.min(100, parseFloat(elEl.value) || 0)) / 100;
+        var baseTotal = 12680.0;
+        var ngSaved = 3031.3 * ngPct;
+        var elSaved = 8630.0 * elPct;
+        var newTotal = baseTotal - ngSaved - elSaved;
+        var totalSaved = ngSaved + elSaved;
+        var dropPct = (totalSaved / baseTotal) * 100;
+        var intensity = newTotal / prod;
+        resEl.innerHTML =
+          '<span>模擬後類別 1+2 總排：<strong>' + newTotal.toFixed(2) + ' tCO₂e</strong></span>' +
+          '<span>總減碳量：<strong>-' + totalSaved.toFixed(2) + ' tCO₂e (-' + dropPct.toFixed(1) + '%)</strong></span>' +
+          '<span>單位排放強度：<strong>' + intensity.toFixed(3) + ' tCO₂e / 噸</strong></span>';
+      }
+      [outEl, ngEl, elEl].forEach(function (i) { i.addEventListener("input", recalc); });
+      recalc();
+    };
+  </script>
+  <script src="case_study.js"></script>
+</body>
+</html>
