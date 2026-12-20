@@ -1129,6 +1129,76 @@
     .sidebar.collapsed + .sidebar-reopen-btn {
       display: inline-flex;
     }
+
+    .supp-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: linear-gradient(135deg, #d97706, #b45309);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 9999px;
+    }
+
+    .supp-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .supp-card {
+      border-radius: 10px;
+      padding: 13px 15px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-item);
+    }
+
+    .supp-card.deep {
+      border-left: 4px solid #0284c7;
+      background: rgba(2, 132, 199, 0.06);
+    }
+
+    .supp-card.gaps {
+      border-left: 4px solid #d97706;
+      background: rgba(217, 119, 6, 0.07);
+    }
+
+    .supp-card.outlook {
+      border-left: 4px solid #7c3aed;
+      background: rgba(124, 58, 237, 0.06);
+    }
+
+    .supp-card-title {
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .supp-card-body {
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--text-main);
+    }
+
+    .page-item.is-supplement {
+      padding-left: 20px;
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    .page-item.is-supplement .page-badge {
+      background-color: rgba(217, 119, 6, 0.16);
+      color: #b45309;
+    }
+
+    [data-theme="dark"] .page-item.is-supplement .page-badge {
+      background-color: rgba(245, 158, 11, 0.22);
+      color: #fcd34d;
+    }
   </style>
 </head>
 <body>
@@ -1352,7 +1422,7 @@
 
         items.forEach(item => {
           const itemDiv = document.createElement("div");
-          itemDiv.className = `page-item page-item-${item.idx}`;
+          itemDiv.className = `page-item page-item-${item.idx}${item.slide.is_supplement ? " is-supplement" : ""}`;
           if (item.idx === currentIdx) itemDiv.classList.add("active");
 
           itemDiv.onclick = () => {
@@ -1469,7 +1539,24 @@
       flowchartTransform = { x: 0, y: 0, scale: 1 };
 
       let detailsHtml = "";
-      if (Array.isArray(slide.details)) {
+      if (slide.is_supplement) {
+        detailsHtml = `
+          <div class="supp-stack">
+            <div class="supp-card deep">
+              <div class="supp-card-title">🔍 內容再深入（Deep Dive）</div>
+              <div class="supp-card-body">${slide.deep_dive || ""}</div>
+            </div>
+            <div class="supp-card gaps">
+              <div class="supp-card-title">🧩 哪邊沒講到，再補充（盲點與查證重點）</div>
+              <div class="supp-card-body">${slide.gaps || ""}</div>
+            </div>
+            <div class="supp-card outlook">
+              <div class="supp-card-title">🚀 目前現況與未來展望（2026+ 趨勢）</div>
+              <div class="supp-card-body">${slide.outlook || ""}</div>
+            </div>
+          </div>
+        `;
+      } else if (Array.isArray(slide.details)) {
         detailsHtml = slide.details.map((d, i) => `
           <div class="numbered-point-item">
             <div class="num-badge">${i + 1}</div>
@@ -1519,9 +1606,10 @@
         <div class="card-meta-row">
           <div class="card-meta-left">
             <span class="chapter-badge">${slide.chapter_name || `Chapter ${slide.chapter_id}`}</span>
+            ${slide.is_supplement ? '<span class="supp-badge">📚 補充教材</span>' : ''}
             <span class="page-indicator-text">Page ${slide.page_num}</span>
           </div>
-          <span class="page-indicator-text">${currentMode === 'overview' ? '大綱模式' : '詳細說明模式'}</span>
+          <span class="page-indicator-text">${currentMode === 'overview' ? '大綱模式' : (slide.is_supplement ? '補充教材模式' : '詳細說明模式')}</span>
         </div>
 
         <div class="slide-title-block">
@@ -1533,8 +1621,8 @@
 
         <div class="slide-content-columns">
           <div class="left-col">
-            <div class="section-header">核心技術要點 (Key Takeaways)</div>
-            <div class="numbered-points-list">
+            <div class="section-header">${slide.is_supplement ? '補充教材核心剖析 (Deep Dive / Gaps / Outlook)' : '核心技術要點 (Key Takeaways)'}</div>
+            <div class="${slide.is_supplement ? '' : 'numbered-points-list'}">
               ${detailsHtml}
             </div>
             <div class="cards-stack">
