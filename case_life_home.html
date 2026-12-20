@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生活實例二：四口之家一年低碳轉型與家庭碳帳本｜淨零碳規劃管理師</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html">
+        <span class="cs-brand-icon">NZ</span>
+        <span>淨零實例演練</span>
+      </a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
+        <a class="cs-nav-link" href="case_life_cafe.html">🧋 生活1:手搖飲店</a>
+        <a class="cs-nav-link active" href="case_life_home.html">🏡 生活2:家庭碳帳本</a>
+        <a class="cs-nav-link" href="case_ind_steel.html">🏗️ 工業1:H型鋼廠</a>
+        <a class="cs-nav-link" href="case_ind_pcb.html">💻 工業2:PCB電子廠</a>
+        <a class="cs-nav-link" href="case_mecha_s1.html">🤖 丙級1:第一站分揀</a>
+        <a class="cs-nav-link" href="case_mecha_s2.html">⚙️ 丙級2:第二站加工</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero life">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🏠 生活實例 2 / 2</span>
+        <span class="cs-hero-badge">家庭年度碳帳本 + 電動車/燃油車碳足跡比較</span>
+        <span class="cs-hero-badge">完整貫穿五大單元</span>
+      </div>
+      <h1>四口之家「陳家年度碳帳本」：從水電帳單到低碳生活轉型</h1>
+      <p>把企業 ISO 14064-1 盤查縮小到一個家庭（透天宅＋1 台休旅車＋2 台通勤機車），從「設定家庭邊界 → 類別 1–3 計算 → 帳單核對 → 100 公里通勤碳足跡比較 → 裝設屋頂光電與電動車試算」，一次搞懂淨零全流程。</p>
+    </section>
+
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">四口之家年排放（類別 1+2）</div>
+        <div class="cs-kpi-value">8.42 tCO₂e</div>
+        <div class="cs-kpi-note">平均每人約 2.11 tCO₂e/年</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">家庭最大排放來源</div>
+        <div class="cs-kpi-value">電力 43%</div>
+        <div class="cs-kpi-note">其次為燃油汽車汽油 37%</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">燃油車 vs 電動車（每 100km）</div>
+        <div class="cs-kpi-value">20.1 vs 8.9</div>
+        <div class="cs-kpi-note">單位：kgCO₂e（台灣電網係數）</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">減碳轉型潛力</div>
+        <div class="cs-kpi-value">-3.8 tCO₂e</div>
+        <div class="cs-kpi-note">換 EV＋屋頂太陽能年減約 45%</div>
+      </div>
+    </section>
+
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🗺️ 家庭年度碳帳本流程圖（對應五大單元章節）</h2>
+      <div class="cs-svg-wrap">
+        <svg viewBox="0 0 920 205" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arr_home" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 1 L10 5 L0 9 z" fill="#0284c7"/>
+            </marker>
+          </defs>
+          <rect x="15" y="28" width="160" height="140" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="95" y="55" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Step 1｜單元一</text>
+          <text x="95" y="77" text-anchor="middle" fill="#047857" font-size="11.5">界定家庭邊界</text>
+          <text x="95" y="98" text-anchor="middle" fill="#047857" font-size="11">住家＋1 車＋2 機車</text>
+          <text x="95" y="118" text-anchor="middle" fill="#047857" font-size="11">2024 為基準年</text>
+          <text x="95" y="146" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">財務/營運控制權</text>
+
+          <line x1="175" y1="98" x2="198" y2="98" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arr_home)"/>
+
+          <rect x="200" y="28" width="160" height="140" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="280" y="55" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Step 2｜單元二</text>
+          <text x="280" y="77" text-anchor="middle" fill="#0369a1" font-size="11.5">活動數據量化</text>
+          <text x="280" y="98" text-anchor="middle" fill="#0369a1" font-size="11">天然氣/汽油/冷媒</text>
+          <text x="280" y="118" text-anchor="middle" fill="#0369a1" font-size="11">台電度數/化糞池</text>
+          <text x="280" y="146" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">AD × EF × GWP</text>
+
+          <line x1="360" y1="98" x2="383" y2="98" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arr_home)"/>
+
+          <rect x="385" y="28" width="160" height="140" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="465" y="55" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Step 3｜單元三</text>
+          <text x="465" y="77" text-anchor="middle" fill="#5b21b6" font-size="11.5">帳單核對查證</text>
+          <text x="465" y="98" text-anchor="middle" fill="#5b21b6" font-size="11">載具電子發票對帳</text>
+          <text x="465" y="118" text-anchor="middle" fill="#5b21b6" font-size="11">確認無重複計算</text>
+          <text x="465" y="146" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">留存帳單 6 年</text>
+
+          <line x1="545" y1="98" x2="568" y2="98" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arr_home)"/>
+
+          <rect x="570" y="28" width="160" height="140" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="650" y="55" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">Step 4｜單元四</text>
+          <text x="650" y="77" text-anchor="middle" fill="#92400e" font-size="11.5">功能單位比較</text>
+          <text x="650" y="98" text-anchor="middle" fill="#92400e" font-size="11">行駛 100 公里</text>
+          <text x="650" y="118" text-anchor="middle" fill="#92400e" font-size="11">油車 vs EV 全週期</text>
+          <text x="650" y="146" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="700">比較須用功能單位</text>
+
+          <line x1="730" y1="98" x2="753" y2="98" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arr_home)"/>
+
+          <rect x="755" y="28" width="150" height="140" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="830" y="55" text-anchor="middle" fill="#881337" font-size="13" font-weight="700">Step 5｜單元五</text>
+          <text x="830" y="77" text-anchor="middle" fill="#be123c" font-size="11.5">換算與減碳決策</text>
+          <text x="830" y="98" text-anchor="middle" fill="#be123c" font-size="11">L/m³ 單位一致</text>
+          <text x="830" y="118" text-anchor="middle" fill="#be123c" font-size="11">裝設屋頂太陽能</text>
+          <text x="830" y="146" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="700">年度追蹤 KPI</text>
+        </svg>
+      </div>
+    </section>
+
+    <article class="cs-step-card">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 1：界定家庭邊界與是否納管下水道</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 對應：單元一 GHG Day 1（P.76–144）</a>
+      </div>
+      <p>一家四口自住房屋與名下 3 輛交通工具，產權與使用權一致（符合營運控制權法）。若家中馬桶已<strong>接管公共污水下水道</strong>，生活污水排放屬於「類別 4」委外處理；若老透天厝仍使用<strong>自設化糞池</strong>，則逸散出的甲烷（CH₄）屬於「類別 1 直接排放」！</p>
+    </article>
+
+    <article class="cs-step-card u2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 2：陳家一年排放量量化明細表</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 對應：單元二 GHG Day 2（P.18–36）</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr>
+              <th>類別</th>
+              <th>生活排放源</th>
+              <th>年活動數據</th>
+              <th>排放係數（示意）</th>
+              <th>年排放量 (tCO₂e)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>類別 1（固定）</td>
+              <td>廚房與熱水器天然氣</td>
+              <td>480 m³</td>
+              <td>2.09 kgCO₂e/m³</td>
+              <td>1.00</td>
+            </tr>
+            <tr>
+              <td>類別 1（移動）</td>
+              <td>休旅車汽油（年開 1.5 萬 km）</td>
+              <td>1,320 L</td>
+              <td>2.36 kgCO₂e/L</td>
+              <td>3.12</td>
+            </tr>
+            <tr>
+              <td>類別 1（移動）</td>
+              <td>2 台通勤機車汽油</td>
+              <td>260 L</td>
+              <td>2.36 kgCO₂e/L</td>
+              <td>0.61</td>
+            </tr>
+            <tr>
+              <td>類別 1（逸散）</td>
+              <td>未納管化糞池 CH₄（4人年）</td>
+              <td>4 人年（示意換算）</td>
+              <td>0.00140625 tCH₄/人年 × 27.9 (AR6)</td>
+              <td>0.16</td>
+            </tr>
+            <tr>
+              <td>類別 2（電力）</td>
+              <td>台電家庭用電（含冷氣/家電）</td>
+              <td>7,150 kWh</td>
+              <td>0.494 kgCO₂e/kWh</td>
+              <td>3.53</td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="4">陳家年度範疇 1 + 2 總計</td>
+              <td>8.42 tCO₂e</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="cs-step-card u3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 3：查證家庭帳本與避免重複計算</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 對應：單元三 GHG Day 3（P.17–48）</a>
+      </div>
+      <div class="cs-grid-2">
+        <div class="cs-box purple">
+          <h4>🧾 三大證據對應</h4>
+          <strong>文件性證據</strong>：台電 APP 歷史度數、欣天然帳單、雲端發票加油紀錄。<br>
+          <strong>物理性證據</strong>：汽車年度保養里程表拍照留存。<br>
+          <strong>避免重複</strong>：若孩子已搭公司交通車，交通車油費已計入公司類別 1，家庭勿重複算進類別 1。
+        </div>
+        <div class="cs-box amber">
+          <h4>🔄 市場別 vs 地點別（裝屋頂太陽能後）</h4>
+          若裝設屋頂太陽能並自發自用，<strong>外購電力度數直接下降</strong>；若向綠電售電業買 T-REC 綠電憑證，報告書必須同時揭露「地點別（電網平均）」與「市場別（含綠電憑證）」雙軌數字！
+        </div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 4：用 ISO 14067「功能單位」公平比較油車 vs 電動車</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 對應：單元四 CFP Day 1（P.14–32）</a>
+      </div>
+      <p>ISO 14067 規定：<strong>不與他產品比較時可用「宣告單位」；要比較兩產品優劣時，必須使用相同「功能單位」與參考流！</strong> 此處設定功能單位為「<strong>載運一家人安全行駛 100 公里</strong>」：</p>
+      <div class="cs-grid-2">
+        <div class="cs-box rose">
+          <h4>⛽ 燃油休旅車（11.5 km/L）</h4>
+          耗油 <code>100 ÷ 11.5 = 8.70 L</code> → 行駛排碳約 <code>20.5 kgCO₂e</code>（含煉油上游則更高）。
+        </div>
+        <div class="cs-box green">
+          <h4>🔋 電動休旅車（5.5 km/kWh）</h4>
+          耗電 <code>100 ÷ 5.5 = 18.18 kWh</code> → 以台電 0.494 計算約 <code>8.98 kgCO₂e</code>（直接減少 56%！若用自建太陽能充電更低）。
+        </div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 5：家庭年度減碳互動試算器</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 對應：單元五 CFP Day 2（P.28–38）</a>
+      </div>
+      <div class="cs-box green">
+        <h4>🧮 即時試算：您家每年能減多少碳與電費？</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="home-kwh">每月用電度數（kWh/月）</label>
+            <input type="number" id="home-kwh" value="600" min="50" step="50">
+          </div>
+          <div class="cs-calc-field">
+            <label for="home-solar">太陽能自發自用抵減（%）</label>
+            <input type="number" id="home-solar" value="35" min="0" max="100" step="5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="home-km">汽油改搭捷運/換 EV（km/年）</label>
+            <input type="number" id="home-km" value="10000" min="0" step="1000">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="home-result">計算中...</div>
+      </div>
+
+      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（點擊直達刷題）</h3>
+      <div class="cs-exam-links">
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=24" target="_blank">115-2 初級二 Q24｜冷媒逸散與公務車完整性原則 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=14" target="_blank">115-3 初級二 Q14｜柴油設備排放類別歸屬 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=30" target="_blank">115-1 初級二 Q30｜電力係數透明度要求 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=1" target="_blank">115-1 中級一 Q1｜再生能源取代減碳計算 ↗</a>
+      </div>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="case_life_cafe.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">← 上一個實例：手搖飲店</a></span>
+      <span><a href="case_ind_steel.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">下一個實例：工業1 H型鋼廠 →</a></span>
+    </footer>
+  </main>
+
+  <script src="case_study.js"></script>
+  <script>
+    window.initCaseCalc = function () {
+      var kwhEl = document.getElementById("home-kwh");
+      var solarEl = document.getElementById("home-solar");
+      var kmEl = document.getElementById("home-km");
+      var outEl = document.getElementById("home-result");
+      function calc() {
+        var yrKwh = Math.max(0, Number(kwhEl.value) || 0) * 12;
+        var solarPct = Math.min(100, Math.max(0, Number(solarEl.value) || 0)) / 100;
+        var evKm = Math.max(0, Number(kmEl.value) || 0);
+        var solarCut = yrKwh * solarPct * 0.494 / 1000;
+        var evCut = evKm * (0.205 - 0.0898) / 1000;
+        var total = solarCut + evCut;
+        outEl.innerHTML =
+          "<span>☀️ 太陽能減碳：" + solarCut.toFixed(2) + " tCO₂e/年</span>" +
+          "<span>🚗 交通低碳減碳：" + evCut.toFixed(2) + " tCO₂e/年</span>" +
+          "<span style='color:var(--primary)'>🏡 家庭總年減碳：" + total.toFixed(2) + " tCO₂e</span>";
+      }
+      [kwhEl, solarEl, kmEl].forEach(function (el) { el.addEventListener("input", calc); });
+      calc();
+    };
+  </script>
+</body>
+</html>

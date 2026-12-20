@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>機電整合丙級實例一：第一站（形狀判別與分揀）碳盤查與節能｜淨零碳規劃管理師</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html">
+        <span class="cs-brand-icon">NZ</span>
+        <span>淨零實例演練</span>
+      </a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
+        <a class="cs-nav-link" href="case_life_cafe.html">🧋 生活1:手搖飲店</a>
+        <a class="cs-nav-link" href="case_life_home.html">🏡 生活2:家庭碳帳本</a>
+        <a class="cs-nav-link" href="case_ind_steel.html">🏗️ 工業1:H型鋼廠</a>
+        <a class="cs-nav-link" href="case_ind_pcb.html">💻 工業2:PCB電子廠</a>
+        <a class="cs-nav-link active" href="case_mecha_s1.html">🤖 丙級1:第一站分揀</a>
+        <a class="cs-nav-link" href="case_mecha_s2.html">⚙️ 丙級2:第二站加工</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero mecha">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🤖 機電整合丙級實例 1 / 2</span>
+        <span class="cs-hero-badge">第一站：形狀判別與分揀站</span>
+        <span class="cs-hero-badge">完整貫穿五大單元</span>
+      </div>
+      <h1>機電整合丙級第一站（形狀判別與分揀）：從單機量測到單件工件碳足跡</h1>
+      <p>把技檢「機電整合丙級第一站」當成一座小型自動化產線單元（供料氣壓缸＋輸送帶直流馬達＋光電／電感形狀感測器＋PLC＋空壓機），完整示範如何將機電實作轉換為符合 <strong>ISO 14064-1</strong> 與 <strong>ISO 14067</strong> 的盤查數據與節能改善方案。</p>
+    </section>
+
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">單站運作功率（含等效空壓）</div>
+        <div class="cs-kpi-value">0.85 kW</div>
+        <div class="cs-kpi-note">空壓機等效耗電佔 70%（最大熱點）</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">年度類別 2 排放（2,000 hr）</div>
+        <div class="cs-kpi-value">0.84 tCO₂e</div>
+        <div class="cs-kpi-note">1,700 kWh × 0.494 kgCO₂e/kWh</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">功能單位（100 件分揀）</div>
+        <div class="cs-kpi-value">0.12 kgCO₂e</div>
+        <div class="cs-kpi-note">僅製程電力分攤（不含工件原料）</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">抓漏減碳效益</div>
+        <div class="cs-kpi-value">-24% kWh</div>
+        <div class="cs-kpi-note">修復氣壓管路微漏＋待機卸載</div>
+      </div>
+    </section>
+
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🗺️ 第一站形狀判別與分揀——碳盤查與能源流向圖</h2>
+      <div class="cs-svg-wrap">
+        <svg viewBox="0 0 920 215" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arr_m1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 1 L10 5 L0 9 z" fill="#6d28d9"/>
+            </marker>
+          </defs>
+          <rect x="15" y="28" width="165" height="150" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="97" y="55" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Step 1｜單元一</text>
+          <text x="97" y="77" text-anchor="middle" fill="#5b21b6" font-size="11.5">劃定單站邊界</text>
+          <text x="97" y="98" text-anchor="middle" fill="#5b21b6" font-size="11">PLC 控制盤 + 輸送帶</text>
+          <text x="97" y="118" text-anchor="middle" fill="#5b21b6" font-size="11">氣壓缸 + 共用空壓機</text>
+          <text x="97" y="148" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">共用設備依比例切割</text>
+
+          <line x1="180" y1="103" x2="203" y2="103" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr_m1)"/>
+
+          <rect x="205" y="28" width="165" height="150" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="287" y="55" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Step 2｜單元二</text>
+          <text x="287" y="77" text-anchor="middle" fill="#0369a1" font-size="11.5">能量與耗氣量化</text>
+          <text x="287" y="98" text-anchor="middle" fill="#0369a1" font-size="11">鉤錶量測馬達/PLC</text>
+          <text x="287" y="118" text-anchor="middle" fill="#0369a1" font-size="11">流量計換算等效 kWh</text>
+          <text x="287" y="148" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">類別 2 電力熱點</text>
+
+          <line x1="370" y1="103" x2="393" y2="103" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr_m1)"/>
+
+          <rect x="395" y="28" width="165" height="150" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="477" y="55" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Step 3｜單元三</text>
+          <text x="477" y="77" text-anchor="middle" fill="#047857" font-size="11.5">量測校正與查證</text>
+          <text x="477" y="98" text-anchor="middle" fill="#047857" font-size="11">電錶校驗紀錄追溯</text>
+          <text x="477" y="118" text-anchor="middle" fill="#047857" font-size="11">比對 PLC 動作次數</text>
+          <text x="477" y="148" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">物理性＋文件性證據</text>
+
+          <line x1="560" y1="103" x2="583" y2="103" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr_m1)"/>
+
+          <rect x="585" y="28" width="160" height="150" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="665" y="55" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">Step 4｜單元四</text>
+          <text x="665" y="77" text-anchor="middle" fill="#92400e" font-size="11.5">功能單位與分配</text>
+          <text x="665" y="98" text-anchor="middle" fill="#92400e" font-size="11">100 件形狀分揀完成</text>
+          <text x="665" y="118" text-anchor="middle" fill="#92400e" font-size="11">鋁/塑膠件原料分離</text>
+          <text x="665" y="148" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="700">按週期時間分攤</text>
+
+          <line x1="745" y1="103" x2="768" y2="103" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr_m1)"/>
+
+          <rect x="770" y="28" width="135" height="150" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="837" y="55" text-anchor="middle" fill="#881337" font-size="13" font-weight="700">Step 5｜單元五</text>
+          <text x="837" y="77" text-anchor="middle" fill="#be123c" font-size="11.5">抓漏與節能改善</text>
+          <text x="837" y="98" text-anchor="middle" fill="#be123c" font-size="11">檢修快插接頭漏氣</text>
+          <text x="837" y="118" text-anchor="middle" fill="#be123c" font-size="11">降低工作氣壓 6→5bar</text>
+          <text x="837" y="148" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="700">ISO 50001 PDCA</text>
+        </svg>
+      </div>
+    </section>
+
+    <article class="cs-step-card">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 1：劃定訓練工場內「第一站」邊界與共用空壓機切割</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 對應：單元一 GHG Day 1（P.76–130）</a>
+      </div>
+      <p>實習工場往往一台中央空壓機同時供應 6–10 組檢定機台。依 ISO 14064-1 邊界原則，不能把整台空壓機的電費全算在第一站頭上！應在第一站的氣壓三點組合（FRL）前端加裝氣壓流量計，按「<strong>第一站實際耗氣量 ÷ 全場總耗氣量</strong>」分攤空壓機電力排放。</p>
+    </article>
+
+    <article class="cs-step-card u2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 2：第一站各元件耗電與等效碳排量化</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 對應：單元二 GHG Day 2（P.18–36）</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr>
+              <th>機電元件</th>
+              <th>平均功率 / 換算</th>
+              <th>年度運轉 2,000 小時耗電</th>
+              <th>年碳排 (kgCO₂e)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>PLC 主機＋IO＋感測器（光電/電感/磁簧）</td>
+              <td>0.08 kW（實測直流電源輸入）</td>
+              <td>160 kWh</td>
+              <td>79.0</td>
+            </tr>
+            <tr>
+              <td>輸送帶直流馬達＋電磁閥線圈</td>
+              <td>0.17 kW（運轉率 80%）</td>
+              <td>340 kWh</td>
+              <td>168.0</td>
+            </tr>
+            <tr>
+              <td>供料與推料氣壓缸（分攤空壓機電力）</td>
+              <td>0.60 kW 等效（含管路洩漏）</td>
+              <td>1,200 kWh</td>
+              <td>592.8</td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="2">第一站合計（類別 2 外購電力）</td>
+              <td>1,700 kWh</td>
+              <td>839.8 kgCO₂e</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="cs-step-card u3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 3：內部查證——用 PLC 計數器交叉驗證活動數據</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 對應：單元三 GHG Day 3（P.17–48）</a>
+      </div>
+      <p>在進行水平查證時，查核員把「<strong>PLC 內建的計數器（分揀完成總件數）</strong>」與「<strong>班級實習日誌（上機時數）</strong>」做交叉比對；如果待機時數很長但氣壓缸沒動作、氣壓流量計卻持續顯示有流量，就代表存在<strong>氣壓管路漏氣</strong>，這正是數據分析能抓出的節能異常！</p>
+    </article>
+
+    <article class="cs-step-card u4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 4：計算「每 100 件分揀工件」單位碳足跡（CFP）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 對應：單元四 CFP Day 1（P.14–198）</a>
+      </div>
+      <p>設定功能單位為「<strong>完成 100 件圓柱／方形工件判別與分揀</strong>」。若平均每件循環週期為 <code>10 秒</code>，100 件需耗時 <code>1,000 秒 ＝ 0.278 小時</code>。依時間比例分攤製程電力：<code>0.85 kW × 0.278 hr × 0.494 kgCO₂e/kWh ≒ 0.117 kgCO₂e / 100 件</code>。若要含工件本體，須另加鋁合金與塑膠工件原料端係數。</p>
+    </article>
+
+    <article class="cs-step-card u5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">Step 5：互動試算——調降空壓系統壓力與修復漏氣</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 對應：單元五 CFP Day 2（P.1–41）</a>
+      </div>
+      <div class="cs-box green">
+        <h4>🧮 即時試算：第一站空壓節能改善效果（經驗法則：氣壓每降 1 bar 可省約 6%–8% 空壓電耗）</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="m1-cycle">單件分揀週期（秒/件）</label>
+            <input type="number" id="m1-cycle" value="10" min="2" max="60" step="1">
+          </div>
+          <div class="cs-calc-field">
+            <label for="m1-leak">氣壓洩漏佔比（%）</label>
+            <input type="number" id="m1-leak" value="20" min="0" max="50" step="5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="m1-drop">調降工作壓力（bar）</label>
+            <input type="number" id="m1-drop" value="1" min="0" max="2" step="0.5">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="m1-result">計算中...</div>
+      </div>
+
+      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（點擊直達刷題）</h3>
+      <div class="cs-exam-links">
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=12" target="_blank">115-1 中級一 Q12｜ISO 50001 能源基準計算 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=17" target="_blank">115-1 中級一 Q17｜能源盤查 vs 碳盤查差異 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=24" target="_blank">115-1 中級一 Q24｜能源改善行動計畫驗證 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=43" target="_blank">115-3 初級二 Q43｜製程流程圖完整性避免錯漏 ↗</a>
+      </div>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="case_ind_pcb.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">← 上一個實例：PCB電子廠</a></span>
+      <span><a href="case_mecha_s2.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">下一個實例：丙級2 第二站加工 →</a></span>
+    </footer>
+  </main>
+
+  <script src="case_study.js"></script>
+  <script>
+    window.initCaseCalc = function () {
+      var cycEl = document.getElementById("m1-cycle");
+      var leakEl = document.getElementById("m1-leak");
+      var dropEl = document.getElementById("m1-drop");
+      var outEl = document.getElementById("m1-result");
+      function calc() {
+        var cyc = Math.max(1, Number(cycEl.value) || 10);
+        var leakPct = Math.min(50, Math.max(0, Number(leakEl.value) || 0)) / 100;
+        var drop = Math.max(0, Number(dropEl.value) || 0);
+        var baseUnit = 0.85 * (cyc * 100 / 3600) * 0.494;
+        var airSavePct = Math.min(0.65, leakPct + drop * 0.07);
+        var newAirKw = 0.60 * (1 - airSavePct);
+        var newTotalKw = 0.25 + newAirKw;
+        var newUnit = newTotalKw * (cyc * 100 / 3600) * 0.494;
+        outEl.innerHTML =
+          "<span>⚙️ 改善前：" + baseUnit.toFixed(3) + " kgCO₂e/100件</span>" +
+          "<span>✨ 改善後：" + newUnit.toFixed(3) + " kgCO₂e/100件</span>" +
+          "<span style='color:var(--primary)'>📉 單站降碳：" + ((baseUnit - newUnit) / baseUnit * 100).toFixed(1) + "%</span>";
+      }
+      [cycEl, leakEl, dropEl].forEach(function (el) { el.addEventListener("input", calc); });
+      calc();
+    };
+  </script>
+</body>
+</html>
