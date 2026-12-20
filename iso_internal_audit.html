@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISO 14064-1 & ISO 14067 內稽重點全攻略｜淨零碳規劃管理師</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">ISO</span><span>查證實戰攻略</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="iso_lead_verifier.html">🎓 主導查證員</a>
+        <a class="cs-nav-link active" href="iso_internal_audit.html">🔍 內稽重點</a>
+        <a class="cs-nav-link" href="iso_external_audit.html">🏢 外稽重點</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero life">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🔍 第一方查證（內部稽核）</span>
+        <span class="cs-hero-badge">ISO 14064-1:2018 × ISO 14067:2018</span>
+        <span class="cs-hero-badge">對應單元三 Day 3（P.5–122）</span>
+      </div>
+      <h1>ISO 14064-1 &amp; ISO 14067 內部稽核（內稽）重點全攻略</h1>
+      <p>內稽是在外部第三方查證前「<strong>自己先抓漏</strong>」的關鍵防線！一次掌握 0.5%/3%/5% 三大定量門檻、垂直 vs 水平查證技巧、四種測試方法、三類證據與兩大標準專屬內稽查檢表。</p>
+    </section>
+
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🎯 圖 1：三大定量門檻（0.5% / 3% / 5%）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg">
+            <rect x="16" y="20" width="428" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="30" y="40" fill="#065f46" font-size="12.5" font-weight="800">0.5% 排除門檻（單一排放源）</text>
+            <text x="30" y="56" fill="#047857" font-size="10.5">低於 0.5% 可評估排除，但所有排除總和不得超過 5%</text>
+            <rect x="16" y="74" width="428" height="44" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="30" y="94" fill="#78350f" font-size="12.5" font-weight="800">3% 顯著性門檻（基準年重算）</text>
+            <text x="30" y="110" fill="#92400e" font-size="10.5">結構性變化或方法修正影響達 3%–5%，須重算基準年</text>
+            <rect x="16" y="128" width="428" height="44" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="30" y="148" fill="#881337" font-size="12.5" font-weight="800">5% 實質性門檻（查證結論紅線）</text>
+            <text x="30" y="164" fill="#be123c" font-size="10.5">總誤差超過 5% 即屬重大不實表達，無法通過合理保證</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔎 圖 2：查證 4 種測試方法與 3 類證據</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="18" width="210" height="72" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="119" y="42" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">1. 單據證據 (Vouching)</text>
+            <text x="119" y="64" text-anchor="middle" fill="#0369a1" font-size="10.5">核對發票、電費單、工單</text>
+            <rect x="236" y="18" width="210" height="72" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="341" y="42" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">2. 重新計算 (Re-compute)</text>
+            <text x="341" y="64" text-anchor="middle" fill="#5b21b6" font-size="10.5">驗證 Excel 公式/單位換算</text>
+            <rect x="14" y="102" width="210" height="72" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="119" y="126" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">3. 重新追溯 (Re-tracing)</text>
+            <text x="119" y="148" text-anchor="middle" fill="#047857" font-size="10.5">從報告數字反推至原始抄表</text>
+            <rect x="236" y="102" width="210" height="72" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="341" y="126" text-anchor="middle" fill="#78350f" font-size="12" font-weight="800">4. 確認 (Confirmation)</text>
+            <text x="341" y="148" text-anchor="middle" fill="#92400e" font-size="10.5">向供應商/憑證中心函證</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <article class="cs-step-card">
+      <div class="cs-step-head"><h2 class="cs-step-title">📘 ISO 14064-1 vs 📗 ISO 14067 內稽重點對照表</h2></div>
+      <div class="cs-table-wrap"><table class="cs-table">
+        <thead><tr><th>稽核面向</th><th>ISO 14064-1:2018 內稽重點</th><th>ISO 14067:2018 內稽重點</th></tr></thead>
+        <tbody>
+          <tr><td><strong>邊界核對</strong></td><td>工廠登記證範圍、租賃資產判斷、重大間接準則是否落實</td><td>PCR 適用性、宣告/功能單位、B2B vs B2C 邊界、切斷原則</td></tr>
+          <tr><td><strong>數據與分配</strong></td><td>共用柴油槽/電錶切割、採購庫存法公式、跨月電費天數拆算</td><td>製程質量平衡（投入＝良品＋不良）、物理/經濟分配合理性</td></tr>
+          <tr><td><strong>係數與 GWP</strong></td><td>AR5/AR6 版本一致、場所別/市場別雙軌電力、T-REC 註銷證明</td><td>6 層係數優先序、G/J 欄單位一致、搖籃到墳墓係數拆解</td></tr>
+          <tr><td><strong>品質與紀錄</strong></td><td>不確定性評估、資訊管理程序書、<strong>保存 6 年</strong>佐證檔案</td><td>DQR 5 指標矩陣評分、75% 累積排放量抽樣涵蓋檢查</td></tr>
+          <tr><td><strong>紅線檢查</strong></td><td>生物源 CO₂ 分開揭露、無重複計算</td><td><strong>禁止使用碳權扣減 CFP</strong>、5 項必須分開描述項目</td></tr>
+        </tbody>
+      </table></div>
+      <ul class="cs-checklist">
+        <label class="cs-check-item"><input type="checkbox" id="ia_1"><span>已同時執行「垂直查證（源頭追溯）」與「水平查證（跨部門比對）」</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ia_2"><span>已收集三類證據：物理性（現場銘牌/電錶）、文件性（發票/工單）、證詞性（訪談）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ia_3"><span>所有不符合事項均已開立矯正預防單（CAR）並追蹤結案</span></label>
+      </ul>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="iso_lead_verifier.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一篇：如何成為主導查證員</a></span>
+      <span><a href="iso_external_audit.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一篇：外稽重點全攻略 →</a></span>
+    </footer>
+  </main>
+  <script src="case_study.js"></script>
+</body>
+</html>

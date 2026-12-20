@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISO 14064-1 & ISO 14067 外稽（第三方查證）重點全攻略｜淨零碳規劃管理師</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">ISO</span><span>查證實戰攻略</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="iso_lead_verifier.html">🎓 主導查證員</a>
+        <a class="cs-nav-link" href="iso_internal_audit.html">🔍 內稽重點</a>
+        <a class="cs-nav-link active" href="iso_external_audit.html">🏢 外稽重點</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero industry">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🏢 第三方外部查證（外稽）</span>
+        <span class="cs-hero-badge">ISO 14064-3:2019 × 關鍵性審查</span>
+        <span class="cs-hero-badge">台灣 5 家認可查驗機構</span>
+      </div>
+      <h1>ISO 14064-1 &amp; ISO 14067 外部稽核（外稽）重點全攻略</h1>
+      <p>從「第一階段文件審查 → 第二階段現場查證 → 不符合事項回覆 → 獨立技術審查 → 核發查證聲明書」，完整掌握<strong>合理保證 vs 有限保證</strong>差異與台灣碳標籤<strong>75% 取樣覆蓋門檻</strong>！</p>
+    </section>
+
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🗺️ 第三方查證標準兩階段作業流程（ISO 14064-3）</h2>
+      <div class="cs-svg-wrap">
+        <svg viewBox="0 0 920 165" xmlns="http://www.w3.org/2000/svg">
+          <defs><marker id="arr_ex" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#0369a1"/></marker></defs>
+          <rect x="12" y="22" width="164" height="120" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="94" y="50" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="800">Stage 1｜文件審查</text>
+          <text x="94" y="76" text-anchor="middle" fill="#0369a1" font-size="11">邊界/清冊/報告書</text>
+          <text x="94" y="96" text-anchor="middle" fill="#0369a1" font-size="11">抽樣計畫與風險評估</text>
+          <line x1="176" y1="82" x2="196" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+
+          <rect x="198" y="22" width="164" height="120" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="280" y="50" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">Stage 2｜現場查證</text>
+          <text x="280" y="76" text-anchor="middle" fill="#047857" font-size="11">設備現勘/銘牌核對</text>
+          <text x="280" y="96" text-anchor="middle" fill="#047857" font-size="11">原始單據抽樣與訪談</text>
+          <line x1="362" y1="82" x2="382" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+
+          <rect x="384" y="22" width="164" height="120" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="466" y="50" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="800">缺失回覆與矯正</text>
+          <text x="466" y="76" text-anchor="middle" fill="#92400e" font-size="11">重大/一般缺失修正</text>
+          <text x="466" y="96" text-anchor="middle" fill="#92400e" font-size="11">補附佐證重算確認</text>
+          <line x1="548" y1="82" x2="568" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+
+          <rect x="570" y="22" width="164" height="120" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="652" y="50" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="800">獨立技術審查</text>
+          <text x="652" y="76" text-anchor="middle" fill="#5b21b6" font-size="11">未參與查證之審查員</text>
+          <text x="652" y="96" text-anchor="middle" fill="#5b21b6" font-size="11">獨立覆核公正性</text>
+          <line x1="734" y1="82" x2="754" y2="82" stroke="#0369a1" stroke-width="2" marker-end="url(#arr_ex)"/>
+
+          <rect x="756" y="22" width="152" height="120" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
+          <text x="832" y="58" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">核發查證聲明</text>
+          <text x="832" y="84" text-anchor="middle" fill="#d1fae5" font-size="11">合理保證 / 有限保證</text>
+          <text x="832" y="106" text-anchor="middle" fill="#d1fae5" font-size="10.5">供申報或申請碳標籤</text>
+        </svg>
+      </div>
+    </section>
+
+    <article class="cs-step-card">
+      <div class="cs-step-head"><h2 class="cs-step-title">⚖️ 合理保證 vs 有限保證（高頻必考題）</h2></div>
+      <div class="cs-table-wrap"><table class="cs-table">
+        <thead><tr><th>項目</th><th>合理保證（Reasonable Assurance）</th><th>有限保證（Limited Assurance）</th></tr></thead>
+        <tbody>
+          <tr><td><strong>結論語氣</strong></td><td><strong>正向結論</strong>（「數據在所有重大方面係屬允當」）</td><td><strong>負向結論</strong>（「未發現重大不實表達之跡象」）</td></tr>
+          <tr><td><strong>抽樣與測試</strong></td><td>嚴格現場測試、高度實證與獨立重算</td><td>著重文件檢視、詢問與分析性程序</td></tr>
+          <tr><td><strong>常見適用情境</strong></td><td>台灣環境部強制盤查申報、碳費與碳標籤</td><td>早期 ESG 永續報告書、自願揭露</td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="cs-step-card u2">
+      <div class="cs-step-head"><h2 class="cs-step-title">📘 ISO 14064-1 vs 📗 ISO 14067 外稽重點差異</h2></div>
+      <div class="cs-table-wrap"><table class="cs-table">
+        <thead><tr><th>外稽項目</th><th>ISO 14064-1:2018 外稽</th><th>ISO 14067:2018 外稽</th></tr></thead>
+        <tbody>
+          <tr><td><strong>台灣認可查驗機構</strong></td><td>環境部許可查驗機構名單</td><td>申請台灣碳標籤限 <strong>5 家認可機構</strong>（BSI、TÜV-Rh、BV、SGS、AFNOR）</td></tr>
+          <tr><td><strong>另一種審查選項</strong></td><td>依 ISO 14064-3 進行第三方查證</td><td>除兩階段查證外，亦可選擇<strong>關鍵性審查（6 步驟）</strong></td></tr>
+          <tr><td><strong>取樣覆蓋要求</strong></td><td>依實質性門檻（5%）與高風險源抽樣</td><td>須涵蓋至少 <strong>前 75% 碳足跡累積排放量</strong></td></tr>
+          <tr><td><strong>外稽必備文件</strong></td><td>清冊、報告書、程序書、6 年單據與冷媒/電錶照片</td><td>申請書、產品照片、盤查報告/清冊、製程流程圖、計算補充說明等 <strong>7 項</strong></td></tr>
+        </tbody>
+      </table></div>
+      <ul class="cs-checklist">
+        <label class="cs-check-item"><input type="checkbox" id="ea_1"><span>已先完成內稽並關閉所有重大/一般缺失</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ea_2"><span>現場查證動線已確認（變電站、鍋爐、冷氣銘牌、廢棄物區）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="ea_3"><span>已備妥全部原始電子檔與發票掃描供查證員即時抽查</span></label>
+      </ul>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="iso_internal_audit.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一篇：內稽重點全攻略</a></span>
+      <span><a href="index.html" style="color:var(--primary);font-weight:700;text-decoration:none;">返回考古題主頁 →</a></span>
+    </footer>
+  </main>
+  <script src="case_study.js"></script>
+</body>
+</html>
