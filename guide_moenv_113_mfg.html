@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>環境部 113 年版《溫室氣體排放量盤查作業指引（製造業）》深度圖解教學</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">113</span><span>環境部 113 製造業指引</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link active" href="guide_moenv_113_mfg.html">🏭 113製造業指引</a>
+        <a class="cs-nav-link" href="guide_epa_2022_sme.html">🏪 2022盤查指引</a>
+        <a class="cs-nav-link" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <a class="cs-nav-link" href="report_cfp_sample.html">📋 碳足跡報告書</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <!-- Official Links Banner at Very Top -->
+    <section class="cs-diagram-card" style="border-left: 5px solid #0284c7; margin-bottom: 18px; padding: 14px 18px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+        <div>
+          <div style="font-weight:800; font-size:0.98rem; color:var(--text-main);">🔗 環境部氣候變遷署官方盤查作業指引與試算專區（原始文件下載）</div>
+          <div style="font-size:0.83rem; color:var(--text-muted); margin-top:2px;">請依事業適用類別點選下方官方連結，取得最新版指引、盤查表單與排放係數管理表</div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <a href="https://ghgregistry.moenv.gov.tw/epa_ghg/GuideAndCalculation/GuideAndCalculation.aspx" target="_blank" rel="noopener noreferrer" class="cs-exam-pill" style="background:var(--accent-blue); color:#ffffff; border-color:var(--accent-blue);">
+            📘 應盤查登錄及查驗對象之盤查作業指引（第一批及第二批） ↗
+          </a>
+          <a href="https://ghgregistry.moenv.gov.tw/epa_ghg/GuideAndCalculation/GuideAndCalculation_02.aspx#!" target="_blank" rel="noopener noreferrer" class="cs-exam-pill" style="background:var(--primary); color:#ffffff; border-color:var(--primary);">
+            📗 應盤查登錄對象之盤查作業指引（擴大盤查） ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero -->
+    <section class="cs-hero industry">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🏭 環境部官方指引（113 年版・製造業・全 138 頁精華）</span>
+        <span class="cs-hero-badge">氣候變遷因應法第 21 條 × 盤查登錄及查驗管理辦法</span>
+        <span class="cs-hero-badge">IPCC AR5 × 17025 實驗室檢測 × 鋼鐵／半導體雙範本</span>
+      </div>
+      <h1>環境部《溫室氣體排放量盤查作業指引（113 年版・製造業）》完整深度圖解教學</h1>
+      <p>逐篇精析環境部 113 年版製造業盤查作業指引全 3 篇與 4 大附錄：涵蓋 <strong>113/02/22 公告 8 大列管條件</strong>、<strong>4/30 登錄與 10/31 查驗法定時程</strong>、<strong>盤查六大步驟與設備編碼</strong>、<strong>三大計算方法 7 大官方算例</strong>（含 17025 熱值／含碳量檢測、先熱後電法、混合冷媒、半導體 Tier 2c）、<strong>誤差分級與不確定性</strong>、<strong>6 章報告書雙行業範本</strong>及<strong>資訊平台 11 步驟登錄操作</strong>！</p>
+    </section>
+
+    <!-- KPI Strip -->
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">法定登錄 / 查驗期限</div><div class="cs-kpi-value">4/30・10/31</div><div class="cs-kpi-note">次年 4/30 登錄清冊報告、10/31 上傳查驗結果</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">製造業擴大納管門檻</div><div class="cs-kpi-value">≥ 2.5 萬噸</div><div class="cs-kpi-note">化石燃料直接排放＋外購電力間接合計年排</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">法定 GWP 與保存年限</div><div class="cs-kpi-value">AR5・6 年</div><div class="cs-kpi-note">統一採 IPCC AR5；4 類佐證資料保存至少 6 年</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">主導查驗員輪調規定</div><div class="cs-kpi-value">滿 5 換第 6</div><div class="cs-kpi-note">同一主導查驗員連續查驗滿 5 年，第 6 年須更換</div></div>
+    </section>
+
+    <!-- TOC & Progress -->
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 113 年版製造業指引導覽與學習進度（點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>指引掌握進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#p0">緒論｜七大氣體與範疇對照</a>
+        <a class="cs-toc-link" href="#p1">第壹篇｜列管對象與法定時程</a>
+        <a class="cs-toc-link" href="#p2-step">第貳篇①｜邊界、編碼與行業熱點</a>
+        <a class="cs-toc-link" href="#p2-calc">第貳篇②｜三大計算法 7 大算例</a>
+        <a class="cs-toc-link" href="#p2-app12">附錄一二｜AR5 冷媒與先熱後電</a>
+        <a class="cs-toc-link" href="#p2-qa">第貳篇③｜誤差分級與不確定性</a>
+        <a class="cs-toc-link" href="#p2-rpt">第貳篇④｜6 章報告與鋼鐵/半導體範本</a>
+        <a class="cs-toc-link" href="#p3">第參篇｜資訊平台 11 步與查驗</a>
+        <a class="cs-toc-link" href="#calc-lab">互動實驗室｜熱值/排碳/冷媒/品質</a>
+      </div>
+    </section>
+
+    <!-- Visual Pair 1 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📅 圖 1：事業盤查、登錄與查驗法定作業時程圖（圖 1-1）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="16" width="136" height="98" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="80" y="40" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">第 Y 年（1/1–12/31）</text>
+            <text x="80" y="62" text-anchor="middle" fill="#0369a1" font-size="10">蒐集活動數據、熱值</text>
+            <text x="80" y="78" text-anchor="middle" fill="#0369a1" font-size="10">含碳量 17025 報告</text>
+            <text x="80" y="98" text-anchor="middle" fill="#0284c7" font-size="9.5" font-weight="700">編製清冊與報告書</text>
+            <text x="155" y="68" fill="#64748b" font-size="14" font-weight="900">→</text>
+
+            <rect x="172" y="16" width="136" height="98" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="240" y="40" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">Y+1 年 4 月 30 日前</text>
+            <text x="240" y="62" text-anchor="middle" fill="#047857" font-size="10">登入環境部資訊平台</text>
+            <text x="240" y="78" text-anchor="middle" fill="#047857" font-size="10">上傳清冊＋報告書</text>
+            <text x="240" y="98" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="700">按下「確認送件」</text>
+            <text x="315" y="68" fill="#64748b" font-size="14" font-weight="900">→</text>
+
+            <rect x="332" y="16" width="136" height="98" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="400" y="40" text-anchor="middle" fill="#881337" font-size="11.5" font-weight="800">Y+1 年 10 月 31 日前</text>
+            <text x="400" y="62" text-anchor="middle" fill="#be123c" font-size="10">許可機構合理保證</text>
+            <text x="400" y="78" text-anchor="middle" fill="#be123c" font-size="10">上傳聲明書＋總結報告</text>
+            <text x="400" y="98" text-anchor="middle" fill="#e11d48" font-size="9.5" font-weight="700">異動併傳修正版清冊</text>
+
+            <rect x="12" y="128" width="456" height="74" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="240" y="150" text-anchor="middle" fill="#78350f" font-size="11" font-weight="800">⏱️ 法定例外期限與補正紅線（管理辦法第 6、9、12、14 條）</text>
+            <text x="240" y="170" text-anchor="middle" fill="#92400e" font-size="9.8">• 審查欠缺限期補正：總補正日數 ≤ 30 日　• 天災不可抗力展延：最長 ≤ 60 日（補正限 1 次 ≤ 30 日）</text>
+            <text x="240" y="188" text-anchor="middle" fill="#92400e" font-size="9.8">• 年度中停業、歇業或解散：事實發生日起 90 日內完成盤查登錄　• 佐證文件保存：至少 6 年</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">⚙️ 圖 2：製造業盤查六大步驟與設備編碼規則（圖 2-1）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="14" width="214" height="186" rx="10" fill="#f8fafc" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="119" y="36" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">盤查作業六大步驟</text>
+            <text x="24" y="60" fill="#0c4a6e" font-size="10.2" font-weight="700">1. 邊界設定（工廠登記證／平面圖）</text>
+            <text x="24" y="84" fill="#047857" font-size="10.2" font-weight="700">2. 排放源鑑別（直接＋能源間接）</text>
+            <text x="24" y="108" fill="#be123c" font-size="10.2" font-weight="700">3. 排放量計算（係數／質平／直測）</text>
+            <text x="24" y="132" fill="#7c3aed" font-size="10.2" font-weight="700">4. 數據品質管理（誤差等級＋不確定）</text>
+            <text x="24" y="156" fill="#d97706" font-size="10.2" font-weight="700">5. 盤查資料保存（4 類佐證存 6 年）</text>
+            <text x="24" y="180" fill="#334155" font-size="10.2" font-weight="700">6. 排放量清冊＆6 章報告書撰寫</text>
+
+            <rect x="238" y="14" width="230" height="186" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="353" y="36" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">排放源建議編碼規則（表 2-1 註 1）</text>
+            <text x="250" y="58" fill="#065f46" font-size="9.8" font-weight="700">※ 固定污染源許可證已有編碼者優先沿用</text>
+            <text x="250" y="82" fill="#334155" font-size="10.2">• 製程編碼：G ＋ 流水號（例：G01）</text>
+            <text x="250" y="104" fill="#334155" font-size="10.2">• 固定燃燒：GS ＋ 流水號</text>
+            <text x="250" y="124" fill="#334155" font-size="10.2">• 製程排放：GM ＋ 流水號</text>
+            <text x="250" y="144" fill="#334155" font-size="10.2">• 移動燃燒：GV ＋ 流水號</text>
+            <text x="250" y="164" fill="#334155" font-size="10.2">• 逸散排放：GF ＋ 流水號</text>
+            <text x="250" y="184" fill="#334155" font-size="10.2">• 外購電力/蒸汽：GP ＋ 流水號</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Pair 2 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🧮 圖 3：三大排放量計算方法與適用情境（管理辦法第 4 條）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="14" width="146" height="176" rx="9" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="83" y="38" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">1. 排放係數法</text>
+            <text x="83" y="58" text-anchor="middle" fill="#0369a1" font-size="9.8">最常用！</text>
+            <text x="83" y="80" text-anchor="middle" fill="#334155" font-size="9.5">燃料：AD × 低位熱值</text>
+            <text x="83" y="96" text-anchor="middle" fill="#334155" font-size="9.5">× 4.1868×10⁻⁹ × EF × GWP</text>
+            <text x="83" y="120" text-anchor="middle" fill="#334155" font-size="9.5">外購電：度數 × 排碳係數</text>
+            <text x="83" y="144" text-anchor="middle" fill="#0284c7" font-size="9.5" font-weight="700">固/液熱值 95%・氣 90%</text>
+            <text x="83" y="172" text-anchor="middle" fill="#0c4a6e" font-size="9.5" font-weight="800">113 年起須 17025 檢測</text>
+
+            <rect x="167" y="14" width="146" height="176" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="240" y="38" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">2. 質量平衡法</text>
+            <text x="240" y="58" text-anchor="middle" fill="#047857" font-size="9.8">鋼鐵／石化／高含碳</text>
+            <text x="240" y="80" text-anchor="middle" fill="#334155" font-size="9.5">CO₂ = AD × (44/12)</text>
+            <text x="240" y="96" text-anchor="middle" fill="#334155" font-size="9.5">× 碳含量 × 轉化/燃燒效率</text>
+            <text x="240" y="120" text-anchor="middle" fill="#e11d48" font-size="9.5" font-weight="700">燃料僅限計算 CO₂！</text>
+            <text x="240" y="140" text-anchor="middle" fill="#334155" font-size="9.5">CH₄/N₂O 仍須用</text>
+            <text x="240" y="156" text-anchor="middle" fill="#334155" font-size="9.5">排放係數法計算</text>
+            <text x="240" y="176" text-anchor="middle" fill="#065f46" font-size="9.5" font-weight="800">無檢測效率以 100% 計</text>
+
+            <rect x="324" y="14" width="146" height="176" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="397" y="38" text-anchor="middle" fill="#4c1d95" font-size="11.5" font-weight="800">3. 直接監測法</text>
+            <text x="397" y="58" text-anchor="middle" fill="#5b21b6" font-size="9.8">CEMS 連續監測</text>
+            <text x="397" y="82" text-anchor="middle" fill="#334155" font-size="9.5">煙道排氣濃度 × 流量</text>
+            <text x="397" y="106" text-anchor="middle" fill="#334155" font-size="9.5">須先提出「監(檢)測</text>
+            <text x="397" y="122" text-anchor="middle" fill="#334155" font-size="9.5">計畫書」送中央主管</text>
+            <text x="397" y="138" text-anchor="middle" fill="#334155" font-size="9.5">機關核定後方可實施</text>
+            <text x="397" y="172" text-anchor="middle" fill="#4c1d95" font-size="9.5" font-weight="800">含原理/規格/品保 5 項</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">⚡ 圖 4：附錄二「先熱後電法」汽電共生分攤示意</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="16" width="146" height="114" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="85" y="40" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="800">汽電共生總投入</text>
+            <text x="85" y="64" text-anchor="middle" fill="#92400e" font-size="10">總燃料熱值 H_T</text>
+            <text x="85" y="84" text-anchor="middle" fill="#92400e" font-size="10">總溫室氣體排 E_T</text>
+            <text x="85" y="108" text-anchor="middle" fill="#78350f" font-size="9.5" font-weight="700">鍋爐效率 e_H (CNS 2141)</text>
+
+            <text x="166" y="76" fill="#64748b" font-size="14" font-weight="900">→</text>
+
+            <rect x="182" y="16" width="286" height="52" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+            <text x="325" y="38" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">Step 1｜先算熱能（蒸汽）分攤：E_H = ((H_c / e_H) / H_T) × E_T</text>
+            <text x="325" y="56" text-anchor="middle" fill="#be123c" font-size="9.8">蒸汽排放係數 ＝ E_H ÷ 總產汽量（tCO₂e / 公噸蒸汽）</text>
+
+            <rect x="182" y="78" width="286" height="52" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="325" y="100" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">Step 2｜剩餘歸電能（發電）分攤：E_P = E_T − E_H</text>
+            <text x="325" y="118" text-anchor="middle" fill="#0369a1" font-size="9.8">電力排放係數 ＝ E_P ÷ 總發電量（tCO₂e / 千度）</text>
+
+            <rect x="12" y="144" width="456" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+            <text x="240" y="164" text-anchor="middle" fill="#065f46" font-size="10.2" font-weight="800">※ H_c 依合格汽電共生申報附表；鍋爐效率 e_H 優先依能源署查核申報表九之二第 13 項</text>
+            <text x="240" y="180" text-anchor="middle" fill="#047857" font-size="9.8">倘蒸汽供應商屬環境部列管對象，採購方應採用其最新「經查驗」之蒸汽排放係數！</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Pair 3: Dual Industry Process Maps -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🏗️ 圖 5：附錄四範本 A——電弧爐煉鋼廠製程架構（91,471.937 t）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="18" width="84" height="90" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+            <text x="52" y="42" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="800">M01 煉鋼</text>
+            <text x="52" y="62" text-anchor="middle" fill="#334155" font-size="9.2">電弧爐/精煉</text>
+            <text x="52" y="78" text-anchor="middle" fill="#334155" font-size="9.2">真空/連鑄機</text>
+            <text x="52" y="96" text-anchor="middle" fill="#e11d48" font-size="9" font-weight="700">合金鐵質平</text>
+
+            <rect x="104" y="18" width="84" height="90" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="146" y="42" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">M02 軋造</text>
+            <text x="146" y="62" text-anchor="middle" fill="#334155" font-size="9.2">研磨/加熱爐</text>
+            <text x="146" y="78" text-anchor="middle" fill="#334155" font-size="9.2">均熱/粗中精軋</text>
+            <text x="146" y="96" text-anchor="middle" fill="#059669" font-size="9" font-weight="700">天然氣燃燒</text>
+
+            <rect x="198" y="18" width="84" height="90" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="240" y="42" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="800">M03 熱處理</text>
+            <text x="240" y="62" text-anchor="middle" fill="#334155" font-size="9.2">固溶化爐</text>
+            <text x="240" y="78" text-anchor="middle" fill="#334155" font-size="9.2">退火爐</text>
+            <text x="240" y="96" text-anchor="middle" fill="#d97706" font-size="9" font-weight="700">天然氣燃燒</text>
+
+            <rect x="292" y="18" width="84" height="90" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="334" y="42" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">M04 清洗</text>
+            <text x="334" y="62" text-anchor="middle" fill="#334155" font-size="9.2">旋轉爐</text>
+            <text x="334" y="78" text-anchor="middle" fill="#334155" font-size="9.2">酸洗線→盤元</text>
+            <text x="334" y="96" text-anchor="middle" fill="#0284c7" font-size="9" font-weight="700">年產 43.6 萬噸</text>
+
+            <rect x="386" y="18" width="84" height="90" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="428" y="42" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="800">M05 鍋爐</text>
+            <text x="428" y="62" text-anchor="middle" fill="#334155" font-size="9.2">蒸汽鍋爐</text>
+            <text x="428" y="78" text-anchor="middle" fill="#334155" font-size="9.2">煙煤改天然氣</text>
+            <text x="428" y="96" text-anchor="middle" fill="#7c3aed" font-size="9" font-weight="700">減碳亮點</text>
+
+            <rect x="10" y="124" width="460" height="66" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+            <text x="240" y="146" text-anchor="middle" fill="#0f172a" font-size="10.8" font-weight="800">鋼鐵範本排放占比：外購電力 50.03%｜固定燃燒 44.02%｜製程 3.13%｜外購蒸汽 2.71%</text>
+            <text x="240" y="168" text-anchor="middle" fill="#475569" font-size="10">不確定性評估涵蓋 96.75%（-3.62% ～ +3.65%）；清冊數據誤差加權平均 3.97 分（第一級）</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">💻 圖 6：附錄四範本 B——半導體晶圓廠架構（185,092.889 t）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="18" width="144" height="92" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="82" y="40" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">M01 積體電路製造</text>
+            <text x="82" y="60" text-anchor="middle" fill="#334155" font-size="9.5">擴散 / 黃光 / 離子植入</text>
+            <text x="82" y="76" text-anchor="middle" fill="#334155" font-size="9.5">乾蝕刻 / 薄膜 / 研磨</text>
+            <text x="82" y="98" text-anchor="middle" fill="#0284c7" font-size="9.5" font-weight="800">外購電力佔 86.24%！</text>
+
+            <rect x="166" y="18" width="150" height="92" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+            <text x="241" y="40" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">含氟氣體 FCs (Tier 2c)</text>
+            <text x="241" y="60" text-anchor="middle" fill="#334155" font-size="9.5">NF₃ / SF₆ / CF₄ / c-C₄F₈</text>
+            <text x="241" y="76" text-anchor="middle" fill="#334155" font-size="9.5">扣鋼瓶殘餘 10% ＋ 副產物</text>
+            <text x="241" y="98" text-anchor="middle" fill="#e11d48" font-size="9.5" font-weight="800">NF₃ 佔直接排放 44.49%</text>
+
+            <rect x="328" y="18" width="142" height="92" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="399" y="40" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">尾氣控制與節能</text>
+            <text x="399" y="60" text-anchor="middle" fill="#334155" font-size="9.5">POU Local Scrubber</text>
+            <text x="399" y="76" text-anchor="middle" fill="#334155" font-size="9.5">104 台 100% 涵蓋（DRE）</text>
+            <text x="399" y="98" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="800">沸石轉輪 VOC ＋ 節電</text>
+
+            <rect x="10" y="124" width="460" height="66" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+            <text x="240" y="146" text-anchor="middle" fill="#0f172a" font-size="10.8" font-weight="800">半導體範本占比：電力 86.24%｜製程 7.31%｜固定燃燒 6.05%｜逸散(VOC/冷媒) 0.40%</text>
+            <text x="240" y="168" text-anchor="middle" fill="#475569" font-size="10">不確定性評估涵蓋 99.47%（±6.37%）；清冊數據誤差加權平均 8.82 分（第一級）</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prologue: 7 GHGs & Scope Mapping -->
+    <article class="cs-step-card" id="p0">
+      <div class="cs-step-head"><h2 class="cs-step-title">緒論：七大管制溫室氣體與 GHG Protocol / ISO 14064-1 範疇對照</h2><span class="cs-ch-tag">指引表 1 &amp; 表 2</span></div>
+      <p>依《氣候變遷因應法》第 3 條，我國管制之七大溫室氣體為：<strong>CO₂（二氧化碳）、CH₄（甲烷）、N₂O（氧化亞氮）、HFCs（氫氟碳化物）、PFCs（全氟碳化物）、SF₆（六氟化硫）、NF₃（三氟化氮）</strong>。盤查如同企業的「健康檢查」，先掌握排放熱點再對症減碳。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>GHG Protocol 範疇</th><th>ISO / CNS 14064-1:2018 類別</th><th>環境部列管</th><th>金管會揭露</th><th>涵蓋內容要點</th></tr></thead>
+          <tbody>
+            <tr><td><strong>範疇一（直接排放）</strong></td><td><strong>類別 1</strong>：直接溫室氣體排放與移除</td><td><strong>○ 強制</strong></td><td><strong>○ 強制</strong></td><td>固定燃燒、製程排放、移動燃燒、逸散排放</td></tr>
+            <tr><td><strong>範疇二（能源間接）</strong></td><td><strong>類別 2</strong>：輸入能源之間接排放</td><td><strong>○ 強制</strong></td><td><strong>○ 強制</strong></td><td>外購電力、外購蒸汽</td></tr>
+            <tr><td><strong>範疇三（類別 4,6,7,9）</strong></td><td><strong>類別 3</strong>：運輸之間接排放</td><td>× 免報</td><td>△ 視需求</td><td>上下游運輸配送、員工通勤、商務旅行</td></tr>
+            <tr><td><strong>範疇三（類別 1,2,3,5,8）</strong></td><td><strong>類別 4</strong>：組織使用產品之間接排放</td><td>× 免報</td><td>△ 視需求</td><td>外購商品/服務、資本財、燃料上游、廢棄物、上游租賃</td></tr>
+            <tr><td><strong>範疇三（類別 10–15）</strong></td><td><strong>類別 5</strong>：與產品使用相關之間接排放</td><td>× 免報</td><td>△ 視需求</td><td>售出產品加工/使用/廢棄、下游租賃、加盟、投資</td></tr>
+            <tr><td><strong>範疇三（其他）</strong></td><td><strong>類別 6</strong>：其他來源之間接排放</td><td>× 免報</td><td>△ 視需求</td><td>無法歸入類別 1–5 之其他間接排放</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Part 1 -->
+    <article class="cs-step-card u2" id="p1">
+      <div class="cs-step-head"><h2 class="cs-step-title">第壹篇：環境部公告列管對象（表 1-1）與法定作業時程</h2><span class="cs-ch-tag">113/02/22 公告</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>公告行業別</th><th>列管製程別</th><th>核心納管條件與排除細節</th></tr></thead>
+          <tbody>
+            <tr><td><strong>發電業</strong></td><td>汽力機組鍋爐／複循環機組</td><td>採用化石燃料之發電程序</td></tr>
+            <tr><td><strong>鋼鐵業</strong></td><td>一貫煉鋼、電弧爐碳鋼/不銹鋼、H 型鋼、不銹鋼熱軋</td><td>具煉鐵/煉鋼/加熱/軋製/連鑄等程序</td></tr>
+            <tr><td><strong>石油煉製業</strong></td><td>石油煉製程序</td><td>以原油或油頁岩提煉汽柴油、溶劑等石油品</td></tr>
+            <tr><td><strong>水泥業</strong></td><td>熟料生產程序</td><td>生料研磨＋水泥窯爐熟料燒成（含 CaO/SiO₂/Al₂O₃/Fe₂O₃）</td></tr>
+            <tr><td><strong>半導體業</strong></td><td>積體電路晶圓製造程序</td><td>含 PVD/CVD/微影/蝕刻/擴散等；<strong>僅從事晶圓封裝、磊晶、光罩、導線架製造或確實未用含氟氣體者除外</strong></td></tr>
+            <tr><td><strong>薄膜電晶體 LCD 業</strong></td><td>陣列基板或彩色濾光片生產</td><td>含擴散、薄膜、黃光、蝕刻等；<strong>確實未用含氟氣體者除外</strong></td></tr>
+            <tr><td><strong>各行業（第一批）</strong></td><td>各製程排放源</td><td>全廠化石燃料燃燒之<strong>直接排放</strong>年排達 <strong>2.5 萬公噸 CO₂e</strong></td></tr>
+            <tr><td><strong>製造業（第二批擴大）</strong></td><td>各製程排放源</td><td>全廠化石燃料直接排放＋<strong>使用電力之間接排放合計達 2.5 萬公噸 CO₂e</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="g113_1"><span>已掌握 113 年公告 8 大列管條件（含半導體封裝排除）與 4/30、10/31 法定時程</span></label>
+    </article>
+
+    <!-- Part 2-1 -->
+    <article class="cs-step-card u3" id="p2-step">
+      <div class="cs-step-head"><h2 class="cs-step-title">第貳篇①：邊界設定、設備編碼與特定製造業排放源熱點</h2><span class="cs-ch-tag">表 2-1 &amp; 表 2-2</span></div>
+      <p><strong>邊界設定</strong>：以工廠登記證或商工登記核准之邊界辦理，載明證號與管制編號並繪製<strong>排放源平面配置圖</strong>（標示各製程與電表位置）。<strong>同一地址有兩個不同工廠登記證者</strong>，須各自獨立盤查並明確切分邊界與排放源，嚴禁重複計算。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>特定行業（表 2-2）</th><th>常見主要排放源設備</th><th>主要排放氣體</th></tr></thead>
+          <tbody>
+            <tr><td><strong>發電業</strong></td><td>燃煤/燃氣/燃油鍋爐、複循環氣渦輪機；輸配線路變壓器/斷路器（SF₆ 逸散）</td><td>CO₂、CH₄、N₂O、<strong>SF₆</strong></td></tr>
+            <tr><td><strong>鋼鐵業</strong></td><td>電弧爐/均熱爐/軋鋼鍋爐；一貫煉鋼（燒結爐、煉焦爐、高爐、轉爐）；加熱爐、切割設備</td><td>CO₂、CH₄、N₂O</td></tr>
+            <tr><td><strong>石油煉製業</strong></td><td>裂解程序（加熱爐、轉化爐）、觸媒重組程序（加熱爐、再生爐）</td><td>CO₂、CH₄、N₂O</td></tr>
+            <tr><td><strong>水泥業</strong></td><td>旋轉式燒成爐（燃料燃燒＋石灰石熟料鍛燒）</td><td>CO₂、CH₄、N₂O</td></tr>
+            <tr><td><strong>半導體／LCD 業</strong></td><td>高耗電製程設備＋蝕刻區、CVD、薄膜區、擴散區（使用含氟氣體）</td><td><strong>七大氣體全含（含 PFCs/SF₆/NF₃）</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Part 2-2 -->
+    <article class="cs-step-card u4" id="p2-calc">
+      <div class="cs-step-head"><h2 class="cs-step-title">第貳篇②：三大計算方法、17025 檢測規範與 7 大官方完整算例</h2><span class="cs-ch-tag">指引 P.2-5 ～ P.2-23</span></div>
+      <div class="cs-clause-box">
+        <h4>📐 113 年起強制規定：燃料熱值與碳含量檢測（管理辦法第 5 條）</h4>
+        <p>自 113 年 1 月 1 日起，自檢或供應商提供之熱值與碳含量，均須由取得 <strong>CNS 17025 或 ISO/IEC 17025 認證</strong>之實驗室，依 <strong>10 大最新版次方法</strong>檢測：① NIEA（環境檢測）、② CNS、③ USEPA、④ APHA、⑤ JIS、⑥ ASTM、⑦ AOAC、⑧ ISO、⑨ 歐盟認可方法、⑩ 其他經中央主管機關認可方法。<br>
+        實驗室常測得「高位熱值（HHV / 毛總熱值 GCV）」，須先轉為低位熱值（LHV）：<strong>煤類（固態）與油類（液態）× 95%</strong>；<strong>氣態燃料 × 90%</strong>，再依各批次活動數據求<strong>加權平均熱值</strong>！</p>
+      </div>
+
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>官方指引 7 大實戰算例</th><th>計算公式與關鍵規定</th><th>官方計算結果（IPCC AR5）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. 柴油發電機 E001＋RTO E006</strong><br>（17.495 公秉；94.6467 千m³）</td><td><code>AD × EF × 4.1868×10⁻⁹ × LHV × GWP</code><br>柴油 LHV 8,500（CO₂ 74,100 / CH₄ 3 / N₂O 0.6）；天然氣 LHV 8,845（56,100 / 1 / 0.1）</td><td>E001 ＝ <strong>46.2866 tCO₂e</strong><br>E006 ＝ <strong>196.8204 tCO₂e</strong></td></tr>
+            <tr><td><strong>2. B 廠混燒生質＋廢棄物 E107</strong><br>（1,303.344 噸，70%生質/30%廢棄物）</td><td>生質燃料之 <strong>CO₂ 僅單獨表列、毋須彙總至總量</strong>；但生質 CH₄(30) / N₂O(4) 與事業廢棄物全數須彙總！</td><td>彙總總排 <strong>1,850.8701 tCO₂e</strong><br>生質 CO₂ 另列 <strong>757.8460 t</strong></td></tr>
+            <tr><td><strong>3. C 廠水泥熟料製程 E308</strong><br>（1,440,378.47 噸熟料）</td><td><code>CaCO₃ → CaO + CO₂</code>；環境部公告製程係數 <code>0.52 tCO₂ / t 熟料</code></td><td><strong>748,996.8044 tCO₂e</strong></td></tr>
+            <tr><td><strong>4. D 廠外購電力與電證合一綠電</strong><br>（128,149.831 千度，0.495）</td><td>太陽能/風力綠電計為 0 須檢具<strong>台電轉供收費單（圖 2-4）</strong>＋標檢局憑證宣告用途為「環境部氣候變遷署溫室氣體盤查作業」；<strong>生質能憑證不可為 0</strong></td><td><strong>63,434.1664 tCO₂e</strong></td></tr>
+            <tr><td><strong>5. E 公司外購蒸汽 GP06</strong><br>（17,509.357 噸，0.196731934）</td><td>採供應商「先熱後電法」經查驗之蒸汽排放係數（已含 GWP，免再乘）</td><td><strong>3,444.6497 tCO₂e</strong></td></tr>
+            <tr><td><strong>6. 質量平衡：廢橡膠鍋爐 E010</strong><br>（7,202.4 噸，碳 71.5%，LHV 7,650）</td><td>CO₂ 採質量平衡 <code>AD × 44/12 × 71.5% × 100%</code>；<strong>CH₄ 與 N₂O 仍須以排放係數法補算</strong>！</td><td>CO₂ 18,882.292 + CH₄ 193.7761 + N₂O 244.5270 ＝ <strong>19,320.5951 t</strong></td></tr>
+            <tr><td><strong>7. 質量平衡：煉焦冶金煤 Pi001</strong><br>（2,664,340.9269 噸，碳 0.794334）</td><td>製程排放：<code>AD × 44/12 × 加權平均碳含量 × 100% × 1</code></td><td><strong>7,760,048.4212 tCO₂e</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>🔍 計算細節與豁免紅線（指引 P.2-14、2-22～2-23）</span><span class="cs-audit-tag">考試與外稽必查</span></div>
+        <ul class="cs-audit-list">
+          <li><strong>小數位數三層規定</strong>：活動數據至多取<strong>小數第 4 位</strong>；單一排放源之單一氣體當量取<strong>小數第 4 位</strong>；全廠總排放當量彙總四捨五入至<strong>小數第 3 位</strong>。</li>
+          <li><strong>微小排放源忽略門檻</strong>：單一排放源計算至小數點第 5 位四捨五入後<strong>未達 0.0001 公噸 CO₂e</strong>，得不納入計算。</li>
+          <li><strong>冷媒與滅火器沿用條款</strong>：若設備規格及數量與前一年度完全相同，得沿用前一年度排放量數據。</li>
+          <li><strong>電力係數公告時間差</strong>：若盤查時經濟部尚未公告當年度係數，得以前一年度係數編製並送查驗，即使查驗前新係數公告亦無須重做。</li>
+          <li><strong>直接監測法（CEMS）5 要件</strong>：須先提送「排放量監(檢)測計畫書」經中央主管機關核定，內容須含：1.監測原理 2.設施規格位置 3.數據處理與品保 4.記錄保存 5.其他指定事項。</li>
+        </ul>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="g113_2"><span>已熟記 10 大 17025 檢測方法、7 大官方算例與小數點 4→3 位規範</span></label>
+    </article>
+
+    <!-- Appendix 1 & 2 -->
+    <article class="cs-step-card" id="p2-app12">
+      <div class="cs-step-head"><h2 class="cs-step-title">附錄一＆附錄二：IPCC AR5 常用 GWP 速查與混合冷媒換算實例</h2><span class="cs-ch-tag">附錄-2 ～ 附錄-8</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>溫室氣體／冷媒</th><th>AR4 (2007)</th><th>AR5 (2013・法定)</th><th>AR6 (2021)</th><th>常見製造業出現處</th></tr></thead>
+          <tbody>
+            <tr><td><strong>CO₂ / CH₄ / N₂O</strong></td><td>1 / 25 / 298</td><td><strong>1 / 28 / 265</strong></td><td>1 / 27.9 / 273</td><td>燃燒源、化糞池、CVD 製程</td></tr>
+            <tr><td><strong>HFC-32 (R-32)</strong></td><td>675</td><td><strong>677</strong></td><td>771</td><td>新型變頻空調、R-410A 成分</td></tr>
+            <tr><td><strong>HFC-125 (R-125)</strong></td><td>3,500</td><td><strong>3,170</strong></td><td>3,740</td><td>R-410A / R-407B / R-402A 成分</td></tr>
+            <tr><td><strong>HFC-134 / HFC-134a</strong></td><td>1,100 / 1,430</td><td><strong>1,120 / 1,300</strong></td><td>1,260 / 1,530</td><td>冰水主機、車用空調、空冷設施</td></tr>
+            <tr><td><strong>CF₄ (PFC-14) / c-C₄F₈</strong></td><td>7,390 / 10,300</td><td><strong>6,630 / 9,540</strong></td><td>7,380 / 10,200</td><td>半導體乾蝕刻、腔體清洗</td></tr>
+            <tr><td><strong>NF₃ / SF₆</strong></td><td>17,200 / 22,800</td><td><strong>16,100 / 23,500</strong></td><td>17,400 / 24,300</td><td>半導體 CVD 清洗 / 高壓 GIS 開關</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-box purple" style="margin-top:12px;">
+        <h4>❄️ 混合冷媒 GWP 計算黃金法則（附錄-6 官方雙範例）</h4>
+        僅將混合冷媒中<strong>屬於應盤查七大氣體（HFCs/PFCs）</strong>之成分比例乘上 AR5 GWP 加總；屬蒙特婁議定書管制之 HCFC-22 或碳氫冷媒 HC-290 <strong>不計入（以 0 計）</strong>：<br>
+        • <strong>範例一 R-402A</strong>（60% HFC-125 + 2% HC-290 + 38% HCFC-22）→ <code>3,170 × 60% + 0 + 0 ＝ <strong>1,902</strong></code><br>
+        • <strong>範例二 R-407B</strong>（10% HFC-32 + 70% HFC-125 + 20% HFC-134a）→ <code>677×10% + 3,170×70% + 1,300×20% ＝ <strong>2,546.7</strong></code>
+      </div>
+    </article>
+
+    <!-- Part 2-3 -->
+    <article class="cs-step-card u2" id="p2-qa">
+      <div class="cs-step-head"><h2 class="cs-step-title">第貳篇③：數據品質管理、誤差等級評分與不確定性量化</h2><span class="cs-ch-tag">表 2-3 ～ 表 2-6</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>評分項目（A ＝ A1 × A2 × A3）</th><th>1 分（最優）</th><th>2 分（中等）</th><th>3 分（較差）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>A1 活動數據誤差等級</strong></td><td>連續監測</td><td>定期採樣</td><td>自行估算</td></tr>
+            <tr><td><strong>A2 儀器校正誤差等級</strong></td><td>每年外校 1 次以上儀器量測</td><td>每年外校不到 1 次儀器量測</td><td>非量測所得之估計數據</td></tr>
+            <tr><td><strong>A3 排放計算參數誤差等級</strong></td><td>自廠發展、質量平衡、同製程經驗</td><td>製造商提供或區域公告參數</td><td>國家公告或國際公告參數</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-grid-2" style="margin-top:12px;">
+        <div class="cs-box blue">
+          <h4>📏 不確定性 4 步驟與擴充係數 2</h4>
+          • 活動數據上下限：<code>±誤差值(%) × 擴充係數(2)</code>（例：台電 0.2 級電表 → ±0.4%；衡器檢定公差 → ±3%；流量計 ±2% → ±4%）。<br>
+          • 排放係數不確定性：自廠值 → 供應商/產業工會 → IPCC 建議值（如電力採能源工業 ±7%、天然氣 -3.2%~+3.9%）。
+        </div>
+        <div class="cs-box rose">
+          <h4>⚠️ 60% 單一不確定性門檻與清冊級別</h4>
+          • 為符合一階誤差傳遞法假設，資訊平台規定單一參數不確定性須介於 <strong>-60%～+60%</strong>（超限如 CH₄/N₂O 之 -70%/+200% 須清空不納入計算）。<br>
+          • <strong>清冊級別</strong>（加權總平均）：1–9 分＝<strong>第一級</strong>、10–18 分＝<strong>第二級</strong>、19–27 分＝<strong>第三級</strong>。
+        </div>
+      </div>
+    </article>
+
+    <!-- Part 2-4 -->
+    <article class="cs-step-card u3" id="p2-rpt">
+      <div class="cs-step-head"><h2 class="cs-step-title">第貳篇④：4 類保存文件、6 章報告書架構與附錄四雙行業範本深解</h2><span class="cs-ch-tag">管理辦法第 7、13、14 條</span></div>
+      <p><strong>1. 法定 6 年盤查資料保存（第 13 &amp; 14 條）</strong>：須完整備妥 4 類文件至少保存 6 年：① 原燃物料種類/成分/熱值/用量與產量報表；② 製程現場操作紀錄報表；③ 進銷存憑證、帳冊與輸出入文件；④ 其他主管機關指定文件。</p>
+      <p><strong>2. 盤查報告書 6 章架構與附錄三清冊 6 分頁</strong>：報告書依第 7 條分為①公司基本資料 ②盤查邊界設定 ③排放源鑑別（含較前年增設/拆除/停用表、製程圖、產製期程與產量） ④排放量計算 ⑤數據品質管理 ⑥其他主管機關規定事項（減量措施）。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>比較面向</th><th>附錄四範本 A：電弧爐煉鋼廠（一般製造業）</th><th>附錄四範本 B：晶圓製造廠（半導體業）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>總排放與結構</strong></td><td><strong>91,471.937 tCO₂e</strong>（外購電力 50.03% / 天然氣固定 44.02% / 製程 3.13% / 蒸汽 2.71%）</td><td><strong>185,092.889 tCO₂e</strong>（外購電力 86.24% / 製程含氟氣體 7.31% / 固定燃燒 6.05% / 逸散 0.40%）</td></tr>
+            <tr><td><strong>七大氣體特色</strong></td><td>CO₂ 佔直接排 99.70%（合金鐵 47,635.68 噸、碳含量 1.64% 質量平衡＋乙炔焊接）</td><td>CO₂ 48.38%、<strong>NF₃ 44.49%（11,333.87 t）</strong>、PFCs 4.75%、N₂O 1.31%、CH₄ 0.53%、SF₆ 0.33%、HFCs 0.21%</td></tr>
+            <tr><td><strong>進階計算模型</strong></td><td>天然氣 9 座爐體（每季 CNS 14765 測熱值）、合金鐵每批次 CNS 10006 測碳含量</td><td>採 <strong>IPCC 2019 Tier 2c</strong>：扣除鋼瓶殘餘 10%，計算未反應 $E_i$、副產物 $BPE_k$、燃燒式 LS 產生之 $CF_4$ 與正常操作率 $UT_p$；VOC 沸石轉輪以風量×濃度算（613.83 t）</td></tr>
+            <tr><td><strong>品質與減碳</strong></td><td>不確定性 -3.62%～+3.65%；誤差均分 3.97（第一級）；燃煤鍋爐改天然氣</td><td>不確定性 ±6.37%；誤差均分 8.82（第一級）；104 台機台 100% 裝 POU Local Scrubber（FTIR 測 DRE）；30 項節電年省 483.6 萬度</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Part 3 -->
+    <article class="cs-step-card u4" id="p3">
+      <div class="cs-step-head"><h2 class="cs-step-title">第參篇：事業溫室氣體資訊平台 11 步驟登錄與查驗管理</h2><span class="cs-ch-tag">指引 P.3-1 ～ P.3-11</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>步驟</th><th>平台作業畫面</th><th>操作重點與避雷提醒</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1–2</strong></td><td>系統登入與建立年度資料</td><td>首次使用須申請帳號經核准；可選「複製前一年度資料」、「新增年度」或直接「Excel 盤查整合檔案匯入」</td></tr>
+            <tr><td><strong>3–4</strong></td><td>基本資料與組織邊界調查</td><td>標註「※」欄位須至帳號維護編修；邊界須填寫「場址外包含區域」與「場址內扣除區域（如委外餐廳/宿舍）」</td></tr>
+            <tr><td><strong>5</strong></td><td>排放源定性定量＋品質評估</td><td>逐筆輸入製程/設備/物料代碼、活動數據（小數 4 位）；單一不確定性限 -60%~+60%，系統自動算數據品質評等</td></tr>
+            <tr><td><strong>6–7</strong></td><td>全廠能源生產與電力蒸汽供需</td><td>若有自發電力（火力/核能/再生能源）或產汽，須填寫自用量、外售量與外售對象完整名稱</td></tr>
+            <tr><td><strong>8–9</strong></td><td>查驗資料與全廠統計</td><td>輸入許可查驗機構、聲明書編號與查驗人員；系統自動依盤查年度套用對應 GWP 產出全廠統計表</td></tr>
+            <tr><td><strong>10–11</strong></td><td>檢附文件上傳與確認送件</td><td>4/30 上傳配置圖、清冊與報告書；10/31 上傳查驗聲明書與總結報告；勾選再生能源憑證（GG3502–3504）後按<strong>「確認送件」</strong>（送出後即鎖定無法修改）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>🔍 第參篇查驗機構與主導查驗員輪調規定（P.3-11）</span><span class="cs-audit-tag">法規必考</span></div>
+        <ul class="cs-audit-list">
+          <li><strong>合理保證等級</strong>：列管對象須取得環境部許可查驗機構出具之<strong>合理保證等級（符合或修改後符合）</strong>查驗結果；若查驗後與 4/30 登錄數字不一致，10/31 須併同上傳修正版清冊與報告書。</li>
+          <li><strong>主導查驗員連續 6 年輪調</strong>：若同一主導查驗員已連續執行查驗滿 5 年，第 6 年委託查驗時<strong>應要求更換主導查驗員</strong>（確有困難者須檢具證明文件報環境部同意）。</li>
+        </ul>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="g113_3"><span>已掌握資訊平台 11 步驟操作、送件鎖定機制與主導查驗員 6 年輪調規定</span></label>
+    </article>
+
+    <!-- Interactive Calculator Lab -->
+    <article class="cs-step-card u5" id="calc-lab">
+      <div class="cs-step-head"><h2 class="cs-step-title">🧮 互動實戰實驗室：113 版熱值排碳 × 混合冷媒 GWP × 誤差分級試算器</h2><span class="cs-ch-tag">三合一即時驗算</span></div>
+      <div class="cs-box blue">
+        <h4>🔥 工具 1：燃料燃燒排碳與高低位熱值換算（對齊指引 P.2-7～2-9・AR5）</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="m113-fuel">選擇燃料別</label>
+            <select id="m113-fuel" style="width:100%;padding:8px 10px;border:1px solid var(--border-color);border-radius:8px;background:var(--bg-card);color:var(--text-main);font-weight:700;">
+              <option value="diesel">柴油（固/液 95%，CO₂ 74,100）</option>
+              <option value="ng">天然氣（氣態 90%，CO₂ 56,100）</option>
+              <option value="fueloil">蒸餘油/燃料油（固/液 95%，CO₂ 77,400）</option>
+              <option value="coal">煙煤（固/液 95%，CO₂ 94,600）</option>
+            </select>
+          </div>
+          <div class="cs-calc-field">
+            <label for="m113-ad">年活動數據（公秉 / 千m³ / 公噸）</label>
+            <input type="number" id="m113-ad" value="17.495" min="0" step="1">
+          </div>
+          <div class="cs-calc-field">
+            <label for="m113-hhv">實驗室高位熱值 HHV（kcal/單位）</label>
+            <input type="number" id="m113-hhv" value="8947.37" min="100" step="100">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="m113-calc-out">
+          <span>換算低位熱值 LHV：<strong>8,500.00 kcal</strong></span>
+          <span>CO₂ / CH₄ / N₂O：<strong>46.1353 / 0.0523 / 0.0990 t</strong></span>
+          <span>總排放量：<strong>46.2866 tCO₂e</strong></span>
+        </div>
+      </div>
+
+      <div class="cs-box purple" style="margin-top:12px;">
+        <h4>❄️ 工具 2：混合冷媒 GWP（AR5）與逸散排碳試算（對齊附錄-6）</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="m113-r32">HFC-32 比例（%，GWP 677）</label>
+            <input type="number" id="m113-r32" value="10" min="0" max="100" step="5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="m113-r125">HFC-125 比例（%，GWP 3,170）</label>
+            <input type="number" id="m113-r125" value="70" min="0" max="100" step="5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="m113-r134a">HFC-134a 比例（%，GWP 1,300）</label>
+            <input type="number" id="m113-r134a" value="20" min="0" max="100" step="5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="m113-rkg">年度冷媒填充量（kg）</label>
+            <input type="number" id="m113-rkg" value="50" min="0" step="5">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="m113-ref-out">
+          <span>混合冷媒 AR5 GWP：<strong>2,546.7</strong></span>
+          <span>年度逸散排放量：<strong>127.3350 tCO₂e</strong></span>
+        </div>
+      </div>
+
+      <div class="cs-box green" style="margin-top:12px;">
+        <h4>⭐ 工具 3：排放源數據誤差等級（A ＝ A1 × A2 × A3）即時判定</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="m113-a1">A1 活動數據等級</label>
+            <select id="m113-a1" style="width:100%;padding:8px 10px;border:1px solid var(--border-color);border-radius:8px;background:var(--bg-card);color:var(--text-main);font-weight:700;">
+              <option value="1">1 分｜連續監測</option>
+              <option value="2">2 分｜定期採樣</option>
+              <option value="3">3 分｜自行估算</option>
+            </select>
+          </div>
+          <div class="cs-calc-field">
+            <label for="m113-a2">A2 儀器校正等級</label>
+            <select id="m113-a2" style="width:100%;padding:8px 10px;border:1px solid var(--border-color);border-radius:8px;background:var(--bg-card);color:var(--text-main);font-weight:700;">
+              <option value="1">1 分｜每年外校 ≥ 1 次</option>
+              <option value="2" selected>2 分｜每年外校 &lt; 1 次</option>
+              <option value="3">3 分｜非量測估計數據</option>
+            </select>
+          </div>
+          <div class="cs-calc-field">
+            <label for="m113-a3">A3 計算參數等級</label>
+            <select id="m113-a3" style="width:100%;padding:8px 10px;border:1px solid var(--border-color);border-radius:8px;background:var(--bg-card);color:var(--text-main);font-weight:700;">
+              <option value="1">1 分｜自廠發展／質量平衡</option>
+              <option value="2">2 分｜製造商／區域公告</option>
+              <option value="3" selected>3 分｜國家／國際公告參數</option>
+            </select>
+          </div>
+        </div>
+        <div class="cs-calc-result" id="m113-dq-out">
+          <span>誤差等級分數 A：<strong>6 分</strong></span>
+          <span>評分區間範圍：<strong>1</strong></span>
+          <span>清冊品質級別：<strong>第一級（優良）</strong></span>
+        </div>
+      </div>
+
+      <ul class="cs-checklist" style="margin-top:14px;">
+        <label class="cs-check-item"><input type="checkbox" id="g113_4"><span>已測試燃料熱值換算（確認 E001 ＝ 46.2866 t）與混合冷媒（R-407B ＝ 2,546.7）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="g113_5"><span>已能區分鋼鐵業（質量平衡）與半導體業（Tier 2c＋Local Scrubber DRE）範本重點</span></label>
+      </ul>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="index.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 返回考古題主頁</a></span>
+      <span><a href="guide_epa_2022_sme.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一篇：2022.05 環保署盤查指引（中小企業與服務業）→</a></span>
+    </footer>
+  </main>
+
+  <script>
+    window.initCaseCalc = function () {
+      var fuelEl = document.getElementById("m113-fuel");
+      var adEl = document.getElementById("m113-ad");
+      var hhvEl = document.getElementById("m113-hhv");
+      var outEl = document.getElementById("m113-calc-out");
+      var fuels = {
+        diesel: { ratio: 0.95, co2: 74100, ch4: 3, n2o: 0.6, defHhv: 8947.37, defAd: 17.495 },
+        ng: { ratio: 0.90, co2: 56100, ch4: 1, n2o: 0.1, defHhv: 9827.78, defAd: 94.6467 },
+        fueloil: { ratio: 0.95, co2: 77400, ch4: 3, n2o: 0.6, defHhv: 10105.26, defAd: 100 },
+        coal: { ratio: 0.95, co2: 94600, ch4: 1, n2o: 1.5, defHhv: 6400.00, defAd: 100 }
+      };
+      function calcFuel() {
+        var f = fuels[fuelEl.value] || fuels.diesel;
+        var ad = Math.max(0, parseFloat(adEl.value) || 0);
+        var hhv = Math.max(0, parseFloat(hhvEl.value) || 0);
+        var lhv = hhv * f.ratio;
+        var conv = 4.1868e-9;
+        var eCo2 = ad * f.co2 * conv * lhv * 1;
+        var eCh4 = ad * f.ch4 * conv * lhv * 28;
+        var eN2o = ad * f.n2o * conv * lhv * 265;
+        var tot = eCo2 + eCh4 + eN2o;
+        outEl.innerHTML =
+          '<span>換算低位熱值 LHV：<strong>' + lhv.toFixed(2) + ' kcal</strong></span>' +
+          '<span>CO₂ / CH₄ / N₂O：<strong>' + eCo2.toFixed(4) + ' / ' + eCh4.toFixed(4) + ' / ' + eN2o.toFixed(4) + ' t</strong></span>' +
+          '<span>總排放量：<strong>' + tot.toFixed(4) + ' tCO₂e</strong></span>';
+      }
+      fuelEl.addEventListener("change", function () {
+        var f = fuels[fuelEl.value];
+        adEl.value = f.defAd;
+        hhvEl.value = f.defHhv;
+        calcFuel();
+      });
+      [adEl, hhvEl].forEach(function (i) { i.addEventListener("input", calcFuel); });
+      calcFuel();
+
+      var r32 = document.getElementById("m113-r32");
+      var r125 = document.getElementById("m113-r125");
+      var r134a = document.getElementById("m113-r134a");
+      var rkg = document.getElementById("m113-rkg");
+      var refOut = document.getElementById("m113-ref-out");
+      function calcRef() {
+        var p32 = Math.max(0, parseFloat(r32.value) || 0) / 100;
+        var p125 = Math.max(0, parseFloat(r125.value) || 0) / 100;
+        var p134 = Math.max(0, parseFloat(r134a.value) || 0) / 100;
+        var kg = Math.max(0, parseFloat(rkg.value) || 0);
+        var gwp = 677 * p32 + 3170 * p125 + 1300 * p134;
+        var emit = kg * gwp / 1000;
+        refOut.innerHTML =
+          '<span>混合冷媒 AR5 GWP：<strong>' + gwp.toFixed(1) + '</strong></span>' +
+          '<span>年度逸散排放量：<strong>' + emit.toFixed(4) + ' tCO₂e</strong></span>';
+      }
+      [r32, r125, r134a, rkg].forEach(function (i) { i.addEventListener("input", calcRef); });
+      calcRef();
+
+      var a1 = document.getElementById("m113-a1");
+      var a2 = document.getElementById("m113-a2");
+      var a3 = document.getElementById("m113-a3");
+      var dqOut = document.getElementById("m113-dq-out");
+      function calcDq() {
+        var score = (parseInt(a1.value, 10) || 1) * (parseInt(a2.value, 10) || 1) * (parseInt(a3.value, 10) || 1);
+        var band = score <= 9 ? "1" : (score <= 18 ? "2" : "3");
+        var level = score <= 9 ? "第一級（優良）" : (score <= 18 ? "第二級（中等）" : "第三級（待精進）");
+        dqOut.innerHTML =
+          '<span>誤差等級分數 A：<strong>' + score + ' 分</strong></span>' +
+          '<span>評分區間範圍：<strong>' + band + '</strong></span>' +
+          '<span>清冊品質級別：<strong>' + level + '</strong></span>';
+      }
+      [a1, a2, a3].forEach(function (s) { s.addEventListener("change", calcDq); });
+      calcDq();
+    };
+  </script>
+  <script src="case_study.js"></script>
+</body>
+</html>

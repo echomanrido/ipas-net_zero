@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>環保署 2022.05 版《溫室氣體排放量盤查作業指引（中小企業與服務業）》深度圖解教學</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">2022</span><span>環保署盤查作業指引</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="guide_moenv_113_mfg.html">🏭 113製造業指引</a>
+        <a class="cs-nav-link active" href="guide_epa_2022_sme.html">🏪 2022盤查指引</a>
+        <a class="cs-nav-link" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <a class="cs-nav-link" href="report_cfp_sample.html">📋 碳足跡報告書</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <!-- Official Links Banner at Very Top -->
+    <section class="cs-diagram-card" style="border-left: 5px solid #059669; margin-bottom: 18px; padding: 14px 18px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+        <div>
+          <div style="font-weight:800; font-size:0.98rem; color:var(--text-main);">🔗 環境部氣候變遷署官方盤查作業指引與試算專區（原始文件下載）</div>
+          <div style="font-size:0.83rem; color:var(--text-muted); margin-top:2px;">請依事業適用類別點選下方官方連結，取得最新版指引、盤查表單與排放係數管理表</div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <a href="https://ghgregistry.moenv.gov.tw/epa_ghg/GuideAndCalculation/GuideAndCalculation.aspx" target="_blank" rel="noopener noreferrer" class="cs-exam-pill" style="background:var(--accent-blue); color:#ffffff; border-color:var(--accent-blue);">
+            📘 應盤查登錄及查驗對象之盤查作業指引（第一批及第二批） ↗
+          </a>
+          <a href="https://ghgregistry.moenv.gov.tw/epa_ghg/GuideAndCalculation/GuideAndCalculation_02.aspx#!" target="_blank" rel="noopener noreferrer" class="cs-exam-pill" style="background:var(--primary); color:#ffffff; border-color:var(--primary);">
+            📗 應盤查登錄對象之盤查作業指引（擴大盤查） ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero -->
+    <section class="cs-hero life">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🏪 環保署官方指引（2022.05 版・全 106 頁精華）</span>
+        <span class="cs-hero-badge">金管會永續路徑圖 × 中小企業簡化 3 步驟 × 服務業實戰</span>
+        <span class="cs-hero-badge">附：2022 舊版 vs 113 新版完整差異對照</span>
+      </div>
+      <h1>環保署《溫室氣體排放量盤查作業指引（2022.05 版）》完整深度圖解教學</h1>
+      <p>逐篇精析 2022.05 版指引全 3 篇與 7 大附錄：完整涵蓋<strong>四大盤查對象與規範對照</strong>、<strong>金管會上市櫃 4 階段時程</strong>、<strong>中小型製造業＆金融業＆連鎖零售業 3 大實作算例</strong>、<strong>附錄二生活百貨 8 步驟 SOP</strong>、<strong>8 大特定行業排放源與 5 大化學計量算例</strong>、<strong>附錄三小數位數 8 階段進位規則</strong>、<strong>附錄四五燃料熱值與混合冷媒 GWP 速查</strong>，以及與 113 環境部新版之關鍵法規演進！</p>
+    </section>
+
+    <!-- KPI Strip -->
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">供應鏈排放倍數（CDP）</div><div class="cs-kpi-value">11.4 倍</div><div class="cs-kpi-note">企業供應鏈範疇三排放平均為自身營運的 11.4 倍</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">金管會上市櫃揭露期程</div><div class="cs-kpi-value">112–118 年</div><div class="cs-kpi-note">分 4 階段完成個體／合併子公司盤查與查證</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">中小企業簡化盤查</div><div class="cs-kpi-value">3 步驟上手</div><div class="cs-kpi-note">邊界設定 → 排放源鑑別 → 線上試算工具</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">2022 版 vs 113 版關鍵差</div><div class="cs-kpi-value">AR4 → AR5</div><div class="cs-kpi-note">2022 版採 AR4（8月底登錄）；113 改 AR5（4/30）</div></div>
+    </section>
+
+    <!-- TOC & Progress -->
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 2022.05 版指引導覽與學習進度（點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>指引掌握進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#e1">第壹篇｜4 大對象與金管會時程</a>
+        <a class="cs-toc-link" href="#e2-src">第貳篇①｜中小製造＆服務排放源</a>
+        <a class="cs-toc-link" href="#e2-cases">第貳篇②｜製造／銀行／零售 3 算例</a>
+        <a class="cs-toc-link" href="#e2-dept">附錄二｜生活百貨 8 步驟與工具</a>
+        <a class="cs-toc-link" href="#e3-proc">第參篇｜8 大行業與 5 大計算算例</a>
+        <a class="cs-toc-link" href="#e-app">附錄四五｜預設熱值與 AR4/5/6 表</a>
+        <a class="cs-toc-link" href="#e-diff">新舊對照｜2022 版 vs 113 年版</a>
+        <a class="cs-toc-link" href="#e-calc">互動實驗室｜中小試算＆AR4/5比對</a>
+      </div>
+    </section>
+
+    <!-- Visual Pair 1 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📆 圖 1：金管會「上市櫃公司永續發展路徑圖」4 階段時程（表 1-2）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="14" width="456" height="40" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="24" y="32" fill="#065f46" font-size="11" font-weight="800">第 1 階段｜資本額 ≥ 100 億＋鋼鐵/水泥（個體）</text>
+            <text x="24" y="47" fill="#047857" font-size="10">盤查：112 年完成　→　查證：113 年完成</text>
+
+            <rect x="12" y="62" width="456" height="40" rx="7" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="24" y="80" fill="#0c4a6e" font-size="11" font-weight="800">第 2 階段｜≥100億＆鋼鐵水泥（合併子公司）＋ 50–100 億（個體）</text>
+            <text x="24" y="95" fill="#0369a1" font-size="10">盤查：114 年完成　→　查證：116 年完成</text>
+
+            <rect x="12" y="110" width="456" height="40" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="24" y="128" fill="#4c1d95" font-size="11" font-weight="800">第 3 階段｜50–100 億（合併子公司）＋ &lt;50 億（個體）</text>
+            <text x="24" y="143" fill="#5b21b6" font-size="10">盤查：115 年完成　→　查證：117 年完成</text>
+
+            <rect x="12" y="158" width="456" height="42" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="24" y="176" fill="#78350f" font-size="11" font-weight="800">第 4 階段｜資本額 &lt; 50 億上市櫃公司（合併報表子公司）</text>
+            <text x="24" y="191" fill="#92400e" font-size="10">盤查：116 年完成　→　查證：118 年完成（邊界與合併財報一致）</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🏢 圖 2：中小型製造業 vs 多據點服務業邊界設定（圖 2-2 &amp; 2-3）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="14" width="224" height="186" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="122" y="36" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">中小型製造業（圖 2-2）</text>
+            <rect x="66" y="48" width="112" height="28" rx="6" fill="#0284c7"/>
+            <text x="122" y="66" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">A 公司（② 全公司）</text>
+            <rect x="20" y="96" width="62" height="58" rx="6" fill="#ffffff" stroke="#e11d48" stroke-dasharray="3 2" stroke-width="1.6"/>
+            <text x="51" y="118" text-anchor="middle" fill="#881337" font-size="9.5" font-weight="800">① 單點</text>
+            <text x="51" y="136" text-anchor="middle" fill="#334155" font-size="9">辦公大樓</text>
+            <rect x="91" y="96" width="62" height="58" rx="6" fill="#ffffff" stroke="#38bdf8"/>
+            <text x="122" y="122" text-anchor="middle" fill="#0c4a6e" font-size="9.5" font-weight="700">A 公司一廠</text>
+            <text x="122" y="138" text-anchor="middle" fill="#64748b" font-size="8.5">新北XX路1-1</text>
+            <rect x="162" y="96" width="62" height="58" rx="6" fill="#ffffff" stroke="#38bdf8"/>
+            <text x="193" y="122" text-anchor="middle" fill="#0c4a6e" font-size="9.5" font-weight="700">A 公司二廠</text>
+            <text x="193" y="138" text-anchor="middle" fill="#64748b" font-size="8.5">新北XX路1-3</text>
+            <text x="122" y="182" text-anchor="middle" fill="#0369a1" font-size="9.5">可依需求選「單一地址」或「全公司」</text>
+
+            <rect x="246" y="14" width="224" height="186" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="358" y="36" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">連鎖服務業（圖 2-3）</text>
+            <rect x="302" y="48" width="112" height="28" rx="6" fill="#059669"/>
+            <text x="358" y="66" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">B 零售業（② 企業）</text>
+            <rect x="256" y="96" width="46" height="58" rx="6" fill="#ffffff" stroke="#10b981"/>
+            <text x="279" y="128" text-anchor="middle" fill="#065f46" font-size="9.5" font-weight="700">總部</text>
+            <rect x="308" y="96" width="48" height="58" rx="6" fill="#ffffff" stroke="#e11d48" stroke-dasharray="3 2" stroke-width="1.6"/>
+            <text x="332" y="118" text-anchor="middle" fill="#881337" font-size="9.5" font-weight="800">① 門市1</text>
+            <text x="332" y="136" text-anchor="middle" fill="#334155" font-size="8.5">單點試辦</text>
+            <rect x="362" y="96" width="46" height="58" rx="6" fill="#ffffff" stroke="#10b981"/>
+            <text x="385" y="128" text-anchor="middle" fill="#065f46" font-size="9.5" font-weight="700">門市2</text>
+            <rect x="414" y="96" width="46" height="58" rx="6" fill="#ffffff" stroke="#10b981"/>
+            <text x="437" y="128" text-anchor="middle" fill="#065f46" font-size="9.5" font-weight="700">門市n</text>
+            <text x="358" y="182" text-anchor="middle" fill="#047857" font-size="9.5">現行服務業多以「全企業」為盤查邊界</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Pair 2 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🌐 圖 3：上中下游三範疇價值鏈盤查涵蓋圖（圖 1）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="14" width="142" height="176" rx="9" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+            <text x="81" y="36" text-anchor="middle" fill="#475569" font-size="11" font-weight="800">上游範疇三（8 類）</text>
+            <text x="20" y="58" fill="#475569" font-size="9.5">• 購買商品/服務、資本財</text>
+            <text x="20" y="78" fill="#475569" font-size="9.5">• 燃料能源相關活動</text>
+            <text x="20" y="98" fill="#475569" font-size="9.5">• 上游運輸與配送</text>
+            <text x="20" y="118" fill="#475569" font-size="9.5">• 營運產生之廢棄物</text>
+            <text x="20" y="138" fill="#475569" font-size="9.5">• 商務旅行、員工通勤</text>
+            <text x="20" y="158" fill="#475569" font-size="9.5">• 上游租賃資產</text>
+
+            <rect x="160" y="14" width="160" height="176" rx="9" fill="#ecfdf5" stroke="#e11d48" stroke-width="2" stroke-dasharray="5 3"/>
+            <text x="240" y="34" text-anchor="middle" fill="#e11d48" font-size="10.5" font-weight="800">★ 環保署法定涵蓋紅框</text>
+            <rect x="170" y="44" width="140" height="62" rx="6" fill="#eff6ff" stroke="#0284c7"/>
+            <text x="240" y="64" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">範疇二：能源間接</text>
+            <text x="240" y="84" text-anchor="middle" fill="#0369a1" font-size="9.5">外購電力 ＋ 外購蒸汽</text>
+            <rect x="170" y="114" width="140" height="66" rx="6" fill="#ffffff" stroke="#059669"/>
+            <text x="240" y="134" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">範疇一：直接排放</text>
+            <text x="240" y="152" text-anchor="middle" fill="#334155" font-size="9.5">固定燃燒 / 製程排放</text>
+            <text x="240" y="168" text-anchor="middle" fill="#334155" font-size="9.5">移動源 / 逸散源</text>
+
+            <rect x="328" y="14" width="142" height="176" rx="9" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+            <text x="399" y="36" text-anchor="middle" fill="#475569" font-size="11" font-weight="800">下游範疇三（7 類）</text>
+            <text x="338" y="58" fill="#475569" font-size="9.5">• 下游運輸與配送</text>
+            <text x="338" y="78" fill="#475569" font-size="9.5">• 銷售產品之加工</text>
+            <text x="338" y="98" fill="#475569" font-size="9.5">• 使用銷售產品</text>
+            <text x="338" y="118" fill="#475569" font-size="9.5">• 銷售產品廢棄處理</text>
+            <text x="338" y="138" fill="#475569" font-size="9.5">• 下游租賃資產</text>
+            <text x="338" y="158" fill="#475569" font-size="9.5">• 特許加盟、投資</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">⚡ 圖 4：電證合一再生能源憑證 3 管道（圖 3-4）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="24" y="14" width="432" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="240" y="33" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">再生能源發電業（太陽能、風力、地熱、海洋、非抽蓄水力等）</text>
+            <text x="240" y="49" text-anchor="middle" fill="#047857" font-size="9.5">※ 生質能與廢棄物憑證排放係數不可視為 0，須依組成比例另計</text>
+
+            <rect x="24" y="78" width="128" height="48" rx="7" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+            <text x="88" y="98" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">管道 1｜直供</text>
+            <text x="88" y="115" text-anchor="middle" fill="#0369a1" font-size="9.5">發電業直接拉線供電</text>
+
+            <rect x="176" y="78" width="128" height="48" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="240" y="98" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="800">管道 2｜轉供</text>
+            <text x="240" y="115" text-anchor="middle" fill="#5b21b6" font-size="9.5">經台電輸配電業轉供</text>
+
+            <rect x="328" y="78" width="128" height="48" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="392" y="98" text-anchor="middle" fill="#78350f" font-size="11" font-weight="800">管道 3｜售電業</text>
+            <text x="392" y="115" text-anchor="middle" fill="#92400e" font-size="9.5">向再生能源售電業購電</text>
+
+            <rect x="24" y="146" width="432" height="44" rx="8" fill="#059669"/>
+            <text x="240" y="172" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">使用再生能源之企業用戶（須為「電證合一」憑證，排碳係數始計為 0）</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Pair 3: Process & Decimal Rules -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🧭 圖 5：中小企業簡化 3 步 vs 納管事業完整 5 步</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="14" width="456" height="40" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="240" y="38" text-anchor="middle" fill="#4c1d95" font-size="11.5" font-weight="800">共同起點：起始會議 → 高階主管承諾 → 成立跨部門推動小組 → 確認盤查目的</text>
+
+            <rect x="12" y="66" width="218" height="126" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="121" y="88" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">中小企業／服務業（簡化 3 步）</text>
+            <text x="24" y="112" fill="#047857" font-size="10.2" font-weight="700">1. 邊界設定（定性盤查）</text>
+            <text x="24" y="134" fill="#047857" font-size="10.2" font-weight="700">2. 排放源鑑別（定性盤查）</text>
+            <text x="24" y="156" fill="#047857" font-size="10.2" font-weight="700">3. 線上試算工具計算（定量）</text>
+            <text x="24" y="180" fill="#475569" font-size="9.5">快速掌握排放熱點，降低首次門檻</text>
+
+            <rect x="250" y="66" width="218" height="126" rx="9" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="359" y="88" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">環保署納管事業（完整 5 步）</text>
+            <text x="262" y="110" fill="#0369a1" font-size="10">1. 邊界設定（管制編號地理邊界）</text>
+            <text x="262" y="128" fill="#0369a1" font-size="10">2. 排放源鑑別（切分製程/非製程電）</text>
+            <text x="262" y="146" fill="#0369a1" font-size="10">3. 排放量計算（係數/質平/直測）</text>
+            <text x="262" y="164" fill="#0369a1" font-size="10">4. 數據品質管理（誤差等級/不確定）</text>
+            <text x="262" y="182" fill="#0369a1" font-size="10">5. 文件化與 6 年紀錄保存＋查證</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔢 圖 6：附錄三小數位數 8 階段進位規範流程</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 480 205" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="16" width="138" height="46" rx="7" fill="#eff6ff" stroke="#0284c7"/>
+            <text x="83" y="36" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">① 活動數據</text>
+            <text x="83" y="53" text-anchor="middle" fill="#0369a1" font-size="10">小數第 4 位</text>
+
+            <rect x="171" y="16" width="138" height="46" rx="7" fill="#eff6ff" stroke="#0284c7"/>
+            <text x="240" y="36" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">② 排放係數</text>
+            <text x="240" y="53" text-anchor="middle" fill="#0369a1" font-size="10">IPCC 整數位</text>
+
+            <rect x="328" y="16" width="138" height="46" rx="7" fill="#eff6ff" stroke="#0284c7"/>
+            <text x="397" y="36" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="800">③ 低位熱值</text>
+            <text x="397" y="53" text-anchor="middle" fill="#0369a1" font-size="10">小數第 2 位</text>
+
+            <rect x="14" y="80" width="218" height="48" rx="7" fill="#f5f3ff" stroke="#7c3aed"/>
+            <text x="123" y="100" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="800">④ 每單位體積/重量排放量</text>
+            <text x="123" y="118" text-anchor="middle" fill="#5b21b6" font-size="10">乘積取至小數第 10 位（第11位捨入）</text>
+
+            <rect x="248" y="80" width="218" height="48" rx="7" fill="#ecfdf5" stroke="#059669"/>
+            <text x="357" y="100" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">⑤～⑦ 單一排放源排放量＆當量</text>
+            <text x="357" y="118" text-anchor="middle" fill="#047857" font-size="10">均取至小數第 4 位</text>
+
+            <rect x="14" y="146" width="452" height="44" rx="8" fill="#059669"/>
+            <text x="240" y="172" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">⑧ 全廠總排放當量彙總 ＝ 四捨五入至小數點後第 3 位（tCO₂e）</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Part 1 -->
+    <article class="cs-step-card" id="e1">
+      <div class="cs-step-head"><h2 class="cs-step-title">第壹篇：認識溫室氣體盤查與 4 大對象之規範／查證／揭露對照</h2><span class="cs-ch-tag">表 1-3 ～ 表 1-5</span></div>
+      <p>全球已有超過 130 國提出淨零目標、逾 5,000 家企業加入 Race to Zero 倡議；依 CDP 全球供應鏈報告，企業供應鏈（範疇三）溫室氣體排放平均為自身營運的 <strong>11.4 倍</strong>。另須注意：<strong>歐盟 ETS（總量管制排放交易）僅納管範疇一之固定燃燒與製程排放（不含移動、逸散與外購電力）</strong>，與我國環保署（直接＋能源間接）設計不同。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>盤查對象</th><th>適用範疇（直接/能源/其他）</th><th>須符合或參考規範</th><th>查證</th><th>登錄</th><th>揭露</th></tr></thead>
+          <tbody>
+            <tr><td><strong>環保署公告納管事業</strong></td><td>直接 ○ / 能源 ○ / 其他 ×</td><td>盤查登錄管理辦法＋本指引第參篇</td><td><strong>○ 必做</strong></td><td><strong>○ 必做</strong></td><td><strong>○ 必做</strong></td></tr>
+            <tr><td><strong>金管會指定上市櫃</strong></td><td>直接 ○ / 能源 ○ / 其他 ×</td><td>國內依金管會／環保署；海外依當地或國際標準</td><td><strong>○ 必做</strong></td><td>× 免</td><td><strong>○ 年報</strong></td></tr>
+            <tr><td><strong>供應鏈利害關係人</strong></td><td>直接 ○ / 能源 △ / 其他 △</td><td>GHG Protocol、ISO/CNS 14064-1、Scope 3 標準</td><td>△ 視要求</td><td>△ 視要求</td><td>△ 視要求</td></tr>
+            <tr><td><strong>自願性（碳標籤/CDP/SBTi）</strong></td><td>直接 ○ / 能源 △ / 其他 △</td><td>碳標籤必查證登錄揭露；CDP/SBTi 查證雖非強制但影響評分與過關率</td><td>視倡議</td><td>視倡議</td><td>視倡議</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-box green" style="margin-top:10px;">
+        <h4>📖 小辭典：股權比例法 vs 控制權法（指引 P.1-11）</h4>
+        • <strong>股權比例法</strong>：依對各事業體之持股比例認列排放量。<br>
+        • <strong>營運控制權法</strong>：有完全權力主導並執行營運政策者，<strong>100% 認列</strong>（環保署納管事業採用）。<br>
+        • <strong>財務控制權法</strong>：有能力主導財務與營運政策以獲經濟利益者，<strong>100% 認列</strong>（金管會合併財報常見，且要求集團子公司方法須一致）。
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="g22_1"><span>已掌握四大盤查對象之查證／登錄／揭露差異與歐盟 ETS 範疇差異</span></label>
+    </article>
+
+    <!-- Part 2-1: SME & Service Sources -->
+    <article class="cs-step-card u2" id="e2-src">
+      <div class="cs-step-head"><h2 class="cs-step-title">第貳篇①：中小型製造業＆服務業常見排放源與活動數據對照表</h2><span class="cs-ch-tag">表 2-1 &amp; 表 2-2</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>範疇</th><th>排放型式</th><th>中小型製造業常見設備</th><th>服務業常見設備／活動</th><th>建議活動數據來源</th></tr></thead>
+          <tbody>
+            <tr><td rowspan="4"><strong>直接排放<br>（範疇一）</strong></td><td>固定燃燒</td><td>緊急發電機、鍋爐、加熱爐、員工餐廳瓦斯爐</td><td>緊急發電機、門市/餐廳瓦斯爐</td><td>採購單據、天然氣／瓦斯收費單</td></tr>
+            <tr><td>製程排放</td><td>CO₂ 焊接、乙炔切割、滲碳金屬表面處理</td><td>（服務業通常無製程排放）</td><td>氣體鋼瓶採購數量及重量</td></tr>
+            <tr><td>移動燃燒</td><td>堆高機、公務車、自有接駁貨車</td><td>公務車、自有接駁／巡店車（含<strong>長租自付油資車</strong>）</td><td>加油單據、中油加油卡紀錄</td></tr>
+            <tr><td>逸散排放</td><td>冰水主機/空調冷媒、CO₂/含氟滅火器</td><td>商用冷凍冷藏櫃/空調冷媒、滅火器</td><td>冷媒年度填充量工單、滅火器數量</td></tr>
+            <tr><td><strong>能源間接<br>（範疇二）</strong></td><td>外購電力/蒸汽</td><td>生產機台、空壓機、空調、照明、外購蒸汽</td><td>冷凍冷藏設備、空調、照明、影印機、電動車</td><td>台電電費收據、綠電轉供收據、蒸汽帳單</td></tr>
+            <tr><td><strong>其他間接<br>（範疇三）</strong></td><td>運輸/廢棄/租賃</td><td>（依客戶供應鏈需求加盤）</td><td>委外物流配送、員工通勤、商務差旅（高鐵）、一般垃圾清運、租賃飲水機/影印機冷媒</td><td>差旅核銷單、通勤問卷、廢棄物清運量、物流里程</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>🔍 服務業租賃資產歸屬判定紅線（表 2-2 註 1）</span><span class="cs-audit-tag">高頻考點</span></div>
+        <ul class="cs-audit-list">
+          <li><strong>長期租賃車輛且企業自付油資</strong>：在營運控制權考量下，可納入「直接排放（範疇一）」。</li>
+          <li><strong>產權與營運屬外部物流業者之配送車</strong>：歸屬「其他間接排放（範疇三）」。</li>
+          <li><strong>辦公室租賃之飲水機、冰水主機、影印機</strong>：維修填充冷媒逸散歸屬「上游租賃資產（其他間接排放）」。</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Part 2-2: Three Official Examples -->
+    <article class="cs-step-card u3" id="e2-cases">
+      <div class="cs-step-head"><h2 class="cs-step-title">第貳篇②：官方 3 大完整實作範例——中小製造、金融銀行、連鎖零售</h2><span class="cs-ch-tag">指引 P.2-5 ～ P.2-16</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>官方範例對象</th><th>直接排放（範疇一）</th><th>能源間接（範疇二）</th><th>其他間接（範疇三）</th><th>盤查總量與排放熱點</th></tr></thead>
+          <tbody>
+            <tr><td><strong>範例 1：中小型製造業 A 工廠</strong><br>（廠房＋辦公室）</td><td>天然氣鍋爐 99 千m³（186.1964 t）＋柴油堆高機 0.33 公秉（0.8600 t）＋R-410A 冷媒 2 kg（4.1760 t）＝ <strong>191.2324 t</strong></td><td>廠房 14,987＋辦公 3,490 千度（9,275.4540 t）＋<strong>電證合一綠電 5 千度（0 t）</strong></td><td>—（簡化 3 步暫未納）</td><td>總排 <strong>9,466.686 tCO₂e</strong>；電力佔高達 <strong>97.98%</strong>！</td></tr>
+            <tr><td><strong>範例 2：金融保險業 E 銀行</strong><br>（全台 20 間分行）</td><td>公務車汽油 56,213 L（132.7863 t）＋R-410A 冷媒 10 kg（20.8800 t）＝ <strong>153.6663 t</strong></td><td>20 分行用電 14,211.223 千度 × 0.502 ＝ <strong>7,134.0339 t</strong></td><td><strong>高鐵商務差旅</strong>：5,430,879 人公里 × <strong>32 gCO₂e/人公里</strong> ＝ <strong>173.7885 t</strong></td><td>範疇 1+2 <strong>7,287.700 t</strong>（電力佔 97.89%）；高鐵係數為經典服務業考題</td></tr>
+            <tr><td><strong>範例 3：連鎖零售業 C 零售業</strong><br>（1,200 門市＋1 辦公大樓）</td><td>商用冷凍冷藏 R-134a 冷媒填充 5 公噸 ＝ <strong>7,150.0000 t</strong>（AR4 GWP=1,430）</td><td>門市＋辦公大樓用電 188,193 千度 × 0.502 ＝ <strong>94,472.8860 t</strong></td><td>物流柴油 4,593 公秉（<strong>12,172.994 t</strong>）＋門市廢棄物焚化 8,329 噸 × <strong>0.36 t/t</strong>（<strong>2,998.440 t</strong>）</td><td>範疇 1+2 <strong>101,622.886 t</strong>；範疇 3 <strong>15,171.434 t</strong>；冷媒佔直接排 100%！</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="g22_2"><span>已熟記高鐵差旅（32 g/人公里）、廢棄物焚化（0.36 t/t）與三大實作範例</span></label>
+    </article>
+
+    <!-- Appendix 2 & Tools -->
+    <article class="cs-step-card u4" id="e2-dept">
+      <div class="cs-step-head"><h2 class="cs-step-title">附錄二＆官方工具：A 生活百貨（3 分店）8 步驟 SOP 與三大試算工具</h2><span class="cs-ch-tag">附錄-3 ～ 附錄-7</span></div>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>🏬 A 生活百貨 8 步驟推動實務（附錄二）</h4>
+          1. 召開盤查起始會議（董事長／總經理高階承諾）<br>
+          2. 成立跨部門小組（環安、營業、行政、工務、分店）<br>
+          3. 確認盤查規範與邊界（大台北 3 分店、111 全年）<br>
+          4. 蒐集佐證單據（加油單、柴油單、冷媒銘板、滅火器、電費單、通勤問卷、清運統計）<br>
+          5. 排放量計算並匯出清冊<br>
+          6. 製作 6 章盤查報告書（欲查證者必寫）<br>
+          7. 跨部門工作小組內部管理審查<br>
+          8. 委託第三方查驗機構查證取得聲明書與總結報告
+        </div>
+        <div class="cs-box blue">
+          <h4>💻 政府免費三大碳排試算工具（P.2-17）</h4>
+          • <strong>國家溫室氣體登錄平台排放量試算工具</strong>：內建排放係數管理表 6.0.4 版，支援自訂係數並一鍵匯出清冊 Excel。<br>
+          • <strong>經濟部產業發展署（原工業局）「排碳金好算」</strong>：適合中小型製造業快速上手。<br>
+          • <strong>經濟部中小及新創企業署「碳排估算工具」</strong>：協助中小企業簡易評估自身碳排。
+        </div>
+      </div>
+    </article>
+
+    <!-- Part 3 -->
+    <article class="cs-step-card" id="e3-proc">
+      <div class="cs-step-head"><h2 class="cs-step-title">第參篇：特定 8 大行業熱點與 5 大納管計算算例（含化學計量）</h2><span class="cs-ch-tag">指引 P.3-7 ～ P.3-31</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>官方第參篇 5 大算例</th><th>計算公式與核心觀念</th><th>官方計算結果（AR4 GWP）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. A 公司燃料油燃燒</strong><br>（1,000 公秉，LHV 9,600）</td><td><code>1,000 × EF × 4.1868×10⁻⁹ × 9,600 × GWP</code>（CO₂ 77,400 / CH₄ 3×25 / N₂O 0.6×298）</td><td>CO₂ 3,110.9599 + CH₄ 3.0145 + N₂O 7.1866 ＝ <strong>3,121.1610 tCO₂e</strong></td></tr>
+            <tr><td><strong>2. B 公司排煙脫硫（FGD）</strong><br>（石灰石 50 公噸）</td><td><code>CaCO₃ + SO₂ + 2H₂O → CaSO₃·2H₂O + CO₂</code>；分子量比 <code>44/100 = 0.44 tCO₂/t</code></td><td>50 × 0.44 ＝ <strong>22.0000 tCO₂</strong></td></tr>
+            <tr><td><strong>3. 乙炔焊接製程（表 3-12）</strong></td><td><code>C₂H₂ + 2.5O₂ → 2CO₂ + H₂O</code>；分子量比 <code>(2×44)/26 = 3.3846153846 tCO₂/t</code></td><td>每公噸乙炔排放 <strong>3.3846 tCO₂</strong></td></tr>
+            <tr><td><strong>4. E 公司電力＋轉供綠電＆蒸汽</strong></td><td>台電 2,000 千度 × 0.502 ＋ 轉供電證合一 2 千度 × 0；蒸汽 2,500 噸 × 0.30867</td><td>電力 <strong>1,004.0000 t</strong>；蒸汽 <strong>771.6750 t</strong></td></tr>
+            <tr><td><strong>5. B 公司亞煙煤質量平衡法</strong><br>（5,000 噸，含碳 53.8%）</td><td>CO₂ 採質量平衡 <code>5,000 × 44/12 × 53.8%</code>；CH₄(1×25) / N₂O(1.5×298) 補用係數法</td><td>CO₂ 9,863.3333 + CH₄ 2.5644 + N₂O 45.8517 ＝ <strong>9,911.7494 t</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-box amber" style="margin-top:10px;">
+        <h4>🏭 表 3-2 造紙業＆化學材料製造業特色排放源補充</h4>
+        • <strong>造紙業</strong>：以鍋爐為主（蒸汽鍋爐燃燃料油/RDF、流體化床鍋爐燃廢紙混合物/廢橡膠/煤/污泥）。<br>
+        • <strong>化學材料製造業</strong>：以汽電共生設備為主（燃油/燃煤鍋爐、製程氣加熱爐、廢氣燃燒塔）。<br>
+        • <strong>中油車用柴油註記（P.3-20 註 2）</strong>：自 103 年 5 月 6 日起中油超級柴油已不添加生質柴油，免另拆生質比例。
+      </div>
+    </article>
+
+    <!-- Appendix 4 & 5 -->
+    <article class="cs-step-card u2" id="e-app">
+      <div class="cs-step-head"><h2 class="cs-step-title">附錄四＆附錄五：常用燃料預設低位熱值與混合冷媒 GWP 速查表</h2><span class="cs-ch-tag">考試查表必備</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>排放形式</th><th>燃料別</th><th>CO₂ (kg/TJ)</th><th>CH₄ (kg/TJ)</th><th>N₂O (kg/TJ)</th><th>我國預設低位熱值</th></tr></thead>
+          <tbody>
+            <tr><td>固定源</td><td>煙煤／燃料煤</td><td><strong>94,600</strong></td><td>1</td><td>1.5</td><td>6,080.00 kcal/kg</td></tr>
+            <tr><td>固定源</td><td>亞煙煤（發電 / 其他）</td><td><strong>96,100</strong></td><td>1</td><td>1.5</td><td>4,900 / 5,600 kcal/kg</td></tr>
+            <tr><td>固定源</td><td>蒸餘油（燃料油）</td><td><strong>77,400</strong></td><td>3</td><td>0.6</td><td>9,600.00 kcal/L</td></tr>
+            <tr><td>固定源</td><td>柴油</td><td><strong>74,100</strong></td><td>3</td><td>0.6</td><td>8,400.00 kcal/L</td></tr>
+            <tr><td>固定源</td><td>天然氣 / 液化石油氣 LPG</td><td><strong>56,100 / 63,100</strong></td><td>1 / 1</td><td>0.1 / 0.1</td><td>8,000 kcal/m³ / 6,635 kcal/L</td></tr>
+            <tr><td>固定源</td><td>高爐氣 / 轉爐氣</td><td><strong>260,000 / 182,000</strong></td><td>1 / 1</td><td>0.1 / 0.1</td><td>777 / 1,869 kcal/m³</td></tr>
+            <tr><td>固定源</td><td>一般廢棄物 / 事業廢棄物</td><td><strong>91,700 / 143,000</strong></td><td>30 / 30</td><td>4.0 / 4.0</td><td>2,023.09 kcal/kg / 實測</td></tr>
+            <tr><td>移動源</td><td>車用汽油</td><td><strong>69,300</strong></td><td><strong>25</strong></td><td><strong>8.0</strong></td><td>7,800.00 kcal/L</td></tr>
+            <tr><td>移動源</td><td>柴油（移動）</td><td><strong>74,100</strong></td><td><strong>3.9</strong></td><td><strong>3.9</strong></td><td>8,400.00 kcal/L</td></tr>
+            <tr><td>移動源</td><td>液化天然氣（LNG）</td><td><strong>56,100</strong></td><td><strong>92</strong></td><td><strong>3.0</strong></td><td>9,000.00 kcal/m³</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="g22_3"><span>已掌握固定源 vs 移動源 CH₄/N₂O 係數差異與高爐氣/廢棄物預設熱值</span></label>
+    </article>
+
+    <!-- Version Diff Table -->
+    <article class="cs-step-card u5" id="e-diff">
+      <div class="cs-step-head"><h2 class="cs-step-title">⚖️ 超重要！2022.05 環保署版 vs 113 年環境部版 8 大新舊差異對照</h2><span class="cs-ch-tag">iPAS 考試最高頻陷阱</span></div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>比較項目</th><th>2022.05 環保署版（舊版）</th><th>113 年環境部版（現行新版）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>主管機關與母法</strong></td><td>行政院環境保護署／《溫室氣體減量及管理法》</td><td><strong>環境部</strong>／《<strong>氣候變遷因應法</strong>》</td></tr>
+            <tr><td><strong>列管範圍</strong></td><td>第一批特定行業＋全廠化石燃料<strong>直接排放</strong> ≥ 2.5 萬噸</td><td>新增第二批：<strong>製造業直接排放＋外購電力合計 ≥ 2.5 萬噸</strong></td></tr>
+            <tr><td><strong>登錄與查驗期限</strong></td><td>每年 <strong>8 月底前</strong>完成盤查登錄</td><td><strong>4 月 30 日前</strong>登錄清冊與報告書；<strong>10 月 31 日前</strong>上傳查驗結果</td></tr>
+            <tr><td><strong>法定 GWP 版本</strong></td><td><strong>IPCC AR4</strong>（CH₄=25, N₂O=298, R-134a=1,430）</td><td><strong>IPCC AR5</strong>（CH₄=28, N₂O=265, R-134a=1,300）</td></tr>
+            <tr><td><strong>熱值／含碳量檢測</strong></td><td>自檢或供應商檢附證明文件即可</td><td>113 年起須由 <strong>CNS/ISO 17025 認證實驗室</strong>依 10 種法定方法檢測</td></tr>
+            <tr><td><strong>報告書架構</strong></td><td>5 章（目的簡介、邊界、鑑別、量化、數據品質）</td><td><strong>6 章</strong>（新增「第 6 章：事業執行減量措施及說明」）</td></tr>
+            <tr><td><strong>微小排放與沿用</strong></td><td>未單獨明列 0.0001 t 豁免與冷媒沿用條款</td><td>未達 <strong>0.0001 tCO₂e</strong> 得不納入；冷媒/滅火器規格數量同前年得沿用</td></tr>
+            <tr><td><strong>主導查驗員輪調</strong></td><td>未於指引特別載明</td><td>同一主導查驗員連續查驗滿 5 年，<strong>第 6 年須更換</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="g22_4"><span>已徹底釐清 2022 舊版（AR4 / 8月底）與 113 新版（AR5 / 4/30＆10/31）差異</span></label>
+    </article>
+
+    <!-- Interactive Lab -->
+    <article class="cs-step-card u3" id="e-calc">
+      <div class="cs-step-head"><h2 class="cs-step-title">🧮 互動實驗室：中小企業＆服務業碳排估算 × AR4 vs AR5 差異試算</h2><span class="cs-ch-tag">雙模擬器</span></div>
+      <div class="cs-box green">
+        <h4>🏪 工具 1：中小企業＆服務業範疇 1+2+3 快速估算器</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="e22-elec">外購電力（千度，係數 0.494）</label>
+            <input type="number" id="e22-elec" value="1200" min="0" step="50">
+          </div>
+          <div class="cs-calc-field">
+            <label for="e22-gas">公務車汽油（公升，約 2.286 kg/L）</label>
+            <input type="number" id="e22-gas" value="10000" min="0" step="500">
+          </div>
+          <div class="cs-calc-field">
+            <label for="e22-hsr">高鐵商務差旅（人公里，32 g/人公里）</label>
+            <input type="number" id="e22-hsr" value="150000" min="0" step="10000">
+          </div>
+          <div class="cs-calc-field">
+            <label for="e22-waste">門市廢棄物焚化（公噸，0.36 t/t）</label>
+            <input type="number" id="e22-waste" value="50" min="0" step="5">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="e22-calc-out">
+          <span>範疇 1 直接：<strong>22.860 t</strong></span>
+          <span>範疇 2 電力：<strong>592.800 t</strong></span>
+          <span>範疇 3 差旅+廢棄：<strong>22.800 t</strong></span>
+          <span>合計總碳排：<strong>638.460 tCO₂e</strong></span>
+        </div>
+      </div>
+
+      <div class="cs-box purple" style="margin-top:12px;">
+        <h4>⚖️ 工具 2：AR4（2022 舊版）vs AR5（113 新版）同一逸散量換算差異比較</h4>
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="e22-ch4">CH₄ 甲烷排放量（公噸）</label>
+            <input type="number" id="e22-ch4" value="10" min="0" step="1">
+          </div>
+          <div class="cs-calc-field">
+            <label for="e22-n2o">N₂O 氧化亞氮排放量（公噸）</label>
+            <input type="number" id="e22-n2o" value="1" min="0" step="0.5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="e22-r134a">R-134a 冷媒逸散（公噸）</label>
+            <input type="number" id="e22-r134a" value="0.5" min="0" step="0.1">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="e22-gwp-out">
+          <span>AR4 總當量：<strong>1,263.00 tCO₂e</strong></span>
+          <span>AR5 總當量：<strong>1,195.00 tCO₂e</strong></span>
+          <span>改版差異：<strong>-68.00 t (-5.4%)</strong></span>
+        </div>
+      </div>
+
+      <ul class="cs-checklist" style="margin-top:12px;">
+        <label class="cs-check-item"><input type="checkbox" id="g22_5"><span>已完成中小企業試算與 AR4/AR5 差異模擬，理解改版對基準年重算的影響</span></label>
+      </ul>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="guide_moenv_113_mfg.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一篇：環境部 113 年版製造業指引</a></span>
+      <span><a href="index.html" style="color:var(--primary);font-weight:700;text-decoration:none;">返回考古題主頁 →</a></span>
+    </footer>
+  </main>
+
+  <script>
+    window.initCaseCalc = function () {
+      var elEl = document.getElementById("e22-elec");
+      var gasEl = document.getElementById("e22-gas");
+      var hsrEl = document.getElementById("e22-hsr");
+      var wEl = document.getElementById("e22-waste");
+      var outEl = document.getElementById("e22-calc-out");
+      if (elEl && outEl) {
+        function recalc() {
+          var s2 = Math.max(0, parseFloat(elEl.value) || 0) * 0.494;
+          var s1 = Math.max(0, parseFloat(gasEl.value) || 0) * 2.286 / 1000;
+          var s3Hsr = Math.max(0, parseFloat(hsrEl.value) || 0) * 32 / 1e6;
+          var s3W = Math.max(0, parseFloat(wEl.value) || 0) * 0.36;
+          var s3 = s3Hsr + s3W;
+          var tot = s1 + s2 + s3;
+          outEl.innerHTML =
+            '<span>範疇 1 直接：<strong>' + s1.toFixed(3) + ' t</strong></span>' +
+            '<span>範疇 2 電力：<strong>' + s2.toFixed(3) + ' t</strong></span>' +
+            '<span>範疇 3 差旅+廢棄：<strong>' + s3.toFixed(3) + ' t</strong></span>' +
+            '<span>合計總碳排：<strong>' + tot.toFixed(3) + ' tCO₂e</strong></span>';
+        }
+        [elEl, gasEl, hsrEl, wEl].forEach(function (i) { i.addEventListener("input", recalc); });
+        recalc();
+      }
+
+      var cEl = document.getElementById("e22-ch4");
+      var nEl = document.getElementById("e22-n2o");
+      var rEl = document.getElementById("e22-r134a");
+      var gOut = document.getElementById("e22-gwp-out");
+      if (cEl && gOut) {
+        function calcGwp() {
+          var ch4 = Math.max(0, parseFloat(cEl.value) || 0);
+          var n2o = Math.max(0, parseFloat(nEl.value) || 0);
+          var r134 = Math.max(0, parseFloat(rEl.value) || 0);
+          var ar4 = ch4 * 25 + n2o * 298 + r134 * 1430;
+          var ar5 = ch4 * 28 + n2o * 265 + r134 * 1300;
+          var diff = ar5 - ar4;
+          var pct = ar4 > 0 ? (diff / ar4) * 100 : 0;
+          var sign = diff > 0 ? "+" : "";
+          gOut.innerHTML =
+            '<span>AR4 總當量：<strong>' + ar4.toFixed(2) + ' tCO₂e</strong></span>' +
+            '<span>AR5 總當量：<strong>' + ar5.toFixed(2) + ' tCO₂e</strong></span>' +
+            '<span>改版差異：<strong>' + sign + diff.toFixed(2) + ' t (' + sign + pct.toFixed(1) + '%)</strong></span>';
+        }
+        [cEl, nEl, rEl].forEach(function (i) { i.addEventListener("input", calcGwp); });
+        calcGwp();
+      }
+    };
+  </script>
+  <script src="case_study.js"></script>
+</body>
+</html>
