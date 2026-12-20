@@ -1400,12 +1400,16 @@
       if (!items.length) return "";
       const linksHtml = items.map(q => {
         const href = `index.html?subj=${encodeURIComponent(q.subj)}&q=${encodeURIComponent(q.id)}`;
+        const matchTag = q.match
+          ? `<div style="font-size: 11px; color: #059669; font-weight: 700; margin: 2px 0 3px;">🎯 對應重點：${q.match}</div>`
+          : "";
         return `
           <a class="related-q-link" href="${href}" target="_blank" rel="noopener noreferrer">
             <div class="related-q-top">
               <span class="related-q-badge">${q.label || `${q.subj} Q${q.id}`}</span>
               <span class="related-q-arrow">直達刷題 ↗</span>
             </div>
+            ${matchTag}
             <div class="related-q-preview">${q.preview || ""}</div>
           </a>
         `;

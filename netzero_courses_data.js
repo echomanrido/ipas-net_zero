@@ -773,22 +773,25 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "layout": "SCQA 結構化總覽與 5 日課程全景路徑圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_1",
-        "id": 3,
-        "label": "115年第一次初級 - 第一科 Q3",
-        "preview": "下列哪項制度是巴黎協定下的重要市場機制？"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、生命週期評估 LCA、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、…"
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14064-1、ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、報告書架構、生命週期評估 LCA"
       }
     ]
   },
@@ -802,22 +805,25 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "svg_content": "\n<svg viewBox=\"0 0 1120 620\" width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"mm-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\"/>\n    </marker>\n    <linearGradient id=\"mm-center-grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#059669\"/>\n      <stop offset=\"100%\" stop-color=\"#0d9488\"/>\n    </linearGradient>\n  </defs>\n  <g id=\"mindmap-container\">\n    <!-- 連線群組 -->\n    <path id=\"link-ch1\" d=\"M 560 310 C 560 220, 560 175, 560 120\" stroke=\"#94a3b8\" stroke-width=\"2.5\" fill=\"none\" stroke-dasharray=\"5,4\"/>\n    <path id=\"link-ch2\" d=\"M 465 290 C 370 250, 310 190, 230 145\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch3\" d=\"M 455 310 C 350 310, 290 310, 210 310\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch4\" d=\"M 465 330 C 370 375, 310 435, 230 480\" stroke=\"#059669\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch5\" d=\"M 655 290 C 750 250, 810 215, 890 175\" stroke=\"#0284c7\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-ch6\" d=\"M 655 330 C 750 365, 810 385, 890 390\" stroke=\"#0284c7\" stroke-width=\"2.5\" fill=\"none\"/>\n    <path id=\"link-cbam\" d=\"M 210 340 C 270 420, 410 515, 480 535\" stroke=\"#d97706\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4,3\"/>\n    <path id=\"link-14068\" d=\"M 560 355 C 560 425, 560 465, 560 510\" stroke=\"#0d9488\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4,3\"/>\n\n    <!-- 中心節點 -->\n    <g class=\"ch-node-group\" data-ch=\"1\" data-links=\"link-ch1,link-ch2,link-ch3,link-ch4,link-ch5,link-ch6\" style=\"cursor:pointer;\">\n      <rect x=\"445\" y=\"265\" width=\"230\" height=\"90\" rx=\"16\" fill=\"url(#mm-center-grad)\" stroke=\"#047857\" stroke-width=\"2.5\"/>\n      <text x=\"560\" y=\"302\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"700\">淨零碳規劃管理師</text>\n      <text x=\"560\" y=\"324\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\" font-weight=\"600\">5日課程全域架構圖</text>\n      <text x=\"560\" y=\"343\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"10.5\">GHG + CFP + NetZero</text>\n    </g>\n\n    <!-- 上方：第 1 章 全篇總結 -->\n    <g class=\"ch-node-group\" data-ch=\"1\" data-links=\"link-ch1\" style=\"cursor:pointer;\">\n      <rect x=\"440\" y=\"45\" width=\"240\" height=\"72\" rx=\"12\" class=\"mm-node-box\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\"/>\n      <text x=\"560\" y=\"74\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"13.5\" font-weight=\"700\">Ch.1 全篇內容總結</text>\n      <text x=\"560\" y=\"96\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\">組織盤查 × 產品足跡 × 查證減碳</text>\n    </g>\n\n    <!-- 左側群：GHG 溫室氣體盤查 3 日 (ISO 14064-1) -->\n    <g class=\"ch-node-group\" data-ch=\"2\" data-links=\"link-ch2\" style=\"cursor:pointer;\">\n      <rect x=\"40\" y=\"95\" width=\"235\" height=\"82\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"157\" y=\"122\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.2 單元一：盤查 Day 1</text>\n      <text x=\"157\" y=\"142\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">ISO 14064-1:2018 條文架構</text>\n      <text x=\"157\" y=\"160\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">邊界設定・基準年・重大間接排放</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"3\" data-links=\"link-ch3,link-cbam\" style=\"cursor:pointer;\">\n      <rect x=\"30\" y=\"268\" width=\"235\" height=\"84\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"147\" y=\"295\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.3 單元二：盤查 Day 2</text>\n      <text x=\"147\" y=\"315\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">類別 1-6 量化・GWP・係數優先序</text>\n      <text x=\"147\" y=\"334\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">固定/移動/冷媒/化糞池・CBAM</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"4\" data-links=\"link-ch4\" style=\"cursor:pointer;\">\n      <rect x=\"40\" y=\"440\" width=\"235\" height=\"82\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n      <text x=\"157\" y=\"467\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"13\" font-weight=\"700\">Ch.4 單元三：盤查 Day 3</text>\n      <text x=\"157\" y=\"487\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"11\">內部查證技巧・0.5%/3%/5%門檻</text>\n      <text x=\"157\" y=\"505\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"10.5\">程序書(6年)・報告書・碳排金好算</text>\n    </g>\n\n    <!-- 右側群：CFP 產品碳足跡 2 日 (ISO 14067) -->\n    <g class=\"ch-node-group\" data-ch=\"5\" data-links=\"link-ch5\" style=\"cursor:pointer;\">\n      <rect x=\"845\" y=\"135\" width=\"240\" height=\"82\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n      <text x=\"965\" y=\"162\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"13\" font-weight=\"700\">Ch.5 單元四：碳足跡 Day 1</text>\n      <text x=\"965\" y=\"182\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"11\">ISO 14067:2018・PCR・LCA 盤查</text>\n      <text x=\"965\" y=\"200\" text-anchor=\"middle\" fill=\"#0284c7\" font-size=\"10.5\">系譜矩陣 DQR・75%查證・禁止抵換</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"6\" data-links=\"link-ch6\" style=\"cursor:pointer;\">\n      <rect x=\"845\" y=\"345\" width=\"240\" height=\"84\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n      <text x=\"965\" y=\"372\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"13\" font-weight=\"700\">Ch.6 單元五：碳足跡 Day 2</text>\n      <text x=\"965\" y=\"392\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"11\">靜玲鋼鐵 H 型鋼 (1公噸) 實作</text>\n      <text x=\"965\" y=\"411\" text-anchor=\"middle\" fill=\"#0284c7\" font-size=\"10.5\">匯入表填寫・平台係數拆解檢核</text>\n    </g>\n\n    <!-- 下方整合：CBAM 與 ISO 14068-1 -->\n    <g class=\"ch-node-group\" data-ch=\"3\" data-links=\"link-cbam\" style=\"cursor:pointer;\">\n      <rect x=\"360\" y=\"515\" width=\"160\" height=\"62\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n      <text x=\"440\" y=\"541\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"12\" font-weight=\"700\">EU CBAM 碳含量</text>\n      <text x=\"440\" y=\"560\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"10.5\">CN代碼・SEEg (Cat.1+2)</text>\n    </g>\n\n    <g class=\"ch-node-group\" data-ch=\"2\" data-links=\"link-14068\" style=\"cursor:pointer;\">\n      <rect x=\"545\" y=\"515\" width=\"175\" height=\"62\" rx=\"10\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.8\"/>\n      <text x=\"632\" y=\"541\" text-anchor=\"middle\" fill=\"#134e4a\" font-size=\"12\" font-weight=\"700\">ISO 14068-1 碳中和</text>\n      <text x=\"632\" y=\"560\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"10.5\">盤查 → 減量 → 殘餘抵換</text>\n    </g>\n  </g>\n</svg>\n",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_2_1",
+        "id": 44,
+        "label": "115年第二次初級 - 第一科 Q44",
+        "preview": "關於 ISO 14064-1 與 ISO 14068-1 之關係，下列敘述何者正確？",
+        "match": "ISO 14064-1、ISO 14067、ISO 14068-1"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 48,
-        "label": "115年第一次初級 - 第一科 Q48",
-        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫室氣 體減量的優先順序？"
+        "subj": "primary_115_2_1",
+        "id": 30,
+        "label": "115年第二次初級 - 第一科 Q30",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）排放量…",
+        "match": "ISO 14064-1、ISO 14067、CBAM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外比較…"
+        "subj": "primary_115_1_2",
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14064-1、ISO 14067"
       }
     ]
   },
@@ -840,22 +846,25 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "layout": "邊界界定與重大間接排放篩選流程",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 4,
-        "label": "115年第一次初級 - 第二科 Q4",
-        "preview": "若企業進行組織型溫室氣體盤查採用營運控制權原則設定邊界，下列哪一種情況 會被納入排放量？"
+        "subj": "middle_115_2_2",
+        "id": 44,
+        "label": "115年第二次中級 - 第二科 Q44",
+        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA…",
+        "match": "ISO 14064-1、營運控制權法、財務控制權法"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透明度…"
+        "subj": "primary_115_2_2",
+        "id": 5,
+        "label": "115年第二次初級 - 第二科 Q5",
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？",
+        "match": "ISO 14064-1、組織邊界、營運控制權法"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 4,
-        "label": "115年第一次初級 - 第一科 Q4",
-        "preview": "關於 2023 年於杜拜舉行的 COP28，在最終決議中，締約方對化石燃料於能源系統 中的未來發展達成何種共識？"
+        "subj": "primary_115_3_2",
+        "id": 10,
+        "label": "115年第三次初級 - 第二科 Q10",
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "ISO 14064-1、組織邊界、營運控制權法"
       }
     ]
   },
@@ -878,22 +887,25 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "layout": "量化方法與排放係數優先順序",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢…"
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "ISO 14064-1、類別1 直接排放、固定燃燒"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope 2）…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "ISO 14064-1、類別1 直接排放、類別3 運輸"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "ISO 14064-1、類別1 直接排放、固定燃燒"
       }
     ]
   },
@@ -917,21 +929,24 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。…"
-      },
-      {
-        "subj": "primary_115_3_2",
         "id": 13,
         "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依…"
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "ISO 14064-1、基準年重算、實質性門檻"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 26,
-        "label": "115年第一次初級 - 第二科 Q26",
-        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中，應…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "ISO 14064-1、移動燃燒、逸散排放/冷媒"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 22,
+        "label": "115年第二次初級 - 第二科 Q22",
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -954,22 +969,25 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "layout": "LCA 六步驟與系譜矩陣 DQR 評估",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、ISO 14027、PCR 產品類別規則"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Unit,…"
+        "id": 39,
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 50,
-        "label": "115年第二次初級 - 第二科 Q50",
-        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？"
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       }
     ]
   },
@@ -992,22 +1010,25 @@ window.NETZERO_OVERVIEW_SLIDES = [
     "layout": "產品碳足跡實作表單與平台係數檢核流程",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,000 …"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、化糞池/廢水、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能源署…"
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、質量平衡法、活動數據"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 14,
-        "label": "115年第一次中級 - 第一科 Q14",
-        "preview": "在智慧電網與智慧能源管理中，「需量反應（Demand Response, DR）」的主要目的 為何？"
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、功能/宣告單位、系統邊界"
       }
     ]
   }
@@ -1034,22 +1055,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "五大單元整合全景流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確說明兩者之間的差異？"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（GH…"
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、…"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       }
     ]
   },
@@ -1072,22 +1096,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "ISO 標準群與減碳查證閉環流程",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 6,
-        "label": "115年第一次中級 - 第二科 Q6",
-        "preview": "依 IFRS 永續揭露準則（IFRS S1 及 S2），下列哪一項資訊企業應揭露？"
+        "subj": "primary_115_2_1",
+        "id": 44,
+        "label": "115年第二次初級 - 第一科 Q44",
+        "preview": "關於 ISO 14064-1 與 ISO 14068-1 之關係，下列敘述何者正確？",
+        "match": "ISO 14064-1、ISO 14067、ISO 14068-1"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 20,
-        "label": "115年第一次中級 - 第二科 Q20",
-        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiative, SBTi），設…"
+        "subj": "primary_115_3_1",
+        "id": 42,
+        "label": "115年第三次初級 - 第一科 Q42",
+        "preview": "某企業計畫透過購買碳抵換額度，抵銷部分營運活動產生的溫室氣體排放。評估 不同減量專案時，發現部分專案即使沒有碳權…",
+        "match": "ISO 14064-2、ISO 14068-1、禁止碳抵換"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 48,
-        "label": "115年第一次初級 - 第一科 Q48",
-        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫室氣 體減量的優先順序？"
+        "subj": "middle_115_1_1",
+        "id": 3,
+        "label": "115年第一次中級 - 第一科 Q3",
+        "preview": "在進行熱點分析時，實務上多半會先採用 80／20 法則分析下列哪一項指標？",
+        "match": "ISO 50001、ESCO、熱點分析"
       }
     ]
   },
@@ -1109,21 +1136,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "id": 16,
+        "label": "115年第一次中級 - 第一科 Q16",
+        "preview": "在規劃企業減碳路徑時，依現況發展趨勢推估情境（Business as Usual, BAU）經 常被用作分析基準…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "middle_115_2_1",
+        "id": 18,
+        "label": "115年第二次中級 - 第一科 Q18",
+        "preview": "某企業規劃興建近零碳（Nearly Zero Carbon）智慧廠房，希望兼顧降低空調負 荷、提升能源效率及智慧…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "盤查表單/匯入表"
       }
     ]
   },
@@ -1147,21 +1175,21 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "id": 16,
+        "label": "115年第一次中級 - 第一科 Q16",
+        "preview": "在規劃企業減碳路徑時，依現況發展趨勢推估情境（Business as Usual, BAU）經 常被用作分析基準…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為…"
+        "subj": "middle_115_2_1",
+        "id": 18,
+        "label": "115年第二次中級 - 第一科 Q18",
+        "preview": "某企業規劃興建近零碳（Nearly Zero Carbon）智慧廠房，希望兼顧降低空調負 荷、提升能源效率及智慧…"
       },
       {
         "subj": "middle_115_1_1",
         "id": 44,
         "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 …"
+        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 年之年度允許排放…"
       }
     ]
   },
@@ -1183,21 +1211,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
-      },
-      {
-        "subj": "middle_115_1_1",
         "id": 24,
         "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時，需確保該 計畫…",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 13,
+        "label": "115年第一次初級 - 第二科 Q13",
+        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客…",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 3,
+        "label": "115年第一次初級 - 第二科 Q3",
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -1220,21 +1251,21 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "id": 16,
+        "label": "115年第一次中級 - 第一科 Q16",
+        "preview": "在規劃企業減碳路徑時，依現況發展趨勢推估情境（Business as Usual, BAU）經 常被用作分析基準…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "middle_115_2_1",
+        "id": 18,
+        "label": "115年第二次中級 - 第一科 Q18",
+        "preview": "某企業規劃興建近零碳（Nearly Zero Carbon）智慧廠房，希望兼顧降低空調負 荷、提升能源效率及智慧…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_2_1",
+        "id": 18,
+        "label": "115年第二次初級 - 第一科 Q18",
+        "preview": "根據國際能源總署（International Energy Agency, IEA）2050 淨零排放情境之推 …"
       }
     ]
   },
@@ -1255,22 +1286,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 22,
+        "label": "115年第二次初級 - 第二科 Q22",
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 1,
+        "label": "115年第三次初級 - 第二科 Q1",
+        "preview": "關於組織溫室氣體（GHG）盤查的資訊品質原則，下列敘述何者正確？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_3_2",
+        "id": 3,
+        "label": "115年第三次初級 - 第二科 Q3",
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -1293,22 +1327,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 15,
-        "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "subj": "primary_115_2_1",
+        "id": 26,
+        "label": "115年第二次初級 - 第一科 Q26",
+        "preview": "在永續發展報告的生態系統中，全球報告倡議組織（Global Reporting Initiative, GRI）…"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
+        "id": 13,
+        "label": "115年第二次中級 - 第二科 Q13",
+        "preview": "乙食品加工廠（非 Forest, Land, and Agriculture 企業）為達成科學基礎減量目標倡 議…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 18,
-        "label": "115年第二次中級 - 第二科 Q18",
-        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目…"
+        "subj": "middle_115_2_1",
+        "id": 7,
+        "label": "115年第二次中級 - 第一科 Q7",
+        "preview": "某商業大樓採用冰水主機系統，原設計為定流量一次幫浦系統（Constant Primary Flow, CPF）。…"
       }
     ]
   },
@@ -1331,22 +1365,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 15,
-        "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "subj": "primary_115_1_1",
+        "id": 19,
+        "label": "115年第一次初級 - 第一科 Q19",
+        "preview": "依據《巴黎協定》，在已宣示淨零排放目標之各國政策實務中，下列何者為最主要 之兩大減碳政策工具？"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 38,
+        "label": "115年第一次中級 - 第一科 Q38",
+        "preview": "政府在規劃再生能源政策時，通常會同時評估對國家能源治理與對於企業經營面 的綜合效益。下列哪些敘述屬於推動再生能源…"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 18,
-        "label": "115年第二次中級 - 第二科 Q18",
-        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目…"
+        "id": 19,
+        "label": "115年第二次中級 - 第二科 Q19",
+        "preview": "某高碳排製造企業評估導入碳捕獲、利用與封存（CCUS）技術，以作為達成長期 淨零排放目標策略之一。然而，目前該技…"
       }
     ]
   },
@@ -1367,22 +1401,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_1",
+        "id": 33,
+        "label": "115年第三次初級 - 第一科 Q33",
+        "preview": "在臺灣淨零政策中，下列何者為「綠色金融」的主要角色？"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_2_1",
+        "id": 3,
+        "label": "115年第二次初級 - 第一科 Q3",
+        "preview": "在 COP28 會議中，關於「加速能源轉型」所提出的具體行動，下列敘述何者正 確？"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_1_1",
+        "id": 4,
+        "label": "115年第一次初級 - 第一科 Q4",
+        "preview": "關於 2023 年於杜拜舉行的 COP28，在最終決議中，締約方對化石燃料於能源系統 中的未來發展達成何種共識？"
       }
     ]
   },
@@ -1404,22 +1438,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_2_1",
+        "id": 37,
+        "label": "115年第二次初級 - 第一科 Q37",
+        "preview": "國家發展委員會推動我國「2050 淨零轉型」路徑中，積極倡導數位轉型與綠色轉 型的「雙軸轉型」。關於數位技術如何…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_2_1",
+        "id": 6,
+        "label": "115年第二次初級 - 第一科 Q6",
+        "preview": "某大型跨國製造企業 M 為了向投資人展現其氣候風險管理和永續績效，決定編寫 一份符合國際標準的永續報告書。下列何…"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 41,
-        "label": "115年第二次中級 - 第一科 Q41",
-        "preview": "廠商 B 為加速達成 2030 年 Scope 3 減碳 40%的目標，計畫與其主要晶圓代工廠 …"
+        "subj": "primary_115_3_1",
+        "id": 4,
+        "label": "115年第三次初級 - 第一科 Q4",
+        "preview": "在氣候公約架構下，氣候資金是支持發展中國家因應氣候變遷的重要手段。關於 《巴黎協定》下已開發國家提出的氣候資金承…"
       }
     ]
   },
@@ -1440,22 +1474,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_1",
+        "id": 41,
+        "label": "115年第一次初級 - 第一科 Q41",
+        "preview": "關於核發減量額度（Carbon Credits，亦稱碳信用額度）之必要流程，下列何者不 正確？",
+        "match": "碳費制度、自願減量"
+      },
+      {
         "subj": "middle_115_1_2",
-        "id": 15,
-        "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "id": 49,
+        "label": "115年第一次中級 - 第二科 Q49",
+        "preview": "A 公司規劃於臺灣碳權交易所國內碳交易平台購買 10,000 公噸之自願減量專案額 度，若順利完成購入流程，A …",
+        "match": "碳費制度、自願減量"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 18,
-        "label": "115年第二次中級 - 第二科 Q18",
-        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目…"
+        "id": 30,
+        "label": "115年第二次中級 - 第二科 Q30",
+        "preview": "某造紙廠在碳交所購入由國內其他農林專案產生的「自願減量額度（國內碳權）」 準備用來抵減碳費。下列關於國內自願減量…",
+        "match": "碳費制度、自願減量"
       }
     ]
   },
@@ -1478,22 +1515,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_1_1",
+        "id": 29,
+        "label": "115年第一次初級 - 第一科 Q29",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_1_1",
+        "id": 30,
+        "label": "115年第一次初級 - 第一科 Q30",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_1_1",
+        "id": 31,
+        "label": "115年第一次初級 - 第一科 Q31",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…"
       }
     ]
   },
@@ -1515,22 +1552,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…"
       },
       {
-        "subj": "middle_115_1_1",
+        "subj": "middle_115_2_2",
         "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "label": "115年第二次中級 - 第二科 Q20",
+        "preview": "某企業規劃推動森林碳匯專案，以取得碳移除效益並提升生態系服務價值。然 而，當地居民擔憂專案可能影響既有土地利用及…"
       }
     ]
   },
@@ -1553,22 +1590,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_1_1",
+        "id": 39,
+        "label": "115年第一次初級 - 第一科 Q39",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的主要…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 15,
-        "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "subj": "primary_115_2_1",
+        "id": 27,
+        "label": "115年第二次初級 - 第一科 Q27",
+        "preview": "歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的主要目的…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
+        "subj": "primary_115_1_1",
+        "id": 27,
+        "label": "115年第一次初級 - 第一科 Q27",
+        "preview": "關於針對具碳洩漏（Carbon Leakage）風險之進口產品進行排放量調查，並要求其 平衡支付相關碳價成本之機…",
+        "match": "CBAM"
       }
     ]
   },
@@ -1591,22 +1631,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？"
+        "subj": "middle_115_1_2",
+        "id": 4,
+        "label": "115年第一次中級 - 第二科 Q4",
+        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永續報告書，永續報…"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 23,
-        "label": "115年第二次中級 - 第一科 Q23",
-        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述…"
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 38,
-        "label": "115年第二次中級 - 第一科 Q38",
-        "preview": "某企業同年度執行下列措施： ＊購買 5,000 張再生能源憑證（T-REC）。 ＊自建太陽能發電…"
+        "subj": "middle_115_1_2",
+        "id": 5,
+        "label": "115年第一次中級 - 第二科 Q5",
+        "preview": "為增加永續相關財務資訊之可比較性，及提升投資人之信賴、引導永續資金投 入，並加速我國企業永續轉型及淨零承諾，金融…"
       }
     ]
   },
@@ -1629,22 +1669,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "id": 15,
+        "label": "115年第一次初級 - 第二科 Q15",
+        "preview": "工廠在盤查邊界內建置了太陽能發電設施，電力全數供廠內製程使用（自發自 用），未躉售給台電。關於這部分電力的排放邊…",
+        "match": "ISO 14068-1、再生能源/綠電"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_2_1",
+        "id": 46,
+        "label": "115年第二次初級 - 第一科 Q46",
+        "preview": "依據 ISO 14068-1：2023，為何 2020 年以前產生的碳權不被推薦使用？",
+        "match": "ISO 14068-1"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 41,
+        "label": "115年第二次中級 - 第二科 Q41",
+        "preview": "若 GreenTech 大量依賴低品質自願性碳權來宣稱「碳中和」，但本身營運減量有 限，則最可能面臨下列何種風險…",
+        "match": "ISO 14068-1、再生能源/綠電"
       }
     ]
   },
@@ -1667,22 +1710,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
+        "subj": "middle_115_1_1",
+        "id": 30,
+        "label": "115年第一次中級 - 第一科 Q30",
+        "preview": "某企業有加入 RE100 倡議，但有 6 處據點為向房東租賃辦公室，電號為房東所 有，試問以此情形，可以何種方式…",
+        "match": "RE100"
+      },
+      {
         "subj": "middle_115_2_2",
-        "id": 27,
-        "label": "115年第二次中級 - 第二科 Q27",
-        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9…"
+        "id": 41,
+        "label": "115年第二次中級 - 第二科 Q41",
+        "preview": "若 GreenTech 大量依賴低品質自願性碳權來宣稱「碳中和」，但本身營運減量有 限，則最可能面臨下列何種風險…",
+        "match": "ISO 14068-1、RE100"
       },
       {
         "subj": "primary_115_2_1",
-        "id": 8,
-        "label": "115年第二次初級 - 第一科 Q8",
-        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 40,
-        "label": "115年第二次中級 - 第二科 Q40",
-        "preview": "公司規劃導入內部碳基金（Internal Carbon Fund），要求各事業單位依排放量提撥 …"
+        "id": 24,
+        "label": "115年第二次初級 - 第一科 Q24",
+        "preview": "關於再生能源倡議 RE100 之會員加入規範，下列敘述何者正確？",
+        "match": "RE100"
       }
     ]
   },
@@ -1706,21 +1752,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_2",
-        "id": 14,
-        "label": "115年第二次中級 - 第二科 Q14",
-        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務…"
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "ISO 14067、供應商/BOM"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 27,
-        "label": "115年第二次中級 - 第二科 Q27",
-        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9…"
+        "id": 50,
+        "label": "115年第二次中級 - 第二科 Q50",
+        "preview": "甲公司為加入 CDP Supply Chain Programme，預計對 Top 50 關鍵供應商發出官方 數…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 8,
-        "label": "115年第二次初級 - 第一科 Q8",
-        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣…"
+        "subj": "middle_115_1_2",
+        "id": 38,
+        "label": "115年第一次中級 - 第二科 Q38",
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -1744,21 +1793,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_2",
-        "id": 27,
-        "label": "115年第二次中級 - 第二科 Q27",
-        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9…"
+        "id": 9,
+        "label": "115年第二次中級 - 第二科 Q9",
+        "preview": "某企業已通過科學基礎目標倡議（SBTi）v1.3 近程目標驗證：2030 年 Scope 1+Scope 2 減…",
+        "match": "再生能源/綠電、供應商/BOM"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 2,
-        "label": "115年第一次初級 - 第一科 Q2",
-        "preview": "為達成將全球升溫控制於 1.5°C 內之目標，於 COP28 之「全球盤點（Global Sto…"
+        "subj": "middle_115_1_2",
+        "id": 27,
+        "label": "115年第一次中級 - 第二科 Q27",
+        "preview": "在企業推動供應鏈 ESG 管理與風險盤點時，常使用供應商自我評估問卷（Self- Assessment Ques…",
+        "match": "再生能源/綠電、供應商/BOM"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "id": 5,
+        "label": "115年第一次中級 - 第一科 Q5",
+        "preview": "若企業透過再生能源長期合約來降低碳風險，例如簽訂再生能源購電協議（Power Purchase Agreemen…",
+        "match": "再生能源/綠電"
       }
     ]
   },
@@ -1781,22 +1833,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 33,
-        "label": "115年第一次初級 - 第二科 Q33",
-        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關…"
-      },
-      {
         "subj": "primary_115_2_1",
         "id": 44,
         "label": "115年第二次初級 - 第一科 Q44",
-        "preview": "關於 ISO 14064-1 與 ISO 14068-1 之關係，下列敘述何者正確？"
+        "preview": "關於 ISO 14064-1 與 ISO 14068-1 之關係，下列敘述何者正確？",
+        "match": "ISO 14064-1、ISO 14067、ISO 14068-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_2_2",
+        "id": 21,
+        "label": "115年第二次中級 - 第二科 Q21",
+        "preview": "關於碳抵換之使用原則，下列敘述何者不正確？",
+        "match": "ISO 14068-1、禁止碳抵換"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 22,
+        "label": "115年第二次中級 - 第二科 Q22",
+        "preview": "某企業在推動內部減碳策略時，規劃同時參與自願碳市場並評估未來碳費與排放 管制之財務衝擊。關於碳抵換（Carbon…",
+        "match": "ISO 14068-1、禁止碳抵換"
       }
     ]
   },
@@ -1820,21 +1875,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_2",
-        "id": 27,
-        "label": "115年第二次中級 - 第二科 Q27",
-        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9…"
-      },
-      {
-        "subj": "primary_115_2_1",
-        "id": 8,
-        "label": "115年第二次初級 - 第一科 Q8",
-        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣…"
+        "id": 13,
+        "label": "115年第二次中級 - 第二科 Q13",
+        "preview": "乙食品加工廠（非 Forest, Land, and Agriculture 企業）為達成科學基礎減量目標倡 議…",
+        "match": "類別5-6 下游"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 40,
-        "label": "115年第二次中級 - 第二科 Q40",
-        "preview": "公司規劃導入內部碳基金（Internal Carbon Fund），要求各事業單位依排放量提撥 …"
+        "id": 50,
+        "label": "115年第二次中級 - 第二科 Q50",
+        "preview": "甲公司為加入 CDP Supply Chain Programme，預計對 Top 50 關鍵供應商發出官方 數…",
+        "match": "類別5-6 下游"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 35,
+        "label": "115年第二次中級 - 第二科 Q35",
+        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and Storage,…",
+        "match": "類別5-6 下游"
       }
     ]
   },
@@ -1857,22 +1915,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_1",
+        "id": 17,
+        "label": "115年第三次初級 - 第一科 Q17",
+        "preview": "根據國際能源總署（IEA）《 2050 年淨零排放情境（NZE）》，下列何者為對化石燃 料開發的建議？"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 11,
+        "label": "115年第三次初級 - 第一科 Q11",
+        "preview": "國際能源署淨零路線圖列出能源效率提升、電氣化、再生能源、生物能源、氫與 氫基燃料、及碳捕捉、利用與封存（Carb…"
+      },
+      {
         "subj": "primary_115_2_1",
-        "id": 8,
-        "label": "115年第二次初級 - 第一科 Q8",
-        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 22,
-        "label": "115年第二次中級 - 第一科 Q22",
-        "preview": "有關臺灣再生能源發電躉購（Feed-in Tariff, FIT）費率與電力調度規劃中，對於太 …"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 14,
-        "label": "115年第二次中級 - 第二科 Q14",
-        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務…"
+        "id": 18,
+        "label": "115年第二次初級 - 第一科 Q18",
+        "preview": "根據國際能源總署（International Energy Agency, IEA）2050 淨零排放情境之推 …"
       }
     ]
   },
@@ -1893,22 +1951,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_2",
+        "id": 4,
+        "label": "115年第三次初級 - 第二科 Q4",
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "middle_115_2_2",
+        "id": 46,
+        "label": "115年第二次中級 - 第二科 Q46",
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_1_2",
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -1931,22 +1992,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_3_1",
+        "id": 32,
+        "label": "115年第三次初級 - 第一科 Q32",
+        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBA…",
+        "match": "CBAM"
       },
       {
         "subj": "primary_115_3_1",
-        "id": 35,
-        "label": "115年第三次初級 - 第一科 Q35",
-        "preview": "關於內政部《淨零建築轉型推動策略》中對新建建築之構造及設備溫室氣體排放 管理，下列敘述何者不正確…"
+        "id": 33,
+        "label": "115年第三次初級 - 第一科 Q33",
+        "preview": "在臺灣淨零政策中，下列何者為「綠色金融」的主要角色？",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 17,
-        "label": "115年第三次初級 - 第一科 Q17",
-        "preview": "根據國際能源總署（IEA）《 2050 年淨零排放情境（NZE）》，下列何者為對化石燃 料開發的…"
+        "subj": "primary_115_1_1",
+        "id": 32,
+        "label": "115年第一次初級 - 第一科 Q32",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       }
     ]
   },
@@ -1970,21 +2034,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 2,
+        "label": "115年第一次初級 - 第二科 Q2",
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "類別2 能源間接、固定燃燒"
       },
       {
         "subj": "primary_115_2_2",
         "id": 20,
         "label": "115年第二次初級 - 第二科 Q20",
-        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排…"
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "類別2 能源間接、固定燃燒"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 17,
-        "label": "115年第三次初級 - 第二科 Q17",
-        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 …"
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "固定燃燒"
       }
     ]
   },
@@ -2007,22 +2074,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_1",
-        "id": 49,
-        "label": "115年第二次中級 - 第一科 Q49",
-        "preview": "承上題，如果 2030 年要做到 RE50，已知當年度採購綠電在佰萬度~1 仟萬度時， 費用為 …"
-      },
-      {
         "subj": "middle_115_1_2",
         "id": 15,
         "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告中所稱之「削減率…",
+        "match": "碳費制度、再生能源/綠電"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
+        "subj": "middle_115_1_2",
+        "id": 17,
+        "label": "115年第一次中級 - 第二科 Q17",
+        "preview": "企業 A 為碳費徵收對象，其負責人主張：「只要將碳費成本轉嫁至產品售價，即可 維持獲利，因此沒有必要進行實質減量…",
+        "match": "碳費制度"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 29,
+        "label": "115年第一次中級 - 第二科 Q29",
+        "preview": "臺灣碳費制度已於 2025 年正式實施，首批徵收對象為年排放量達 2.5 萬公噸的電 力、燃氣供應業及製造業等。…",
+        "match": "碳費制度"
       }
     ]
   },
@@ -2043,22 +2113,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_1_2",
+        "id": 15,
+        "label": "115年第一次中級 - 第二科 Q15",
+        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告中所稱之「削減率…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_1",
+        "id": 10,
+        "label": "115年第三次初級 - 第一科 Q10",
+        "preview": "2030 年臺灣電力需求預估增加 19%～25%，2050 年增幅超過 50%。關於此趨勢與 電氣化政策之間的關…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "middle_115_2_1",
+        "id": 40,
+        "label": "115年第二次中級 - 第一科 Q40",
+        "preview": "廠商 B 為達成 2030 年減碳目標，積極提出相對應的減碳方案，規劃於 2030 年前 完成：（甲）購買再生能…"
       }
     ]
   },
@@ -2082,21 +2152,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
+        "id": 18,
+        "label": "115年第二次中級 - 第二科 Q18",
+        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目前已由環境部公告…",
+        "match": "ISO 14064-2、自願減量"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 29,
-        "label": "115年第二次中級 - 第二科 Q29",
-        "preview": "某水泥製造業 2024 年經第三方查驗之 Scope 1 與 Scope 2 合併排放量高達 6…"
+        "subj": "primary_115_3_1",
+        "id": 43,
+        "label": "115年第三次初級 - 第一科 Q43",
+        "preview": "根據我國現行規範，關於自願減量專案產生的碳權（減量額度）之利用，下列敘 述何者正確？",
+        "match": "ISO 14064-2、自願減量"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 15,
-        "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "id": 24,
+        "label": "115年第一次中級 - 第二科 Q24",
+        "preview": "關於碳定價機制，下列敘述何者正確？",
+        "match": "ISO 14064-2、自願減量"
       }
     ]
   },
@@ -2119,22 +2192,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_2_2",
+        "id": 5,
+        "label": "115年第二次初級 - 第二科 Q5",
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 38,
-        "label": "115年第一次中級 - 第二科 Q38",
-        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questi…"
+        "id": 5,
+        "label": "115年第一次中級 - 第二科 Q5",
+        "preview": "為增加永續相關財務資訊之可比較性，及提升投資人之信賴、引導永續資金投 入，並加速我國企業永續轉型及淨零承諾，金融…"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…"
       }
     ]
   },
@@ -2157,21 +2230,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_1",
+        "id": 22,
+        "label": "115年第二次初級 - 第一科 Q22",
+        "preview": "氣候相關財務揭露（Task Force on Climate-related Financial Disclos…",
+        "match": "IFRS S1/S2"
+      },
+      {
+        "subj": "primary_115_2_1",
         "id": 25,
         "label": "115年第二次初級 - 第一科 Q25",
-        "preview": "依據國際永續準則理事會（ISSB）發布之國際財務報導準則 IFRS S2《氣候相關 揭露》，企業…"
+        "preview": "依據國際永續準則理事會（ISSB）發布之國際財務報導準則 IFRS S2《氣候相關 揭露》，企業應揭露哪些範疇（…",
+        "match": "IFRS S1/S2"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 4,
-        "label": "115年第一次中級 - 第二科 Q4",
-        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 5,
-        "label": "115年第一次中級 - 第二科 Q5",
-        "preview": "為增加永續相關財務資訊之可比較性，及提升投資人之信賴、引導永續資金投 入，並加速我國企業永續轉型…"
+        "subj": "primary_115_3_1",
+        "id": 22,
+        "label": "115年第三次初級 - 第一科 Q22",
+        "preview": "永續會計準則委員會（Sustainability Accounting Standards Board, SAS…",
+        "match": "IFRS S1/S2"
       }
     ]
   },
@@ -2192,22 +2268,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 5,
+        "label": "115年第二次初級 - 第二科 Q5",
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "id": 24,
+        "label": "115年第一次中級 - 第一科 Q24",
+        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時，需確保該 計畫…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_2_2",
+        "id": 6,
+        "label": "115年第二次初級 - 第二科 Q6",
+        "preview": "在組織推動溫室氣體盤查的實務流程中，通常首先由高階主管指派盤查推動小 組，而非直接由工程師進行排放量計算，其主要…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -2230,22 +2309,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_1",
+        "id": 23,
+        "label": "115年第三次初級 - 第一科 Q23",
+        "preview": "關於碳揭露專案（Carbon Disclosure Project, CDP）在永續報告書中的應用，下列 敘述何…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…"
+      },
+      {
         "subj": "middle_115_2_2",
         "id": 49,
         "label": "115年第二次中級 - 第二科 Q49",
-        "preview": "甲公司依據董事會決議啟動 1,200 家供應商的分級管理。為有效管理 Scope 3 溫室 氣體…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 50,
-        "label": "115年第二次中級 - 第二科 Q50",
-        "preview": "甲公司為加入 CDP Supply Chain Programme，預計對 Top 50 關鍵供…"
-      },
-      {
-        "subj": "primary_115_1_1",
-        "id": 14,
-        "label": "115年第一次初級 - 第一科 Q14",
-        "preview": "依據碳揭露計畫（Carbon Disclosure Project, CDP）之官方揭露問卷，下…"
+        "preview": "甲公司依據董事會決議啟動 1,200 家供應商的分級管理。為有效管理 Scope 3 溫室 氣體熱點，在制定「T…"
       }
     ]
   },
@@ -2266,22 +2345,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 15,
-        "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "subj": "middle_115_2_2",
+        "id": 44,
+        "label": "115年第二次中級 - 第二科 Q44",
+        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
+        "subj": "primary_115_3_2",
+        "id": 22,
+        "label": "115年第三次初級 - 第二科 Q22",
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 18,
-        "label": "115年第二次中級 - 第二科 Q18",
-        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目…"
+        "subj": "middle_115_1_1",
+        "id": 2,
+        "label": "115年第一次中級 - 第一科 Q2",
+        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope …",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -2304,22 +2386,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_1",
-        "id": 35,
-        "label": "115年第三次初級 - 第一科 Q35",
-        "preview": "關於內政部《淨零建築轉型推動策略》中對新建建築之構造及設備溫室氣體排放 管理，下列敘述何者不正確…"
+        "subj": "primary_115_2_1",
+        "id": 31,
+        "label": "115年第二次初級 - 第一科 Q31",
+        "preview": "依據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規定，…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 17,
-        "label": "115年第三次初級 - 第一科 Q17",
-        "preview": "根據國際能源總署（IEA）《 2050 年淨零排放情境（NZE）》，下列何者為對化石燃 料開發的…"
+        "subj": "primary_115_2_1",
+        "id": 32,
+        "label": "115年第二次初級 - 第一科 Q32",
+        "preview": "某鋼鐵產品出口至歐盟，生產過程使用外部供應之電力與蒸汽。關於歐盟碳邊境 調整機制（Carbon Border A…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 18,
-        "label": "115年第三次初級 - 第一科 Q18",
-        "preview": "關於我國 2030 年國家自定貢獻（Nationally Determined Contribu…"
+        "subj": "primary_115_2_1",
+        "id": 30,
+        "label": "115年第二次初級 - 第一科 Q30",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）排放量…",
+        "match": "CBAM"
       }
     ]
   },
@@ -2342,22 +2427,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_1",
-        "id": 35,
-        "label": "115年第三次初級 - 第一科 Q35",
-        "preview": "關於內政部《淨零建築轉型推動策略》中對新建建築之構造及設備溫室氣體排放 管理，下列敘述何者不正確…"
+        "subj": "primary_115_1_2",
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 17,
-        "label": "115年第三次初級 - 第一科 Q17",
-        "preview": "根據國際能源總署（IEA）《 2050 年淨零排放情境（NZE）》，下列何者為對化石燃 料開發的…"
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 18,
-        "label": "115年第三次初級 - 第一科 Q18",
-        "preview": "關於我國 2030 年國家自定貢獻（Nationally Determined Contribu…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -2380,22 +2468,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_3_1",
+        "id": 18,
+        "label": "115年第三次初級 - 第一科 Q18",
+        "preview": "關於我國 2030 年國家自定貢獻（Nationally Determined Contributions, N…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "middle_115_1_2",
+        "id": 35,
+        "label": "115年第一次中級 - 第二科 Q35",
+        "preview": "某醫療保健服務公司委託顧問協助建立永續揭露指標清單。顧問強調公司希望與 資本市場溝通時，需採用一套可與其他同業相…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 12,
-        "label": "115年第一次初級 - 第二科 Q12",
-        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定…"
+        "subj": "primary_115_2_1",
+        "id": 35,
+        "label": "115年第二次初級 - 第一科 Q35",
+        "preview": "關於我國 2050 淨零轉型中的「社會轉型」，最核心的目標為何？"
       }
     ]
   },
@@ -2418,22 +2506,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_1",
+        "id": 3,
+        "label": "115年第二次中級 - 第一科 Q3",
+        "preview": "企業在進行減碳規劃時，常需先辨識「碳排熱區」以作為資源優先配置依據。若 從管理決策與實務改善角度綜合判斷，下列哪…",
+        "match": "ESCO"
+      },
+      {
         "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "id": 33,
+        "label": "115年第一次中級 - 第一科 Q33",
+        "preview": "若一減碳方案的淨現值（Net Present Value, NPV）>0 且內部報酬率（Internal Rat…",
+        "match": "ESCO"
       },
       {
         "subj": "middle_115_2_1",
-        "id": 4,
-        "label": "115年第二次中級 - 第一科 Q4",
-        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 3,
-        "label": "115年第一次中級 - 第一科 Q3",
-        "preview": "在進行熱點分析時，實務上多半會先採用 80／20 法則分析下列哪一項指標？"
+        "id": 20,
+        "label": "115年第二次中級 - 第一科 Q20",
+        "preview": "關於陸域風力與離岸風力發電特性的比較，下列敘述何者最為適當？",
+        "match": "ESCO"
       }
     ]
   },
@@ -2457,21 +2548,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "id": 23,
+        "label": "115年第一次中級 - 第一科 Q23",
+        "preview": "在能源技術服務公司（Energy Service Company, ESCO）的專案執行流程中，哪一 個階段通常…",
+        "match": "ESCO"
       },
       {
         "subj": "middle_115_2_1",
-        "id": 4,
-        "label": "115年第二次中級 - 第一科 Q4",
-        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱…"
+        "id": 3,
+        "label": "115年第二次中級 - 第一科 Q3",
+        "preview": "企業在進行減碳規劃時，常需先辨識「碳排熱區」以作為資源優先配置依據。若 從管理決策與實務改善角度綜合判斷，下列哪…",
+        "match": "ESCO"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 3,
-        "label": "115年第一次中級 - 第一科 Q3",
-        "preview": "在進行熱點分析時，實務上多半會先採用 80／20 法則分析下列哪一項指標？"
+        "id": 8,
+        "label": "115年第一次中級 - 第一科 Q8",
+        "preview": "在評估中央冷凍空調系統（Heating, Ventilation, and Air Conditioning, …",
+        "match": "ESCO"
       }
     ]
   },
@@ -2494,22 +2588,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_1",
-        "id": 35,
-        "label": "115年第三次初級 - 第一科 Q35",
-        "preview": "關於內政部《淨零建築轉型推動策略》中對新建建築之構造及設備溫室氣體排放 管理，下列敘述何者不正確…"
+        "subj": "middle_115_2_2",
+        "id": 25,
+        "label": "115年第二次中級 - 第二科 Q25",
+        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_2_1",
+        "id": 28,
+        "label": "115年第二次初級 - 第一科 Q28",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）之申報…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 41,
-        "label": "115年第二次中級 - 第一科 Q41",
-        "preview": "廠商 B 為加速達成 2030 年 Scope 3 減碳 40%的目標，計畫與其主要晶圓代工廠 …"
+        "subj": "primary_115_2_1",
+        "id": 29,
+        "label": "115年第二次初級 - 第一科 Q29",
+        "preview": "在歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的規定 …",
+        "match": "CBAM"
       }
     ]
   },
@@ -2532,22 +2629,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "middle_115_2_1",
+        "id": 31,
+        "label": "115年第二次中級 - 第一科 Q31",
+        "preview": "顧問協助某電子組裝廠進行碳排熱區（Hotspot）辨識時，發現該廠 Scope 2（電 力）排放占總排放量約 9…",
+        "match": "ESCO"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 4,
-        "label": "115年第一次中級 - 第一科 Q4",
-        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？"
+        "id": 18,
+        "label": "115年第一次中級 - 第一科 Q18",
+        "preview": "企業欲用用電密集度（Energy Intensity, EI）作為年度節能績效指標，下列敘述何 者正確？",
+        "match": "ESCO"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 19,
-        "label": "115年第一次中級 - 第一科 Q19",
-        "preview": "在年度資本預算受限、且管理階層希望同時兼顧財務穩健性與長期減碳承諾可持 續性的前提下，下列哪一項…"
+        "subj": "middle_115_2_1",
+        "id": 15,
+        "label": "115年第二次中級 - 第一科 Q15",
+        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導…",
+        "match": "ESCO"
       }
     ]
   },
@@ -2570,22 +2670,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_1",
+        "id": 18,
+        "label": "115年第三次初級 - 第一科 Q18",
+        "preview": "關於我國 2030 年國家自定貢獻（Nationally Determined Contributions, N…",
+        "match": "CBAM"
+      },
+      {
         "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "id": 38,
+        "label": "115年第一次中級 - 第一科 Q38",
+        "preview": "政府在規劃再生能源政策時，通常會同時評估對國家能源治理與對於企業經營面 的綜合效益。下列哪些敘述屬於推動再生能源…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 12,
-        "label": "115年第一次初級 - 第二科 Q12",
-        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定…"
+        "subj": "primary_115_2_1",
+        "id": 37,
+        "label": "115年第二次初級 - 第一科 Q37",
+        "preview": "國家發展委員會推動我國「2050 淨零轉型」路徑中，積極倡導數位轉型與綠色轉 型的「雙軸轉型」。關於數位技術如何…"
       }
     ]
   },
@@ -2607,22 +2709,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 15,
-        "label": "115年第一次中級 - 第二科 Q15",
-        "preview": "某企業為碳費徵收對象，依主管機關公告之《碳費徵收對象溫室氣體減量指定目 標》辦理減量規劃。該公告…"
+        "subj": "primary_115_3_1",
+        "id": 10,
+        "label": "115年第三次初級 - 第一科 Q10",
+        "preview": "2030 年臺灣電力需求預估增加 19%～25%，2050 年增幅超過 50%。關於此趨勢與 電氣化政策之間的關…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
+        "subj": "primary_115_1_1",
+        "id": 9,
+        "label": "115年第一次初級 - 第一科 Q9",
+        "preview": "臺灣水資源面臨豐枯差異日趨明顯的挑戰。根據水資源調適政策中，由「需求 面」檢討管理以促進水資源使用效益的策略，下…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 18,
-        "label": "115年第二次中級 - 第二科 Q18",
-        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目…"
+        "subj": "primary_115_3_1",
+        "id": 28,
+        "label": "115年第三次初級 - 第一科 Q28",
+        "preview": "某出口商認為歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM…"
       }
     ]
   },
@@ -2645,22 +2747,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 5,
-        "label": "115年第二次中級 - 第二科 Q5",
-        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 29,
-        "label": "115年第二次中級 - 第二科 Q29",
-        "preview": "某水泥製造業 2024 年經第三方查驗之 Scope 1 與 Scope 2 合併排放量高達 6…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "盤查表單/匯入表"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "id": 38,
+        "label": "115年第一次中級 - 第一科 Q38",
+        "preview": "政府在規劃再生能源政策時，通常會同時評估對國家能源治理與對於企業經營面 的綜合效益。下列哪些敘述屬於推動再生能源…"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 3,
+        "label": "115年第二次中級 - 第一科 Q3",
+        "preview": "企業在進行減碳規劃時，常需先辨識「碳排熱區」以作為資源優先配置依據。若 從管理決策與實務改善角度綜合判斷，下列哪…"
       }
     ]
   },
@@ -2683,22 +2786,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_2_1",
+        "id": 9,
+        "label": "115年第二次中級 - 第一科 Q9",
+        "preview": "某企業評估一項節能設備汰換計畫，已知其「簡單回收期（Simple Payback Period）」設定為 3 年…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "primary_115_1_1",
+        "id": 10,
+        "label": "115年第一次初級 - 第一科 Q10",
+        "preview": "根據經濟部二次能源轉型政策，臺灣規劃在 2030 年的電力結構目標中，燃氣發 電、再生能源與燃煤發電的占比分別為…"
       }
     ]
   },
@@ -2721,22 +2824,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_1",
-        "id": 8,
-        "label": "115年第二次初級 - 第一科 Q8",
-        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣…"
+        "subj": "primary_115_3_1",
+        "id": 10,
+        "label": "115年第三次初級 - 第一科 Q10",
+        "preview": "2030 年臺灣電力需求預估增加 19%～25%，2050 年增幅超過 50%。關於此趨勢與 電氣化政策之間的關…"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 22,
-        "label": "115年第二次中級 - 第一科 Q22",
-        "preview": "有關臺灣再生能源發電躉購（Feed-in Tariff, FIT）費率與電力調度規劃中，對於太 …"
+        "subj": "primary_115_1_2",
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 14,
-        "label": "115年第二次中級 - 第二科 Q14",
-        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務…"
+        "subj": "primary_115_1_1",
+        "id": 9,
+        "label": "115年第一次初級 - 第一科 Q9",
+        "preview": "臺灣水資源面臨豐枯差異日趨明顯的挑戰。根據水資源調適政策中，由「需求 面」檢討管理以促進水資源使用效益的策略，下…"
       }
     ]
   },
@@ -2759,22 +2862,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_1",
+        "id": 9,
+        "label": "115年第二次初級 - 第一科 Q9",
+        "preview": "近年我國因應電力供需型態變化，調整電力系統尖峰與離峰電價時段，其主要驅 動因素為何？"
       },
       {
-        "subj": "middle_115_1_1",
+        "subj": "primary_115_3_1",
+        "id": 31,
+        "label": "115年第三次初級 - 第一科 Q31",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）商品生…"
+      },
+      {
+        "subj": "middle_115_2_2",
         "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "label": "115年第二次中級 - 第二科 Q17",
+        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向巴黎協定締約方孟…"
       }
     ]
   },
@@ -2795,22 +2898,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 20,
-        "label": "115年第一次中級 - 第一科 Q20",
-        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實…"
+        "subj": "middle_115_1_2",
+        "id": 3,
+        "label": "115年第一次中級 - 第二科 Q3",
+        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_1_2",
+        "id": 2,
+        "label": "115年第一次中級 - 第二科 Q2",
+        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,00…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 41,
-        "label": "115年第二次中級 - 第一科 Q41",
-        "preview": "廠商 B 為加速達成 2030 年 Scope 3 減碳 40%的目標，計畫與其主要晶圓代工廠 …"
+        "subj": "primary_115_2_2",
+        "id": 6,
+        "label": "115年第二次初級 - 第二科 Q6",
+        "preview": "在組織推動溫室氣體盤查的實務流程中，通常首先由高階主管指派盤查推動小 組，而非直接由工程師進行排放量計算，其主要…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -2833,22 +2939,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 4,
-        "label": "115年第一次中級 - 第一科 Q4",
-        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？"
+        "subj": "primary_115_1_1",
+        "id": 1,
+        "label": "115年第一次初級 - 第一科 Q1",
+        "preview": "某跨國企業集團主要從事資產管理與投資業務，近期規劃依循 SBTi 設定減碳目 標。經盤查後發現，其直接營運排放（…"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 16,
-        "label": "115年第一次中級 - 第一科 Q16",
-        "preview": "在規劃企業減碳路徑時，依現況發展趨勢推估情境（Business as Usual, BAU）經 …"
+        "subj": "middle_115_1_2",
+        "id": 28,
+        "label": "115年第一次中級 - 第二科 Q28",
+        "preview": "企業在供應鏈減碳策略中，下列哪種做法最有效降低整體排放風險？"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 19,
-        "label": "115年第一次中級 - 第一科 Q19",
-        "preview": "在年度資本預算受限、且管理階層希望同時兼顧財務穩健性與長期減碳承諾可持 續性的前提下，下列哪一項…"
+        "subj": "primary_115_2_1",
+        "id": 8,
+        "label": "115年第二次初級 - 第一科 Q8",
+        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣溫室氣體排放的重…"
       }
     ]
   },
@@ -2872,21 +2978,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "id": 28,
+        "label": "115年第一次中級 - 第二科 Q28",
+        "preview": "企業在供應鏈減碳策略中，下列哪種做法最有效降低整體排放風險？"
       },
       {
         "subj": "primary_115_1_1",
-        "id": 26,
-        "label": "115年第一次初級 - 第一科 Q26",
-        "preview": "依據《臺灣 2050 淨零排放路徑及策略總說明》，在推動工業部門減碳過程中，下 列何者被視為關鍵…"
+        "id": 45,
+        "label": "115年第一次初級 - 第一科 Q45",
+        "preview": "企業推動供應鏈減碳措施，主要對應下列哪一種排放範疇？"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 16,
-        "label": "115年第一次中級 - 第一科 Q16",
-        "preview": "在規劃企業減碳路徑時，依現況發展趨勢推估情境（Business as Usual, BAU）經 …"
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -2910,21 +3017,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14064-1、ISO 14067"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "primary_115_2_2",
+        "id": 25,
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "ISO 14064-1、ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 12,
-        "label": "115年第一次初級 - 第二科 Q12",
-        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定…"
+        "subj": "primary_115_3_2",
+        "id": 26,
+        "label": "115年第三次初級 - 第二科 Q26",
+        "preview": "某企業年度盤查報告中，說明「本年度因出售廠區部分設備，導致部分排放源停 止使用，排放量較基準年下降」。下列何者為…",
+        "match": "ISO 14064-1、ISO 14067"
       }
     ]
   },
@@ -2945,22 +3055,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_1",
-        "id": 5,
-        "label": "115年第二次中級 - 第一科 Q5",
-        "preview": "企業進行減碳投資財務評估時，若未將未來碳費、碳交易價格或碳成本變動納入 財務模型，最可能低估下列…"
+        "subj": "primary_115_1_1",
+        "id": 45,
+        "label": "115年第一次初級 - 第一科 Q45",
+        "preview": "企業推動供應鏈減碳措施，主要對應下列哪一種排放範疇？"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 14,
-        "label": "115年第二次中級 - 第一科 Q14",
-        "preview": "某造紙廠已取得 ISO 50001 能源管理系統認證 2 年，同時受《氣候變遷因應法》 規管（2…"
+        "subj": "middle_115_1_1",
+        "id": 42,
+        "label": "115年第一次中級 - 第一科 Q42",
+        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 32,
-        "label": "115年第二次中級 - 第一科 Q32",
-        "preview": "企業在建立減碳方案財務模型後，會進一步進行敏感度分析。關於敏感度分析的 核心目的，下列敘述哪些正…"
+        "subj": "middle_115_1_2",
+        "id": 3,
+        "label": "115年第一次中級 - 第二科 Q3",
+        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -2983,22 +3095,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 27,
-        "label": "115年第二次中級 - 第二科 Q27",
-        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9…"
+        "subj": "primary_115_1_1",
+        "id": 26,
+        "label": "115年第一次初級 - 第一科 Q26",
+        "preview": "依據《臺灣 2050 淨零排放路徑及策略總說明》，在推動工業部門減碳過程中，下 列何者被視為關鍵減量技術？"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 40,
-        "label": "115年第二次中級 - 第二科 Q40",
-        "preview": "公司規劃導入內部碳基金（Internal Carbon Fund），要求各事業單位依排放量提撥 …"
+        "subj": "primary_115_3_1",
+        "id": 48,
+        "label": "115年第三次初級 - 第一科 Q48",
+        "preview": "某企業依循 ISO 14068-1：2023 建立碳中和管理計畫，關於其碳中和路徑規劃，下 列作法何者最符合標準…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 41,
-        "label": "115年第二次中級 - 第二科 Q41",
-        "preview": "若 GreenTech 大量依賴低品質自願性碳權來宣稱「碳中和」，但本身營運減量有 限，則最可能…"
+        "subj": "primary_115_2_1",
+        "id": 34,
+        "label": "115年第二次初級 - 第一科 Q34",
+        "preview": "關於我國 2050 淨零排放路徑之能源轉型方向，下列何者正確？"
       }
     ]
   },
@@ -3022,21 +3134,21 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "id": 28,
+        "label": "115年第一次中級 - 第二科 Q28",
+        "preview": "企業在供應鏈減碳策略中，下列哪種做法最有效降低整體排放風險？"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 3,
+        "label": "115年第一次中級 - 第二科 Q3",
+        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單…"
       },
       {
         "subj": "middle_115_2_1",
-        "id": 23,
-        "label": "115年第二次中級 - 第一科 Q23",
-        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 27,
-        "label": "115年第二次中級 - 第二科 Q27",
-        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9…"
+        "id": 18,
+        "label": "115年第二次中級 - 第一科 Q18",
+        "preview": "某企業規劃興建近零碳（Nearly Zero Carbon）智慧廠房，希望兼顧降低空調負 荷、提升能源效率及智慧…"
       }
     ]
   },
@@ -3059,22 +3171,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_1",
-        "id": 8,
-        "label": "115年第二次初級 - 第一科 Q8",
-        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣…"
+        "subj": "primary_115_3_1",
+        "id": 48,
+        "label": "115年第三次初級 - 第一科 Q48",
+        "preview": "某企業依循 ISO 14068-1：2023 建立碳中和管理計畫，關於其碳中和路徑規劃，下 列作法何者最符合標準…",
+        "match": "ISO 14068-1"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_3_1",
+        "id": 47,
+        "label": "115年第三次初級 - 第一科 Q47",
+        "preview": "企業在規劃碳中和策略時，應審慎評估相關作法是否涉及漂綠風險。下列何者不 屬於漂綠風險？",
+        "match": "ISO 14068-1"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "id": 22,
+        "label": "115年第二次中級 - 第二科 Q22",
+        "preview": "某企業在推動內部減碳策略時，規劃同時參與自願碳市場並評估未來碳費與排放 管制之財務衝擊。關於碳抵換（Carbon…",
+        "match": "ISO 14068-1"
       }
     ]
   },
@@ -3097,22 +3212,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_2",
+        "id": 29,
+        "label": "115年第二次中級 - 第二科 Q29",
+        "preview": "某水泥製造業 2024 年經第三方查驗之 Scope 1 與 Scope 2 合併排放量高達 600,000tC…"
+      },
+      {
         "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "id": 28,
+        "label": "115年第一次中級 - 第二科 Q28",
+        "preview": "企業在供應鏈減碳策略中，下列哪種做法最有效降低整體排放風險？"
       },
       {
         "subj": "middle_115_2_1",
-        "id": 23,
-        "label": "115年第二次中級 - 第一科 Q23",
-        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 35,
-        "label": "115年第二次中級 - 第二科 Q35",
-        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and …"
+        "id": 18,
+        "label": "115年第二次中級 - 第一科 Q18",
+        "preview": "某企業規劃興建近零碳（Nearly Zero Carbon）智慧廠房，希望兼顧降低空調負 荷、提升能源效率及智慧…"
       }
     ]
   },
@@ -3135,22 +3250,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_1",
-        "id": 23,
-        "label": "115年第二次中級 - 第一科 Q23",
-        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述…"
+        "subj": "middle_115_1_2",
+        "id": 38,
+        "label": "115年第一次中級 - 第二科 Q38",
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…",
+        "match": "供應商/BOM"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 35,
-        "label": "115年第二次中級 - 第二科 Q35",
-        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and …"
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 16,
-        "label": "115年第一次中級 - 第一科 Q16",
-        "preview": "在規劃企業減碳路徑時，依現況發展趨勢推估情境（Business as Usual, BAU）經 …"
+        "subj": "middle_115_2_2",
+        "id": 24,
+        "label": "115年第二次中級 - 第二科 Q24",
+        "preview": "某保險公司依氣候相關揭露（IFRS S2）規劃氣候情境分析，評估極端氣候與低碳 轉型對投資組合的影響。下列敘述何…"
       }
     ]
   },
@@ -3174,21 +3291,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 18,
-        "label": "115年第二次初級 - 第二科 Q18",
-        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（C…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "化糞池/廢水"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 15,
-        "label": "115年第二次中級 - 第一科 Q15",
-        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, …"
+        "subj": "primary_115_2_2",
+        "id": 12,
+        "label": "115年第二次初級 - 第二科 Q12",
+        "preview": "某工業園區同一地址內，同時登記有「甲公司」與「乙公司」兩家不同工廠登記 證。甲公司進行環境部列管事業溫室氣體盤查…",
+        "match": "化糞池/廢水"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 35,
-        "label": "115年第二次中級 - 第二科 Q35",
-        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and …"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "化糞池/廢水"
       }
     ]
   },
@@ -3211,22 +3331,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
+        "subj": "primary_115_1_1",
+        "id": 26,
+        "label": "115年第一次初級 - 第一科 Q26",
+        "preview": "依據《臺灣 2050 淨零排放路徑及策略總說明》，在推動工業部門減碳過程中，下 列何者被視為關鍵減量技術？",
+        "match": "再生能源/綠電"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 13,
+        "label": "115年第二次中級 - 第二科 Q13",
+        "preview": "乙食品加工廠（非 Forest, Land, and Agriculture 企業）為達成科學基礎減量目標倡 議…",
+        "match": "再生能源/綠電"
+      },
+      {
+        "subj": "primary_115_2_1",
         "id": 20,
-        "label": "115年第一次中級 - 第二科 Q20",
-        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiativ…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 30,
-        "label": "115年第一次中級 - 第二科 Q30",
-        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 32,
-        "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
+        "label": "115年第二次初級 - 第一科 Q20",
+        "preview": "關於碳揭露計畫（Carbon Disclosure Project, CDP）問卷設計中，下列何者屬於 CDP …",
+        "match": "再生能源/綠電"
       }
     ]
   },
@@ -3250,21 +3373,21 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_1",
-        "id": 23,
-        "label": "115年第二次中級 - 第一科 Q23",
-        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述…"
+        "id": 14,
+        "label": "115年第二次中級 - 第一科 Q14",
+        "preview": "某造紙廠已取得 ISO 50001 能源管理系統認證 2 年，同時受《氣候變遷因應法》 規管（2023 年起納入…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 35,
-        "label": "115年第二次中級 - 第二科 Q35",
-        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and …"
+        "subj": "middle_115_2_1",
+        "id": 41,
+        "label": "115年第二次中級 - 第一科 Q41",
+        "preview": "廠商 B 為加速達成 2030 年 Scope 3 減碳 40%的目標，計畫與其主要晶圓代工廠 （廠商 C）協商…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 32,
-        "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
+        "subj": "middle_115_2_1",
+        "id": 40,
+        "label": "115年第二次中級 - 第一科 Q40",
+        "preview": "廠商 B 為達成 2030 年減碳目標，積極提出相對應的減碳方案，規劃於 2030 年前 完成：（甲）購買再生能…"
       }
     ]
   },
@@ -3288,19 +3411,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_1",
         "id": 2,
         "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope …",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "middle_115_1_1",
         "id": 17,
         "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確說明兩者之間的差…",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "id": 43,
+        "label": "115年第一次中級 - 第一科 Q43",
+        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3321,22 +3447,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
+        "subj": "primary_115_3_2",
+        "id": 6,
+        "label": "115年第三次初級 - 第二科 Q6",
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "ISO 14064-1、盤查表單/匯入表"
+      },
+      {
+        "subj": "primary_115_1_1",
         "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "label": "115年第一次初級 - 第一科 Q2",
+        "preview": "為達成將全球升溫控制於 1.5°C 內之目標，於 COP28 之「全球盤點（Global Stocktake）」…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_3_1",
+        "id": 41,
+        "label": "115年第三次初級 - 第一科 Q41",
+        "preview": "企業在內部量化碳排放成本時，若採取影子價格（Shadow Pricing）模式，其特點 為何？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3357,22 +3486,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_1_2",
+        "id": 13,
+        "label": "115年第一次初級 - 第二科 Q13",
+        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_1_2",
+        "id": 3,
+        "label": "115年第一次初級 - 第二科 Q3",
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_2_2",
+        "id": 22,
+        "label": "115年第二次初級 - 第二科 Q22",
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3395,22 +3527,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 16,
         "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 16,
+        "label": "115年第一次初級 - 第二科 Q16",
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 3,
+        "label": "115年第二次初級 - 第二科 Q3",
+        "preview": "某公司完成 2025 年度溫室氣體盤查，排放量經計算為 18,625.56743tCO₂e。依規定 登錄時，應填…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3433,22 +3568,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 32,
-        "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
-      },
-      {
         "subj": "primary_115_1_2",
+        "id": 40,
+        "label": "115年第一次初級 - 第二科 Q40",
+        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？",
+        "match": "ISO 14064-1、類別1 直接排放"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 18,
+        "label": "115年第二次初級 - 第二科 Q18",
+        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（CO₂e）時，下列…",
+        "match": "ISO 14064-1、類別1 直接排放"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 13,
-        "label": "115年第一次初級 - 第二科 Q13",
-        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由…"
+        "label": "115年第三次初級 - 第二科 Q13",
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "ISO 14064-1、租賃資產"
       }
     ]
   },
@@ -3472,21 +3610,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14064-1、ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "primary_115_2_2",
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14064-1、ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "subj": "primary_115_2_2",
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -3510,21 +3651,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 22,
-        "label": "115年第一次初級 - 第二科 Q22",
-        "preview": "根據 ISO14064-1：2018 之規範，下列何者不屬於 GHG Protocol 的範疇三…"
+        "id": 41,
+        "label": "115年第一次初級 - 第二科 Q41",
+        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_1_2",
+        "id": 21,
+        "label": "115年第一次初級 - 第二科 Q21",
+        "preview": "某工廠整年度分三批次採購燃煤，每批次熱值不同。依據《113 年版溫室氣體排放 量盤查作業指引》，若要計算全年度的…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_1_2",
+        "id": 6,
+        "label": "115年第一次初級 - 第二科 Q6",
+        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3548,21 +3692,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064…"
+        "id": 22,
+        "label": "115年第一次初級 - 第二科 Q22",
+        "preview": "根據 ISO14064-1：2018 之規範，下列何者不屬於 GHG Protocol 的範疇三盤查邊 界？",
+        "match": "ISO 14064-1、GHG Protocol"
       },
       {
         "subj": "middle_115_1_1",
         "id": 2,
         "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope …",
+        "match": "ISO 14064-1、GHG Protocol"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "middle_115_1_2",
+        "id": 12,
+        "label": "115年第一次中級 - 第二科 Q12",
+        "preview": "某臺灣科技公司為符合國際客戶要求開始盤查 GHG Protocol 範疇三。該公司發現 購買的商品和服務（類別 …",
+        "match": "GHG Protocol"
       }
     ]
   },
@@ -3585,22 +3732,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_1_2",
+        "id": 44,
+        "label": "115年第一次中級 - 第二科 Q44",
+        "preview": "面對供應商 B 導入後可能導致 GHG Protocol 範疇三排放量顯著增加，該半導體廠 若欲有效且精準地實踐…",
+        "match": "GHG Protocol、類別5-6 下游、供應商/BOM"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 8,
+        "label": "115年第三次初級 - 第二科 Q8",
+        "preview": "某公司依據 GHG Protocol 在計算 Scope 3 類別 1「購買之商品及服務」時，因供應 商數量多且…",
+        "match": "GHG Protocol、類別5-6 下游、供應商/BOM"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_1_2",
+        "id": 22,
+        "label": "115年第一次初級 - 第二科 Q22",
+        "preview": "根據 ISO14064-1：2018 之規範，下列何者不屬於 GHG Protocol 的範疇三盤查邊 界？",
+        "match": "ISO 14064-1、GHG Protocol、類別5-6 下游"
       }
     ]
   },
@@ -3623,22 +3773,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 15,
+        "label": "115年第二次初級 - 第二科 Q15",
+        "preview": "某公司 2 位員工出差拜訪客戶。員工甲騎乘機車 4 公里至捷運站，員工乙駕駛自用 車 4 公里至同一捷運站；兩人…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_1_2",
+        "id": 11,
+        "label": "115年第一次初級 - 第二科 Q11",
+        "preview": "若 A 公司與 B 公司共同持有一項合資事業，各占 50%，依照環境部要求進行申 報，A 公司具有營運控制權，則…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_1_2",
+        "id": 12,
+        "label": "115年第一次初級 - 第二科 Q12",
+        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定該工廠的 ISO…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3662,21 +3815,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 33,
-        "label": "115年第一次初級 - 第二科 Q33",
-        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關…"
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "ISO 14064-1、五大盤查原則、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_2",
+        "id": 43,
+        "label": "115年第三次初級 - 第二科 Q43",
+        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？",
+        "match": "ISO 14064-1、五大盤查原則"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "ISO 14064-1、五大盤查原則、報告書架構"
       }
     ]
   },
@@ -3699,22 +3855,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_3_2",
+        "id": 43,
+        "label": "115年第三次初級 - 第二科 Q43",
+        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？",
+        "match": "ISO 14064-1、五大盤查原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064…"
+        "subj": "primary_115_2_2",
+        "id": 4,
+        "label": "115年第二次初級 - 第二科 Q4",
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "ISO 14064-1、五大盤查原則"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_3_2",
+        "id": 9,
+        "label": "115年第三次初級 - 第二科 Q9",
+        "preview": "若企業在不同年度反覆切換碳盤查的邊界設定方法，最容易導致下列何種後果？",
+        "match": "ISO 14064-1、五大盤查原則"
       }
     ]
   },
@@ -3737,22 +3896,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "primary_115_3_2",
+        "id": 1,
+        "label": "115年第三次初級 - 第二科 Q1",
+        "preview": "關於組織溫室氣體（GHG）盤查的資訊品質原則，下列敘述何者正確？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "middle_115_1_1",
+        "id": 24,
+        "label": "115年第一次中級 - 第一科 Q24",
+        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時，需確保該 計畫…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3775,22 +3937,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "subj": "primary_115_1_2",
+        "id": 9,
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "ISO 14064-1、GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
         "id": 27,
         "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "ISO 14064-1、GWP/AR版本"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "primary_115_2_2",
+        "id": 19,
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "ISO 14064-1、GWP/AR版本"
       }
     ]
   },
@@ -3813,22 +3978,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "primary_115_2_2",
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "ISO 14064-1、活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
         "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "ISO 14064-1、活動數據"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "ISO 14064-1、活動數據"
       }
     ]
   },
@@ -3851,22 +4019,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "ISO 14064-1、基準年重算"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "ISO 14064-1、基準年重算"
+      },
+      {
         "subj": "middle_115_1_1",
         "id": 42,
         "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 …"
+        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？",
+        "match": "ISO 14064-1、基準年重算"
       }
     ]
   },
@@ -3890,21 +4061,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 10,
+        "label": "115年第一次初級 - 第二科 Q10",
+        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？",
+        "match": "ISO 14064-1、組織邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_2",
+        "id": 11,
+        "label": "115年第三次初級 - 第二科 Q11",
+        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範…",
+        "match": "ISO 14064-1、組織邊界、股權持分法"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 12,
+        "label": "115年第三次初級 - 第二科 Q12",
+        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H…",
+        "match": "ISO 14064-1、組織邊界、股權持分法"
       }
     ]
   },
@@ -3927,22 +4101,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
+        "subj": "primary_115_3_2",
+        "id": 2,
+        "label": "115年第三次初級 - 第二科 Q2",
+        "preview": "關於溫室氣體盤查中一級數據、二級數據及特定場所數據，下列敘述何者不正 確？",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 22,
-        "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者…"
+        "id": 16,
+        "label": "115年第三次初級 - 第二科 Q16",
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064…"
+        "id": 34,
+        "label": "115年第一次初級 - 第二科 Q34",
+        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -3963,22 +4140,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 3,
+        "label": "115年第三次初級 - 第二科 Q3",
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_3_2",
+        "id": 4,
+        "label": "115年第三次初級 - 第二科 Q4",
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -4002,21 +4182,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "ISO 14064-1、排放係數、活動數據"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 16,
+        "label": "115年第三次初級 - 第二科 Q16",
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…",
+        "match": "ISO 14064-1、排放係數、質量平衡法"
+      },
+      {
+        "subj": "primary_115_1_2",
         "id": 8,
         "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "ISO 14064-1、排放係數"
       }
     ]
   },
@@ -4039,22 +4222,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_3_2",
+        "id": 10,
+        "label": "115年第三次初級 - 第二科 Q10",
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "ISO 14064-1、組織邊界"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "primary_115_2_2",
+        "id": 11,
+        "label": "115年第二次初級 - 第二科 Q11",
+        "preview": "依據 ISO 14064-1：2018 規定，組織若採用「財務控制權法」設定組織邊界，下列 何者應納入溫室氣體盤…",
+        "match": "ISO 14064-1、組織邊界"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 1,
-        "label": "115年第一次初級 - 第二科 Q1",
-        "preview": "事業單位依「溫室氣體排放量盤查登錄及查驗管理辦法」進行盤查時，溫室氣體 總排放量應計算至小數點後…"
+        "subj": "primary_115_3_2",
+        "id": 11,
+        "label": "115年第三次初級 - 第二科 Q11",
+        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範…",
+        "match": "ISO 14064-1、組織邊界、股權持分法"
       }
     ]
   },
@@ -4080,19 +4266,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 24,
         "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "ISO 14064-1、報告邊界、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "ISO 14064-1、重大間接排放、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 50,
+        "label": "115年第三次初級 - 第二科 Q50",
+        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4116,21 +4305,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 7,
-        "label": "115年第三次初級 - 第二科 Q7",
-        "preview": "依據 ISO 14064-1：2018，B 公司向鄰近的 C 公司購買由天然氣鍋爐產生的蒸氣供 …"
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "ISO 14064-1、固定燃燒、移動燃燒"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "ISO 14064-1、固定燃燒、移動燃燒"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 24,
+        "label": "115年第一次初級 - 第二科 Q24",
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "ISO 14064-1、報告邊界"
       }
     ]
   },
@@ -4154,21 +4346,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "id": 10,
+        "label": "115年第二次初級 - 第二科 Q10",
+        "preview": "組織採用「股權比例法」設定溫室氣體盤查邊界時，對於合資企業（Joint Venture）之排放量，應如何認列？",
+        "match": "ISO 14064-1、股權持分法"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_2_2",
+        "id": 25,
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 10,
-        "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "id": 12,
+        "label": "115年第三次初級 - 第二科 Q12",
+        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H…",
+        "match": "ISO 14064-1、股權持分法"
       }
     ]
   },
@@ -4194,19 +4389,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_2",
         "id": 32,
         "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
+        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Targets Ini…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_3_2",
+        "id": 18,
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "ISO 14064-1、類別1 直接排放、類別2 能源間接"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 13,
-        "label": "115年第一次初級 - 第二科 Q13",
-        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由…"
+        "subj": "primary_115_3_1",
+        "id": 21,
+        "label": "115年第三次初級 - 第一科 Q21",
+        "preview": "關於科學基礎減量目標倡議（Science Based Targets initiative, SBTi）的企業科…",
+        "match": "ISO 14064-1、類別1 直接排放、類別2 能源間接"
       }
     ]
   },
@@ -4232,19 +4430,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 22,
         "label": "115年第一次初級 - 第二科 Q22",
-        "preview": "根據 ISO14064-1：2018 之規範，下列何者不屬於 GHG Protocol 的範疇三…"
+        "preview": "根據 ISO14064-1：2018 之規範，下列何者不屬於 GHG Protocol 的範疇三盤查邊 界？",
+        "match": "ISO 14064-1、類別5-6 下游"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_2_2",
+        "id": 46,
+        "label": "115年第二次中級 - 第二科 Q46",
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "ISO 14064-1、類別5-6 下游"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 22,
+        "label": "115年第三次初級 - 第二科 Q22",
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4267,22 +4468,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_2_2",
+        "id": 21,
+        "label": "115年第二次初級 - 第二科 Q21",
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "ISO 14064-1、重大間接排放"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "primary_115_3_2",
+        "id": 50,
+        "label": "115年第三次初級 - 第二科 Q50",
+        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -4308,19 +4512,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 24,
         "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "ISO 14064-1、報告邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_2",
+        "id": 13,
+        "label": "115年第三次初級 - 第二科 Q13",
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "ISO 14064-1、報告邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 10,
+        "label": "115年第三次初級 - 第二科 Q10",
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -4344,21 +4551,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
-      },
-      {
-        "subj": "primary_115_1_2",
         "id": 6,
         "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
+        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）…",
+        "match": "ISO 14064-1、不確定性評估"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 22,
+        "label": "115年第三次初級 - 第二科 Q22",
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "id": 19,
+        "label": "115年第一次初級 - 第二科 Q19",
+        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（C…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -4381,22 +4591,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
-      },
-      {
         "subj": "primary_115_1_2",
         "id": 27,
         "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "ISO 14064-1、排放係數、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 20,
+        "label": "115年第三次初級 - 第二科 Q20",
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "ISO 14064-1、GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "ISO 14064-1、排放係數、GWP/AR版本"
       }
     ]
   },
@@ -4420,21 +4633,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 1,
+        "label": "115年第一次初級 - 第二科 Q1",
+        "preview": "事業單位依「溫室氣體排放量盤查登錄及查驗管理辦法」進行盤查時，溫室氣體 總排放量應計算至小數點後第幾位？",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "primary_115_1_2",
         "id": 17,
         "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 9,
+        "label": "115年第二次初級 - 第二科 Q9",
+        "preview": "依據環境部溫室氣體排放量盤查登錄相關規定，下圖中各單位均具有圖示所示之登 記資格，應劃分為幾個不同的盤查邊界？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -4457,22 +4673,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 27,
+        "label": "115年第二次初級 - 第二科 Q27",
+        "preview": "依據我國環境部《溫室氣體排放量盤查登錄管理辦法》之規定，應辦理盤查登錄 之事業，其盤查、登錄及查證相關之原始資料…",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…",
+        "match": "ISO 14064-1"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 22,
-        "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "id": 4,
+        "label": "115年第一次初級 - 第二科 Q4",
+        "preview": "若企業進行組織型溫室氣體盤查採用營運控制權原則設定邊界，下列哪一種情況 會被納入排放量？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -4495,22 +4714,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
-      },
-      {
         "subj": "primary_115_1_2",
         "id": 9,
         "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "ISO 14064-1、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 20,
+        "label": "115年第三次初級 - 第二科 Q20",
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "ISO 14064-1、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "ISO 14064-1、GWP/AR版本"
       }
     ]
   },
@@ -4535,19 +4757,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 20,
         "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "ISO 14064-1、GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
         "id": 27,
         "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "ISO 14064-1、GWP/AR版本、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 19,
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "ISO 14064-1、GWP/AR版本"
       }
     ]
   },
@@ -4570,22 +4795,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "ISO 14064-1、基準年重算、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為…"
+        "subj": "primary_115_1_2",
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "ISO 14064-1、基準年重算、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 …"
+        "subj": "primary_115_3_2",
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4608,22 +4836,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "ISO 14064-1、基準年重算、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為…"
+        "subj": "primary_115_1_2",
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "ISO 14064-1、基準年重算、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 …"
+        "subj": "primary_115_3_2",
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4646,22 +4877,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "subj": "primary_115_1_2",
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 25,
+        "label": "115年第一次初級 - 第二科 Q25",
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "id": 25,
+        "label": "115年第三次初級 - 第二科 Q25",
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4684,22 +4918,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 6,
+        "label": "115年第二次初級 - 第二科 Q6",
+        "preview": "在組織推動溫室氣體盤查的實務流程中，通常首先由高階主管指派盤查推動小 組，而非直接由工程師進行排放量計算，其主要…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
+        "subj": "primary_115_1_2",
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -4722,22 +4959,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_2",
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_1_2",
+        "id": 25,
+        "label": "115年第一次初級 - 第二科 Q25",
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4760,22 +5000,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_1_2",
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_2_2",
+        "id": 21,
+        "label": "115年第二次初級 - 第二科 Q21",
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4801,19 +5044,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 6,
         "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
+        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）…",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
         "subj": "primary_115_3_2",
         "id": 22,
         "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者…"
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "id": 4,
+        "label": "115年第一次中級 - 第一科 Q4",
+        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？",
+        "match": "不確定性評估"
       }
     ]
   },
@@ -4839,19 +5085,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 6,
         "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）…",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
         "subj": "primary_115_3_2",
         "id": 22,
         "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者…"
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1、不確定性評估"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "ISO 14064-1、排放係數、活動數據"
       }
     ]
   },
@@ -4874,22 +5123,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務作業流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 22,
         "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者…"
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1、不確定性評估、報告書架構"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "ISO 14064-1、排放係數、報告書架構"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "id": 6,
+        "label": "115年第一次初級 - 第二科 Q6",
+        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）…",
+        "match": "ISO 14064-1、不確定性評估"
       }
     ]
   },
@@ -4915,19 +5167,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 6,
         "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
+        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）…",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
         "subj": "primary_115_3_2",
         "id": 22,
         "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者…"
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "id": 4,
+        "label": "115年第一次中級 - 第一科 Q4",
+        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？",
+        "match": "不確定性評估"
       }
     ]
   },
@@ -4950,22 +5205,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
-      },
-      {
         "subj": "primary_115_3_2",
-        "id": 22,
-        "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者…"
+        "id": 25,
+        "label": "115年第三次初級 - 第二科 Q25",
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 21,
+        "label": "115年第二次初級 - 第二科 Q21",
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 25,
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -4988,22 +5246,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、ISO 14065"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_3_2",
+        "id": 7,
+        "label": "115年第三次初級 - 第二科 Q7",
+        "preview": "依據 ISO 14064-1：2018，B 公司向鄰近的 C 公司購買由天然氣鍋爐產生的蒸氣供 製程使用，請問此…",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 26,
+        "label": "115年第三次初級 - 第二科 Q26",
+        "preview": "某企業年度盤查報告中，說明「本年度因出售廠區部分設備，導致部分排放源停 止使用，排放量較基準年下降」。下列何者為…",
+        "match": "ISO 14064-1、ISO 14065"
       }
     ]
   },
@@ -5026,22 +5287,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "primary_115_1_2",
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、ISO 14065"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_1_2",
+        "id": 14,
+        "label": "115年第一次初級 - 第二科 Q14",
+        "preview": "企業採購一台射出成型機（資本物品），由設備商負責從國外運送到工廠。試問： （1）射出成型機製造過程的排放、（2）…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -5064,22 +5328,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_1_2",
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、ISO 14065"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_1_2",
+        "id": 20,
+        "label": "115年第一次初級 - 第二科 Q20",
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 24,
-        "label": "115年第一次中級 - 第一科 Q24",
-        "preview": "企業在推動能源改善行動計畫（Energy Efficiency Measures, EEMs）時…"
+        "subj": "primary_115_1_2",
+        "id": 28,
+        "label": "115年第一次初級 - 第二科 Q28",
+        "preview": "若企業在廠區內種植樹木（碳匯），並計算其碳移除量（Removal）。在填寫排放清 冊時，這筆移除量應如何處理？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -5102,22 +5369,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_1_2",
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、ISO 14065"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
+        "id": 50,
+        "label": "115年第一次初級 - 第二科 Q50",
+        "preview": "若產品是持續性的提供，溫室氣體排放評估應涵蓋至少多久期間？",
+        "match": "ISO 14064-1"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 14,
+        "label": "115年第二次初級 - 第二科 Q14",
+        "preview": "根據溫室氣體盤查指引，若百貨公司或鐵路車站之盤查邊界內設有進駐餐廳或商 店，且該進駐單位未辦理獨立商業登記時，下…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -5139,21 +5409,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 10,
+        "label": "115年第一次初級 - 第二科 Q10",
+        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？",
+        "match": "ISO 14064-1、組織邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "ISO 14064-1、組織邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_2_2",
+        "id": 11,
+        "label": "115年第二次初級 - 第二科 Q11",
+        "preview": "依據 ISO 14064-1：2018 規定，組織若採用「財務控制權法」設定組織邊界，下列 何者應納入溫室氣體盤…",
+        "match": "ISO 14064-1、組織邊界"
       }
     ]
   },
@@ -5174,22 +5447,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_1_2",
+        "id": 30,
+        "label": "115年第一次中級 - 第二科 Q30",
+        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定…",
+        "match": "組織邊界、報告邊界、基準年重算"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為…"
+        "subj": "middle_115_1_2",
+        "id": 20,
+        "label": "115年第一次中級 - 第二科 Q20",
+        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiative, SBTi）…",
+        "match": "基準年重算"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 …"
+        "subj": "primary_115_3_2",
+        "id": 13,
+        "label": "115年第三次初級 - 第二科 Q13",
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "報告邊界、基準年重算"
       }
     ]
   },
@@ -5210,22 +5486,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_2_2",
+        "id": 44,
+        "label": "115年第二次中級 - 第二科 Q44",
+        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA…",
+        "match": "ISO 14064-1、基準年重算"
       },
       {
         "subj": "middle_115_1_1",
         "id": 43,
         "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為…"
+        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？",
+        "match": "ISO 14064-1、基準年重算"
       },
       {
         "subj": "middle_115_1_1",
         "id": 44,
         "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 …"
+        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 年之年度允許排放…",
+        "match": "ISO 14064-1、基準年重算"
       }
     ]
   },
@@ -5246,22 +5525,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "ISO 14064-1、組織邊界"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 10,
+        "label": "115年第一次初級 - 第二科 Q10",
+        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？",
+        "match": "ISO 14064-1、組織邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "ISO 14064-1、組織邊界"
       }
     ]
   },
@@ -5284,22 +5566,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_2",
+        "id": 10,
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界、報告書架構"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 24,
         "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "報告邊界、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界"
       }
     ]
   },
@@ -5325,19 +5610,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_2_2",
         "id": 10,
         "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司…"
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界、報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 24,
+        "label": "115年第一次初級 - 第二科 Q24",
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "報告邊界、報告書架構"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界"
       }
     ]
   },
@@ -5361,21 +5649,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "id": 10,
+        "label": "115年第二次初級 - 第二科 Q10",
+        "preview": "組織採用「股權比例法」設定溫室氣體盤查邊界時，對於合資企業（Joint Venture）之排放量，應如何認列？",
+        "match": "股權持分法"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_2_2",
+        "id": 5,
+        "label": "115年第二次初級 - 第二科 Q5",
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？",
+        "match": "組織邊界、股權持分法"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 10,
-        "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "id": 11,
+        "label": "115年第三次初級 - 第二科 Q11",
+        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範…",
+        "match": "組織邊界、股權持分法"
       }
     ]
   },
@@ -5398,22 +5689,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "subj": "primary_115_3_2",
+        "id": 12,
+        "label": "115年第三次初級 - 第二科 Q12",
+        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H…",
+        "match": "組織邊界、股權持分法"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "id": 10,
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 10,
-        "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "subj": "primary_115_2_2",
+        "id": 11,
+        "label": "115年第二次初級 - 第二科 Q11",
+        "preview": "依據 ISO 14064-1：2018 規定，組織若採用「財務控制權法」設定組織邊界，下列 何者應納入溫室氣體盤…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5436,22 +5730,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 10,
         "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "組織邊界"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 10,
+        "label": "115年第一次初級 - 第二科 Q10",
+        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5475,21 +5772,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "組織邊界"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
-      },
-      {
-        "subj": "primary_115_3_2",
         "id": 10,
-        "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5512,22 +5812,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 10,
+        "label": "115年第一次初級 - 第二科 Q10",
+        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？",
+        "match": "組織邊界"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 5,
         "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 10,
-        "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5550,22 +5853,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "subj": "primary_115_3_2",
+        "id": 11,
+        "label": "115年第三次初級 - 第二科 Q11",
+        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範…",
+        "match": "組織邊界"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_2_2",
+        "id": 11,
+        "label": "115年第二次初級 - 第二科 Q11",
+        "preview": "依據 ISO 14064-1：2018 規定，組織若採用「財務控制權法」設定組織邊界，下列 何者應納入溫室氣體盤…",
+        "match": "組織邊界"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 10,
-        "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "id": 12,
+        "label": "115年第三次初級 - 第二科 Q12",
+        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5589,21 +5895,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界"
       },
       {
         "subj": "primary_115_3_2",
         "id": 10,
         "label": "115年第三次初級 - 第二科 Q10",
-        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，…"
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "組織邊界"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5626,22 +5935,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒、逸散排放/冷媒"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 11,
-        "label": "115年第二次中級 - 第二科 Q11",
-        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "組織邊界、逸散排放/冷媒"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 10,
-        "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司…"
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界、移動燃燒"
       }
     ]
   },
@@ -5664,21 +5976,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 10,
+        "label": "115年第一次初級 - 第二科 Q10",
+        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？",
+        "match": "組織邊界"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 50,
-        "label": "115年第三次初級 - 第二科 Q50",
-        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，…"
+        "subj": "primary_115_2_2",
+        "id": 5,
+        "label": "115年第二次初級 - 第二科 Q5",
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？",
+        "match": "組織邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 11,
+        "label": "115年第二次初級 - 第二科 Q11",
+        "preview": "依據 ISO 14064-1：2018 規定，組織若採用「財務控制權法」設定組織邊界，下列 何者應納入溫室氣體盤…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5699,22 +6014,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
+        "subj": "primary_115_3_2",
+        "id": 12,
+        "label": "115年第三次初級 - 第二科 Q12",
+        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H…",
+        "match": "組織邊界"
+      },
+      {
+        "subj": "primary_115_1_2",
         "id": 10,
-        "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司…"
+        "label": "115年第一次初級 - 第二科 Q10",
+        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？",
+        "match": "組織邊界"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 11,
-        "label": "115年第二次中級 - 第二科 Q11",
-        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5736,22 +6054,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
-      },
-      {
         "subj": "primary_115_3_2",
-        "id": 50,
-        "label": "115年第三次初級 - 第二科 Q50",
-        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，…"
+        "id": 11,
+        "label": "115年第三次初級 - 第二科 Q11",
+        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範…",
+        "match": "組織邊界"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 10,
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5774,22 +6095,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界、類別1 直接排放"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界、類別1 直接排放"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 17,
-        "label": "115年第一次中級 - 第一科 Q17",
-        "preview": "在企業能源與氣候管理架構中，能源盤查與碳盤查常同時進行，但其功能定位並 不相同。下列何者最能正確…"
+        "subj": "primary_115_3_2",
+        "id": 10,
+        "label": "115年第三次初級 - 第二科 Q10",
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -5812,22 +6136,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 13,
         "label": "115年第二次初級 - 第二科 Q13",
-        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權…"
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "組織邊界、類別1 直接排放、類別3 運輸"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 10,
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界、類別1 直接排放、報告書架構"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界、類別1 直接排放"
       }
     ]
   },
@@ -5851,21 +6178,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 2,
+        "label": "115年第一次初級 - 第二科 Q2",
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "類別1 直接排放、類別2 能源間接"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_3_2",
+        "id": 18,
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "類別1 直接排放、類別2 能源間接"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界、類別1 直接排放"
       }
     ]
   },
@@ -5888,22 +6218,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "subj": "middle_115_1_2",
+        "id": 27,
+        "label": "115年第一次中級 - 第二科 Q27",
+        "preview": "在企業推動供應鏈 ESG 管理與風險盤點時，常使用供應商自我評估問卷（Self- Assessment Ques…",
+        "match": "CPPA / T-REC、再生能源/綠電、供應商/BOM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 10,
-        "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司…"
+        "subj": "middle_115_1_2",
+        "id": 42,
+        "label": "115年第一次中級 - 第二科 Q42",
+        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同的範疇三類別？",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 11,
-        "label": "115年第二次中級 - 第二科 Q11",
-        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會…"
+        "subj": "middle_115_1_2",
+        "id": 43,
+        "label": "115年第一次中級 - 第二科 Q43",
+        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 A 替換為東南亞…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -5926,22 +6259,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "subj": "middle_115_2_2",
+        "id": 11,
+        "label": "115年第二次中級 - 第二科 Q11",
+        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務…",
+        "match": "組織邊界、報告邊界、類別2 能源間接"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界、類別2 能源間接"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "id": 14,
+        "label": "115年第二次中級 - 第二科 Q14",
+        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務，但屬於合併報表…",
+        "match": "組織邊界、類別2 能源間接"
       }
     ]
   },
@@ -5967,19 +6303,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 24,
         "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "報告邊界、報告書架構"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 30,
+        "label": "115年第一次中級 - 第二科 Q30",
+        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定…",
+        "match": "組織邊界、報告邊界、報告書架構"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "id": 10,
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界、類別1 直接排放、報告書架構"
       }
     ]
   },
@@ -6005,19 +6344,20 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 19,
         "label": "115年第一次初級 - 第二科 Q19",
-        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（C…"
       },
       {
         "subj": "primary_115_2_2",
         "id": 18,
         "label": "115年第二次初級 - 第二科 Q18",
-        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（C…"
+        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（CO₂e）時，下列…"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 11,
+        "label": "115年第三次初級 - 第二科 Q11",
+        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -6039,22 +6379,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "subj": "middle_115_1_2",
+        "id": 32,
+        "label": "115年第一次中級 - 第二科 Q32",
+        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Targets Ini…",
+        "match": "類別1 直接排放、供應商/BOM"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 38,
+        "label": "115年第一次中級 - 第二科 Q38",
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…",
+        "match": "類別1 直接排放、供應商/BOM"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "id": 9,
+        "label": "115年第二次中級 - 第二科 Q9",
+        "preview": "某企業已通過科學基礎目標倡議（SBTi）v1.3 近程目標驗證：2030 年 Scope 1+Scope 2 減…",
+        "match": "類別1 直接排放、供應商/BOM"
       }
     ]
   },
@@ -6078,21 +6421,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 15,
+        "label": "115年第一次初級 - 第二科 Q15",
+        "preview": "工廠在盤查邊界內建置了太陽能發電設施，電力全數供廠內製程使用（自發自 用），未躉售給台電。關於這部分電力的排放邊…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "組織邊界"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "subj": "primary_115_2_2",
+        "id": 5,
+        "label": "115年第二次初級 - 第二科 Q5",
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？",
+        "match": "組織邊界"
       }
     ]
   },
@@ -6115,22 +6460,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 10,
-        "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司…"
+        "subj": "primary_115_3_2",
+        "id": 13,
+        "label": "115年第三次初級 - 第二科 Q13",
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "報告邊界、租賃資產"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 11,
-        "label": "115年第二次中級 - 第二科 Q11",
-        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會…"
+        "subj": "primary_115_1_2",
+        "id": 13,
+        "label": "115年第一次初級 - 第二科 Q13",
+        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客…",
+        "match": "租賃資產"
       },
       {
         "subj": "middle_115_2_2",
         "id": 44,
         "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA…",
+        "match": "租賃資產"
       }
     ]
   },
@@ -6153,22 +6501,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_1_2",
+        "id": 13,
+        "label": "115年第一次初級 - 第二科 Q13",
+        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客…",
+        "match": "租賃資產"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "subj": "primary_115_3_2",
+        "id": 13,
+        "label": "115年第三次初級 - 第二科 Q13",
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "報告邊界、租賃資產"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 10,
-        "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司…"
+        "subj": "middle_115_1_1",
+        "id": 30,
+        "label": "115年第一次中級 - 第一科 Q30",
+        "preview": "某企業有加入 RE100 倡議，但有 6 處據點為向房東租賃辦公室，電號為房東所 有，試問以此情形，可以何種方式…",
+        "match": "租賃資產"
       }
     ]
   },
@@ -6191,22 +6542,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "subj": "middle_115_1_2",
+        "id": 30,
+        "label": "115年第一次中級 - 第二科 Q30",
+        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定…",
+        "match": "組織邊界、報告邊界"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 50,
-        "label": "115年第三次初級 - 第二科 Q50",
-        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，…"
+        "subj": "middle_115_1_2",
+        "id": 42,
+        "label": "115年第一次中級 - 第二科 Q42",
+        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同的範疇三類別？",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇…"
+        "subj": "middle_115_2_2",
+        "id": 10,
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -6230,19 +6584,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 3,
         "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "ISO 14064-1、基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
         "id": 4,
         "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "ISO 14064-1、基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_2_2",
+        "id": 46,
+        "label": "115年第二次中級 - 第二科 Q46",
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "ISO 14064-1、基準年重算"
       }
     ]
   },
@@ -6266,21 +6623,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "id": 4,
+        "label": "115年第三次初級 - 第二科 Q4",
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "id": 3,
+        "label": "115年第三次初級 - 第二科 Q3",
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "基準年重算、查證與抽樣、報告書架構"
       }
     ]
   },
@@ -6303,22 +6663,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "趨勢與時間軸路徑圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "subj": "middle_115_2_1",
+        "id": 1,
+        "label": "115年第二次中級 - 第一科 Q1",
+        "preview": "某電子業廠商欲依據科學基礎減量目標倡議（SBTi）v1.3 設定 2030 年科學基礎減 量目標，其基準年（20…",
+        "match": "基準年重算、類別1 直接排放、類別2 能源間接"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "subj": "middle_115_2_1",
+        "id": 2,
+        "label": "115年第二次中級 - 第一科 Q2",
+        "preview": "某企業以 2020 年為基準年，2020 年 Scope 1 與 Scope 2 合計排放為 100,000 公…",
+        "match": "基準年重算、類別1 直接排放、類別2 能源間接"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_1_2",
+        "id": 32,
+        "label": "115年第一次中級 - 第二科 Q32",
+        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Targets Ini…",
+        "match": "基準年重算、類別1 直接排放、類別2 能源間接"
       }
     ]
   },
@@ -6342,21 +6705,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "id": 4,
+        "label": "115年第三次初級 - 第二科 Q4",
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "id": 3,
+        "label": "115年第三次初級 - 第二科 Q3",
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_3_2",
+        "id": 26,
+        "label": "115年第三次初級 - 第二科 Q26",
+        "preview": "某企業年度盤查報告中，說明「本年度因出售廠區部分設備，導致部分排放源停 止使用，排放量較基準年下降」。下列何者為…",
+        "match": "基準年重算、五大盤查原則"
       }
     ]
   },
@@ -6382,19 +6748,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 3,
         "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
         "id": 4,
         "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "基準年重算、查證與抽樣、報告書架構"
       }
     ]
   },
@@ -6419,19 +6788,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 3,
         "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
         "id": 4,
         "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_2_1",
+        "id": 1,
+        "label": "115年第二次中級 - 第一科 Q1",
+        "preview": "某電子業廠商欲依據科學基礎減量目標倡議（SBTi）v1.3 設定 2030 年科學基礎減 量目標，其基準年（20…",
+        "match": "基準年重算"
       }
     ]
   },
@@ -6456,19 +6828,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 3,
         "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
         "id": 4,
         "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_2_1",
+        "id": 2,
+        "label": "115年第二次中級 - 第一科 Q2",
+        "preview": "某企業以 2020 年為基準年，2020 年 Scope 1 與 Scope 2 合計排放為 100,000 公…",
+        "match": "基準年重算"
       }
     ]
   },
@@ -6494,19 +6869,21 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 3,
         "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
         "id": 4,
         "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_1_2",
+        "id": 37,
+        "label": "115年第一次中級 - 第二科 Q37",
+        "preview": "負排放（Negative Emissions Technologies, NETs）於技術可行性與環境風險仍需審…"
       }
     ]
   },
@@ -6531,19 +6908,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 3,
         "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
         "id": 4,
         "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_2_2",
+        "id": 46,
+        "label": "115年第二次中級 - 第二科 Q46",
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "基準年重算"
       }
     ]
   },
@@ -6566,22 +6946,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "subj": "middle_115_1_2",
+        "id": 30,
+        "label": "115年第一次中級 - 第二科 Q30",
+        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定…",
+        "match": "組織邊界、基準年重算"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 44,
+        "label": "115年第一次中級 - 第一科 Q44",
+        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 年之年度允許排放…",
+        "match": "基準年重算"
       },
       {
         "subj": "primary_115_3_2",
         "id": 4,
         "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       }
     ]
   },
@@ -6605,21 +6988,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
+        "id": 4,
+        "label": "115年第三次初級 - 第二科 Q4",
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
+      },
+      {
+        "subj": "middle_115_1_2",
         "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "label": "115年第一次中級 - 第二科 Q3",
+        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單…",
+        "match": "基準年重算"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "id": 3,
+        "label": "115年第三次初級 - 第二科 Q3",
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       }
     ]
   },
@@ -6643,21 +7029,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "id": 4,
+        "label": "115年第三次初級 - 第二科 Q4",
+        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？",
+        "match": "基準年重算、查證與抽樣"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "id": 13,
+        "label": "115年第三次初級 - 第二科 Q13",
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "基準年重算、實質性門檻"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_1_2",
+        "id": 20,
+        "label": "115年第一次中級 - 第二科 Q20",
+        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiative, SBTi）…",
+        "match": "基準年重算"
       }
     ]
   },
@@ -6678,22 +7067,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "ISO 14064-1、活動數據"
       },
       {
         "subj": "primary_115_2_2",
         "id": 4,
         "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "ISO 14064-1、活動數據"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "ISO 14064-1、活動數據"
       }
     ]
   },
@@ -6716,22 +7108,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為…"
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 …"
+        "subj": "primary_115_2_2",
+        "id": 4,
+        "label": "115年第二次初級 - 第二科 Q4",
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       }
     ]
   },
@@ -6754,22 +7149,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 32,
-        "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據、供應商/BOM"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 38,
-        "label": "115年第一次中級 - 第二科 Q38",
-        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questi…"
+        "subj": "primary_115_2_2",
+        "id": 6,
+        "label": "115年第二次初級 - 第二科 Q6",
+        "preview": "在組織推動溫室氣體盤查的實務流程中，通常首先由高階主管指派盤查推動小 組，而非直接由工程師進行排放量計算，其主要…",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 20,
-        "label": "115年第一次中級 - 第二科 Q20",
-        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiativ…"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "活動數據"
       }
     ]
   },
@@ -6793,21 +7191,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 13,
-        "label": "115年第二次初級 - 第二科 Q13",
-        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權…"
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "活動數據、運輸距離"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 2,
+        "label": "115年第一次中級 - 第一科 Q2",
+        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope …",
+        "match": "類別2 能源間接"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "id": 17,
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       }
     ]
   },
@@ -6830,22 +7231,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "subj": "primary_115_2_2",
+        "id": 17,
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       }
     ]
   },
@@ -6868,22 +7272,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "primary_115_3_2",
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -6906,22 +7313,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "邊界與組織架構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "活動數據、運輸距離"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_2_2",
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 14,
-        "label": "115年第二次中級 - 第二科 Q14",
-        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務…"
+        "subj": "primary_115_2_2",
+        "id": 4,
+        "label": "115年第二次初級 - 第二科 Q4",
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       }
     ]
   },
@@ -6945,21 +7355,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 20,
+        "label": "115年第一次初級 - 第二科 Q20",
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "固定燃燒、低位熱值"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 15,
+        "label": "115年第二次中級 - 第一科 Q15",
+        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導…",
+        "match": "固定燃燒"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 20,
-        "label": "115年第一次初級 - 第二科 Q20",
-        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "id": 16,
+        "label": "115年第一次初級 - 第二科 Q16",
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "固定燃燒"
       }
     ]
   },
@@ -6981,22 +7394,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "subj": "primary_115_1_2",
+        "id": 41,
+        "label": "115年第一次初級 - 第二科 Q41",
+        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資…",
+        "match": "移動燃燒"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "移動燃燒"
       }
     ]
   },
@@ -7018,22 +7434,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "subj": "primary_115_1_2",
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "工業製程排放"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "subj": "primary_115_3_2",
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "工業製程排放"
       }
     ]
   },
@@ -7055,22 +7474,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "活動數據"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 2,
         "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       }
     ]
   },
@@ -7095,19 +7517,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 9,
         "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "middle_115_2_1",
+        "id": 34,
+        "label": "115年第二次中級 - 第一科 Q34",
+        "preview": "某區域教學醫院規劃推動節能改善計畫。經盤查發現，全年用電主要來自空調系 統（45%）、醫療設備（25%）、照明系…",
+        "match": "逸散排放/冷媒"
       },
       {
         "subj": "primary_115_3_2",
         "id": 20,
         "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -7131,21 +7556,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
-      },
-      {
-        "subj": "primary_115_2_2",
         "id": 4,
         "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       },
       {
         "subj": "primary_115_2_2",
         "id": 17,
         "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "活動數據"
       }
     ]
   },
@@ -7169,19 +7597,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 16,
         "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "化糞池/廢水"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "化糞池/廢水、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
+        "id": 12,
+        "label": "115年第二次初級 - 第二科 Q12",
+        "preview": "某工業園區同一地址內，同時登記有「甲公司」與「乙公司」兩家不同工廠登記 證。甲公司進行環境部列管事業溫室氣體盤查…",
+        "match": "化糞池/廢水"
       }
     ]
   },
@@ -7207,19 +7638,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_2",
         "id": 34,
         "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "運輸距離"
       },
       {
         "subj": "middle_115_2_2",
         "id": 46,
         "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "運輸距離"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "運輸距離、供應商/BOM"
       }
     ]
   },
@@ -7243,21 +7677,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "id": 17,
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
       },
       {
         "subj": "primary_115_2_2",
         "id": 4,
         "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       }
     ]
   },
@@ -7280,22 +7717,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化對照表",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "活動數據"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "活動數據"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 2,
         "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       }
     ]
   },
@@ -7318,21 +7758,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "活動數據"
       },
       {
         "subj": "primary_115_2_2",
         "id": 17,
         "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       }
     ]
   },
@@ -7358,19 +7801,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_2",
         "id": 34,
         "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "運輸距離"
       },
       {
         "subj": "middle_115_2_2",
         "id": 46,
         "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "運輸距離"
       },
       {
         "subj": "primary_115_1_2",
         "id": 3,
         "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "運輸距離"
       }
     ]
   },
@@ -7393,21 +7839,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "類別4 使用產品、活動數據、廢棄物/焚化"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "盤查表單/匯入表"
       },
       {
         "subj": "primary_115_2_2",
         "id": 17,
         "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       }
     ]
   },
@@ -7428,22 +7877,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "核心概念結構圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 2,
         "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       },
       {
         "subj": "primary_115_2_2",
         "id": 4,
         "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       }
     ]
   },
@@ -7465,22 +7917,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導覽架構圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 2,
         "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 17,
-        "label": "115年第二次初級 - 第二科 Q17",
-        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活…"
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       }
     ]
   },
@@ -7503,22 +7957,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "單元二封面與上下午雙軸學習架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "primary_115_3_1",
+        "id": 30,
+        "label": "115年第三次初級 - 第一科 Q30",
+        "preview": "根據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規範，…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "primary_115_3_2",
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -7540,22 +7997,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "上下午雙時段議程路徑圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_3_2",
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "排放係數、報告書架構"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "排放係數、報告書架構"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "middle_115_1_2",
+        "id": 19,
+        "label": "115年第一次中級 - 第二科 Q19",
+        "preview": "某跨國企業同時編製永續報告書，並依國際資本市場要求揭露投資人導向之永續 資訊。企業希望達成以下三項目的： （1）…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -7577,21 +8037,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "id": 27,
+        "label": "115年第一次初級 - 第二科 Q27",
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "排放係數、GWP/AR版本、報告書架構"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "排放係數、GWP/AR版本、活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "primary_115_2_2",
+        "id": 19,
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "排放係數、GWP/AR版本"
       }
     ]
   },
@@ -7613,22 +8076,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_3_2",
+        "id": 50,
+        "label": "115年第三次初級 - 第二科 Q50",
+        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有…",
+        "match": "報告書架構"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "primary_115_2_2",
+        "id": 21,
+        "label": "115年第二次初級 - 第二科 Q21",
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -7650,21 +8116,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
+        "id": 34,
+        "label": "115年第一次初級 - 第二科 Q34",
+        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？",
+        "match": "ISO 14064-1、排放係數"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "ISO 14064-1、排放係數"
+      },
+      {
+        "subj": "primary_115_1_2",
         "id": 8,
         "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "ISO 14064-1、排放係數"
       }
     ]
   },
@@ -7686,22 +8155,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "primary_115_3_2",
+        "id": 18,
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "ISO 14064-1、類別1 直接排放、類別2 能源間接"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生…"
+        "id": 2,
+        "label": "115年第一次初級 - 第二科 Q2",
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "ISO 14064-1、類別1 直接排放、類別2 能源間接"
       },
       {
         "subj": "middle_115_1_2",
         "id": 2,
         "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,00…",
+        "match": "ISO 14064-1、類別1 直接排放"
       }
     ]
   },
@@ -7724,21 +8196,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "盤查表單/匯入表"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 26,
+        "label": "115年第二次初級 - 第二科 Q26",
+        "preview": "關於 ISO 14064-1：2018 規定之溫室氣體盤查報告內容，下列何者係用以界定應盤 查之排放？"
       }
     ]
   },
@@ -7760,22 +8233,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "類別1 直接排放、固定燃燒、移動燃燒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "primary_115_1_2",
+        "id": 40,
+        "label": "115年第一次初級 - 第二科 Q40",
+        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？",
+        "match": "類別1 直接排放、固定燃燒"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴…"
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -7797,22 +8273,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_1_2",
+        "id": 17,
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數、低位熱值"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_1_2",
+        "id": 34,
+        "label": "115年第一次初級 - 第二科 Q34",
+        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？",
+        "match": "排放係數、低位熱值"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_2_2",
+        "id": 15,
+        "label": "115年第二次初級 - 第二科 Q15",
+        "preview": "某公司 2 位員工出差拜訪客戶。員工甲騎乘機車 4 公里至捷運站，員工乙駕駛自用 車 4 公里至同一捷運站；兩人…",
+        "match": "排放係數"
       }
     ]
   },
@@ -7838,19 +8317,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 16,
         "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…",
+        "match": "排放係數、質量平衡法"
       },
       {
         "subj": "primary_115_3_2",
         "id": 46,
         "label": "115年第三次初級 - 第二科 Q46",
-        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查…"
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "質量平衡法"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_3_2",
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "排放係數"
       }
     ]
   },
@@ -7875,19 +8357,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_2",
         "id": 25,
         "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、盤查表單/匯入表"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_2_2",
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_1_2",
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14067、排放係數"
       }
     ]
   },
@@ -7909,22 +8394,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "GWP/AR版本"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 20,
         "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "GWP/AR版本"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "primary_115_2_2",
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "GWP/AR版本"
       }
     ]
   },
@@ -7946,22 +8434,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "GWP/AR版本"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 20,
         "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 19,
-        "label": "115年第二次初級 - 第二科 Q19",
-        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？"
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
         "id": 9,
         "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "GWP/AR版本"
       }
     ]
   },
@@ -7983,21 +8474,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "id": 2,
+        "label": "115年第一次初級 - 第二科 Q2",
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "ISO 14064-1、類別1 直接排放、類別2 能源間接"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "ISO 14064-1、類別1 直接排放、工業製程排放"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "primary_115_3_2",
+        "id": 7,
+        "label": "115年第三次初級 - 第二科 Q7",
+        "preview": "依據 ISO 14064-1：2018，B 公司向鄰近的 C 公司購買由天然氣鍋爐產生的蒸氣供 製程使用，請問此…",
+        "match": "ISO 14064-1、類別2 能源間接、固定燃燒"
       }
     ]
   },
@@ -8019,22 +8513,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 40,
-        "label": "115年第一次初級 - 第二科 Q40",
-        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？"
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_3_2",
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 42,
-        "label": "115年第一次中級 - 第二科 Q42",
-        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同…"
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -8056,22 +8553,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "primary_115_1_2",
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "primary_115_3_2",
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "工業製程排放"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "工業製程排放"
       }
     ]
   },
@@ -8094,21 +8593,21 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "middle_115_1_1",
+        "id": 26,
+        "label": "115年第一次中級 - 第一科 Q26",
+        "preview": "某企業為提升再生能源使用比例，評估導入水力發電相關方案。在進行技術與商 業可行性評估時，下列何者對水力發電類型之…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "middle_115_1_1",
+        "id": 22,
+        "label": "115年第一次中級 - 第一科 Q22",
+        "preview": "量測與驗證（Measurement & Verification, M&V）是 ESCO 合約中用以認定節能績 …"
       }
     ]
   },
@@ -8131,21 +8630,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "id": 40,
+        "label": "115年第一次初級 - 第二科 Q40",
+        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？",
+        "match": "固定燃燒"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "固定燃燒"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 34,
-        "label": "115年第一次初級 - 第二科 Q34",
-        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 19,
-        "label": "115年第二次初級 - 第二科 Q19",
-        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？"
+        "id": 16,
+        "label": "115年第一次初級 - 第二科 Q16",
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "固定燃燒、排放係數"
       }
     ]
   },
@@ -8167,22 +8669,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 40,
-        "label": "115年第一次初級 - 第二科 Q40",
-        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？"
+        "subj": "primary_115_3_2",
+        "id": 19,
+        "label": "115年第三次初級 - 第二科 Q19",
+        "preview": "某工廠全年柴油採購量為 12,000 L，年初庫存為 800 L，年底庫存為 1,100 L。若 以「採購量＋年…"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "id": 47,
+        "label": "115年第一次中級 - 第二科 Q47",
+        "preview": "若企業投入水循環系統與負責任原料採購，下列哪一項最符合 TNFD 所定義的 「自然相關機會」？"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差…"
+        "id": 41,
+        "label": "115年第一次初級 - 第二科 Q41",
+        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資…"
       }
     ]
   },
@@ -8204,22 +8706,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "middle_115_2_2",
+        "id": 45,
+        "label": "115年第二次中級 - 第二科 Q45",
+        "preview": "C-Corp 欲向科學基礎目標倡議（SBTi）提交 1.5°C 近期目標審查。鑑於其 Scope 3 中，來自 …"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "id": 39,
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "primary_115_3_2",
+        "id": 29,
+        "label": "115年第三次初級 - 第二科 Q29",
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…"
       }
     ]
   },
@@ -8242,21 +8744,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 19,
-        "label": "115年第二次初級 - 第二科 Q19",
-        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？"
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "移動燃燒、排放係數"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 41,
+        "label": "115年第一次初級 - 第二科 Q41",
+        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資…",
+        "match": "移動燃燒"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -8278,22 +8783,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "middle_115_2_2",
+        "id": 45,
+        "label": "115年第二次中級 - 第二科 Q45",
+        "preview": "C-Corp 欲向科學基礎目標倡議（SBTi）提交 1.5°C 近期目標審查。鑑於其 Scope 3 中，來自 …"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…"
       }
     ]
   },
@@ -8316,21 +8821,21 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 7,
+        "label": "115年第二次中級 - 第二科 Q7",
+        "preview": "某企業同時依循 GRI Standards 與 IFRS S1／S2 編製永續報告。經評估發現，某項 供應鏈人權…"
+      },
+      {
+        "subj": "middle_115_2_2",
         "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "label": "115年第二次中級 - 第二科 Q8",
+        "preview": "某化工企業於海外子公司發生廢水洩漏事件，造成當地河川污染。經評估： ＊當年度罰款金額僅占營收 0.02%。 ＊尚…"
       }
     ]
   },
@@ -8352,22 +8857,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_3_2",
         "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "工業製程排放、排放係數"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "工業製程排放"
       },
       {
         "subj": "primary_115_3_2",
         "id": 16,
         "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與…"
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…",
+        "match": "排放係數、質量平衡法、直接監測法"
       }
     ]
   },
@@ -8392,19 +8900,20 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 7,
         "label": "115年第一次初級 - 第二科 Q7",
-        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Categ…"
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "工業製程排放"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與…"
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…"
       }
     ]
   },
@@ -8426,22 +8935,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
         "subj": "primary_115_1_2",
         "id": 9,
         "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "逸散排放/冷媒"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 34,
+        "label": "115年第二次中級 - 第一科 Q34",
+        "preview": "某區域教學醫院規劃推動節能改善計畫。經盤查發現，全年用電主要來自空調系 統（45%）、醫療設備（25%）、照明系…",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -8466,19 +8978,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 24,
         "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒、逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "middle_115_2_1",
+        "id": 7,
+        "label": "115年第二次中級 - 第一科 Q7",
+        "preview": "某商業大樓採用冰水主機系統，原設計為定流量一次幫浦系統（Constant Primary Flow, CPF）。…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 13,
-        "label": "115年第二次初級 - 第二科 Q13",
-        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權…"
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "移動燃燒"
       }
     ]
   },
@@ -8500,22 +9015,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
-      },
-      {
         "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 39,
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 17,
+        "label": "115年第二次中級 - 第一科 Q17",
+        "preview": "某科技園區導入虛擬電廠（Virtual Power Plant, VPP）系統，包含： ＊太陽能：3 MW。 ＊…",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -8537,22 +9053,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "middle_115_2_1",
+        "id": 34,
+        "label": "115年第二次中級 - 第一科 Q34",
+        "preview": "某區域教學醫院規劃推動節能改善計畫。經盤查發現，全年用電主要來自空調系 統（45%）、醫療設備（25%）、照明系…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "middle_115_1_1",
+        "id": 45,
+        "label": "115年第一次中級 - 第一科 Q45",
+        "preview": "公司要用「CPP（影子碳價版本）」呈現本案回收年限。下列何項計算邏輯最符合 稽核準則？",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "subj": "middle_115_2_1",
+        "id": 7,
+        "label": "115年第二次中級 - 第一科 Q7",
+        "preview": "某商業大樓採用冰水主機系統，原設計為定流量一次幫浦系統（Constant Primary Flow, CPF）。…",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -8574,22 +9093,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 13,
-        "label": "115年第二次初級 - 第二科 Q13",
-        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權…"
+        "subj": "middle_115_2_2",
+        "id": 45,
+        "label": "115年第二次中級 - 第二科 Q45",
+        "preview": "C-Corp 欲向科學基礎目標倡議（SBTi）提交 1.5°C 近期目標審查。鑑於其 Scope 3 中，來自 …"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "primary_115_3_2",
+        "id": 29,
+        "label": "115年第三次初級 - 第二科 Q29",
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？"
       }
     ]
   },
@@ -8610,22 +9129,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "middle_115_1_1",
+        "id": 34,
+        "label": "115年第一次中級 - 第一科 Q34",
+        "preview": "在進行公用設施節能分析框架的「技術方案評估」時，針對空調水側系統，下列 哪些是有效的節能手段？（複選）",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "middle_115_1_1",
+        "id": 8,
+        "label": "115年第一次中級 - 第一科 Q8",
+        "preview": "在評估中央冷凍空調系統（Heating, Ventilation, and Air Conditioning, …",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，…"
+        "subj": "middle_115_2_2",
+        "id": 33,
+        "label": "115年第二次中級 - 第二科 Q33",
+        "preview": "某金融控股公司規劃建置永續數據中台，希望將投融資碳排資料整合至永續揭 露、財務風險分析及科學基礎減量目標管理流程…"
       }
     ]
   },
@@ -8647,22 +9168,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，…"
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…"
       }
     ]
   },
@@ -8687,19 +9208,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 16,
         "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "化糞池/廢水"
       },
       {
         "subj": "primary_115_2_2",
         "id": 13,
         "label": "115年第二次初級 - 第二科 Q13",
-        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權…"
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "逸散排放/冷媒、化糞池/廢水"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "id": 12,
+        "label": "115年第二次初級 - 第二科 Q12",
+        "preview": "某工業園區同一地址內，同時登記有「甲公司」與「乙公司」兩家不同工廠登記 證。甲公司進行環境部列管事業溫室氣體盤查…",
+        "match": "化糞池/廢水"
       }
     ]
   },
@@ -8721,22 +9245,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_2_2",
+        "id": 12,
+        "label": "115年第二次初級 - 第二科 Q12",
+        "preview": "某工業園區同一地址內，同時登記有「甲公司」與「乙公司」兩家不同工廠登記 證。甲公司進行環境部列管事業溫室氣體盤查…",
+        "match": "化糞池/廢水"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "id": 19,
+        "label": "115年第一次中級 - 第二科 Q19",
+        "preview": "某跨國企業同時編製永續報告書，並依國際資本市場要求揭露投資人導向之永續 資訊。企業希望達成以下三項目的： （1）…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_3_2",
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…"
       }
     ]
   },
@@ -8761,19 +9286,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 15,
         "label": "115年第三次初級 - 第二科 Q15",
-        "preview": "某企業欲計算其 Scope 2（外購電力）排放。若該企業已購買再生能源憑證 （Renewable…"
+        "preview": "某企業欲計算其 Scope 2（外購電力）排放。若該企業已購買再生能源憑證 （Renewable Energy …",
+        "match": "類別2 能源間接"
       },
       {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_1_2",
         "id": 23,
-        "label": "115年第一次初級 - 第二科 Q23",
-        "preview": "關於事業購買再生能源電力，若該筆電力之排放係數以 0 計算，則下列敘述何者 正確？"
+        "label": "115年第一次中級 - 第二科 Q23",
+        "preview": "企業在導入內部碳定價（Internal Carbon Pricing, ICP）時，希望透過制度設計對範 疇一與…",
+        "match": "類別2 能源間接"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 萬千瓦時（k…"
+        "id": 2,
+        "label": "115年第一次中級 - 第一科 Q2",
+        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope …",
+        "match": "類別2 能源間接"
       }
     ]
   },
@@ -8796,22 +9324,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "primary_115_3_2",
+        "id": 15,
+        "label": "115年第三次初級 - 第二科 Q15",
+        "preview": "某企業欲計算其 Scope 2（外購電力）排放。若該企業已購買再生能源憑證 （Renewable Energy …",
+        "match": "類別2 能源間接"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_3_2",
         "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "類別2 能源間接、排放係數"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 2,
+        "label": "115年第一次初級 - 第二科 Q2",
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "類別2 能源間接"
       }
     ]
   },
@@ -8834,21 +9365,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 3,
+        "label": "115年第一次初級 - 第二科 Q3",
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "運輸距離"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "id": 34,
+        "label": "115年第一次中級 - 第二科 Q34",
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "運輸距離"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 43,
-        "label": "115年第二次初級 - 第二科 Q43",
-        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數…"
+        "subj": "primary_115_3_1",
+        "id": 36,
+        "label": "115年第三次初級 - 第一科 Q36",
+        "preview": "關於建築部門淨零轉型之階段性里程碑，2030 年公有新建建築物應達成下列何種 目標？",
+        "match": "運輸距離"
       }
     ]
   },
@@ -8870,22 +9404,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
-      },
-      {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流…"
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "排放係數、分配原則"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 28,
-        "label": "115年第三次初級 - 第二科 Q28",
-        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？"
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "分配原則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 33,
+        "label": "115年第三次初級 - 第二科 Q33",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "分配原則"
       }
     ]
   },
@@ -8907,22 +9444,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
-      },
-      {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "id": 34,
+        "label": "115年第一次中級 - 第二科 Q34",
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "運輸距離"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 43,
-        "label": "115年第二次初級 - 第二科 Q43",
-        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數…"
+        "subj": "primary_115_3_1",
+        "id": 20,
+        "label": "115年第三次初級 - 第一科 Q20",
+        "preview": "依據科學基礎減量目標倡議（Science Based Targets initiative, SBTi）的企業目…"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 7,
+        "label": "115年第三次初級 - 第二科 Q7",
+        "preview": "依據 ISO 14064-1：2018，B 公司向鄰近的 C 公司購買由天然氣鍋爐產生的蒸氣供 製程使用，請問此…"
       }
     ]
   },
@@ -8944,22 +9482,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_2_2",
+        "id": 15,
+        "label": "115年第二次初級 - 第二科 Q15",
+        "preview": "某公司 2 位員工出差拜訪客戶。員工甲騎乘機車 4 公里至捷運站，員工乙駕駛自用 車 4 公里至同一捷運站；兩人…"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 42,
-        "label": "115年第一次中級 - 第二科 Q42",
-        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同…"
+        "id": 9,
+        "label": "115年第一次中級 - 第二科 Q9",
+        "preview": "某碳捕獲、利用與封存(Carbon Capture Utilisation and Storage, CCUS）…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "primary_115_1_2",
+        "id": 11,
+        "label": "115年第一次初級 - 第二科 Q11",
+        "preview": "若 A 公司與 B 公司共同持有一項合資事業，各占 50%，依照環境部要求進行申 報，A 公司具有營運控制權，則…"
       }
     ]
   },
@@ -8981,22 +9519,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流…"
+        "subj": "middle_115_2_2",
+        "id": 46,
+        "label": "115年第二次中級 - 第二科 Q46",
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "運輸距離"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 28,
-        "label": "115年第三次初級 - 第二科 Q28",
-        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？"
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "運輸距離"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_1_2",
+        "id": 3,
+        "label": "115年第一次初級 - 第二科 Q3",
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "運輸距離"
       }
     ]
   },
@@ -9018,22 +9559,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_1_2",
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 42,
-        "label": "115年第一次中級 - 第二科 Q42",
-        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同…"
+        "subj": "middle_115_1_1",
+        "id": 22,
+        "label": "115年第一次中級 - 第一科 Q22",
+        "preview": "量測與驗證（Measurement & Verification, M&V）是 ESCO 合約中用以認定節能績 …"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "primary_115_3_2",
+        "id": 50,
+        "label": "115年第三次初級 - 第二科 Q50",
+        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有…"
       }
     ]
   },
@@ -9056,21 +9597,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 29,
-        "label": "115年第二次初級 - 第二科 Q29",
-        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product,…"
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "primary_115_1_2",
+        "id": 13,
+        "label": "115年第一次初級 - 第二科 Q13",
+        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客…",
+        "match": "租賃資產"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "middle_115_2_2",
+        "id": 44,
+        "label": "115年第二次中級 - 第二科 Q44",
+        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA…",
+        "match": "租賃資產"
       }
     ]
   },
@@ -9093,21 +9636,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 17,
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_1_2",
+        "id": 34,
+        "label": "115年第一次初級 - 第二科 Q34",
+        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？",
+        "match": "排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_2_2",
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "排放係數"
       }
     ]
   },
@@ -9132,19 +9678,21 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 18,
         "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴…"
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "類別2 能源間接、排放係數"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "id": 8,
+        "label": "115年第一次中級 - 第二科 Q8",
+        "preview": "某工廠汰換舊冰水主機為高效率冰水主機，舊冰水主機設備功率為 190kW、基準 年運轉 2,128 小時、電力排碳…"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 29,
-        "label": "115年第二次初級 - 第二科 Q29",
-        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product,…"
+        "subj": "middle_115_2_1",
+        "id": 31,
+        "label": "115年第二次中級 - 第一科 Q31",
+        "preview": "顧問協助某電子組裝廠進行碳排熱區（Hotspot）辨識時，發現該廠 Scope 2（電 力）排放占總排放量約 9…",
+        "match": "類別2 能源間接"
       }
     ]
   },
@@ -9166,22 +9714,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 13,
-        "label": "115年第一次中級 - 第二科 Q13",
-        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先…"
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_3_1",
+        "id": 20,
+        "label": "115年第三次初級 - 第一科 Q20",
+        "preview": "依據科學基礎減量目標倡議（Science Based Targets initiative, SBTi）的企業目…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 44,
-        "label": "115年第一次中級 - 第二科 Q44",
-        "preview": "面對供應商 B 導入後可能導致 GHG Protocol 範疇三排放量顯著增加，該半導體廠 若欲…"
+        "subj": "primary_115_3_2",
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -9204,21 +9754,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、生命週期評估 LCA、碳標籤/減碳標籤"
       },
       {
         "subj": "middle_115_1_2",
         "id": 25,
         "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、五大盤查原則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 43,
-        "label": "115年第二次初級 - 第二科 Q43",
-        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數…"
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、排放係數、生命週期評估 LCA"
       }
     ]
   },
@@ -9239,22 +9792,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 29,
-        "label": "115年第二次初級 - 第二科 Q29",
-        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product,…"
+        "subj": "primary_115_1_1",
+        "id": 25,
+        "label": "115年第一次初級 - 第一科 Q25",
+        "preview": "某中型紡織製造商員工人數為 400 人，決定透過 SBTi 快速路徑（SME Route）設 定目標。該公司總排…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "middle_115_2_2",
+        "id": 8,
+        "label": "115年第二次中級 - 第二科 Q8",
+        "preview": "某化工企業於海外子公司發生廢水洩漏事件，造成當地河川污染。經評估： ＊當年度罰款金額僅占營收 0.02%。 ＊尚…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_3_2",
+        "id": 25,
+        "label": "115年第三次初級 - 第二科 Q25",
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？"
       }
     ]
   },
@@ -9276,22 +9829,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "middle_115_2_2",
+        "id": 45,
+        "label": "115年第二次中級 - 第二科 Q45",
+        "preview": "C-Corp 欲向科學基礎目標倡議（SBTi）提交 1.5°C 近期目標審查。鑑於其 Scope 3 中，來自 …",
+        "match": "類別5-6 下游"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "middle_115_2_2",
+        "id": 47,
+        "label": "115年第二次中級 - 第二科 Q47",
+        "preview": "因應科學基礎目標倡議（SBTi）1.5°C 減碳路徑，C-Corp 董事會正評估一項重大 商業轉型：預計在 5 …",
+        "match": "類別5-6 下游"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "middle_115_2_2",
+        "id": 28,
+        "label": "115年第二次中級 - 第二科 Q28",
+        "preview": "企業在進行 Scope 3 上游供應鏈氣候風險評估時，必須精確區分「實體氣候風險 （Physical Clima…",
+        "match": "類別5-6 下游"
       }
     ]
   },
@@ -9313,22 +9869,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_1",
-        "id": 49,
-        "label": "115年第二次初級 - 第一科 Q49",
-        "preview": "某電子商務公司擬針對其「快遞服務」宣告碳中和。根據 ISO 14068-1，關於其邊 界設定，下…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 28,
         "label": "115年第三次初級 - 第二科 Q28",
-        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？"
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "生命週期評估 LCA、系統邊界、運輸距離"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "生命週期評估 LCA、系統邊界、運輸距離"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "生命週期評估 LCA、系統邊界、運輸距離"
       }
     ]
   },
@@ -9351,21 +9910,21 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 39,
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_3_2",
+        "id": 29,
+        "label": "115年第三次初級 - 第二科 Q29",
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
       }
     ]
   },
@@ -9387,22 +9946,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "middle_115_2_2",
+        "id": 48,
+        "label": "115年第二次中級 - 第二科 Q48",
+        "preview": "甲公司經盤查後得出上述排放數據。依據科學基礎減量目標倡議（SBTi）v1.3 之 企業近程目標標準 v5.3（C…",
+        "match": "類別5-6 下游"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "middle_115_2_2",
+        "id": 45,
+        "label": "115年第二次中級 - 第二科 Q45",
+        "preview": "C-Corp 欲向科學基礎目標倡議（SBTi）提交 1.5°C 近期目標審查。鑑於其 Scope 3 中，來自 …",
+        "match": "類別5-6 下游"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "subj": "middle_115_2_2",
+        "id": 47,
+        "label": "115年第二次中級 - 第二科 Q47",
+        "preview": "因應科學基礎目標倡議（SBTi）1.5°C 減碳路徑，C-Corp 董事會正評估一項重大 商業轉型：預計在 5 …",
+        "match": "類別5-6 下游"
       }
     ]
   },
@@ -9424,22 +9986,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "middle_115_2_1",
+        "id": 26,
+        "label": "115年第二次中級 - 第一科 Q26",
+        "preview": "企業欲於其場所設置再生能源發電設備，採取自發自用模式，下列注意事項何者 不正確？"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "primary_115_2_2",
+        "id": 26,
+        "label": "115年第二次初級 - 第二科 Q26",
+        "preview": "關於 ISO 14064-1：2018 規定之溫室氣體盤查報告內容，下列何者係用以界定應盤 查之排放？"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "middle_115_2_2",
+        "id": 12,
+        "label": "115年第二次中級 - 第二科 Q12",
+        "preview": "某大型金融控股集團同時承諾導入碳會計金融合作夥伴關係（PCAF）、科學基礎 目標倡議（SBTi）、氣候相關財務揭…"
       }
     ]
   },
@@ -9461,22 +10023,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 18,
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "類別1 直接排放、類別2 能源間接、移動燃燒"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "類別2 能源間接、移動燃燒、排放係數"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 13,
-        "label": "115年第二次中級 - 第二科 Q13",
-        "preview": "乙食品加工廠（非 Forest, Land, and Agriculture 企業）為達成科學基…"
+        "id": 14,
+        "label": "115年第二次初級 - 第二科 Q14",
+        "preview": "根據溫室氣體盤查指引，若百貨公司或鐵路車站之盤查邊界內設有進駐餐廳或商 店，且該進駐單位未辦理獨立商業登記時，下…",
+        "match": "類別1 直接排放"
       }
     ]
   },
@@ -9497,22 +10062,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "CBAM 量化章節導引圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_3_1",
+        "id": 29,
+        "label": "115年第三次初級 - 第一科 Q29",
+        "preview": "某企業申請歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_2_1",
+        "id": 30,
+        "label": "115年第二次初級 - 第一科 Q30",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）排放量…",
+        "match": "ISO 14064-1、CBAM"
       },
       {
         "subj": "middle_115_2_2",
         "id": 25,
         "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
-      },
-      {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？",
+        "match": "CBAM"
       }
     ]
   },
@@ -9534,22 +10102,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "CBAM 範疇 vs 非 CBAM 範疇邊界圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_1",
-        "id": 31,
-        "label": "115年第二次初級 - 第一科 Q31",
-        "preview": "依據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, …"
-      },
-      {
-        "subj": "primary_115_3_1",
-        "id": 19,
-        "label": "115年第三次初級 - 第一科 Q19",
-        "preview": "下列何者最能說明電力部門去碳化對其他部門的影響？"
+        "subj": "middle_115_2_1",
+        "id": 50,
+        "label": "115年第二次中級 - 第一科 Q50",
+        "preview": "承上題，透過實施減碳計畫，已知明年 Scope 1 排放約可減少 5.1%，Scope 2 排放 約可減少 12…",
+        "match": "類別1 直接排放、類別2 能源間接"
       },
       {
         "subj": "primary_115_3_1",
         "id": 31,
         "label": "115年第三次初級 - 第一科 Q31",
-        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, …"
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）商品生…",
+        "match": "CBAM、類別1 直接排放、運輸距離"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 29,
+        "label": "115年第二次中級 - 第二科 Q29",
+        "preview": "某水泥製造業 2024 年經第三方查驗之 Scope 1 與 Scope 2 合併排放量高達 600,000tC…",
+        "match": "類別1 直接排放、類別2 能源間接"
       }
     ]
   },
@@ -9571,22 +10142,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "CBAM 六大監測計算原則清單",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_3_1",
+        "id": 32,
+        "label": "115年第三次初級 - 第一科 Q32",
+        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBA…",
+        "match": "CBAM、類別1 直接排放"
       },
       {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 31,
+        "label": "115年第二次初級 - 第一科 Q31",
+        "preview": "依據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規定，…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_2_1",
+        "id": 32,
+        "label": "115年第二次初級 - 第一科 Q32",
+        "preview": "某鋼鐵產品出口至歐盟，生產過程使用外部供應之電力與蒸汽。關於歐盟碳邊境 調整機制（Carbon Border A…",
+        "match": "CBAM、類別1 直接排放"
       }
     ]
   },
@@ -9608,22 +10182,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "CBAM 計算四步驟流程與單位規範",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
+        "subj": "primary_115_2_1",
+        "id": 32,
+        "label": "115年第二次初級 - 第一科 Q32",
+        "preview": "某鋼鐵產品出口至歐盟，生產過程使用外部供應之電力與蒸汽。關於歐盟碳邊境 調整機制（Carbon Border A…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_2_1",
+        "id": 29,
+        "label": "115年第二次初級 - 第一科 Q29",
+        "preview": "在歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的規定 …",
+        "match": "CBAM"
       },
       {
         "subj": "primary_115_3_1",
-        "id": 31,
-        "label": "115年第三次初級 - 第一科 Q31",
-        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, …"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "id": 32,
+        "label": "115年第三次初級 - 第一科 Q32",
+        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBA…",
+        "match": "CBAM"
       }
     ]
   },
@@ -9645,22 +10222,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "簡單產品 vs 複雜產品 SEEg 公式對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
-      },
-      {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 31,
+        "label": "115年第二次初級 - 第一科 Q31",
+        "preview": "依據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規定，…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 16,
+        "label": "115年第三次初級 - 第一科 Q16",
+        "preview": "關於《巴黎協定》第 6 條下的國際轉讓減量成果（Internationally Transferred Miti…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 30,
+        "label": "115年第三次初級 - 第一科 Q30",
+        "preview": "根據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規範，…",
+        "match": "CBAM"
       }
     ]
   },
@@ -9681,22 +10261,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
-      },
-      {
         "subj": "primary_115_3_1",
         "id": 31,
         "label": "115年第三次初級 - 第一科 Q31",
-        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, …"
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）商品生…",
+        "match": "CBAM、系統邊界"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_2_2",
+        "id": 33,
+        "label": "115年第二次初級 - 第二科 Q33",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "系統邊界"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "系統邊界、供應商/BOM"
       }
     ]
   },
@@ -9718,22 +10301,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 27,
         "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與…"
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "工業製程排放、排放係數"
       },
       {
-        "subj": "middle_115_2_2",
+        "subj": "primary_115_1_2",
         "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數、低位熱值"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "工業製程排放"
       }
     ]
   },
@@ -9755,22 +10341,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 27,
         "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與…"
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "工業製程排放、排放係數"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 27,
+        "label": "115年第一次初級 - 第二科 Q27",
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "排放係數、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "工業製程排放"
       }
     ]
   },
@@ -9792,22 +10381,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "CBAM 設施直接/間接排放與單位碳含量公式圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_3_1",
+        "id": 32,
+        "label": "115年第三次初級 - 第一科 Q32",
+        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBA…",
+        "match": "CBAM、類別1 直接排放"
       },
       {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 30,
+        "label": "115年第二次初級 - 第一科 Q30",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）排放量…",
+        "match": "CBAM、類別1 直接排放"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 31,
+        "label": "115年第三次初級 - 第一科 Q31",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）商品生…",
+        "match": "CBAM、類別1 直接排放"
       }
     ]
   },
@@ -9829,22 +10421,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "活動數據與排放數據分配四宮格規範圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_3_1",
+        "id": 30,
+        "label": "115年第三次初級 - 第一科 Q30",
+        "preview": "根據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規範，…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_3_2",
+        "id": 33,
+        "label": "115年第三次初級 - 第二科 Q33",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "分配原則"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "middle_115_1_2",
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則"
       }
     ]
   },
@@ -9866,22 +10461,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_1_1",
+        "id": 37,
+        "label": "115年第一次初級 - 第一科 Q37",
+        "preview": "下列何者為臺灣推動碳捕捉、利用與封存（Carbon Capture, Utilization and Stora…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_3_1",
+        "id": 14,
+        "label": "115年第三次初級 - 第一科 Q14",
+        "preview": "關於碳捕捉、利用及封存技術（Carbon Capture, Utilization and Storage, C…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "primary_115_3_1",
+        "id": 39,
+        "label": "115年第三次初級 - 第一科 Q39",
+        "preview": "在總量管制與排放交易（Cap and Trade）系統中，關於排放配額（Allowances）的 運作方式，下列…",
+        "match": "CBAM"
       }
     ]
   },
@@ -9902,22 +10500,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_3_1",
+        "id": 28,
+        "label": "115年第三次初級 - 第一科 Q28",
+        "preview": "某出口商認為歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_1_1",
+        "id": 29,
+        "label": "115年第一次初級 - 第一科 Q29",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "primary_115_1_1",
+        "id": 30,
+        "label": "115年第一次初級 - 第一科 Q30",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       }
     ]
   },
@@ -9938,22 +10539,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_1_1",
+        "id": 31,
+        "label": "115年第一次初級 - 第一科 Q31",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_1_1",
+        "id": 32,
+        "label": "115年第一次初級 - 第一科 Q32",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "primary_115_1_1",
+        "id": 39,
+        "label": "115年第一次初級 - 第一科 Q39",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的主要…",
+        "match": "CBAM"
       }
     ]
   },
@@ -9974,22 +10578,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_2_1",
+        "id": 28,
+        "label": "115年第二次初級 - 第一科 Q28",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）之申報…",
+        "match": "CBAM"
       },
       {
         "subj": "middle_115_2_2",
         "id": 25,
         "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "primary_115_3_1",
+        "id": 29,
+        "label": "115年第三次初級 - 第一科 Q29",
+        "preview": "某企業申請歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10011,22 +10618,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
-      },
-      {
         "subj": "primary_115_3_1",
         "id": 31,
         "label": "115年第三次初級 - 第一科 Q31",
-        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, …"
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）商品生…",
+        "match": "CBAM、類別1 直接排放、系統邊界"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_2_2",
+        "id": 33,
+        "label": "115年第二次初級 - 第二科 Q33",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "系統邊界"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 32,
+        "label": "115年第三次初級 - 第一科 Q32",
+        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBA…",
+        "match": "CBAM、類別1 直接排放"
       }
     ]
   },
@@ -10048,22 +10658,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
+        "subj": "primary_115_2_1",
+        "id": 27,
+        "label": "115年第二次初級 - 第一科 Q27",
+        "preview": "歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的主要目的…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 5,
-        "label": "115年第一次初級 - 第二科 Q5",
-        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
+        "subj": "primary_115_1_1",
+        "id": 29,
+        "label": "115年第一次初級 - 第一科 Q29",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "primary_115_2_1",
+        "id": 29,
+        "label": "115年第二次初級 - 第一科 Q29",
+        "preview": "在歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的規定 …",
+        "match": "CBAM"
       }
     ]
   },
@@ -10085,22 +10698,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_1_1",
+        "id": 27,
+        "label": "115年第一次初級 - 第一科 Q27",
+        "preview": "關於針對具碳洩漏（Carbon Leakage）風險之進口產品進行排放量調查，並要求其 平衡支付相關碳價成本之機…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_3_1",
+        "id": 28,
+        "label": "115年第三次初級 - 第一科 Q28",
+        "preview": "某出口商認為歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM…",
+        "match": "CBAM"
       },
       {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 31,
+        "label": "115年第二次初級 - 第一科 Q31",
+        "preview": "依據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規定，…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10122,22 +10738,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_2_1",
+        "id": 30,
+        "label": "115年第二次初級 - 第一科 Q30",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）排放量…",
+        "match": "CBAM"
       },
       {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 31,
+        "label": "115年第二次初級 - 第一科 Q31",
+        "preview": "依據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規定，…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_1_1",
+        "id": 30,
+        "label": "115年第一次初級 - 第一科 Q30",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10159,22 +10778,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_1_1",
+        "id": 31,
+        "label": "115年第一次初級 - 第一科 Q31",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_1_1",
+        "id": 32,
+        "label": "115年第一次初級 - 第一科 Q32",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "primary_115_1_1",
+        "id": 39,
+        "label": "115年第一次初級 - 第一科 Q39",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的主要…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10196,22 +10818,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "primary_115_2_1",
+        "id": 27,
+        "label": "115年第二次初級 - 第一科 Q27",
+        "preview": "歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）的主要目的…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064…"
+        "subj": "primary_115_2_1",
+        "id": 28,
+        "label": "115年第二次初級 - 第一科 Q28",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）之申報…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
+        "subj": "primary_115_3_1",
+        "id": 29,
+        "label": "115年第三次初級 - 第一科 Q29",
+        "preview": "某企業申請歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10234,21 +10859,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
         "id": 25,
         "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 30,
+        "label": "115年第三次初級 - 第一科 Q30",
+        "preview": "根據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規範，…",
+        "match": "CBAM"
       },
       {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 32,
+        "label": "115年第二次初級 - 第一科 Q32",
+        "preview": "某鋼鐵產品出口至歐盟，生產過程使用外部供應之電力與蒸汽。關於歐盟碳邊境 調整機制（Carbon Border A…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10270,22 +10898,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
-      },
-      {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 30,
+        "label": "115年第二次初級 - 第一科 Q30",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）排放量…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 28,
+        "label": "115年第三次初級 - 第一科 Q28",
+        "preview": "某出口商認為歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM…",
+        "match": "CBAM"
+      },
+      {
+        "subj": "primary_115_1_1",
+        "id": 27,
+        "label": "115年第一次初級 - 第一科 Q27",
+        "preview": "關於針對具碳洩漏（Carbon Leakage）風險之進口產品進行排放量調查，並要求其 平衡支付相關碳價成本之機…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10309,21 +10940,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
         "id": 25,
         "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？",
+        "match": "CBAM、類別1 直接排放"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 32,
+        "label": "115年第三次初級 - 第一科 Q32",
+        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBA…",
+        "match": "CBAM、類別1 直接排放"
       },
       {
         "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 32,
+        "label": "115年第二次初級 - 第一科 Q32",
+        "preview": "某鋼鐵產品出口至歐盟，生產過程使用外部供應之電力與蒸汽。關於歐盟碳邊境 調整機制（Carbon Border A…",
+        "match": "CBAM、類別1 直接排放"
       }
     ]
   },
@@ -10345,22 +10979,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_1_1",
+        "id": 29,
+        "label": "115年第一次初級 - 第一科 Q29",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "subj": "primary_115_1_1",
+        "id": 30,
+        "label": "115年第一次初級 - 第一科 Q30",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "primary_115_1_1",
+        "id": 31,
+        "label": "115年第一次初級 - 第一科 Q31",
+        "preview": "關於歐盟於 2026 年 1 月 1 日正式實施的歐盟碳邊境調整機制（Carbon Border Adjustm…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10382,22 +11019,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 6,
+        "label": "115年第三次初級 - 第二科 Q6",
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
+      },
+      {
         "subj": "primary_115_3_1",
-        "id": 31,
-        "label": "115年第三次初級 - 第一科 Q31",
-        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, …"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "id": 30,
+        "label": "115年第三次初級 - 第一科 Q30",
+        "preview": "根據歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）規範，…",
+        "match": "CBAM"
       }
     ]
   },
@@ -10418,22 +11056,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務演練下午場啟動封面",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_3_2",
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "label": "115年第二次初級 - 第二科 Q8",
+        "preview": "關於金管會（永續報告書）與環境部（氣候變遷因應法列管事業）對溫室氣體盤 查邊界之要求，下列敘述何者正確？",
+        "match": "報告書架構"
       }
     ]
   },
@@ -10454,22 +11095,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "middle_115_1_1",
+        "id": 1,
+        "label": "115年第一次中級 - 第一科 Q1",
+        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 萬千瓦時（kWh），碳排放係…",
+        "match": "排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "排放係數、報告書架構"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_1_2",
+        "id": 23,
+        "label": "115年第一次初級 - 第二科 Q23",
+        "preview": "關於事業購買再生能源電力，若該筆電力之排放係數以 0 計算，則下列敘述何者 正確？",
+        "match": "排放係數"
       }
     ]
   },
@@ -10490,22 +11134,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務演練第一階段章節圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "化糞池/廢水、盤查表單/匯入表"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "subj": "middle_115_2_2",
+        "id": 28,
+        "label": "115年第二次中級 - 第二科 Q28",
+        "preview": "企業在進行 Scope 3 上游供應鏈氣候風險評估時，必須精確區分「實體氣候風險 （Physical Clima…",
+        "match": "CBAM"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒、逸散排放/冷媒"
       }
     ]
   },
@@ -10527,22 +11174,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "primary_115_1_1",
+        "id": 22,
+        "label": "115年第一次初級 - 第一科 Q22",
+        "preview": "關於科學基礎減量目標倡議（Science Based Targets initiative, SBTi）對中小型…"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
+        "id": 12,
+        "label": "115年第二次中級 - 第二科 Q12",
+        "preview": "某大型金融控股集團同時承諾導入碳會計金融合作夥伴關係（PCAF）、科學基礎 目標倡議（SBTi）、氣候相關財務揭…"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "subj": "middle_115_1_2",
+        "id": 29,
+        "label": "115年第一次中級 - 第二科 Q29",
+        "preview": "臺灣碳費制度已於 2025 年正式實施，首批徵收對象為年排放量達 2.5 萬公噸的電 力、燃氣供應業及製造業等。…"
       }
     ]
   },
@@ -10564,22 +11211,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_1_2",
+        "id": 25,
+        "label": "115年第一次初級 - 第二科 Q25",
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…"
       },
       {
-        "subj": "middle_115_1_2",
+        "subj": "primary_115_2_2",
         "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，…"
+        "label": "115年第二次初級 - 第二科 Q3",
+        "preview": "某公司完成 2025 年度溫室氣體盤查，排放量經計算為 18,625.56743tCO₂e。依規定 登錄時，應填…"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力…"
+        "subj": "primary_115_1_2",
+        "id": 12,
+        "label": "115年第一次初級 - 第二科 Q12",
+        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定該工廠的 ISO…"
       }
     ]
   },
@@ -10602,21 +11249,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 32,
-        "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
-      },
-      {
-        "subj": "middle_115_1_2",
         "id": 38,
         "label": "115年第一次中級 - 第二科 Q38",
-        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questi…"
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 20,
-        "label": "115年第一次中級 - 第二科 Q20",
-        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiativ…"
+        "id": 32,
+        "label": "115年第一次中級 - 第二科 Q32",
+        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Targets Ini…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 21,
+        "label": "115年第三次初級 - 第一科 Q21",
+        "preview": "關於科學基礎減量目標倡議（Science Based Targets initiative, SBTi）的企業科…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
       }
     ]
   },
@@ -10639,21 +11289,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "id": 18,
+        "label": "115年第二次初級 - 第二科 Q18",
+        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（CO₂e）時，下列…",
+        "match": "類別1 直接排放、固定燃燒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "primary_115_1_2",
+        "id": 40,
+        "label": "115年第一次初級 - 第二科 Q40",
+        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？",
+        "match": "類別1 直接排放、固定燃燒"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 32,
-        "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
+        "id": 2,
+        "label": "115年第一次中級 - 第二科 Q2",
+        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,00…",
+        "match": "類別1 直接排放"
       }
     ]
   },
@@ -10676,21 +11329,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 42,
-        "label": "115年第一次中級 - 第二科 Q42",
-        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同…"
-      },
-      {
-        "subj": "middle_115_1_2",
         "id": 12,
         "label": "115年第一次中級 - 第二科 Q12",
-        "preview": "某臺灣科技公司為符合國際客戶要求開始盤查 GHG Protocol 範疇三。該公司發現 購買的商…"
+        "preview": "某臺灣科技公司為符合國際客戶要求開始盤查 GHG Protocol 範疇三。該公司發現 購買的商品和服務（類別 …",
+        "match": "類別3 運輸、類別5-6 下游"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "類別5-6 下游、分配原則"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 13,
+        "label": "115年第一次中級 - 第二科 Q13",
+        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估…",
+        "match": "類別5-6 下游"
       }
     ]
   },
@@ -10712,22 +11368,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "middle_115_1_2",
+        "id": 2,
+        "label": "115年第一次中級 - 第二科 Q2",
+        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,00…",
+        "match": "類別1 直接排放"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "middle_115_2_2",
+        "id": 6,
+        "label": "115年第二次中級 - 第二科 Q6",
+        "preview": "有兩家企業皆計畫依永續會計準則委員會（SASB）準則挑選其永續揭露指標，以 回應投資人對營運風險與長期財務影響之…"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "id": 28,
+        "label": "115年第一次初級 - 第二科 Q28",
+        "preview": "若企業在廠區內種植樹木（碳匯），並計算其碳移除量（Removal）。在填寫排放清 冊時，這筆移除量應如何處理？",
+        "match": "類別1 直接排放"
       }
     ]
   },
@@ -10749,22 +11407,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 40,
+        "label": "115年第一次初級 - 第二科 Q40",
+        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？",
+        "match": "ISO 14064-1、類別1 直接排放、固定燃燒"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 29,
-        "label": "115年第二次初級 - 第二科 Q29",
-        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product,…"
+        "id": 18,
+        "label": "115年第二次初級 - 第二科 Q18",
+        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（CO₂e）時，下列…",
+        "match": "ISO 14064-1、類別1 直接排放、固定燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
-      },
-      {
-        "subj": "middle_115_1_2",
+        "subj": "primary_115_1_2",
         "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "label": "115年第一次初級 - 第二科 Q2",
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "ISO 14064-1、類別1 直接排放、固定燃燒"
       }
     ]
   },
@@ -10787,21 +11448,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "類別1 直接排放、工業製程排放"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "primary_115_3_2",
+        "id": 20,
+        "label": "115年第三次初級 - 第二科 Q20",
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "類別1 直接排放、逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "subj": "middle_115_2_2",
+        "id": 29,
+        "label": "115年第二次中級 - 第二科 Q29",
+        "preview": "某水泥製造業 2024 年經第三方查驗之 Scope 1 與 Scope 2 合併排放量高達 600,000tC…",
+        "match": "類別1 直接排放、報告書架構"
       }
     ]
   },
@@ -10823,22 +11487,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "primary_115_3_2",
+        "id": 8,
+        "label": "115年第三次初級 - 第二科 Q8",
+        "preview": "某公司依據 GHG Protocol 在計算 Scope 3 類別 1「購買之商品及服務」時，因供應 商數量多且…",
+        "match": "排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_3_2",
+        "id": 20,
+        "label": "115年第三次初級 - 第二科 Q20",
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "類別1 直接排放、逸散排放/冷媒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "middle_115_2_2",
+        "id": 13,
+        "label": "115年第二次中級 - 第二科 Q13",
+        "preview": "乙食品加工廠（非 Forest, Land, and Agriculture 企業）為達成科學基礎減量目標倡 議…",
+        "match": "類別1 直接排放、排放係數"
       }
     ]
   },
@@ -10860,22 +11527,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 24,
         "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒、逸散排放/冷媒"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 19,
+        "label": "115年第三次初級 - 第二科 Q19",
+        "preview": "某工廠全年柴油採購量為 12,000 L，年初庫存為 800 L，年底庫存為 1,100 L。若 以「採購量＋年…",
+        "match": "移動燃燒"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 19,
+        "label": "115年第一次初級 - 第二科 Q19",
+        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（C…",
+        "match": "移動燃燒"
       }
     ]
   },
@@ -10897,22 +11567,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，…"
+        "subj": "primary_115_3_2",
+        "id": 16,
+        "label": "115年第三次初級 - 第二科 Q16",
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…"
       }
     ]
   },
@@ -10934,22 +11604,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，…"
+        "subj": "primary_115_3_2",
+        "id": 16,
+        "label": "115年第三次初級 - 第二科 Q16",
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…"
       }
     ]
   },
@@ -10971,22 +11641,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
+      },
+      {
         "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 13,
-        "label": "115年第二次初級 - 第二科 Q13",
-        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "label": "115年第三次初級 - 第二科 Q16",
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…"
       }
     ]
   },
@@ -11008,22 +11678,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何…"
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "primary_115_3_2",
+        "id": 43,
+        "label": "115年第三次初級 - 第二科 Q43",
+        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？"
       }
     ]
   },
@@ -11045,22 +11715,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 16,
+        "label": "115年第一次初級 - 第二科 Q16",
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "固定燃燒、排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -11082,22 +11755,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格…"
+        "subj": "primary_115_1_2",
+        "id": 13,
+        "label": "115年第一次初級 - 第二科 Q13",
+        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客…",
+        "match": "運輸距離、租賃資產"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 42,
-        "label": "115年第一次中級 - 第二科 Q42",
-        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同…"
+        "subj": "primary_115_3_2",
+        "id": 19,
+        "label": "115年第三次初級 - 第二科 Q19",
+        "preview": "某工廠全年柴油採購量為 12,000 L，年初庫存為 800 L，年底庫存為 1,100 L。若 以「採購量＋年…",
+        "match": "移動燃燒"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, C…"
+        "subj": "middle_115_1_1",
+        "id": 23,
+        "label": "115年第一次中級 - 第一科 Q23",
+        "preview": "在能源技術服務公司（Energy Service Company, ESCO）的專案執行流程中，哪一 個階段通常…"
       }
     ]
   },
@@ -11119,22 +11794,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_3_2",
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "類別1 直接排放、固定燃燒、移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_1_2",
+        "id": 40,
+        "label": "115年第一次初級 - 第二科 Q40",
+        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？",
+        "match": "類別1 直接排放、固定燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_2_2",
+        "id": 18,
+        "label": "115年第二次初級 - 第二科 Q18",
+        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（CO₂e）時，下列…",
+        "match": "類別1 直接排放、固定燃燒"
       }
     ]
   },
@@ -11156,22 +11834,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_1_2",
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_1_2",
+        "id": 19,
+        "label": "115年第一次初級 - 第二科 Q19",
+        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（C…",
+        "match": "移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_3_2",
+        "id": 19,
+        "label": "115年第三次初級 - 第二科 Q19",
+        "preview": "某工廠全年柴油採購量為 12,000 L，年初庫存為 800 L，年底庫存為 1,100 L。若 以「採購量＋年…",
+        "match": "移動燃燒"
       }
     ]
   },
@@ -11193,22 +11874,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_1_2",
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "移動燃燒、排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_3_2",
+        "id": 18,
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "移動燃燒、排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_1_2",
+        "id": 3,
+        "label": "115年第一次初級 - 第二科 Q3",
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "運輸距離"
       }
     ]
   },
@@ -11230,22 +11914,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 1,
-        "label": "115年第一次中級 - 第二科 Q1",
-        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？"
+        "subj": "primary_115_1_2",
+        "id": 19,
+        "label": "115年第一次初級 - 第二科 Q19",
+        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（C…",
+        "match": "移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計…"
+        "subj": "primary_115_1_2",
+        "id": 41,
+        "label": "115年第一次初級 - 第二科 Q41",
+        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資…",
+        "match": "移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，…"
+        "subj": "primary_115_3_2",
+        "id": 19,
+        "label": "115年第三次初級 - 第二科 Q19",
+        "preview": "某工廠全年柴油採購量為 12,000 L，年初庫存為 800 L，年底庫存為 1,100 L。若 以「採購量＋年…",
+        "match": "移動燃燒"
       }
     ]
   },
@@ -11268,21 +11955,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "id": 19,
+        "label": "115年第一次初級 - 第二科 Q19",
+        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（C…",
+        "match": "移動燃燒"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "移動燃燒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "primary_115_3_2",
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "移動燃燒"
       }
     ]
   },
@@ -11303,22 +11993,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務演練第二階段章節圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_1_2",
+        "id": 27,
+        "label": "115年第一次初級 - 第二科 Q27",
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "排放係數、GWP/AR版本"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_1_2",
+        "id": 20,
+        "label": "115年第一次初級 - 第二科 Q20",
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "低位熱值"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "primary_115_1_2",
+        "id": 17,
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數、低位熱值"
       }
     ]
   },
@@ -11341,21 +12034,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "排放係數、GWP/AR版本、活動數據"
+      },
+      {
+        "subj": "primary_115_1_2",
         "id": 27,
         "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "排放係數、GWP/AR版本"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 46,
-        "label": "115年第三次初級 - 第二科 Q46",
-        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查…"
+        "subj": "primary_115_1_2",
+        "id": 34,
+        "label": "115年第一次初級 - 第二科 Q34",
+        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？",
+        "match": "排放係數"
       }
     ]
   },
@@ -11377,22 +12073,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "subj": "primary_115_3_2",
+        "id": 10,
+        "label": "115年第三次初級 - 第二科 Q10",
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "組織邊界"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "primary_115_3_2",
+        "id": 6,
+        "label": "115年第三次初級 - 第二科 Q6",
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "盤查表單/匯入表"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "primary_115_2_2",
+        "id": 11,
+        "label": "115年第二次初級 - 第二科 Q11",
+        "preview": "依據 ISO 14064-1：2018 規定，組織若採用「財務控制權法」設定組織邊界，下列 何者應納入溫室氣體盤…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -11414,22 +12113,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴…"
+        "subj": "middle_115_1_2",
+        "id": 12,
+        "label": "115年第一次中級 - 第二科 Q12",
+        "preview": "某臺灣科技公司為符合國際客戶要求開始盤查 GHG Protocol 範疇三。該公司發現 購買的商品和服務（類別 …",
+        "match": "類別1 直接排放"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 13,
+        "label": "115年第一次初級 - 第二科 Q13",
+        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客…",
+        "match": "類別1 直接排放"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 43,
-        "label": "115年第一次中級 - 第二科 Q43",
-        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 …"
+        "subj": "middle_115_2_2",
+        "id": 33,
+        "label": "115年第二次中級 - 第二科 Q33",
+        "preview": "某金融控股公司規劃建置永續數據中台，希望將投融資碳排資料整合至永續揭 露、財務風險分析及科學基礎減量目標管理流程…",
+        "match": "類別1 直接排放"
       }
     ]
   },
@@ -11451,22 +12153,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴…"
+        "subj": "primary_115_2_2",
+        "id": 19,
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "排放係數、GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
         "id": 18,
         "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "排放係數、GWP/AR版本、活動數據"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 27,
+        "label": "115年第一次初級 - 第二科 Q27",
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "排放係數、GWP/AR版本"
       }
     ]
   },
@@ -11488,22 +12193,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
-      },
-      {
         "subj": "primary_115_1_2",
         "id": 16,
         "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "固定燃燒、排放係數"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 1,
+        "label": "115年第一次中級 - 第一科 Q1",
+        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 萬千瓦時（kWh），碳排放係…",
+        "match": "排放係數"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 23,
+        "label": "115年第一次初級 - 第二科 Q23",
+        "preview": "關於事業購買再生能源電力，若該筆電力之排放係數以 0 計算，則下列敘述何者 正確？",
+        "match": "排放係數"
       }
     ]
   },
@@ -11525,22 +12233,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
-      },
-      {
         "subj": "primary_115_2_2",
-        "id": 19,
-        "label": "115年第二次初級 - 第二科 Q19",
-        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？"
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
         "id": 9,
         "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 27,
+        "label": "115年第一次初級 - 第二科 Q27",
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "GWP/AR版本、報告書架構"
       }
     ]
   },
@@ -11563,21 +12274,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "id": 16,
+        "label": "115年第一次初級 - 第二科 Q16",
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "固定燃燒、排放係數"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴…"
+        "subj": "primary_115_2_2",
+        "id": 19,
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "排放係數、GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "GWP/AR版本"
       }
     ]
   },
@@ -11599,22 +12313,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 32,
-        "label": "115年第一次中級 - 第二科 Q32",
-        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Tar…"
+        "subj": "primary_115_3_2",
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 38,
-        "label": "115年第一次中級 - 第二科 Q38",
-        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questi…"
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 20,
-        "label": "115年第一次中級 - 第二科 Q20",
-        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiativ…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒、逸散排放/冷媒"
       }
     ]
   },
@@ -11636,22 +12353,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "類別1 直接排放、固定燃燒、移動燃燒"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "id": 14,
+        "label": "115年第二次初級 - 第二科 Q14",
+        "preview": "根據溫室氣體盤查指引，若百貨公司或鐵路車站之盤查邊界內設有進駐餐廳或商 店，且該進駐單位未辦理獨立商業登記時，下…",
+        "match": "類別1 直接排放"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "id": 18,
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "類別1 直接排放、移動燃燒、排放係數"
       }
     ]
   },
@@ -11674,21 +12394,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "id": 19,
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "GWP/AR版本"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_2_2",
         "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？",
+        "match": "活動數據"
       }
     ]
   },
@@ -11710,22 +12432,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化公式與計算步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "移動燃燒、排放係數"
       },
       {
         "subj": "primary_115_1_2",
         "id": 16,
         "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "固定燃燒、排放係數"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 1,
+        "label": "115年第一次中級 - 第一科 Q1",
+        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 萬千瓦時（kWh），碳排放係…",
+        "match": "排放係數"
       }
     ]
   },
@@ -11747,22 +12472,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "subj": "primary_115_1_2",
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 5,
+        "label": "115年第一次初級 - 第二科 Q5",
+        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？",
+        "match": "活動數據"
       },
       {
         "subj": "primary_115_1_2",
         "id": 9,
         "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭…"
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "GWP/AR版本"
       }
     ]
   },
@@ -11783,22 +12511,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實務演練第三階段章節圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "查證與抽樣、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 5,
-        "label": "115年第三次初級 - 第二科 Q5",
-        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定…"
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "查證與抽樣、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 24,
-        "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 t…"
+        "id": 6,
+        "label": "115年第三次初級 - 第二科 Q6",
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "活動數據、查證與抽樣、盤查表單/匯入表"
       }
     ]
   },
@@ -11820,22 +12551,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "標準分類與係數對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
+        "subj": "middle_115_1_2",
+        "id": 13,
+        "label": "115年第一次中級 - 第二科 Q13",
+        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估…"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 7,
+        "label": "115年第三次初級 - 第二科 Q7",
+        "preview": "依據 ISO 14064-1：2018，B 公司向鄰近的 C 公司購買由天然氣鍋爐產生的蒸氣供 製程使用，請問此…",
+        "match": "ISO 14064-1、固定燃燒"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
+        "id": 20,
+        "label": "115年第一次初級 - 第二科 Q20",
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "ISO 14064-1、固定燃燒"
       }
     ]
   },
@@ -11858,21 +12591,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為…"
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…"
       },
       {
         "subj": "primary_115_2_2",
         "id": 16,
         "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 …"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32…"
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "GWP/AR版本"
       }
     ]
   },
@@ -11894,22 +12629,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "middle_115_1_2",
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則、供應商/BOM"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "分配原則、供應商/BOM"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "middle_115_2_1",
+        "id": 27,
+        "label": "115年第二次中級 - 第一科 Q27",
+        "preview": "關於 2025 年啟動的「綠電市場彈性分配試行計畫」，下列敘述何者正確？",
+        "match": "分配原則"
       }
     ]
   },
@@ -11931,22 +12669,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "切斷原則、供應商/BOM"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "id": 44,
+        "label": "115年第一次中級 - 第二科 Q44",
+        "preview": "面對供應商 B 導入後可能導致 GHG Protocol 範疇三排放量顯著增加，該半導體廠 若欲有效且精準地實踐…",
+        "match": "類別4 使用產品、供應商/BOM"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "id": 43,
+        "label": "115年第一次中級 - 第二科 Q43",
+        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 A 替換為東南亞…",
+        "match": "排放係數、供應商/BOM"
       }
     ]
   },
@@ -11969,21 +12710,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 17,
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_1_2",
+        "id": 34,
+        "label": "115年第一次初級 - 第二科 Q34",
+        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？",
+        "match": "排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_2_2",
+        "id": 15,
+        "label": "115年第二次初級 - 第二科 Q15",
+        "preview": "某公司 2 位員工出差拜訪客戶。員工甲騎乘機車 4 公里至捷運站，員工乙駕駛自用 車 4 公里至同一捷運站；兩人…",
+        "match": "排放係數"
       }
     ]
   },
@@ -12005,22 +12749,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "排放源邊界與盤查邏輯流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_1_2",
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流…"
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 28,
-        "label": "115年第三次初級 - 第二科 Q28",
-        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？"
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數"
       }
     ]
   },
@@ -12042,22 +12789,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "middle_115_1_2",
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則、供應商/BOM"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "分配原則"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "分配原則"
       }
     ]
   },
@@ -12079,22 +12829,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "盤查案例與數據表單結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "切斷原則、供應商/BOM"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "切斷原則"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "id": 44,
+        "label": "115年第一次中級 - 第二科 Q44",
+        "preview": "面對供應商 B 導入後可能導致 GHG Protocol 範疇三排放量顯著增加，該半導體廠 若欲有效且精準地實踐…",
+        "match": "類別4 使用產品、供應商/BOM"
       }
     ]
   },
@@ -12117,21 +12870,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 17,
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數…"
+        "subj": "middle_115_1_1",
+        "id": 2,
+        "label": "115年第一次中級 - 第一科 Q2",
+        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope …",
+        "match": "廢棄物/焚化"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的…"
+        "subj": "primary_115_2_2",
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "廢棄物/焚化"
       }
     ]
   },
@@ -12152,22 +12908,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "課程資源與官方平台索引圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升…"
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、盤查表單/匯入表"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應…"
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14067、排放係數"
       }
     ]
   },
@@ -12188,22 +12947,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "Day 2 總結與 Day 3 銜接路線圖",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 17,
-        "label": "115年第二次中級 - 第二科 Q17",
-        "preview": "巴黎協定第 6.2 條「國際移轉減量成果」（ITMO）涉及「相應調整」機制。若臺 灣 A 企業向…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "排放係數、系譜矩陣/DQR"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "報告書架構、系譜矩陣/DQR"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 25,
-        "label": "115年第二次中級 - 第二科 Q25",
-        "preview": "關於歐盟碳邊境調整機制（CBAM）對臺灣出口商之衝擊、申報規範與因應策 略，下列敘述何者正確？"
-      },
-      {
-        "subj": "primary_115_2_1",
-        "id": 1,
-        "label": "115年第二次初級 - 第一科 Q1",
-        "preview": "依據《聯合國氣候變化綱要公約》（UNFCCC）所揭示之「共同但有區別的責任及 各自能力（CBDR…"
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "系譜矩陣/DQR"
       }
     ]
   },
@@ -12224,22 +12986,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "課程封面與三日學習總覽",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_2_2",
+        "id": 22,
+        "label": "115年第二次初級 - 第二科 Q22",
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 2,
-        "label": "115年第一次初級 - 第一科 Q2",
-        "preview": "為達成將全球升溫控制於 1.5°C 內之目標，於 COP28 之「全球盤點（Global Stocktake）」決議中，…"
+        "subj": "primary_115_2_2",
+        "id": 8,
+        "label": "115年第二次初級 - 第二科 Q8",
+        "preview": "關於金管會（永續報告書）與環境部（氣候變遷因應法列管事業）對溫室氣體盤 查邊界之要求，下列敘述何者正確？",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 4,
-        "label": "115年第一次初級 - 第二科 Q4",
-        "preview": "若企業進行組織型溫室氣體盤查採用營運控制權原則設定邊界，下列哪一種情況 會被納入排放量？"
+        "subj": "middle_115_1_2",
+        "id": 19,
+        "label": "115年第一次中級 - 第二科 Q19",
+        "preview": "某跨國企業同時編製永續報告書，並依國際資本市場要求揭露投資人導向之永續 資訊。企業希望達成以下三項目的： （1）…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -12264,19 +13029,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,000 公噸…"
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "查證與抽樣、報告書架構"
       }
     ]
   },
@@ -12297,22 +13065,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "單元開篇主題頁",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_2_2",
+        "id": 22,
+        "label": "115年第二次初級 - 第二科 Q22",
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "ISO 14064-1、查證與抽樣"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應歸類為何…"
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "ISO 14064-1、查證與抽樣、報告書架構"
       }
     ]
   },
@@ -12336,19 +13107,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 22,
         "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "id": 25,
+        "label": "115年第三次初級 - 第二科 Q25",
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "subj": "middle_115_2_2",
+        "id": 34,
+        "label": "115年第二次中級 - 第二科 Q34",
+        "preview": "H 科技集團依據氣候相關財務揭露（TCFD）框架與氣候相關揭露（IFRS S2）規 劃氣候財務衝擊評估。關於四核…",
+        "match": "實質性門檻、報告書架構"
       }
     ]
   },
@@ -12369,22 +13143,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "章節導讀頁",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "系譜矩陣/DQR"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 年之年度允許排放量上限最…"
+        "subj": "middle_115_2_2",
+        "id": 29,
+        "label": "115年第二次中級 - 第二科 Q29",
+        "preview": "某水泥製造業 2024 年經第三方查驗之 Scope 1 與 Scope 2 合併排放量高達 600,000tC…",
+        "match": "ISO 14065"
       }
     ]
   },
@@ -12406,22 +13183,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "目的與三方查證分類圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_2",
+        "id": 4,
+        "label": "115年第一次中級 - 第二科 Q4",
+        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永續報告書，永續報…",
+        "match": "五大盤查原則"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "id": 43,
+        "label": "115年第三次初級 - 第二科 Q43",
+        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？",
+        "match": "ISO 14064-1、五大盤查原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "subj": "primary_115_3_2",
+        "id": 1,
+        "label": "115年第三次初級 - 第二科 Q1",
+        "preview": "關於組織溫室氣體（GHG）盤查的資訊品質原則，下列敘述何者正確？",
+        "match": "ISO 14064-1、五大盤查原則"
       }
     ]
   },
@@ -12443,22 +13223,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "三大支柱卡片",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 24,
-        "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據誤差等級…"
+        "subj": "primary_115_2_1",
+        "id": 8,
+        "label": "115年第二次初級 - 第一科 Q8",
+        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣溫室氣體排放的重…",
+        "match": "報告書架構"
       },
       {
         "subj": "primary_115_2_2",
         "id": 22,
         "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 5,
-        "label": "115年第三次初級 - 第二科 Q5",
-        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查清冊的間…"
+        "subj": "primary_115_2_2",
+        "id": 8,
+        "label": "115年第二次初級 - 第二科 Q8",
+        "preview": "關於金管會（永續報告書）與環境部（氣候變遷因應法列管事業）對溫室氣體盤 查邊界之要求，下列敘述何者正確？",
+        "match": "報告書架構"
       }
     ]
   },
@@ -12479,22 +13262,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "三階段流程總覽",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_2",
+        "id": 18,
+        "label": "115年第一次中級 - 第二科 Q18",
+        "preview": "某上市公司之實收資本額為新臺幣 120 億元。公司管理階層關注永續資訊揭露的 法規時程，並希望及早規劃內部制度、…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "subj": "middle_115_1_2",
+        "id": 35,
+        "label": "115年第一次中級 - 第二科 Q35",
+        "preview": "某醫療保健服務公司委託顧問協助建立永續揭露指標清單。顧問強調公司希望與 資本市場溝通時，需採用一套可與其他同業相…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 43,
-        "label": "115年第三次初級 - 第二科 Q43",
-        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？"
+        "subj": "middle_115_2_2",
+        "id": 2,
+        "label": "115年第二次中級 - 第二科 Q2",
+        "preview": "某企業準備對董事會進行《氣候變遷因應法》重點說明，並據此整理出四項內部 政策解讀作為決策參考。下列何者不符合該法…"
       }
     ]
   },
@@ -12517,21 +13300,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
+        "subj": "middle_115_2_1",
+        "id": 30,
+        "label": "115年第二次中級 - 第一科 Q30",
+        "preview": "企業於推動科學基礎減量目標倡議（SBTi）時，亦建立能源管理制度，以追蹤各 據點能源使用與減碳成效。關於能源績效…"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 29,
+        "label": "115年第二次中級 - 第一科 Q29",
+        "preview": "某企業依 ISO 50001 能源管理系統要求進行資料中心能源盤查時，發現整體用電 持續上升，但能源使用效率（P…"
       }
     ]
   },
@@ -12552,22 +13336,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙保證等級比較卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 25,
-        "label": "115年第三次初級 - 第二科 Q25",
-        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
         "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）」，下列…"
+        "label": "115年第三次初級 - 第二科 Q6",
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "合理/有限保證、查證與抽樣"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 10,
+        "label": "115年第一次中級 - 第二科 Q10",
+        "preview": "某臺灣上市櫃公司預計明年將產生 20 萬噸 CO₂e 排放，且全數落在臺灣碳費的管 制範圍內。公司預期臺灣碳費為…"
       }
     ]
   },
@@ -12592,19 +13378,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 13,
         "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "基準年重算、實質性門檻"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "middle_115_1_2",
+        "id": 20,
+        "label": "115年第一次中級 - 第二科 Q20",
+        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiative, SBTi）…",
+        "match": "基準年重算"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？"
+        "subj": "primary_115_3_2",
+        "id": 26,
+        "label": "115年第三次初級 - 第二科 Q26",
+        "preview": "某企業年度盤查報告中，說明「本年度因出售廠區部分設備，導致部分排放源停 止使用，排放量較基準年下降」。下列何者為…",
+        "match": "基準年重算"
       }
     ]
   },
@@ -12629,19 +13418,21 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 13,
         "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "報告邊界、實質性門檻"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 50,
-        "label": "115年第三次初級 - 第二科 Q50",
-        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有排放源都…"
+        "subj": "middle_115_2_2",
+        "id": 6,
+        "label": "115年第二次中級 - 第二科 Q6",
+        "preview": "有兩家企業皆計畫依永續會計準則委員會（SASB）準則挑選其永續揭露指標，以 回應投資人對營運風險與長期財務影響之…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "middle_115_2_2",
+        "id": 34,
+        "label": "115年第二次中級 - 第二科 Q34",
+        "preview": "H 科技集團依據氣候相關財務揭露（TCFD）框架與氣候相關揭露（IFRS S2）規 劃氣候財務衝擊評估。關於四核…",
+        "match": "實質性門檻"
       }
     ]
   },
@@ -12665,19 +13456,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "查證與抽樣、盤查表單/匯入表"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單位熱值排…"
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "查證與抽樣"
       }
     ]
   },
@@ -12699,22 +13493,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "五大技巧流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_1_1",
-        "id": 2,
-        "label": "115年第一次初級 - 第一科 Q2",
-        "preview": "為達成將全球升溫控制於 1.5°C 內之目標，於 COP28 之「全球盤點（Global Stocktake）」決議中，…"
+        "subj": "middle_115_1_2",
+        "id": 18,
+        "label": "115年第一次中級 - 第二科 Q18",
+        "preview": "某上市公司之實收資本額為新臺幣 120 億元。公司管理階層關注永續資訊揭露的 法規時程，並希望及早規劃內部制度、…"
       }
     ]
   },
@@ -12736,22 +13532,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "問法對照與 5W1H 圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_1",
+        "id": 37,
+        "label": "115年第二次中級 - 第一科 Q37",
+        "preview": "在臺灣，下列哪些情境可能導致再生能源購電協議（Power Purchase Agreement, PPA）無法順…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,000 公噸…"
+        "subj": "primary_115_3_1",
+        "id": 24,
+        "label": "115年第三次初級 - 第一科 Q24",
+        "preview": "關於全球報告倡議組織（The Global Reporting Initiative, GRI）GRI 3：重大…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 10,
-        "label": "115年第一次初級 - 第二科 Q10",
-        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？"
+        "subj": "primary_115_3_1",
+        "id": 25,
+        "label": "115年第三次初級 - 第一科 Q25",
+        "preview": "根據全球報告倡議組織（The Global Reporting Initiative, GRI）GRI 3：重大…"
       }
     ]
   },
@@ -12774,22 +13570,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "數據本質四象限圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_1",
+        "id": 45,
+        "label": "115年第三次初級 - 第一科 Q45",
+        "preview": "組織碳中和所使用的碳權來源必須具有何種特性？"
+      },
+      {
+        "subj": "primary_115_2_1",
+        "id": 8,
+        "label": "115年第二次初級 - 第一科 Q8",
+        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣溫室氣體排放的重…"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 29,
-        "label": "115年第一次初級 - 第二科 Q29",
-        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 24,
-        "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據誤差等級…"
+        "id": 41,
+        "label": "115年第一次初級 - 第二科 Q41",
+        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資…"
       }
     ]
   },
@@ -12811,22 +13607,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙軌垂直路徑圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 5,
-        "label": "115年第三次初級 - 第二科 Q5",
-        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查清冊的間…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單位熱值排…"
+        "subj": "primary_115_2_2",
+        "id": 7,
+        "label": "115年第二次初級 - 第二科 Q7",
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…",
+        "match": "報告書架構、系譜矩陣/DQR"
       },
       {
         "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "排放係數、查證與抽樣、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 25,
-        "label": "115年第一次初級 - 第二科 Q25",
-        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，報告書應…"
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "報告書架構、系譜矩陣/DQR"
       }
     ]
   },
@@ -12847,22 +13646,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "部門矩陣與隨機查證卡",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 6,
-        "label": "115年第二次初級 - 第二科 Q6",
-        "preview": "在組織推動溫室氣體盤查的實務流程中，通常首先由高階主管指派盤查推動小 組，而非直接由工程師進行排放量計算，其主要原因為何…"
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 26,
-        "label": "115年第一次初級 - 第一科 Q26",
-        "preview": "依據《臺灣 2050 淨零排放路徑及策略總說明》，在推動工業部門減碳過程中，下 列何者被視為關鍵減量技術？"
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "查證與抽樣、報告書架構"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 36,
-        "label": "115年第三次初級 - 第一科 Q36",
-        "preview": "關於建築部門淨零轉型之階段性里程碑，2030 年公有新建建築物應達成下列何種 目標？"
+        "subj": "primary_115_3_2",
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "查證與抽樣、報告書架構"
       }
     ]
   },
@@ -12887,19 +13689,21 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 11,
-        "label": "115年第一次初級 - 第二科 Q11",
-        "preview": "若 A 公司與 B 公司共同持有一項合資事業，各占 50%，依照環境部要求進行申 報，A 公司具有營運控制權，則兩家公司…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "查證與抽樣"
       },
       {
         "subj": "middle_115_2_2",
-        "id": 11,
-        "label": "115年第二次中級 - 第二科 Q11",
-        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務報表同步…"
+        "id": 6,
+        "label": "115年第二次中級 - 第二科 Q6",
+        "preview": "有兩家企業皆計畫依永續會計準則委員會（SASB）準則挑選其永續揭露指標，以 回應投資人對營運風險與長期財務影響之…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
       }
     ]
   },
@@ -12921,22 +13725,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "月度異常數據診斷表",
     "related_questions": [
       {
+        "subj": "middle_115_1_2",
+        "id": 38,
+        "label": "115年第一次中級 - 第二科 Q38",
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 5,
-        "label": "115年第一次初級 - 第二科 Q5",
-        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "查證與抽樣"
       }
     ]
   },
@@ -12957,22 +13763,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "廣度與深度抽樣規範圖",
     "related_questions": [
       {
+        "subj": "middle_115_1_1",
+        "id": 41,
+        "label": "115年第一次中級 - 第一科 Q41",
+        "preview": "A 企業所在地平均每日有效日照為 3.8 小時，打算於頂樓建置自發自用再生能源設 備，已知約可容納 2,000 …",
+        "match": "查證75%覆蓋"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "id": 50,
+        "label": "115年第三次初級 - 第二科 Q50",
+        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有…",
+        "match": "報告書架構"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 26,
-        "label": "115年第二次中級 - 第二科 Q26",
-        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若希望在有…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 1,
-        "label": "115年第二次中級 - 第一科 Q1",
-        "preview": "某電子業廠商欲依據科學基礎減量目標倡議（SBTi）v1.3 設定 2030 年科學基礎減 量目標，其基準年（2021）S…"
+        "subj": "primary_115_1_1",
+        "id": 24,
+        "label": "115年第一次初級 - 第一科 Q24",
+        "preview": "依據金融監督管理委員會現行規定，永續報告書須取得會計師依相關確信準則出 具確信報告之適用產業，下列何者正確？",
+        "match": "報告書架構"
       }
     ]
   },
@@ -12995,21 +13804,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 33,
-        "label": "115年第一次初級 - 第二科 Q33",
-        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之引用優先…"
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_2_2",
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 40,
-        "label": "115年第三次初級 - 第二科 Q40",
-        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Product Ca…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…"
       }
     ]
   },
@@ -13032,22 +13842,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "四大查證測試方法卡",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "基準年重算、查證與抽樣、報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "基準年重算、報告書架構"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 3,
         "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？",
+        "match": "基準年重算、查證與抽樣"
       }
     ]
   },
@@ -13070,22 +13883,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "燃煤四法串聯圖",
     "related_questions": [
       {
+        "subj": "middle_115_1_2",
+        "id": 3,
+        "label": "115年第一次中級 - 第二科 Q3",
+        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單…",
+        "match": "基準年重算、低位熱值"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 21,
         "label": "115年第一次初級 - 第二科 Q21",
-        "preview": "某工廠整年度分三批次採購燃煤，每批次熱值不同。依據《113 年版溫室氣體排放 量盤查作業指引》，若要計算全年度的平均熱值…"
+        "preview": "某工廠整年度分三批次採購燃煤，每批次熱值不同。依據《113 年版溫室氣體排放 量盤查作業指引》，若要計算全年度的…",
+        "match": "低位熱值"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何者位階熱…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 20,
-        "label": "115年第一次初級 - 第二科 Q20",
-        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與「燃油（…"
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "基準年重算、排放係數、報告書架構"
       }
     ]
   },
@@ -13106,22 +13922,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "常見問題單元封面",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_1_2",
+        "id": 27,
+        "label": "115年第一次初級 - 第二科 Q27",
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "GWP/AR版本、報告書架構"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 5,
-        "label": "115年第一次初級 - 第二科 Q5",
-        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
+        "id": 25,
+        "label": "115年第一次初級 - 第二科 Q25",
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "primary_115_2_2",
+        "id": 19,
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "GWP/AR版本"
       }
     ]
   },
@@ -13142,22 +13961,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "工廠邊界與範疇示意圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界、類別1 直接排放、類別2 能源間接"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 2,
         "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "類別1 直接排放、類別2 能源間接、固定燃燒"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 13,
-        "label": "115年第一次初級 - 第二科 Q13",
-        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客戶使用期…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 18,
-        "label": "115年第二次初級 - 第二科 Q18",
-        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（CO₂e）時，下列哪一項排…"
+        "id": 15,
+        "label": "115年第一次初級 - 第二科 Q15",
+        "preview": "工廠在盤查邊界內建置了太陽能發電設施，電力全數供廠內製程使用（自發自 用），未躉售給台電。關於這部分電力的排放邊…",
+        "match": "電力排放係數"
       }
     ]
   },
@@ -13179,22 +14001,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "三大鑑別盲點卡片",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
+        "subj": "middle_115_1_2",
+        "id": 32,
+        "label": "115年第一次中級 - 第二科 Q32",
+        "preview": "S 企業因應客戶及供應商要求，需加入「科學基礎減量目標倡議」（Science Based Targets Ini…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採用 IP…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_2_2",
         "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "label": "115年第二次中級 - 第二科 Q9",
+        "preview": "某企業已通過科學基礎目標倡議（SBTi）v1.3 近程目標驗證：2030 年 Scope 1+Scope 2 減…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 1,
+        "label": "115年第二次中級 - 第一科 Q1",
+        "preview": "某電子業廠商欲依據科學基礎減量目標倡議（SBTi）v1.3 設定 2030 年科學基礎減 量目標，其基準年（20…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
       }
     ]
   },
@@ -13219,19 +14044,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 16,
         "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測報告。關…"
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…",
+        "match": "排放係數、質量平衡法"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何者位階熱…"
+        "subj": "primary_115_2_2",
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "化糞池/廢水、GWP/AR版本"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "質量平衡法、活動數據"
       }
     ]
   },
@@ -13253,22 +14081,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "數據資訊流查核圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應歸類為何…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_1_2",
         "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.0 公斤…"
+        "label": "115年第一次中級 - 第二科 Q16",
+        "preview": "某事業為碳費徵收對象，經主管機關查核發現其以偽造、變造或其他不正當方式 短報或漏報與碳費計算有關之資料，致實際應…"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 38,
+        "label": "115年第一次中級 - 第二科 Q38",
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 18,
+        "label": "115年第一次中級 - 第二科 Q18",
+        "preview": "某上市公司之實收資本額為新臺幣 120 億元。公司管理階層關注永續資訊揭露的 法規時程，並希望及早規劃內部制度、…"
       }
     ]
   },
@@ -13290,22 +14118,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "活動數據缺失清單卡",
     "related_questions": [
       {
+        "subj": "middle_115_1_1",
+        "id": 20,
+        "label": "115年第一次中級 - 第一科 Q20",
+        "preview": "某公司為降低溫室氣體排放，同時推動節能設備改善並採購綠電（如 CPPA 或再 生能源憑證）。在實務上，企業之「減…",
+        "match": "逸散排放/冷媒"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "id": 17,
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       },
       {
         "subj": "primary_115_2_2",
         "id": 4,
         "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品質管理原…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 21,
-        "label": "115年第三次初級 - 第二科 Q21",
-        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？"
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       }
     ]
   },
@@ -13330,19 +14161,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 8,
         "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "移動燃燒、排放係數"
       },
       {
         "subj": "primary_115_3_2",
         "id": 18,
         "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 L 作為…"
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "移動燃燒、排放係數"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.0 公斤…"
+        "id": 17,
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數、低位熱值"
       }
     ]
   },
@@ -13365,21 +14199,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 34,
-        "label": "115年第一次初級 - 第二科 Q34",
-        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？"
+        "id": 20,
+        "label": "115年第一次初級 - 第二科 Q20",
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "固定燃燒、低位熱值"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "id": 17,
+        "label": "115年第一次初級 - 第二科 Q17",
+        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何…",
+        "match": "排放係數、低位熱值"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 L 作為…"
+        "subj": "middle_115_2_1",
+        "id": 15,
+        "label": "115年第二次中級 - 第一科 Q15",
+        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導…",
+        "match": "固定燃燒、逸散排放/冷媒、五大盤查原則"
       }
     ]
   },
@@ -13400,22 +14237,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "GWP 版本溯源卡片",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採用 IP…"
+        "subj": "middle_115_1_2",
+        "id": 4,
+        "label": "115年第一次中級 - 第二科 Q4",
+        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永續報告書，永續報…",
+        "match": "五大盤查原則、報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
         "id": 27,
         "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引要求？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 19,
-        "label": "115年第二次初級 - 第二科 Q19",
-        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？"
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "GWP/AR版本、報告書架構"
       }
     ]
   },
@@ -13437,22 +14277,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "AR2-AR6 GWP 完整對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採用 IP…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 20,
         "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675）。若更…"
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 9,
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "GWP/AR版本"
       }
     ]
   },
@@ -13475,21 +14318,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 24,
-        "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據誤差等級…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 5,
-        "label": "115年第三次初級 - 第二科 Q5",
-        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查清冊的間…"
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 16,
+        "label": "115年第二次中級 - 第一科 Q16",
+        "preview": "某鋼鐵廠具有高溫製程餘熱來源，評估導入綠氫設備以降低電解製氫之電力需 求。相較於傳統鹼性電解（Alkaline …"
       }
     ]
   },
@@ -13511,22 +14356,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "程序與報告書缺失卡",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 22,
         "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 23,
-        "label": "115年第二次初級 - 第二科 Q23",
-        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充下列何組…"
+        "subj": "middle_115_1_2",
+        "id": 19,
+        "label": "115年第一次中級 - 第二科 Q19",
+        "preview": "某跨國企業同時編製永續報告書，並依國際資本市場要求揭露投資人導向之永續 資訊。企業希望達成以下三項目的： （1）…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -13548,22 +14396,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結語三支柱圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 24,
-        "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據誤差等級…"
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 25,
-        "label": "115年第二次初級 - 第二科 Q25",
-        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 三、排放…"
+        "subj": "middle_115_1_2",
+        "id": 11,
+        "label": "115年第一次中級 - 第二科 Q11",
+        "preview": "臺灣一家出口導向的製造業，其碳資產組合中持有 5 萬噸國內核可碳權，以及 10 萬張 T-REC。公司預計在未來…",
+        "match": "碳費制度"
       }
     ]
   },
@@ -13584,22 +14435,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "模組二開篇頁",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "subj": "primary_115_1_2",
+        "id": 25,
+        "label": "115年第一次初級 - 第二科 Q25",
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_1",
+        "id": 6,
+        "label": "115年第二次初級 - 第一科 Q6",
+        "preview": "某大型跨國製造企業 M 為了向投資人展現其氣候風險管理和永續績效，決定編寫 一份符合國際標準的永續報告書。下列何…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 23,
-        "label": "115年第二次初級 - 第二科 Q23",
-        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充下列何組…"
+        "id": 21,
+        "label": "115年第二次初級 - 第二科 Q21",
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -13620,22 +14474,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "程序書導讀頁",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
-      },
-      {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "ISO 14064-1、查證與抽樣、報告書架構"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單位熱值排…"
+        "subj": "primary_115_2_2",
+        "id": 25,
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "ISO 14064-1、查證與抽樣、報告書架構"
       }
     ]
   },
@@ -13658,22 +14515,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "五大目的卡片",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "subj": "middle_115_1_2",
+        "id": 19,
+        "label": "115年第一次中級 - 第二科 Q19",
+        "preview": "某跨國企業同時編製永續報告書，並依國際資本市場要求揭露投資人導向之永續 資訊。企業希望達成以下三項目的： （1）…",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
+        "subj": "middle_115_1_2",
+        "id": 4,
+        "label": "115年第一次中級 - 第二科 Q4",
+        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永續報告書，永續報…",
+        "match": "五大盤查原則、報告書架構"
       },
       {
-        "subj": "primary_115_3_2",
+        "subj": "middle_115_1_2",
         "id": 5,
-        "label": "115年第三次初級 - 第二科 Q5",
-        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查清冊的間…"
+        "label": "115年第一次中級 - 第二科 Q5",
+        "preview": "為增加永續相關財務資訊之可比較性，及提升投資人之信賴、引導永續資金投 入，並加速我國企業永續轉型及淨零承諾，金融…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -13696,21 +14556,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
-      },
-      {
-        "subj": "primary_115_2_2",
         "id": 27,
         "label": "115年第二次初級 - 第二科 Q27",
-        "preview": "依據我國環境部《溫室氣體排放量盤查登錄管理辦法》之規定，應辦理盤查登錄 之事業，其盤查、登錄及查證相關之原始資料、計算過…"
+        "preview": "依據我國環境部《溫室氣體排放量盤查登錄管理辦法》之規定，應辦理盤查登錄 之事業，其盤查、登錄及查證相關之原始資料…"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 29,
-        "label": "115年第三次初級 - 第一科 Q29",
-        "preview": "某企業申請歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM） 之第三…"
+        "subj": "middle_115_1_2",
+        "id": 5,
+        "label": "115年第一次中級 - 第二科 Q5",
+        "preview": "為增加永續相關財務資訊之可比較性，及提升投資人之信賴、引導永續資金投 入，並加速我國企業永續轉型及淨零承諾，金融…",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 50,
+        "label": "115年第三次初級 - 第二科 Q50",
+        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -13732,22 +14594,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "三大構面 11 要點圖",
     "related_questions": [
       {
+        "subj": "middle_115_1_2",
+        "id": 4,
+        "label": "115年第一次中級 - 第二科 Q4",
+        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永續報告書，永續報…",
+        "match": "五大盤查原則、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 7,
         "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 25,
-        "label": "115年第二次初級 - 第二科 Q25",
-        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 三、排放…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品質管理原…"
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -13768,22 +14632,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "委員會組織與職責圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "subj": "middle_115_2_2",
+        "id": 5,
+        "label": "115年第二次中級 - 第二科 Q5",
+        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e。該公司屬公告之…",
+        "match": "自願減量"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_2",
+        "id": 7,
+        "label": "115年第一次中級 - 第二科 Q7",
+        "preview": "關於林業相關自願減量方法，下列敘述何者不正確？",
+        "match": "自願減量"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "subj": "middle_115_2_2",
+        "id": 15,
+        "label": "115年第二次中級 - 第二科 Q15",
+        "preview": "關於我國溫室氣體自願減量專案之申請資格，下列敘述何者正確？",
+        "match": "自願減量"
       }
     ]
   },
@@ -13805,22 +14672,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "組織邊界設定方法卡",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 12,
         "label": "115年第三次初級 - 第二科 Q12",
-        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H 公司持…"
+        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H…",
+        "match": "組織邊界"
       },
       {
-        "subj": "middle_115_2_2",
+        "subj": "primary_115_2_2",
+        "id": 5,
+        "label": "115年第二次初級 - 第二科 Q5",
+        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？",
+        "match": "組織邊界"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 11,
-        "label": "115年第二次中級 - 第二科 Q11",
-        "preview": "某境外控股公司 A-KY（在臺灣上市，資本額 120 億元），自 2026 年起適用臺灣金 管會規範，必須與財務報表同步…"
+        "label": "115年第二次初級 - 第二科 Q11",
+        "preview": "依據 ISO 14064-1：2018 規定，組織若採用「財務控制權法」設定組織邊界，下列 何者應納入溫室氣體盤…",
+        "match": "組織邊界"
       }
     ]
   },
@@ -13842,22 +14712,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "七大氣體與基準年重算圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_1",
+        "id": 43,
+        "label": "115年第一次中級 - 第一科 Q43",
+        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？",
+        "match": "基準年重算"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "subj": "middle_115_2_2",
+        "id": 44,
+        "label": "115年第二次中級 - 第二科 Q44",
+        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA…",
+        "match": "基準年重算"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 4,
-        "label": "115年第三次初級 - 第二科 Q4",
-        "preview": "關於組織溫室氣體盤查基準年排放量的重新計算，下列何種情境最需要進一步評 估是否重新計算？"
+        "subj": "middle_115_1_1",
+        "id": 44,
+        "label": "115年第一次中級 - 第一科 Q44",
+        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 年之年度允許排放…",
+        "match": "基準年重算"
       }
     ]
   },
@@ -13878,22 +14751,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "範疇 1 與範疇 2 界定卡",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 18,
-        "label": "115年第二次初級 - 第二科 Q18",
-        "preview": "某工廠鍋爐以木屑（生質燃料）作為燃料。依據溫室氣體盤查原則，在計算組織 直接溫室氣體排放總量（CO₂e）時，下列哪一項排…"
+        "subj": "primary_115_3_1",
+        "id": 36,
+        "label": "115年第三次初級 - 第一科 Q36",
+        "preview": "關於建築部門淨零轉型之階段性里程碑，2030 年公有新建建築物應達成下列何種 目標？",
+        "match": "運輸距離、再生能源/綠電"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
+        "subj": "middle_115_2_2",
+        "id": 14,
+        "label": "115年第二次中級 - 第二科 Q14",
+        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務，但屬於合併報表…",
+        "match": "再生能源/綠電"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 7,
-        "label": "115年第一次初級 - 第二科 Q7",
-        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額外包含下…"
+        "subj": "middle_115_2_1",
+        "id": 50,
+        "label": "115年第二次中級 - 第一科 Q50",
+        "preview": "承上題，透過實施減碳計畫，已知明年 Scope 1 排放約可減少 5.1%，Scope 2 排放 約可減少 12…",
+        "match": "類別1 直接排放、再生能源/綠電"
       }
     ]
   },
@@ -13915,21 +14791,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,000 公噸…"
+        "id": 42,
+        "label": "115年第一次中級 - 第二科 Q42",
+        "preview": "供應商從臺灣 A 替換為東南亞 B，在範疇三報告中，此變動的排放增加量最可能 同時影響哪兩個不同的範疇三類別？",
+        "match": "類別5-6 下游、運輸距離、供應商/BOM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 5,
-        "label": "115年第三次初級 - 第二科 Q5",
-        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查清冊的間…"
+        "subj": "middle_115_1_2",
+        "id": 13,
+        "label": "115年第一次中級 - 第二科 Q13",
+        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估…",
+        "match": "類別5-6 下游、供應商/BOM"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排 放屬於「範疇二（Scope 2）：能…"
+        "subj": "middle_115_2_2",
+        "id": 49,
+        "label": "115年第二次中級 - 第二科 Q49",
+        "preview": "甲公司依據董事會決議啟動 1,200 家供應商的分級管理。為有效管理 Scope 3 溫室 氣體熱點，在制定「T…",
+        "match": "類別5-6 下游、供應商/BOM"
       }
     ]
   },
@@ -13950,22 +14829,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "數據品質與權限控管圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "系譜矩陣/DQR"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 7,
         "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
+        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑…",
+        "match": "系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 24,
-        "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據誤差等級…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 25,
-        "label": "115年第二次初級 - 第二科 Q25",
-        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 三、排放…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "系譜矩陣/DQR"
       }
     ]
   },
@@ -13987,22 +14869,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "量化四要點卡片",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）」，下列…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
         "id": 19,
-        "label": "115年第一次初級 - 第二科 Q19",
-        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（CO₂）排…"
+        "label": "115年第二次初級 - 第二科 Q19",
+        "preview": "企業進行溫室氣體盤查時，若排放來源為生物質分解產生之甲烷，應如何處理 GWP 係數？",
+        "match": "排放係數、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 27,
+        "label": "115年第一次初級 - 第二科 Q27",
+        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引…",
+        "match": "排放係數、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 23,
+        "label": "115年第一次初級 - 第二科 Q23",
+        "preview": "關於事業購買再生能源電力，若該筆電力之排放係數以 0 計算，則下列敘述何者 正確？",
+        "match": "排放係數"
       }
     ]
   },
@@ -14024,22 +14909,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "5-7 條制度整合圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_3_1",
         "id": 24,
-        "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據誤差等級…"
+        "label": "115年第三次初級 - 第一科 Q24",
+        "preview": "關於全球報告倡議組織（The Global Reporting Initiative, GRI）GRI 3：重大…",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 21,
-        "label": "115年第三次初級 - 第二科 Q21",
-        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？"
+        "subj": "middle_115_1_2",
+        "id": 19,
+        "label": "115年第一次中級 - 第二科 Q19",
+        "preview": "某跨國企業同時編製永續報告書，並依國際資本市場要求揭露投資人導向之永續 資訊。企業希望達成以下三項目的： （1）…",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 41,
-        "label": "115年第一次初級 - 第二科 Q41",
-        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資料，請問…"
+        "subj": "primary_115_3_1",
+        "id": 23,
+        "label": "115年第三次初級 - 第一科 Q23",
+        "preview": "關於碳揭露專案（Carbon Disclosure Project, CDP）在永續報告書中的應用，下列 敘述何…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -14064,19 +14952,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 22,
         "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 23,
-        "label": "115年第二次初級 - 第二科 Q23",
-        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？"
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充下列何組…"
+        "id": 25,
+        "label": "115年第三次初級 - 第二科 Q25",
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 22,
+        "label": "115年第一次初級 - 第二科 Q22",
+        "preview": "根據 ISO14064-1：2018 之規範，下列何者不屬於 GHG Protocol 的範疇三盤查邊 界？",
+        "match": "ISO 14064-1、GHG Protocol"
       }
     ]
   },
@@ -14097,22 +14988,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "報告書單元封面",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 25,
+        "label": "115年第三次初級 - 第二科 Q25",
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引要求？"
+        "id": 25,
+        "label": "115年第一次初級 - 第二科 Q25",
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 23,
-        "label": "115年第二次初級 - 第二科 Q23",
-        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 21,
-        "label": "115年第二次初級 - 第二科 Q21",
-        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在溫室氣體…"
+        "id": 25,
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -14133,22 +15027,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "報告書編撰時機卡片",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透明度的要…"
+        "subj": "primary_115_2_2",
+        "id": 21,
+        "label": "115年第二次初級 - 第二科 Q21",
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
         "id": 25,
         "label": "115年第三次初級 - 第二科 Q25",
-        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？"
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_2_2",
         "id": 22,
         "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -14170,22 +15067,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "五大原則與五章結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
+        "subj": "primary_115_1_2",
         "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
+        "label": "115年第一次初級 - 第二科 Q24",
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "ISO 14064-1、報告邊界、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
         "id": 43,
         "label": "115年第三次初級 - 第二科 Q43",
-        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？"
+        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？",
+        "match": "ISO 14064-1、五大盤查原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 30,
-        "label": "115年第一次初級 - 第二科 Q30",
-        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透明度的要…"
+        "subj": "middle_115_1_2",
+        "id": 4,
+        "label": "115年第一次中級 - 第二科 Q4",
+        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永續報告書，永續報…",
+        "match": "五大盤查原則、報告書架構"
       }
     ]
   },
@@ -14207,21 +15107,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_1",
-        "id": 38,
-        "label": "115年第二次中級 - 第一科 Q38",
-        "preview": "某企業同年度執行下列措施： ＊購買 5,000 張再生能源憑證（T-REC）。 ＊自建太陽能發電 300 萬度並全數自用…"
-      },
-      {
-        "subj": "primary_115_2_1",
-        "id": 45,
-        "label": "115年第二次初級 - 第一科 Q45",
-        "preview": "企業購買再生能源憑證（如 T-REC）後，主要可用於下列何項碳管理用途？"
+        "id": 2,
+        "label": "115年第二次中級 - 第一科 Q2",
+        "preview": "某企業以 2020 年為基準年，2020 年 Scope 1 與 Scope 2 合計排放為 100,000 公…",
+        "match": "基準年重算、類別1 直接排放、再生能源/綠電"
       },
       {
         "subj": "middle_115_2_1",
-        "id": 25,
-        "label": "115年第二次中級 - 第一科 Q25",
-        "preview": "依照國家再生能源憑證中心（T-REC）現行規範，關於躉購（Feed-in Tariff, FIT） 案場與再生能源憑證轉…"
+        "id": 38,
+        "label": "115年第二次中級 - 第一科 Q38",
+        "preview": "某企業同年度執行下列措施： ＊購買 5,000 張再生能源憑證（T-REC）。 ＊自建太陽能發電 300 萬度並…",
+        "match": "CPPA / T-REC、再生能源/綠電"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 20,
+        "label": "115年第一次中級 - 第二科 Q20",
+        "preview": "若某企業欲申請科學基礎減量目標倡議（Science Based Target initiative, SBTi）…",
+        "match": "基準年重算、類別1 直接排放、再生能源/綠電"
       }
     ]
   },
@@ -14242,22 +15145,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "16 必要 vs 10 可選項目表",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "ISO 14064-1、基準年重算、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "ISO 14064-1、基準年重算、報告書架構"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 25,
         "label": "115年第三次初級 - 第二科 Q25",
-        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "ISO 14064-1、合理/有限保證、報告書架構"
       }
     ]
   },
@@ -14279,22 +15185,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "十一章報告書大綱卡片",
     "related_questions": [
       {
+        "subj": "middle_115_1_2",
+        "id": 30,
+        "label": "115年第一次中級 - 第二科 Q30",
+        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定…",
+        "match": "組織邊界、報告邊界、基準年重算"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 29,
         "label": "115年第一次初級 - 第二科 Q29",
-        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？"
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "基準年重算、報告書架構"
       },
       {
         "subj": "primary_115_2_2",
         "id": 23,
         "label": "115年第二次初級 - 第二科 Q23",
-        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "基準年重算、報告書架構"
       }
     ]
   },
@@ -14315,22 +15224,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "七章報告書大綱圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 25,
-        "label": "115年第二次初級 - 第二科 Q25",
-        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 三、排放…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 7,
-        "label": "115年第二次初級 - 第二科 Q7",
-        "preview": "關於事業執行溫室氣體排放量盤查的六步驟作業流程（1.盤查資料保存、2.邊界設 定、3.數據品質管理、4.排放源鑑別、5.…"
+        "subj": "primary_115_3_2",
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "報告書架構、系譜矩陣/DQR"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "基準年重算、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 23,
+        "label": "115年第二次初級 - 第二科 Q23",
+        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？",
+        "match": "基準年重算、報告書架構"
       }
     ]
   },
@@ -14352,22 +15264,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "組織邊界撰寫範例卡",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 10,
-        "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。 ＊投資…"
+        "subj": "primary_115_1_2",
+        "id": 4,
+        "label": "115年第一次初級 - 第二科 Q4",
+        "preview": "若企業進行組織型溫室氣體盤查採用營運控制權原則設定邊界，下列哪一種情況 會被納入排放量？",
+        "match": "ISO 14064-1、營運控制權法"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "id": 9,
+        "label": "115年第二次初級 - 第二科 Q9",
+        "preview": "依據環境部溫室氣體排放量盤查登錄相關規定，下圖中各單位均具有圖示所示之登 記資格，應劃分為幾個不同的盤查邊界？",
+        "match": "ISO 14064-1、營運控制權法"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引要求？"
+        "subj": "primary_115_3_2",
+        "id": 9,
+        "label": "115年第三次初級 - 第二科 Q9",
+        "preview": "若企業在不同年度反覆切換碳盤查的邊界設定方法，最容易導致下列何種後果？",
+        "match": "ISO 14064-1、營運控制權法"
       }
     ]
   },
@@ -14388,22 +15303,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "顯著性評估篩選表",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 30,
-        "label": "115年第一次中級 - 第二科 Q30",
-        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定目標邊界…"
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "重大間接排放、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "subj": "middle_115_2_2",
+        "id": 34,
+        "label": "115年第二次中級 - 第二科 Q34",
+        "preview": "H 科技集團依據氣候相關財務揭露（TCFD）框架與氣候相關揭露（IFRS S2）規 劃氣候財務衝擊評估。關於四核…",
+        "match": "報告書架構"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,000 公噸…"
+        "subj": "primary_115_1_1",
+        "id": 24,
+        "label": "115年第一次初級 - 第一科 Q24",
+        "preview": "依據金融監督管理委員會現行規定，永續報告書須取得會計師依相關確信準則出 具確信報告之適用產業，下列何者正確？",
+        "match": "報告書架構"
       }
     ]
   },
@@ -14424,22 +15342,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "報告邊界設備對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 30,
-        "label": "115年第一次中級 - 第二科 Q30",
-        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定目標邊界…"
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "id": 14,
+        "label": "115年第三次初級 - 第二科 Q14",
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "類別1 直接排放、固定燃燒、移動燃燒"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒、逸散排放/冷媒、報告書架構"
       }
     ]
   },
@@ -14460,22 +15381,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "各類別排放彙總與公式表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 1,
-        "label": "115年第一次初級 - 第二科 Q1",
-        "preview": "事業單位依「溫室氣體排放量盤查登錄及查驗管理辦法」進行盤查時，溫室氣體 總排放量應計算至小數點後第幾位？"
+        "subj": "primary_115_1_1",
+        "id": 24,
+        "label": "115年第一次初級 - 第一科 Q24",
+        "preview": "依據金融監督管理委員會現行規定，永續報告書須取得會計師依相關確信準則出 具確信報告之適用產業，下列何者正確？",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.0 公斤…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "移動燃燒、逸散排放/冷媒、報告書架構"
       },
       {
         "subj": "primary_115_2_2",
         "id": 21,
         "label": "115年第二次初級 - 第二科 Q21",
-        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在溫室氣體…"
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -14497,22 +15421,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "係數優先序與不確定性卡",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤查時，在…"
+        "subj": "middle_115_1_1",
+        "id": 4,
+        "label": "115年第一次中級 - 第一科 Q4",
+        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？",
+        "match": "不確定性評估"
       },
       {
         "subj": "primary_115_3_2",
         "id": 22,
         "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？"
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "不確定性評估、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）」，下列…"
+        "subj": "primary_115_3_2",
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -14536,19 +15463,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 13,
         "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "ISO 14064-1、報告邊界、基準年重算"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 26,
-        "label": "115年第三次初級 - 第二科 Q26",
-        "preview": "某企業年度盤查報告中，說明「本年度因出售廠區部分設備，導致部分排放源停 止使用，排放量較基準年下降」。下列何者為其主要目…"
+        "subj": "primary_115_1_2",
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "ISO 14064-1、基準年重算、報告書架構"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 23,
-        "label": "115年第二次初級 - 第二科 Q23",
-        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？"
+        "subj": "middle_115_1_1",
+        "id": 42,
+        "label": "115年第一次中級 - 第一科 Q42",
+        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？",
+        "match": "ISO 14064-1、基準年重算"
       }
     ]
   },
@@ -14570,22 +15500,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "外部查證與減量策略卡",
     "related_questions": [
       {
+        "subj": "middle_115_2_2",
+        "id": 34,
+        "label": "115年第二次中級 - 第二科 Q34",
+        "preview": "H 科技集團依據氣候相關財務揭露（TCFD）框架與氣候相關揭露（IFRS S2）規 劃氣候財務衝擊評估。關於四核…",
+        "match": "實質性門檻、報告書架構"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 23,
+        "label": "115年第三次初級 - 第一科 Q23",
+        "preview": "關於碳揭露專案（Carbon Disclosure Project, CDP）在永續報告書中的應用，下列 敘述何…",
+        "match": "報告書架構"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 13,
         "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 20,
-        "label": "115年第一次初級 - 第二科 Q20",
-        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與「燃油（…"
+        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」…",
+        "match": "實質性門檻"
       }
     ]
   },
@@ -14606,22 +15539,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "發行與保管規範卡",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 1,
-        "label": "115年第二次中級 - 第二科 Q1",
-        "preview": "依據《開發行為應實施環境影響評估細目及範圍認定標準》及《溫室氣體排放量 增量抵換管理辦法》相關規定，下列何種開發行為雖須…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_2",
+        "id": 19,
+        "label": "115年第一次中級 - 第二科 Q19",
+        "preview": "某跨國企業同時編製永續報告書，並依國際資本市場要求揭露投資人導向之永續 資訊。企業希望達成以下三項目的： （1）…",
+        "match": "報告書架構"
       },
       {
         "subj": "primary_115_1_1",
-        "id": 2,
-        "label": "115年第一次初級 - 第一科 Q2",
-        "preview": "為達成將全球升溫控制於 1.5°C 內之目標，於 COP28 之「全球盤點（Global Stocktake）」決議中，…"
+        "id": 24,
+        "label": "115年第一次初級 - 第一科 Q24",
+        "preview": "依據金融監督管理委員會現行規定，永續報告書須取得會計師依相關確信準則出 具確信報告之適用產業，下列何者正確？",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "primary_115_2_1",
+        "id": 6,
+        "label": "115年第二次初級 - 第一科 Q6",
+        "preview": "某大型跨國製造企業 M 為了向投資人展現其氣候風險管理和永續績效，決定編寫 一份符合國際標準的永續報告書。下列何…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -14645,19 +15581,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 24,
         "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_1_2",
         "id": 25,
         "label": "115年第一次初級 - 第二科 Q25",
-        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，報告書應…"
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 26,
-        "label": "115年第一次初級 - 第二科 Q26",
-        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中，應如何…"
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -14679,22 +15618,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "電子廠排放源全景圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 13,
-        "label": "115年第一次中級 - 第二科 Q13",
-        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估算此筆採…"
+        "subj": "middle_115_2_1",
+        "id": 31,
+        "label": "115年第二次中級 - 第一科 Q31",
+        "preview": "顧問協助某電子組裝廠進行碳排熱區（Hotspot）辨識時，發現該廠 Scope 2（電 力）排放占總排放量約 9…",
+        "match": "類別2 能源間接、固定燃燒、逸散排放/冷媒"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 1,
+        "label": "115年第二次中級 - 第一科 Q1",
+        "preview": "某電子業廠商欲依據科學基礎減量目標倡議（SBTi）v1.3 設定 2030 年科學基礎減 量目標，其基準年（20…",
+        "match": "類別1 直接排放、類別2 能源間接、類別5-6 下游"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應歸類為何…"
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒、報告書架構"
       }
     ]
   },
@@ -14719,19 +15661,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 23,
         "label": "115年第三次初級 - 第二科 Q23",
-        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？"
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒、報告書架構"
       },
       {
         "subj": "primary_115_3_2",
         "id": 14,
         "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各階段碳排…"
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
         "subj": "primary_115_3_2",
         "id": 17,
         "label": "115年第三次初級 - 第二科 Q17",
-        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係數分別為…"
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -14753,21 +15698,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
+        "id": 9,
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 L 作為…"
+        "id": 15,
+        "label": "115年第三次初級 - 第二科 Q15",
+        "preview": "某企業欲計算其 Scope 2（外購電力）排放。若該企業已購買再生能源憑證 （Renewable Energy …",
+        "match": "類別2 能源間接"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
+        "subj": "primary_115_3_2",
+        "id": 20,
+        "label": "115年第三次初級 - 第二科 Q20",
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
       }
     ]
   },
@@ -14789,21 +15737,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 25,
-        "label": "115年第二次初級 - 第二科 Q25",
-        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 三、排放…"
+        "id": 8,
+        "label": "115年第二次初級 - 第二科 Q8",
+        "preview": "關於金管會（永續報告書）與環境部（氣候變遷因應法列管事業）對溫室氣體盤 查邊界之要求，下列敘述何者正確？",
+        "match": "報告書架構"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 24,
-        "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…"
       },
       {
         "subj": "primary_115_1_2",
         "id": 25,
         "label": "115年第一次初級 - 第二科 Q25",
-        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，報告書應…"
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -14824,22 +15774,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "製作要點架構卡",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 10,
-        "label": "115年第二次中級 - 第二科 Q10",
-        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。 ＊投資…"
+        "subj": "primary_115_1_2",
+        "id": 50,
+        "label": "115年第一次初級 - 第二科 Q50",
+        "preview": "若產品是持續性的提供，溫室氣體排放評估應涵蓋至少多久期間？",
+        "match": "ISO 14064-1、營運控制權法"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引要求？"
+        "subj": "primary_115_3_2",
+        "id": 11,
+        "label": "115年第三次初級 - 第二科 Q11",
+        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範…",
+        "match": "ISO 14064-1、組織邊界、營運控制權法"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 29,
-        "label": "115年第一次初級 - 第二科 Q29",
-        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？"
+        "subj": "primary_115_3_2",
+        "id": 12,
+        "label": "115年第三次初級 - 第二科 Q12",
+        "preview": "某公司 H 採「營運控制法」設定組織邊界，其子公司 A 由 H 公司完全控制；另與 X 公司合資成立企業 B，H…",
+        "match": "ISO 14064-1、組織邊界、營運控制權法"
       }
     ]
   },
@@ -14860,22 +15813,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "內容要點 (一) 卡片",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 30,
-        "label": "115年第一次中級 - 第二科 Q30",
-        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定目標邊界…"
-      },
-      {
         "subj": "primary_115_1_2",
         "id": 24,
         "label": "115年第一次初級 - 第二科 Q24",
-        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？"
+        "preview": "溫室氣體盤查報告書中，下列何者為報告邊界所呈現的內容？",
+        "match": "ISO 14064-1、報告邊界、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 25,
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 25,
-        "label": "115年第一次初級 - 第二科 Q25",
-        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，報告書應…"
+        "id": 12,
+        "label": "115年第一次初級 - 第二科 Q12",
+        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定該工廠的 ISO…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -14897,22 +15853,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "範疇 1-3 揭露要點卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_2",
+        "id": 29,
+        "label": "115年第二次中級 - 第二科 Q29",
+        "preview": "某水泥製造業 2024 年經第三方查驗之 Scope 1 與 Scope 2 合併排放量高達 600,000tC…",
+        "match": "類別1 直接排放、類別2 能源間接、報告書架構"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "subj": "primary_115_3_1",
+        "id": 21,
+        "label": "115年第三次初級 - 第一科 Q21",
+        "preview": "關於科學基礎減量目標倡議（Science Based Targets initiative, SBTi）的企業科…",
+        "match": "類別1 直接排放、類別2 能源間接"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 13,
-        "label": "115年第一次初級 - 第二科 Q13",
-        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客戶使用期…"
+        "subj": "middle_115_1_2",
+        "id": 2,
+        "label": "115年第一次中級 - 第二科 Q2",
+        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,00…",
+        "match": "類別1 直接排放"
       }
     ]
   },
@@ -14934,22 +15893,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "變更揭露三要點卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_2",
+        "id": 30,
+        "label": "115年第一次中級 - 第二科 Q30",
+        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定…",
+        "match": "基準年重算、報告書架構"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 23,
-        "label": "115年第二次初級 - 第二科 Q23",
-        "preview": "關於溫室氣體盤查報告書應揭露之內容，下列何者不包含於其中？"
+        "subj": "middle_115_2_1",
+        "id": 2,
+        "label": "115年第二次中級 - 第一科 Q2",
+        "preview": "某企業以 2020 年為基準年，2020 年 Scope 1 與 Scope 2 合計排放為 100,000 公…",
+        "match": "基準年重算"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 3,
-        "label": "115年第三次初級 - 第二科 Q3",
-        "preview": "關於組織溫室氣體盤查基準年設定及重新計算，下列敘述何者不正確？"
+        "subj": "primary_115_1_2",
+        "id": 29,
+        "label": "115年第一次初級 - 第二科 Q29",
+        "preview": "企業發生下列哪一種變動時，通常不需要在當年度報告書中重訂基準年或調整歷 史數據？",
+        "match": "基準年重算、排放係數、報告書架構"
       }
     ]
   },
@@ -14971,22 +15933,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "程序書總則定義卡",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "subj": "middle_115_2_2",
+        "id": 18,
+        "label": "115年第二次中級 - 第二科 Q18",
+        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目前已由環境部公告…",
+        "match": "自願減量"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "subj": "middle_115_1_2",
+        "id": 10,
+        "label": "115年第一次中級 - 第二科 Q10",
+        "preview": "某臺灣上市櫃公司預計明年將產生 20 萬噸 CO₂e 排放，且全數落在臺灣碳費的管 制範圍內。公司預期臺灣碳費為…",
+        "match": "自願減量"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_2",
+        "id": 5,
+        "label": "115年第二次中級 - 第二科 Q5",
+        "preview": "甲公司為環境部公告之碳費徵收對象，2026 年經查驗之溫室氣體排放量為 120,000tCO₂e。該公司屬公告之…",
+        "match": "自願減量"
       }
     ]
   },
@@ -15007,22 +15972,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "下午實戰篇封面",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_2_2",
+        "id": 24,
+        "label": "115年第二次初級 - 第二科 Q24",
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "ISO 14064-1、移動燃燒、逸散排放/冷媒"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
-      },
-      {
-        "subj": "middle_115_1_2",
         "id": 23,
-        "label": "115年第一次中級 - 第二科 Q23",
-        "preview": "企業在導入內部碳定價（Internal Carbon Pricing, ICP）時，希望透過制度設計對範 疇一與範疇二排…"
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "ISO 14064-1、移動燃燒、報告書架構"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 17,
+        "label": "115年第二次中級 - 第一科 Q17",
+        "preview": "某科技園區導入虛擬電廠（Virtual Power Plant, VPP）系統，包含： ＊太陽能：3 MW。 ＊…",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -15046,19 +16014,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "ISO 14064-1、查證與抽樣"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單位熱值排…"
+        "subj": "primary_115_3_2",
+        "id": 16,
+        "label": "115年第三次初級 - 第二科 Q16",
+        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊 製程則無公告係數，但可取得原料碳含量檢測…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 25,
-        "label": "115年第一次初級 - 第二科 Q25",
-        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，報告書應…"
+        "subj": "primary_115_2_2",
+        "id": 9,
+        "label": "115年第二次初級 - 第二科 Q9",
+        "preview": "依據環境部溫室氣體排放量盤查登錄相關規定，下圖中各單位均具有圖示所示之登 記資格，應劃分為幾個不同的盤查邊界？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -15079,22 +16050,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "實作模組一導讀",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "subj": "middle_115_1_2",
+        "id": 8,
+        "label": "115年第一次中級 - 第二科 Q8",
+        "preview": "某工廠汰換舊冰水主機為高效率冰水主機，舊冰水主機設備功率為 190kW、基準 年運轉 2,128 小時、電力排碳…",
+        "match": "逸散排放/冷媒、電力排放係數"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675）。若更…"
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "電力排放係數、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "電力排放係數"
       }
     ]
   },
@@ -15115,22 +16089,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例 1-1 題目與設備卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675）。若更…"
+        "subj": "primary_115_1_2",
+        "id": 9,
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 7,
+        "label": "115年第二次中級 - 第一科 Q7",
+        "preview": "某商業大樓採用冰水主機系統，原設計為定流量一次幫浦系統（Constant Primary Flow, CPF）。…",
+        "match": "逸散排放/冷媒"
       },
       {
         "subj": "primary_115_2_2",
         "id": 24,
         "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "逸散排放/冷媒、報告書架構"
       }
     ]
   },
@@ -15152,22 +16129,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "員工誤填清冊診斷表",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 24,
         "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
+        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？",
+        "match": "逸散排放/冷媒、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "subj": "middle_115_1_1",
+        "id": 34,
+        "label": "115年第一次中級 - 第一科 Q34",
+        "preview": "在進行公用設施節能分析框架的「技術方案評估」時，針對空調水側系統，下列 哪些是有效的節能手段？（複選）",
+        "match": "逸散排放/冷媒"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 8,
+        "label": "115年第一次中級 - 第一科 Q8",
+        "preview": "在評估中央冷凍空調系統（Heating, Ventilation, and Air Conditioning, …",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -15189,22 +16169,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "冷媒參數與逸散率對照表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 20,
         "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675）。若更…"
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 16,
-        "label": "115年第二次初級 - 第二科 Q16",
-        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採用 IP…"
+        "subj": "primary_115_1_2",
+        "id": 9,
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 8,
+        "label": "115年第一次中級 - 第一科 Q8",
+        "preview": "在評估中央冷凍空調系統（Heating, Ventilation, and Air Conditioning, …",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -15226,22 +16209,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例 1-1 正確計算答案表",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
+        "subj": "middle_115_1_2",
+        "id": 8,
+        "label": "115年第一次中級 - 第二科 Q8",
+        "preview": "某工廠汰換舊冰水主機為高效率冰水主機，舊冰水主機設備功率為 190kW、基準 年運轉 2,128 小時、電力排碳…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "subj": "middle_115_2_1",
+        "id": 7,
+        "label": "115年第二次中級 - 第一科 Q7",
+        "preview": "某商業大樓採用冰水主機系統，原設計為定流量一次幫浦系統（Constant Primary Flow, CPF）。…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675）。若更…"
+        "subj": "primary_115_2_1",
+        "id": 8,
+        "label": "115年第二次初級 - 第一科 Q8",
+        "preview": "依據《2024 年中華民國國家溫室氣體排放清冊報告》（統計至 2022 年），電力部門 仍為臺灣溫室氣體排放的重…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -15263,22 +16249,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例 1-1 查檢表解答表",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "id": 9,
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "ISO 14064-1、逸散排放/冷媒、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "ISO 14064-1、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 20,
+        "label": "115年第三次初級 - 第二科 Q20",
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "ISO 14064-1、逸散排放/冷媒、GWP/AR版本"
       }
     ]
   },
@@ -15300,21 +16289,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_2_1",
-        "id": 10,
-        "label": "115年第二次中級 - 第一科 Q10",
-        "preview": "依據碳回收年限（Carbon Payback Period, CPP）方法學的「每年約定參數」概念， 下列何者最符合「需…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "id": 24,
+        "label": "115年第二次中級 - 第一科 Q24",
+        "preview": "根據臺灣現行再生能源自由化市場架構與台電調度實務，關於發電設備全面轉入 企業綠電購售電合約（Corporate …",
+        "match": "電力排放係數"
       },
       {
         "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？"
+        "id": 48,
+        "label": "115年第一次中級 - 第一科 Q48",
+        "preview": "若 2025 年度甲案場擬終止與台電之躉購契約，應參考下列何項售電單價，作為其 「終止購售契約費用」之計算依據？",
+        "match": "電力排放係數"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "電力排放係數"
       }
     ]
   },
@@ -15335,22 +16327,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "電費拆算公式與作答架構",
     "related_questions": [
       {
-        "subj": "middle_115_2_2",
-        "id": 44,
-        "label": "115年第二次中級 - 第二科 Q44",
-        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA）是由 …"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 13,
-        "label": "115年第二次初級 - 第二科 Q13",
-        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水電費亦由…"
-      },
-      {
         "subj": "middle_115_1_1",
         "id": 10,
         "label": "115年第一次中級 - 第一科 Q10",
-        "preview": "某工廠欲進行照明系統汰換，現有 400 盞 72W 燈具，每日運轉 10 小時，每年運 轉 300 天。若全數更換為 3…"
+        "preview": "某工廠欲進行照明系統汰換，現有 400 盞 72W 燈具，每日運轉 10 小時，每年運 轉 300 天。若全數更…"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 23,
+        "label": "115年第二次中級 - 第二科 Q23",
+        "preview": "甲公司為臺灣上市電子業，2027 年排放量達 30,000tCO₂e，屬碳費徵收對象。公司 向臺灣碳權交易所購入…"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 19,
+        "label": "115年第一次中級 - 第一科 Q19",
+        "preview": "在年度資本預算受限、且管理階層希望同時兼顧財務穩健性與長期減碳承諾可持 續性的前提下，下列哪一項決策作法最符合企…"
       }
     ]
   },
@@ -15372,21 +16364,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 27,
-        "label": "115年第一次初級 - 第二科 Q27",
-        "preview": "在報告書的「排放量計算」章節中，針對所引用的排放係數（例如電力係數、 GWP 值），下列哪一項揭露方式不符合指引要求？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
-      },
-      {
-        "subj": "primary_115_1_2",
         "id": 16,
         "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.0 公斤…"
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "電力排放係數、排放係數"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "電力排放係數、GWP/AR版本"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "電力排放係數"
       }
     ]
   },
@@ -15407,22 +16402,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "共用柴油槽切割題目卡",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 19,
-        "label": "115年第一次初級 - 第二科 Q19",
-        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（CO₂）排…"
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "固定燃燒、分配原則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 14,
         "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各階段碳排…"
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "subj": "middle_115_2_1",
+        "id": 27,
+        "label": "115年第二次中級 - 第一科 Q27",
+        "preview": "關於 2025 年啟動的「綠電市場彈性分配試行計畫」，下列敘述何者正確？",
+        "match": "固定燃燒、分配原則"
       }
     ]
   },
@@ -15446,19 +16444,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 23,
         "label": "115年第三次初級 - 第二科 Q23",
-        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？"
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒、報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 20,
+        "label": "115年第一次初級 - 第二科 Q20",
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "固定燃燒、低位熱值"
       },
       {
         "subj": "primary_115_3_2",
         "id": 14,
         "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各階段碳排…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 12,
-        "label": "115年第一次初級 - 第二科 Q12",
-        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定該工廠的 ISO1406…"
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -15483,19 +16484,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 23,
         "label": "115年第三次初級 - 第二科 Q23",
-        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 19,
-        "label": "115年第一次初級 - 第二科 Q19",
-        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（CO₂）排…"
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "固定燃燒、移動燃燒"
       },
       {
         "subj": "primary_115_3_2",
         "id": 14,
         "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各階段碳排…"
+        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消 耗柴油，其生命週期各…",
+        "match": "固定燃燒、移動燃燒"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -15517,21 +16521,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "組織邊界、類別2 能源間接、固定燃燒"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 11,
-        "label": "115年第三次初級 - 第二科 Q11",
-        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範圍。請問…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "組織邊界、類別3 運輸、逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_2_2",
         "id": 10,
-        "label": "115年第一次初級 - 第二科 Q10",
-        "preview": "若企業採用財務控制權法（Financial Control Approach）界定組織邊界，下列何者 正確？"
+        "label": "115年第二次中級 - 第二科 Q10",
+        "preview": "臺灣某半導體母公司 A 投資設廠，結構如下： ＊擁有子公司甲（持股 70%），甲公司營運由母公司 A 完全主導。…",
+        "match": "組織邊界、類別2 能源間接、報告書架構"
       }
     ]
   },
@@ -15552,22 +16559,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例 2 數據與參數總表",
     "related_questions": [
       {
+        "subj": "middle_115_1_1",
+        "id": 11,
+        "label": "115年第一次中級 - 第一科 Q11",
+        "preview": "針對工業鍋爐系統執行能源診斷作業時，下列哪一項措施不可能作為提升能效的 主要節能潛力來源？",
+        "match": "固定燃燒、逸散排放/冷媒"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 15,
+        "label": "115年第二次中級 - 第一科 Q15",
+        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導…",
+        "match": "固定燃燒、逸散排放/冷媒"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 19,
-        "label": "115年第三次初級 - 第二科 Q19",
-        "preview": "某工廠全年柴油採購量為 12,000 L，年初庫存為 800 L，年底庫存為 1,100 L。若 以「採購量＋年初庫存－…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品質管理原…"
+        "id": 17,
+        "label": "115年第三次初級 - 第二科 Q17",
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       }
     ]
   },
@@ -15589,22 +16599,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "觀察紀錄表任務卡",
     "related_questions": [
       {
+        "subj": "middle_115_1_2",
+        "id": 4,
+        "label": "115年第一次中級 - 第二科 Q4",
+        "preview": "依據《上櫃公司編製與申報永續報告書作業辦法》，全體上櫃公司於 2025 年 8 月 前皆需申報永續報告書，永續報…",
+        "match": "報告書架構"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 5,
         "label": "115年第三次初級 - 第二科 Q5",
-        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查清冊的間…"
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "報告書架構"
       },
       {
         "subj": "primary_115_3_2",
         "id": 24,
         "label": "115年第三次初級 - 第二科 Q24",
-        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據誤差等級…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -15625,22 +16638,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "觀察紀錄表格式示意",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 26,
+        "label": "115年第一次初級 - 第二科 Q26",
+        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中…",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "id": 50,
+        "label": "115年第三次初級 - 第二科 Q50",
+        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有…",
+        "match": "ISO 14064-1、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應歸類為何…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.0 公斤…"
+        "subj": "primary_115_3_2",
+        "id": 5,
+        "label": "115年第三次初級 - 第二科 Q5",
+        "preview": "依據 ISO 14064-1：2018，類別 2～6 的間接排放源涵蓋範圍廣泛，組織應如何決 定納入溫室氣體盤查…",
+        "match": "ISO 14064-1、報告書架構"
       }
     ]
   },
@@ -15663,21 +16679,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 17,
-        "label": "115年第三次初級 - 第二科 Q17",
-        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係數分別為…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,000 公噸…"
-      },
-      {
-        "subj": "primary_115_3_2",
         "id": 18,
         "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 L 作為…"
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "ISO 14064-1、類別1 直接排放、類別2 能源間接"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "ISO 14064-1、類別2 能源間接、移動燃燒"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 20,
+        "label": "115年第二次初級 - 第二科 Q20",
+        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO…",
+        "match": "ISO 14064-1、類別1 直接排放、類別2 能源間接"
       }
     ]
   },
@@ -15699,22 +16718,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例 2 修正後清冊表",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單位熱值排…"
+        "subj": "primary_115_1_2",
+        "id": 8,
+        "label": "115年第一次初級 - 第二科 Q8",
+        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機…",
+        "match": "類別2 能源間接、移動燃燒"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 4,
-        "label": "115年第二次初級 - 第一科 Q4",
-        "preview": "「巴黎協定」第 6.4 條「巴黎協定額度機制（PACM）」終於在亞塞拜然 COP29 中 拍板通過。關於本項決議所造成的…"
+        "subj": "primary_115_3_2",
+        "id": 18,
+        "label": "115年第三次初級 - 第二科 Q18",
+        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 …",
+        "match": "類別2 能源間接、移動燃燒"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 16,
-        "label": "115年第一次初級 - 第一科 Q16",
-        "preview": "關於 COP29 正式通過的巴黎碳市場運作規則中，下列何者是碳市場制度的核心基 礎？"
+        "subj": "primary_115_3_2",
+        "id": 23,
+        "label": "115年第三次初級 - 第二科 Q23",
+        "preview": "緊急發電機、柴油堆高機、公務車均使用柴油。清冊若將三者合併為「柴油設 備」，最容易產生下列何種問題？",
+        "match": "移動燃燒、報告書架構"
       }
     ]
   },
@@ -15736,22 +16758,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例 2 九大缺失總表",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 41,
+        "label": "115年第一次初級 - 第二科 Q41",
+        "preview": "某公司有一部柴油發電機，盤查同時收集到現場的完整柴油使用紀錄、針對該發 電機的柴油採購金額、發電機的運轉時間等資…",
+        "match": "移動燃燒"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "id": 20,
+        "label": "115年第三次初級 - 第二科 Q20",
+        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 21,
-        "label": "115年第一次初級 - 第二科 Q21",
-        "preview": "某工廠整年度分三批次採購燃煤，每批次熱值不同。依據《113 年版溫室氣體排放 量盤查作業指引》，若要計算全年度的平均熱值…"
+        "id": 9,
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
       }
     ]
   },
@@ -15772,22 +16797,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "數位工具單元封面",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_1",
+        "id": 16,
+        "label": "115年第二次中級 - 第一科 Q16",
+        "preview": "某鋼鐵廠具有高溫製程餘熱來源，評估導入綠氫設備以降低電解製氫之電力需 求。相較於傳統鹼性電解（Alkaline …"
       },
       {
-        "subj": "middle_115_1_1",
+        "subj": "primary_115_2_1",
         "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？"
+        "label": "115年第二次初級 - 第一科 Q43",
+        "preview": "關於臺灣碳權交易所（Taiwan Carbon Solution Exchange, TCX）之功能，下列敘述 …"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 1,
-        "label": "115年第一次初級 - 第二科 Q1",
-        "preview": "事業單位依「溫室氣體排放量盤查登錄及查驗管理辦法」進行盤查時，溫室氣體 總排放量應計算至小數點後第幾位？"
+        "subj": "primary_115_1_1",
+        "id": 43,
+        "label": "115年第一次初級 - 第一科 Q43",
+        "preview": "下列何者為碳交易所（Carbon Exchange）在碳權市場流程中的主要作用？"
       }
     ]
   },
@@ -15809,22 +16834,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "六步驟操作總覽圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 12,
-        "label": "115年第一次初級 - 第二科 Q12",
-        "preview": "某工廠將廠房屋頂出租給能源業者設置太陽能板，該太陽能電力全數「售予台 電」，工廠並未自用。在設定該工廠的 ISO1406…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
-      },
-      {
         "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category 1）的巨…"
+        "id": 49,
+        "label": "115年第二次中級 - 第二科 Q49",
+        "preview": "甲公司依據董事會決議啟動 1,200 家供應商的分級管理。為有效管理 Scope 3 溫室 氣體熱點，在制定「T…",
+        "match": "熱點分析"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "熱點分析"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 32,
+        "label": "115年第二次中級 - 第一科 Q32",
+        "preview": "企業在建立減碳方案財務模型後，會進一步進行敏感度分析。關於敏感度分析的 核心目的，下列敘述哪些正確？（複選）",
+        "match": "熱點分析"
       }
     ]
   },
@@ -15845,22 +16873,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例 3 實作任務卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
         "subj": "middle_115_1_1",
-        "id": 42,
-        "label": "115年第一次中級 - 第一科 Q42",
-        "preview": "依公司設定之減碳目標，試計算 2030 年範疇二之年度目標排放量最接近下列何 者？"
+        "id": 11,
+        "label": "115年第一次中級 - 第一科 Q11",
+        "preview": "針對工業鍋爐系統執行能源診斷作業時，下列哪一項措施不可能作為提升能效的 主要節能潛力來源？",
+        "match": "固定燃燒、逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 13,
-        "label": "115年第一次初級 - 第二科 Q13",
-        "preview": "某汽車租賃公司（出租人）將車輛租給客戶使用。若該租賃公司進行盤查，且不 掌握車輛的燃油控制權（由客戶自付），則客戶使用期…"
+        "subj": "middle_115_2_1",
+        "id": 15,
+        "label": "115年第二次中級 - 第一科 Q15",
+        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導…",
+        "match": "固定燃燒、逸散排放/冷媒"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 12,
+        "label": "115年第二次中級 - 第一科 Q12",
+        "preview": "某企業完成節能改善專案後，若欲客觀驗證實際節能效益，下列何者最符合量測 與驗證（Measurement and …",
+        "match": "固定燃燒、逸散排放/冷媒"
       }
     ]
   },
@@ -15881,22 +16912,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "登入頁面操作卡",
     "related_questions": [
       {
-        "subj": "primary_115_2_1",
-        "id": 24,
-        "label": "115年第二次初級 - 第一科 Q24",
-        "preview": "關於再生能源倡議 RE100 之會員加入規範，下列敘述何者正確？"
+        "subj": "middle_115_2_2",
+        "id": 18,
+        "label": "115年第二次中級 - 第二科 Q18",
+        "preview": "某企業擬啟動國內自願減量專案，選用一檔於 2020 年即納入我國溫室氣體減量專 案管理體系、且目前已由環境部公告…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_2",
+        "id": 19,
+        "label": "115年第二次中級 - 第二科 Q19",
+        "preview": "某高碳排製造企業評估導入碳捕獲、利用與封存（CCUS）技術，以作為達成長期 淨零排放目標策略之一。然而，目前該技…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 6,
-        "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）」，下列…"
+        "subj": "primary_115_2_2",
+        "id": 15,
+        "label": "115年第二次初級 - 第二科 Q15",
+        "preview": "某公司 2 位員工出差拜訪客戶。員工甲騎乘機車 4 公里至捷運站，員工乙駕駛自用 車 4 公里至同一捷運站；兩人…"
       }
     ]
   },
@@ -15917,22 +16948,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "使用前小提醒卡片",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_2_2",
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "GWP/AR版本"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 34,
+        "label": "115年第一次中級 - 第一科 Q34",
+        "preview": "在進行公用設施節能分析框架的「技術方案評估」時，針對空調水側系統，下列 哪些是有效的節能手段？（複選）",
+        "match": "逸散排放/冷媒"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 1,
-        "label": "115年第一次初級 - 第二科 Q1",
-        "preview": "事業單位依「溫室氣體排放量盤查登錄及查驗管理辦法」進行盤查時，溫室氣體 總排放量應計算至小數點後第幾位？"
-      },
-      {
-        "subj": "primary_115_2_2",
         "id": 9,
-        "label": "115年第二次初級 - 第二科 Q9",
-        "preview": "依據環境部溫室氣體排放量盤查登錄相關規定，下圖中各單位均具有圖示所示之登 記資格，應劃分為幾個不同的盤查邊界？"
+        "label": "115年第一次初級 - 第二科 Q9",
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒、GWP/AR版本"
       }
     ]
   },
@@ -15953,22 +16987,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "展開清單操作圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_1",
+        "id": 34,
+        "label": "115年第二次中級 - 第一科 Q34",
+        "preview": "某區域教學醫院規劃推動節能改善計畫。經盤查發現，全年用電主要來自空調系 統（45%）、醫療設備（25%）、照明系…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 35,
-        "label": "115年第一次中級 - 第二科 Q35",
-        "preview": "某醫療保健服務公司委託顧問協助建立永續揭露指標清單。顧問強調公司希望與 資本市場溝通時，需採用一套可與其他同業相比的框架…"
+        "subj": "middle_115_2_1",
+        "id": 17,
+        "label": "115年第二次中級 - 第一科 Q17",
+        "preview": "某科技園區導入虛擬電廠（Virtual Power Plant, VPP）系統，包含： ＊太陽能：3 MW。 ＊…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 5,
-        "label": "115年第一次初級 - 第二科 Q5",
-        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
+        "subj": "middle_115_1_1",
+        "id": 34,
+        "label": "115年第一次中級 - 第一科 Q34",
+        "preview": "在進行公用設施節能分析框架的「技術方案評估」時，針對空調水側系統，下列 哪些是有效的節能手段？（複選）",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -15992,19 +17029,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 20,
         "label": "115年第一次初級 - 第二科 Q20",
-        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與「燃油（…"
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "固定燃燒"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e ／Kcal，某鋼鐵廠基準年單位熱值排…"
+        "subj": "middle_115_2_1",
+        "id": 15,
+        "label": "115年第二次中級 - 第一科 Q15",
+        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導…",
+        "match": "固定燃燒"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
+        "subj": "primary_115_1_2",
+        "id": 16,
+        "label": "115年第一次初級 - 第二科 Q16",
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "固定燃燒"
       }
     ]
   },
@@ -16025,22 +17065,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "冷媒設備輸入卡片",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 24,
-        "label": "115年第二次初級 - 第二科 Q24",
-        "preview": "某企業盤查時僅納入主要生產設備排放，未考量冷媒逸散與公務車使用。此作法 主要違反溫室氣體清冊之何項原則？"
+        "subj": "middle_115_2_1",
+        "id": 34,
+        "label": "115年第二次中級 - 第一科 Q34",
+        "preview": "某區域教學醫院規劃推動節能改善計畫。經盤查發現，全年用電主要來自空調系 統（45%）、醫療設備（25%）、照明系…",
+        "match": "逸散排放/冷媒"
       },
       {
         "subj": "primary_115_1_2",
         "id": 9,
         "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自…",
+        "match": "逸散排放/冷媒"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 20,
-        "label": "115年第三次初級 - 第二科 Q20",
-        "preview": "某半導體廠將冰機使用的冷媒由 R-410A（全球暖化潛勢值 GWP＝2,088）更換為 R-32（GWP＝675）。若更…"
+        "subj": "middle_115_2_1",
+        "id": 7,
+        "label": "115年第二次中級 - 第一科 Q7",
+        "preview": "某商業大樓採用冰水主機系統，原設計為定流量一次幫浦系統（Constant Primary Flow, CPF）。…",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -16061,22 +17104,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "電力用量輸入卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油 1,000 L 作為…"
+        "subj": "middle_115_1_2",
+        "id": 8,
+        "label": "115年第一次中級 - 第二科 Q8",
+        "preview": "某工廠汰換舊冰水主機為高效率冰水主機，舊冰水主機設備功率為 190kW、基準 年運轉 2,128 小時、電力排碳…",
+        "match": "電力排放係數"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 2,
-        "label": "115年第一次初級 - 第二科 Q2",
-        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？"
+        "id": 16,
+        "label": "115年第一次初級 - 第二科 Q16",
+        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.…",
+        "match": "電力排放係數、排放係數"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 20,
-        "label": "115年第二次初級 - 第二科 Q20",
-        "preview": "某工廠進行組織型溫室氣體盤查，已知： 一、製程使用天然氣排放 600tCO₂e。 二、外購電力排放 400tCO₂e。 …"
+        "subj": "middle_115_1_1",
+        "id": 1,
+        "label": "115年第一次中級 - 第一科 Q1",
+        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 萬千瓦時（kWh），碳排放係…",
+        "match": "排放係數"
       }
     ]
   },
@@ -16097,22 +17143,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "點選計算按鈕流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 19,
-        "label": "115年第一次初級 - 第二科 Q19",
-        "preview": "進行溫室氣體盤查時，若企業使用生質燃料（如生質柴油、木屑等），依據 IPCC 規範，關於其燃燒產生之二氧化碳（CO₂）排…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 50,
-        "label": "115年第三次初級 - 第二科 Q50",
-        "preview": "某地址內有 A 公司工廠登記證與 B 公司工廠登記證，兩者共用部分公用設施。A 公司建立清冊時，把整個地址內所有排放源都…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_2_1",
         "id": 17,
-        "label": "115年第一次初級 - 第二科 Q17",
-        "preview": "根據溫室氣體排放量盤查登錄及查驗管理辦法第四條規定，當以排放係數法計算 燃料燃燒產生之排放量，應以燃料用量乘以何者位階熱…"
+        "label": "115年第二次中級 - 第一科 Q17",
+        "preview": "某科技園區導入虛擬電廠（Virtual Power Plant, VPP）系統，包含： ＊太陽能：3 MW。 ＊…",
+        "match": "逸散排放/冷媒"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 8,
+        "label": "115年第一次中級 - 第一科 Q8",
+        "preview": "在評估中央冷凍空調系統（Heating, Ventilation, and Air Conditioning, …",
+        "match": "逸散排放/冷媒"
+      },
+      {
+        "subj": "middle_115_1_1",
+        "id": 34,
+        "label": "115年第一次中級 - 第一科 Q34",
+        "preview": "在進行公用設施節能分析框架的「技術方案評估」時，針對空調水側系統，下列 哪些是有效的節能手段？（複選）",
+        "match": "逸散排放/冷媒"
       }
     ]
   },
@@ -16136,19 +17185,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_1",
         "id": 3,
         "label": "115年第一次中級 - 第一科 Q3",
-        "preview": "在進行熱點分析時，實務上多半會先採用 80／20 法則分析下列哪一項指標？"
+        "preview": "在進行熱點分析時，實務上多半會先採用 80／20 法則分析下列哪一項指標？",
+        "match": "固定燃燒、逸散排放/冷媒、熱點分析"
       },
       {
-        "subj": "middle_115_2_2",
-        "id": 49,
-        "label": "115年第二次中級 - 第二科 Q49",
-        "preview": "甲公司依據董事會決議啟動 1,200 家供應商的分級管理。為有效管理 Scope 3 溫室 氣體熱點，在制定「Top 2…"
+        "subj": "primary_115_1_2",
+        "id": 2,
+        "label": "115年第一次初級 - 第二科 Q2",
+        "preview": "進行組織型溫室氣體盤查時，某企業使用外購電力，並另外自設鍋爐補充熱能。 下列何種歸類方式最正確？",
+        "match": "類別1 直接排放、固定燃燒"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_2",
+        "id": 2,
+        "label": "115年第一次中級 - 第二科 Q2",
+        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力 之間接排放量合計為 250,00…",
+        "match": "類別1 直接排放"
       }
     ]
   },
@@ -16169,22 +17221,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "會員四大類別功能卡",
     "related_questions": [
       {
-        "subj": "primary_115_2_1",
-        "id": 24,
-        "label": "115年第二次初級 - 第一科 Q24",
-        "preview": "關於再生能源倡議 RE100 之會員加入規範，下列敘述何者正確？"
+        "subj": "middle_115_2_2",
+        "id": 4,
+        "label": "115年第二次中級 - 第二科 Q4",
+        "preview": "甲公司為臺灣一家傳統高能耗、高碳排的製程企業，因產品出口面臨國際碳關稅 壓力，被環境部認定為「高碳洩漏風險行業」…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 15,
+        "label": "115年第一次初級 - 第二科 Q15",
+        "preview": "工廠在盤查邊界內建置了太陽能發電設施，電力全數供廠內製程使用（自發自 用），未躉售給台電。關於這部分電力的排放邊…"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 年之年度允許排放量上限最…"
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…"
       }
     ]
   },
@@ -16205,22 +17257,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "會員三大管理功能卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_1",
+        "id": 16,
+        "label": "115年第二次中級 - 第一科 Q16",
+        "preview": "某鋼鐵廠具有高溫製程餘熱來源，評估導入綠氫設備以降低電解製氫之電力需 求。相較於傳統鹼性電解（Alkaline …"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
+        "subj": "primary_115_3_1",
+        "id": 23,
+        "label": "115年第三次初級 - 第一科 Q23",
+        "preview": "關於碳揭露專案（Carbon Disclosure Project, CDP）在永續報告書中的應用，下列 敘述何…",
+        "match": "報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 21,
-        "label": "115年第一次初級 - 第二科 Q21",
-        "preview": "某工廠整年度分三批次採購燃煤，每批次熱值不同。依據《113 年版溫室氣體排放 量盤查作業指引》，若要計算全年度的平均熱值…"
+        "subj": "middle_115_1_2",
+        "id": 5,
+        "label": "115年第一次中級 - 第二科 Q5",
+        "preview": "為增加永續相關財務資訊之可比較性，及提升投資人之信賴、引導永續資金投 入，並加速我國企業永續轉型及淨零承諾，金融…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -16244,19 +17298,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "ISO 14064-1、查證與抽樣"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_3_1",
+        "id": 41,
+        "label": "115年第三次初級 - 第一科 Q41",
+        "preview": "企業在內部量化碳排放成本時，若採取影子價格（Shadow Pricing）模式，其特點 為何？",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？"
+        "subj": "primary_115_1_2",
+        "id": 1,
+        "label": "115年第一次初級 - 第二科 Q1",
+        "preview": "事業單位依「溫室氣體排放量盤查登錄及查驗管理辦法」進行盤查時，溫室氣體 總排放量應計算至小數點後第幾位？",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -16280,19 +17337,21 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_3_2",
         "id": 6,
         "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "合理/有限保證、查證與抽樣"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_1_1",
+        "id": 50,
+        "label": "115年第一次中級 - 第一科 Q50",
+        "preview": "若您為企業內部之綠電顧問，在評估是否終止躉購契約並轉為綠電轉供其他用戶 時，下列哪一項建議最符合顧問實務與專業判…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 7,
-        "label": "115年第一次初級 - 第二科 Q7",
-        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額外包含下…"
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "查證與抽樣"
       }
     ]
   },
@@ -16314,22 +17373,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 5.1-5.2 查檢表",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 30,
-        "label": "115年第一次中級 - 第二科 Q30",
-        "preview": "制定科學基礎減量目標 （Science Based Targets）的流程包含選擇基準年、計算企 業排放量、設定目標邊界…"
+        "subj": "primary_115_1_2",
+        "id": 28,
+        "label": "115年第一次初級 - 第二科 Q28",
+        "preview": "若企業在廠區內種植樹木（碳匯），並計算其碳移除量（Removal）。在填寫排放清 冊時，這筆移除量應如何處理？",
+        "match": "ISO 14064-1、類別1 直接排放"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 5,
-        "label": "115年第二次初級 - 第二科 Q5",
-        "preview": "某上市櫃公司僅受金管會永續資訊揭露規範，其組織邊界設定方式應如何選擇？"
+        "id": 14,
+        "label": "115年第二次初級 - 第二科 Q14",
+        "preview": "根據溫室氣體盤查指引，若百貨公司或鐵路車站之盤查邊界內設有進駐餐廳或商 店，且該進駐單位未辦理獨立商業登記時，下…",
+        "match": "ISO 14064-1、類別1 直接排放"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 11,
-        "label": "115年第三次初級 - 第二科 Q11",
-        "preview": "某集團母公司採用「營運控制法」彙整其 115 年度溫室氣體排放量，116 年度決定 將集團內其他子公司納入盤查範圍。請問…"
+        "id": 10,
+        "label": "115年第三次初級 - 第二科 Q10",
+        "preview": "企業執行溫室氣體盤查時，其組織邊界應以環境部核發之管制編號所對應之地理 範圍為基準。在此範圍內，應依何種原則鑑別…",
+        "match": "ISO 14064-1、組織邊界、營運控制權法"
       }
     ]
   },
@@ -16354,19 +17416,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 6,
         "label": "115年第一次初級 - 第二科 Q6",
-        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）」，下列…"
+        "preview": "依據 ISO14064-1：2018 之規範，關於「不確定性（Uncertainty）」與「誤差 （Error）…",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
         "subj": "primary_115_3_2",
         "id": 22,
         "label": "115年第三次初級 - 第二科 Q22",
-        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？"
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "ISO 14064-1、不確定性評估"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤查時，在…"
+        "subj": "primary_115_2_2",
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "ISO 14064-1、GWP/AR版本"
       }
     ]
   },
@@ -16388,22 +17453,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 7.1-7.3 查檢表",
     "related_questions": [
       {
-        "subj": "primary_115_1_1",
-        "id": 50,
-        "label": "115年第一次初級 - 第一科 Q50",
-        "preview": "在 ISO14068-1：2023 的碳中和執行步驟中，下列哪一個步驟需要最先執行，以確 定減量與移除目標？"
-      },
-      {
         "subj": "middle_115_2_2",
         "id": 14,
         "label": "115年第二次中級 - 第二科 Q14",
-        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務，但屬於合併報表範圍），…"
+        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務，但屬於合併報表…",
+        "match": "自願減量"
       },
       {
-        "subj": "primary_115_2_1",
-        "id": 41,
-        "label": "115年第二次初級 - 第一科 Q41",
-        "preview": "關於「碳信用額度（Carbon Credit）」抵換機制之運作，下列敘述何者符合其核心 概念？"
+        "subj": "middle_115_1_2",
+        "id": 22,
+        "label": "115年第一次中級 - 第二科 Q22",
+        "preview": "依環境部發布之《企業宣告碳中和指引》，企業於宣告碳中和時，若使用碳信用／ 減量額度（Carbon Credits…",
+        "match": "自願減量"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 3,
+        "label": "115年第二次中級 - 第二科 Q3",
+        "preview": "某電子組裝廠在 2015 年曾透過環境部（原行政院環境保護署）先期減量專案取得 一批碳權。該廠欲使用這批「先期減…",
+        "match": "自願減量"
       }
     ]
   },
@@ -16424,22 +17492,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 9.2-9.3.1 查檢表",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 25,
+        "label": "115年第二次初級 - 第二科 Q25",
+        "preview": "依據溫室氣體盤查報告書之基本內容要求，某公司盤查報告書目前包含下列章 節： 一、公司基本資料 二、盤查邊界設定 …",
+        "match": "ISO 14064-1、報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 21,
+        "label": "115年第二次初級 - 第二科 Q21",
+        "preview": "某企業年度溫室氣體排放量為 2,000tCO₂e，其中 100tCO₂e 來自生物質燃料燃燒產 生之 CO₂。在…",
+        "match": "ISO 14064-1、類別1 直接排放、報告書架構"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 5,
-        "label": "115年第一次初級 - 第二科 Q5",
-        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 18,
-        "label": "115年第一次初級 - 第二科 Q18",
-        "preview": "下列何者為排放係數法的公式？"
+        "id": 27,
+        "label": "115年第三次初級 - 第二科 Q27",
+        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確 保排放係數的可追溯性與適用性，最應補充…",
+        "match": "ISO 14064-1、查證與抽樣、報告書架構"
       }
     ]
   },
@@ -16460,22 +17531,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 10 查檢表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 26,
-        "label": "115年第一次初級 - 第二科 Q26",
-        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在最終定稿的盤查報告書與清冊中，應如何…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 15,
-        "label": "115年第二次中級 - 第一科 Q15",
-        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導入 IS…"
+        "subj": "primary_115_2_2",
+        "id": 3,
+        "label": "115年第二次初級 - 第二科 Q3",
+        "preview": "某公司完成 2025 年度溫室氣體盤查，排放量經計算為 18,625.56743tCO₂e。依規定 登錄時，應填…",
+        "match": "ISO 14064-1"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "id": 9,
+        "label": "115年第三次初級 - 第二科 Q9",
+        "preview": "若企業在不同年度反覆切換碳盤查的邊界設定方法，最容易導致下列何種後果？",
+        "match": "ISO 14064-1、五大盤查原則"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "ISO 14064-1、五大盤查原則、查證與抽樣"
       }
     ]
   },
@@ -16497,21 +17571,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 6,
-        "label": "115年第三次初級 - 第二科 Q6",
-        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑點。關於…"
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "營運控制權法、報告書架構"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_1_2",
+        "id": 28,
+        "label": "115年第一次初級 - 第二科 Q28",
+        "preview": "若企業在廠區內種植樹木（碳匯），並計算其碳移除量（Removal）。在填寫排放清 冊時，這筆移除量應如何處理？",
+        "match": "類別1 直接排放"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 2,
-        "label": "115年第一次初級 - 第一科 Q2",
-        "preview": "為達成將全球升溫控制於 1.5°C 內之目標，於 COP28 之「全球盤點（Global Stocktake）」決議中，…"
+        "subj": "primary_115_1_2",
+        "id": 40,
+        "label": "115年第一次初級 - 第二科 Q40",
+        "preview": "下列哪一種溫室氣體不是類別一固定式燃燒源的排放物？",
+        "match": "營運控制權法、類別1 直接排放"
       }
     ]
   },
@@ -16532,22 +17609,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 6 查檢表解答",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 2,
-        "label": "115年第二次初級 - 第二科 Q2",
-        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 4,
-        "label": "115年第二次初級 - 第二科 Q4",
-        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品質管理原…"
+        "subj": "middle_115_2_2",
+        "id": 8,
+        "label": "115年第二次中級 - 第二科 Q8",
+        "preview": "某化工企業於海外子公司發生廢水洩漏事件，造成當地河川污染。經評估： ＊當年度罰款金額僅占營收 0.02%。 ＊尚…"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 21,
-        "label": "115年第三次初級 - 第二科 Q21",
-        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？"
+        "id": 2,
+        "label": "115年第三次初級 - 第二科 Q2",
+        "preview": "關於溫室氣體盤查中一級數據、二級數據及特定場所數據，下列敘述何者不正 確？",
+        "match": "活動數據"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 7,
+        "label": "115年第二次中級 - 第二科 Q7",
+        "preview": "某企業同時依循 GRI Standards 與 IFRS S1／S2 編製永續報告。經評估發現，某項 供應鏈人權…"
       }
     ]
   },
@@ -16568,22 +17646,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 7 查檢表解答",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "middle_115_2_2",
+        "id": 14,
+        "label": "115年第二次中級 - 第二科 Q14",
+        "preview": "丙跨國科技公司在臺灣設有研發中心與大型資料中心，該公司同時擁有大型農業 與林業用地（非其核心業務，但屬於合併報表…",
+        "match": "自願減量"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應歸類為何…"
+        "subj": "middle_115_1_2",
+        "id": 50,
+        "label": "115年第一次中級 - 第二科 Q50",
+        "preview": "A 公司規劃向國外碳權交易所購買 10,000 公噸之國外減量額度，若此減量額度可 獲得中央主管機關認可，A 公…",
+        "match": "自願減量"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 16,
-        "label": "115年第一次初級 - 第二科 Q16",
-        "preview": "某製造商於 113 年度燃燒天然氣達 8,000 立方公尺，用電量為 120,000kWh。碳排 放係數為 2.0 公斤…"
+        "subj": "middle_115_1_2",
+        "id": 49,
+        "label": "115年第一次中級 - 第二科 Q49",
+        "preview": "A 公司規劃於臺灣碳權交易所國內碳交易平台購買 10,000 公噸之自願減量專案額 度，若順利完成購入流程，A …",
+        "match": "自願減量"
       }
     ]
   },
@@ -16604,22 +17685,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 9 查檢表解答",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "查證與抽樣"
       },
       {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_2_2",
         "id": 9,
-        "label": "115年第一次初級 - 第二科 Q9",
-        "preview": "某工廠進行溫室氣體盤查，發現使用一台冰水機，其冷媒原始填充量為 0.007 公 噸，GWP 值為 1,136，自然溢散率…"
+        "label": "115年第二次中級 - 第二科 Q9",
+        "preview": "某企業已通過科學基礎目標倡議（SBTi）v1.3 近程目標驗證：2030 年 Scope 1+Scope 2 減…",
+        "match": "類別1 直接排放"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 22,
-        "label": "115年第一次初級 - 第二科 Q22",
-        "preview": "根據 ISO14064-1：2018 之規範，下列何者不屬於 GHG Protocol 的範疇三盤查邊 界？"
+        "subj": "primary_115_3_2",
+        "id": 6,
+        "label": "115年第三次初級 - 第二科 Q6",
+        "preview": "某企業進行溫室氣體內部查證時，查證員僅依查檢表逐項確認，未根據現場情況 調整抽樣方式，也未進一步釐清排放邊界的疑…",
+        "match": "查證與抽樣"
       }
     ]
   },
@@ -16640,22 +17724,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "條文 10 重大缺失解答卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
         "subj": "middle_115_2_1",
         "id": 15,
         "label": "115年第二次中級 - 第一科 Q15",
-        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導入 IS…"
+        "preview": "某造紙廠的「蒸汽鍋爐系統」被鑑別為重大能源使用（Significant Energy Use, SEU）。該廠導…",
+        "match": "五大盤查原則"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 44,
-        "label": "115年第一次中級 - 第一科 Q44",
-        "preview": "若公司以 2025 年為第一個完整執行年度，並於每年底檢核當年度的允許排放上 限，則 2027 年之年度允許排放量上限最…"
+        "subj": "middle_115_1_2",
+        "id": 34,
+        "label": "115年第一次中級 - 第二科 Q34",
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "五大盤查原則"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "五大盤查原則、查證與抽樣、報告書架構"
       }
     ]
   },
@@ -16676,22 +17763,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "課程資源導覽卡",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067、化糞池/廢水"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、化糞池/廢水"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,000 公升柴 油用於發電機，每公升…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 21,
-        "label": "115年第一次初級 - 第二科 Q21",
-        "preview": "某工廠整年度分三批次採購燃煤，每批次熱值不同。依據《113 年版溫室氣體排放 量盤查作業指引》，若要計算全年度的平均熱值…"
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -16712,22 +17802,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結業總結封面",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_3_1",
+        "id": 24,
+        "label": "115年第三次初級 - 第一科 Q24",
+        "preview": "關於全球報告倡議組織（The Global Reporting Initiative, GRI）GRI 3：重大…",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 8,
+        "label": "115年第二次初級 - 第二科 Q8",
+        "preview": "關於金管會（永續報告書）與環境部（氣候變遷因應法列管事業）對溫室氣體盤 查邊界之要求，下列敘述何者正確？",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "middle_115_2_2",
         "id": 13,
-        "label": "115年第三次初級 - 第二科 Q13",
-        "preview": "內部查證時發現：公司未釐清租賃倉庫是否納入盤查，且該倉庫排放量占比不 高。受查單位主張「未達 5%，所以不影響」。依文件…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 43,
-        "label": "115年第一次中級 - 第一科 Q43",
-        "preview": "若公司計畫於 2025～2030 年間，以相同幅度逐年下降，則平均每年需降低之範疇 二排放量約為何？"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 1,
-        "label": "115年第一次初級 - 第二科 Q1",
-        "preview": "事業單位依「溫室氣體排放量盤查登錄及查驗管理辦法」進行盤查時，溫室氣體 總排放量應計算至小數點後第幾位？"
+        "label": "115年第二次中級 - 第二科 Q13",
+        "preview": "乙食品加工廠（非 Forest, Land, and Agriculture 企業）為達成科學基礎減量目標倡 議…"
       }
     ]
   },
@@ -16749,21 +17841,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 44,
+        "label": "115年第一次初級 - 第二科 Q44",
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 35,
+        "label": "115年第二次初級 - 第二科 Q35",
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -16786,22 +17881,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_3_2",
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067、關鍵性審查"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -16824,22 +17922,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -16862,22 +17963,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       },
       {
         "subj": "primary_115_2_2",
         "id": 44,
         "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       }
     ]
   },
@@ -16901,21 +18005,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067、逸散排放/冷媒、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 49,
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -16938,22 +18045,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "碳盤查 vs 產品碳足跡對照圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "middle_115_2_1",
+        "id": 19,
+        "label": "115年第二次中級 - 第一科 Q19",
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "subj": "middle_115_2_1",
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、生命週期評估 LCA、廢棄物/焚化"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "subj": "primary_115_1_2",
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -16976,22 +18086,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "subj": "primary_115_1_2",
+        "id": 35,
+        "label": "115年第一次初級 - 第二科 Q35",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -17014,22 +18127,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、分配原則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 33,
         "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 30,
-        "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -17051,22 +18167,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_2_1",
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 32,
+        "label": "115年第二次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17089,22 +18208,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -17127,22 +18249,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_2_2",
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17166,21 +18291,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 46,
-        "label": "115年第二次初級 - 第二科 Q46",
-        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究…"
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、功能/宣告單位、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_1_2",
         "id": 35,
         "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
         "subj": "primary_115_2_2",
         "id": 32,
         "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -17203,22 +18331,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、ISO 14040/14044、ISO 14027"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "id": 44,
+        "label": "115年第一次初級 - 第二科 Q44",
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、ISO 14040/14044、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "id": 35,
+        "label": "115年第二次初級 - 第二科 Q35",
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、ISO 14040/14044、PCR 產品類別規則"
       }
     ]
   },
@@ -17241,22 +18372,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_3_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067、關鍵性審查"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17278,22 +18412,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_2_2",
         "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17315,22 +18452,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17352,21 +18492,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 44,
+        "label": "115年第一次初級 - 第二科 Q44",
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 35,
+        "label": "115年第二次初級 - 第二科 Q35",
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -17391,19 +18534,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 39,
         "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 29,
         "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -17425,22 +18571,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 49,
         "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17464,21 +18613,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 40,
-        "label": "115年第三次初級 - 第二科 Q40",
-        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Pro…"
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、報告書架構、系譜矩陣/DQR"
       }
     ]
   },
@@ -17501,21 +18653,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、功能/宣告單位"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 46,
         "label": "115年第二次初級 - 第二科 Q46",
-        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究…"
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 31,
-        "label": "115年第三次初級 - 第二科 Q31",
-        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 37,
-        "label": "115年第一次初級 - 第二科 Q37",
-        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 …"
+        "subj": "primary_115_2_2",
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -17538,22 +18693,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "primary_115_2_1",
+        "id": 6,
+        "label": "115年第二次初級 - 第一科 Q6",
+        "preview": "某大型跨國製造企業 M 為了向投資人展現其氣候風險管理和永續績效，決定編寫 一份符合國際標準的永續報告書。下列何…",
+        "match": "ISO 14067、IFRS S1/S2、報告書架構"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 6,
+        "label": "115年第一次中級 - 第二科 Q6",
+        "preview": "依 IFRS 永續揭露準則（IFRS S1 及 S2），下列哪一項資訊企業應揭露？",
+        "match": "IFRS S1/S2"
       }
     ]
   },
@@ -17575,22 +18733,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "middle_115_2_2",
+        "id": 28,
+        "label": "115年第二次中級 - 第二科 Q28",
+        "preview": "企業在進行 Scope 3 上游供應鏈氣候風險評估時，必須精確區分「實體氣候風險 （Physical Clima…",
+        "match": "IFRS S1/S2、系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_1_2",
+        "id": 36,
+        "label": "115年第一次中級 - 第二科 Q36",
+        "preview": "某電子製造企業正在依 GRI 3 進行重大主題鑑別。下列哪些做法符合 GRI 3 的要 求？（複選）",
+        "match": "IFRS S1/S2"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 45,
+        "label": "115年第一次中級 - 第二科 Q45",
+        "preview": "依 TNFD 定義，下列哪一項最屬於企業對自然資本的「依賴（Dependency）」 ？",
+        "match": "IFRS S1/S2"
       }
     ]
   },
@@ -17616,19 +18777,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 39,
         "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、類別5-6 下游"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -17651,22 +18815,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、類別5-6 下游、廢棄物/焚化"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、類別5-6 下游、運輸距離"
       }
     ]
   },
@@ -17687,22 +18854,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -17726,21 +18896,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067、熱點分析"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 33,
-        "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則、熱點分析"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 30,
-        "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17763,22 +18936,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 31,
         "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "subj": "middle_115_1_2",
+        "id": 46,
+        "label": "115年第一次中級 - 第二科 Q46",
+        "preview": "上述情境中，「乾季缺水導致工廠被迫減產」最適合歸類為哪一類 TNFD 風險？",
+        "match": "IFRS S1/S2"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 32,
+        "label": "115年第二次中級 - 第二科 Q32",
+        "preview": "關於氣候相關財務揭露（TCFD）對企業氣候資訊揭露的核心精神，下列敘述哪些 正確？（複選）",
+        "match": "IFRS S1/S2"
       }
     ]
   },
@@ -17800,22 +18976,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 40,
-        "label": "115年第三次初級 - 第二科 Q40",
-        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Pro…"
+        "id": 33,
+        "label": "115年第三次初級 - 第二科 Q33",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、分配原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 37,
-        "label": "115年第一次初級 - 第二科 Q37",
-        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 …"
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則、熱點分析"
       }
     ]
   },
@@ -17839,21 +19018,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 40,
-        "label": "115年第三次初級 - 第二科 Q40",
-        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Pro…"
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "primary_115_3_2",
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 37,
-        "label": "115年第一次初級 - 第二科 Q37",
-        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 …"
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -17876,22 +19058,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067、不確定性評估、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、生命週期評估 LCA、系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "subj": "primary_115_1_2",
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -17913,22 +19098,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_1_2",
         "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -17951,22 +19139,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -17988,22 +19179,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -18026,22 +19220,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 13,
-        "label": "115年第一次中級 - 第二科 Q13",
-        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該…"
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 48,
-        "label": "115年第一次初級 - 第一科 Q48",
-        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫…"
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -18064,22 +19261,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "primary_115_3_2",
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "subj": "middle_115_2_1",
+        "id": 19,
+        "label": "115年第二次中級 - 第一科 Q19",
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -18102,22 +19302,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_3_2",
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067、關鍵性審查"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -18140,22 +19343,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 39,
         "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       }
     ]
   },
@@ -18177,22 +19383,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 5,
-        "label": "115年第一次初級 - 第二科 Q5",
-        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
+        "subj": "primary_115_3_2",
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067、關鍵性審查"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 26,
-        "label": "115年第一次初級 - 第二科 Q26",
-        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在…"
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -18215,22 +19424,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_3_2",
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067、五大盤查原則、關鍵性審查"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067、五大盤查原則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067、質量平衡法"
       }
     ]
   },
@@ -18252,22 +19464,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 5,
-        "label": "115年第一次初級 - 第二科 Q5",
-        "preview": "若企業欲提高盤查結果的可查證性，下列哪一項行為最為重要？"
+        "subj": "middle_115_2_2",
+        "id": 15,
+        "label": "115年第二次中級 - 第二科 Q15",
+        "preview": "關於我國溫室氣體自願減量專案之申請資格，下列敘述何者正確？"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 29,
+        "label": "115年第一次中級 - 第二科 Q29",
+        "preview": "臺灣碳費制度已於 2025 年正式實施，首批徵收對象為年排放量達 2.5 萬公噸的電 力、燃氣供應業及製造業等。…"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 26,
-        "label": "115年第一次初級 - 第二科 Q26",
-        "preview": "若查驗機構完成查證並提出「查驗總結報告」，且查驗過程中發現數據錯誤並已修 正，事業在…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 22,
-        "label": "115年第二次初級 - 第二科 Q22",
-        "preview": "關於組織於 ISO 14064-1：2018 外部查證前應準備之文件，下列何者正確？"
+        "id": 44,
+        "label": "115年第一次初級 - 第二科 Q44",
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…"
       }
     ]
   },
@@ -18289,22 +19501,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 44,
+        "label": "115年第一次初級 - 第二科 Q44",
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -18326,22 +19541,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_3_2",
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "關鍵性審查"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
-      },
-      {
-        "subj": "primary_115_2_2",
+        "subj": "primary_115_1_2",
         "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "label": "115年第一次初級 - 第二科 Q44",
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 5,
+        "label": "115年第一次中級 - 第二科 Q5",
+        "preview": "為增加永續相關財務資訊之可比較性，及提升投資人之信賴、引導永續資金投 入，並加速我國企業永續轉型及淨零承諾，金融…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -18364,21 +19581,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 19,
+        "label": "115年第二次中級 - 第一科 Q19",
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -18399,22 +19619,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "模組架構總覽圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 35,
         "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 39,
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -18437,22 +19660,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -18475,22 +19701,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 29,
         "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_1_2",
         "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則、EPD 第三類宣告"
       }
     ]
   },
@@ -18513,22 +19742,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 35,
+        "label": "115年第二次初級 - 第二科 Q35",
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -18551,22 +19783,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_2_2",
         "id": 36,
         "label": "115年第二次初級 - 第二科 Q36",
-        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Co…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       }
     ]
   },
@@ -18588,22 +19823,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
-      },
-      {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -18624,22 +19862,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
         "id": 35,
         "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -18665,19 +19906,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 39,
         "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "subj": "primary_115_3_2",
+        "id": 29,
+        "label": "115年第三次初級 - 第二科 Q29",
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -18699,22 +19943,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 44,
         "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
         "id": 35,
         "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -18736,22 +19983,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
-      },
-      {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -18776,19 +20026,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 39,
         "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "PCR 產品類別規則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 44,
         "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
         "id": 35,
         "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -18811,22 +20064,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "PCR 產品類別規則"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 39,
         "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -18850,21 +20106,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、ISO 14027、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 29,
         "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -18886,22 +20145,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
-      },
-      {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 29,
+        "label": "115年第三次初級 - 第二科 Q29",
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -18924,22 +20186,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 40,
-        "label": "115年第三次初級 - 第二科 Q40",
-        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Pro…"
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       }
     ]
   },
@@ -18961,22 +20226,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "id": 35,
+        "label": "115年第二次初級 - 第二科 Q35",
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_2_2",
+        "subj": "primary_115_3_2",
         "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19000,19 +20268,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_1_2",
         "id": 39,
         "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 44,
         "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19033,22 +20304,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_3_2",
         "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19070,21 +20344,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "id": 35,
+        "label": "115年第一次初級 - 第二科 Q35",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "id": 32,
+        "label": "115年第二次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_3_2",
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       }
     ]
   },
@@ -19107,22 +20384,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_3_2",
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067、功能/宣告單位"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -19143,22 +20423,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 33,
         "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -19181,22 +20464,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_2_2",
         "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -19218,21 +20504,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067、生命週期評估 LCA、切斷原則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067、生命週期評估 LCA、切斷原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_3_2",
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067、生命週期評估 LCA、切斷原則"
       }
     ]
   },
@@ -19253,22 +20542,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "PCR 產品類別規則、分配原則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "PCR 產品類別規則、分配原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "middle_115_2_1",
+        "id": 27,
+        "label": "115年第二次中級 - 第一科 Q27",
+        "preview": "關於 2025 年啟動的「綠電市場彈性分配試行計畫」，下列敘述何者正確？",
+        "match": "分配原則"
       }
     ]
   },
@@ -19290,21 +20582,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -19325,22 +20620,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
+        "subj": "primary_115_3_2",
         "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_3_2",
+        "id": 29,
+        "label": "115年第三次初級 - 第二科 Q29",
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       }
     ]
   },
@@ -19361,22 +20659,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 47,
+        "label": "115年第三次初級 - 第二科 Q47",
+        "preview": "關於產品生命週期中溫室氣體排放抵換機制（Offsetting）的應用，下列敘述何者 正確？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 39,
         "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       }
     ]
   },
@@ -19397,22 +20698,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 44,
         "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
         "id": 35,
         "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19433,22 +20737,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "middle_115_2_2",
+        "id": 37,
+        "label": "115年第二次中級 - 第二科 Q37",
+        "preview": "某電子公司發現在 Scope 3 C1「購買商品與服務」類別中，90%排放來自印刷電路 板、電源供應器與鋁外殼。…",
+        "match": "類別5-6 下游"
+      },
+      {
+        "subj": "middle_115_1_2",
         "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "label": "115年第一次中級 - 第二科 Q39",
+        "preview": "請計算，每年應減少多少噸 CO₂e？",
+        "match": "類別5-6 下游"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "subj": "middle_115_1_2",
+        "id": 40,
+        "label": "115年第一次中級 - 第二科 Q40",
+        "preview": "呈上題，第三年結束時，累積減少碳排放量為多少噸？",
+        "match": "類別5-6 下游"
       }
     ]
   },
@@ -19471,22 +20778,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "PCR 產品類別規則"
+      },
+      {
         "subj": "primary_115_2_2",
         "id": 39,
         "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "PCR 產品類別規則"
       }
     ]
   },
@@ -19507,22 +20817,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、ISO 14027、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 44,
         "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19543,22 +20856,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、ISO 14027、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 44,
         "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號後，產品類別規則（PCR）應…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19581,22 +20897,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_2_2",
         "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -19618,22 +20937,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 49,
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -19654,22 +20976,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -19691,21 +21016,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 39,
         "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19727,22 +21055,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "PCR 產品類別規則、碳標籤/減碳標籤、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "PCR 產品類別規則、碳標籤/減碳標籤"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "碳標籤/減碳標籤"
       }
     ]
   },
@@ -19764,21 +21095,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -19802,21 +21136,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "id": 39,
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
         "id": 36,
         "label": "115年第二次初級 - 第二科 Q36",
-        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Co…"
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "subj": "primary_115_3_2",
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -19839,21 +21176,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -19876,22 +21216,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_1_2",
         "id": 39,
-        "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 38,
+        "label": "115年第三次初級 - 第二科 Q38",
+        "preview": "在國際環境標誌與宣告（ISO 14020 系列）中，產品類別規則（Product Category Rules,…",
+        "match": "PCR 產品類別規則、EPD 第三類宣告"
       }
     ]
   },
@@ -19914,22 +21257,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
         "subj": "primary_115_1_2",
         "id": 35,
         "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -19950,22 +21296,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 32,
+        "label": "115年第二次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 33,
+        "label": "115年第二次初級 - 第二科 Q33",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -19986,22 +21335,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_2_2",
+        "id": 35,
+        "label": "115年第二次中級 - 第二科 Q35",
+        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and Storage,…"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_3_1",
+        "id": 27,
+        "label": "115年第三次初級 - 第一科 Q27",
+        "preview": "在氣候相關財務揭露（Task Force on Climate-related Financial Disclo…"
       }
     ]
   },
@@ -20023,22 +21373,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "單元重點回顧清單",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 44,
-        "label": "115年第一次初級 - 第二科 Q44",
-        "preview": "根據環境部碳足跡產品類別規則訂定、引用及修訂指引規定，要求在取得環境部 文件登錄編號…"
+        "subj": "primary_115_3_2",
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "生命週期評估 LCA、功能/宣告單位、切斷原則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 35,
-        "label": "115年第二次初級 - 第二科 Q35",
-        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？"
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14027、PCR 產品類別規則、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "PCR 產品類別規則、生命週期評估 LCA、分配原則"
       }
     ]
   },
@@ -20059,22 +21412,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "模組架構總覽圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_1",
+        "id": 19,
+        "label": "115年第二次中級 - 第一科 Q19",
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_1",
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -20097,22 +21453,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -20135,22 +21494,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
         "id": 42,
         "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067、供應商/BOM"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -20173,22 +21535,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_3_2",
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -20211,22 +21576,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、五大盤查原則"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067、五大盤查原則"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067、五大盤查原則"
       }
     ]
   },
@@ -20250,21 +21618,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067、氣候變遷因應法"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 1,
+        "label": "115年第一次中級 - 第二科 Q1",
+        "preview": "依《氣候變遷因應法》碳費制度之制度邏輯，下列敘述何者最為正確？",
+        "match": "氣候變遷因應法"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 48,
+        "label": "115年第一次中級 - 第二科 Q48",
+        "preview": "A 公司考量成本決定今年不採用任何減量額度或碳信用扣抵直接繳納碳費，A 公 司應繳交多少碳費？",
+        "match": "氣候變遷因應法"
       }
     ]
   },
@@ -20286,22 +21657,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "middle_115_1_2",
+        "id": 17,
+        "label": "115年第一次中級 - 第二科 Q17",
+        "preview": "企業 A 為碳費徵收對象，其負責人主張：「只要將碳費成本轉嫁至產品售價，即可 維持獲利，因此沒有必要進行實質減量…",
+        "match": "氣候變遷因應法"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067、氣候變遷因應法"
+      },
+      {
+        "subj": "primary_115_1_1",
+        "id": 20,
+        "label": "115年第一次初級 - 第一科 Q20",
+        "preview": "關於氣候變遷因應法中「碳費制度」之相關子法，下列何者非屬直接規範碳費徵 收或費率機制之內容？",
+        "match": "氣候變遷因應法"
       }
     ]
   },
@@ -20324,22 +21698,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_1_2",
+        "id": 35,
+        "label": "115年第一次初級 - 第二科 Q35",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -20362,22 +21739,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "subj": "primary_115_1_1",
+        "id": 14,
+        "label": "115年第一次初級 - 第一科 Q14",
+        "preview": "依據碳揭露計畫（Carbon Disclosure Project, CDP）之官方揭露問卷，下列哪些領 域屬於…"
       },
       {
-        "subj": "middle_115_2_1",
+        "subj": "primary_115_2_1",
         "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "label": "115年第二次初級 - 第一科 Q19",
+        "preview": "關於全球報告倡議組織（Global Reporting Initiative, GRI）報告框架與永續會計準 則…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_1",
+        "id": 20,
+        "label": "115年第二次初級 - 第一科 Q20",
+        "preview": "關於碳揭露計畫（Carbon Disclosure Project, CDP）問卷設計中，下列何者屬於 CDP …"
       }
     ]
   },
@@ -20400,22 +21777,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_2_2",
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -20437,22 +21817,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "subj": "middle_115_1_2",
+        "id": 27,
+        "label": "115年第一次中級 - 第二科 Q27",
+        "preview": "在企業推動供應鏈 ESG 管理與風險盤點時，常使用供應商自我評估問卷（Self- Assessment Ques…"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "middle_115_1_2",
+        "id": 26,
+        "label": "115年第一次中級 - 第二科 Q26",
+        "preview": "下列何者最可能屬於 GHG protocol 的 C10 售出產品加工的排放來源？"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_3_1",
+        "id": 3,
+        "label": "115年第三次初級 - 第一科 Q3",
+        "preview": "COP30 於巴西貝倫舉行，其主軸可被理解為從談判走向何種方向？"
       }
     ]
   },
@@ -20473,22 +21853,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 32,
         "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       }
     ]
   },
@@ -20510,22 +21893,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "跨部門協作六宮格架構",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_2_2",
         "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067、廢棄物/焚化"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、運輸距離"
       }
     ]
   },
@@ -20548,22 +21934,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、五大盤查原則、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "label": "115年第三次初級 - 第二科 Q33",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_3_2",
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -20589,19 +21978,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "primary_115_2_2",
         "id": 46,
         "label": "115年第二次初級 - 第二科 Q46",
-        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究…"
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_3_2",
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 32,
-        "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       }
     ]
   },
@@ -20622,22 +22014,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "middle_115_2_2",
+        "id": 31,
+        "label": "115年第二次中級 - 第二科 Q31",
+        "preview": "S 企業因應客戶及供應商要求，規劃加入科學基礎減量目標倡議（SBTi）。關於制 定科學基礎減量目標，下列哪些符合…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "middle_115_1_2",
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "middle_115_2_2",
+        "id": 49,
+        "label": "115年第二次中級 - 第二科 Q49",
+        "preview": "甲公司依據董事會決議啟動 1,200 家供應商的分級管理。為有效管理 Scope 3 溫室 氣體熱點，在制定「T…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -20660,22 +22055,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "middle_115_2_2",
+        "id": 31,
+        "label": "115年第二次中級 - 第二科 Q31",
+        "preview": "S 企業因應客戶及供應商要求，規劃加入科學基礎減量目標倡議（SBTi）。關於制 定科學基礎減量目標，下列哪些符合…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "subj": "middle_115_2_2",
+        "id": 50,
+        "label": "115年第二次中級 - 第二科 Q50",
+        "preview": "甲公司為加入 CDP Supply Chain Programme，預計對 Top 50 關鍵供應商發出官方 數…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "subj": "middle_115_1_2",
+        "id": 13,
+        "label": "115年第一次中級 - 第二科 Q13",
+        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -20697,22 +22095,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
-      },
-      {
-        "subj": "primary_115_2_2",
+        "subj": "middle_115_1_2",
         "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "label": "115年第一次中級 - 第二科 Q44",
+        "preview": "面對供應商 B 導入後可能導致 GHG Protocol 範疇三排放量顯著增加，該半導體廠 若欲有效且精準地實踐…",
+        "match": "ISO 14067、供應商/BOM"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "ISO 14067、供應商/BOM"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 13,
+        "label": "115年第一次中級 - 第二科 Q13",
+        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -20736,21 +22137,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -20774,21 +22178,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 33,
-        "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、排放係數、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "id": 33,
+        "label": "115年第二次初級 - 第二科 Q33",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、不確定性評估、生命週期評估 LCA"
       }
     ]
   },
@@ -20810,22 +22217,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "功能/宣告單位"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 35,
         "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "功能/宣告單位"
       },
       {
         "subj": "primary_115_2_2",
         "id": 32,
         "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "功能/宣告單位"
       }
     ]
   },
@@ -20848,21 +22258,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
       },
       {
         "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、廢棄物/焚化"
       }
     ]
   },
@@ -20885,22 +22298,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "subj": "primary_115_2_1",
+        "id": 2,
+        "label": "115年第二次初級 - 第一科 Q2",
+        "preview": "依據《巴黎協定》規定，關於國家自定貢獻（Nationally Determined Contributions,…"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "middle_115_2_2",
+        "id": 50,
+        "label": "115年第二次中級 - 第二科 Q50",
+        "preview": "甲公司為加入 CDP Supply Chain Programme，預計對 Top 50 關鍵供應商發出官方 數…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_1",
+        "id": 26,
+        "label": "115年第二次初級 - 第一科 Q26",
+        "preview": "在永續發展報告的生態系統中，全球報告倡議組織（Global Reporting Initiative, GRI）…"
       }
     ]
   },
@@ -20923,22 +22337,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "subj": "primary_115_3_2",
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       },
       {
         "subj": "primary_115_2_2",
         "id": 33,
         "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       }
     ]
   },
@@ -20960,22 +22377,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
+        "subj": "primary_115_3_2",
         "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "label": "115年第三次初級 - 第二科 Q33",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "middle_115_1_2",
+        "id": 11,
+        "label": "115年第一次中級 - 第二科 Q11",
+        "preview": "臺灣一家出口導向的製造業，其碳資產組合中持有 5 萬噸國內核可碳權，以及 10 萬張 T-REC。公司預計在未來…"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…"
       }
     ]
   },
@@ -20998,22 +22415,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "生命週期評估 LCA、系統邊界、運輸距離"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "生命週期評估 LCA、系統邊界"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "類別5-6 下游、生命週期評估 LCA、系統邊界"
       }
     ]
   },
@@ -21035,22 +22455,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、系統邊界"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067、系統邊界"
       },
       {
         "subj": "primary_115_2_2",
         "id": 33,
         "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067、系統邊界"
       }
     ]
   },
@@ -21072,21 +22495,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則、系統邊界"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067、系統邊界"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、系統邊界"
       }
     ]
   },
@@ -21107,22 +22533,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、活動數據"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067、活動數據"
       }
     ]
   },
@@ -21146,21 +22575,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 33,
         "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -21184,21 +22616,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
+        "id": 34,
+        "label": "115年第一次中級 - 第二科 Q34",
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "五大盤查原則"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "id": 50,
+        "label": "115年第一次初級 - 第二科 Q50",
+        "preview": "若產品是持續性的提供，溫室氣體排放評估應涵蓋至少多久期間？"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 43,
+        "label": "115年第三次初級 - 第二科 Q43",
+        "preview": "製造產品時，為了確保製程流程完整性並避免錯漏，下列作法何者最適當？",
+        "match": "五大盤查原則"
       }
     ]
   },
@@ -21220,22 +22654,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "primary_115_2_2",
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、ISO 14040/14044、分配原則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 33,
         "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、ISO 14040/14044、分配原則"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 30,
-        "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "subj": "primary_115_1_2",
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -21258,22 +22695,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 32,
-        "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "subj": "primary_115_3_2",
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -21296,22 +22736,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、活動數據"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數"
       }
     ]
   },
@@ -21333,21 +22776,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "ISO 14067、查證與抽樣"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_1_2",
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -21369,22 +22815,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "subj": "middle_115_2_1",
+        "id": 46,
+        "label": "115年第二次中級 - 第一科 Q46",
+        "preview": "關於本案例採用節能績效保證合約（Energy Saving Performance Contracting, E…"
       },
       {
         "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "id": 22,
+        "label": "115年第二次中級 - 第一科 Q22",
+        "preview": "有關臺灣再生能源發電躉購（Feed-in Tariff, FIT）費率與電力調度規劃中，對於太 陽光電與離岸風電…"
+      },
+      {
+        "subj": "primary_115_2_1",
+        "id": 26,
+        "label": "115年第二次初級 - 第一科 Q26",
+        "preview": "在永續發展報告的生態系統中，全球報告倡議組織（Global Reporting Initiative, GRI）…"
       }
     ]
   },
@@ -21406,22 +22852,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067、不確定性評估"
       },
       {
         "subj": "primary_115_1_2",
         "id": 49,
         "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、報告書架構、系譜矩陣/DQR"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 22,
+        "label": "115年第三次初級 - 第二科 Q22",
+        "preview": "在編製溫室氣體清冊時，關於「不確定性分析（Uncertainty Analysis）」，下列何者 為其主要目的？",
+        "match": "不確定性評估、報告書架構、系譜矩陣/DQR"
       }
     ]
   },
@@ -21444,22 +22893,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
+        "subj": "middle_115_1_1",
+        "id": 4,
+        "label": "115年第一次中級 - 第一科 Q4",
+        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？",
+        "match": "不確定性評估"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 28,
+        "label": "115年第二次中級 - 第二科 Q28",
+        "preview": "企業在進行 Scope 3 上游供應鏈氣候風險評估時，必須精確區分「實體氣候風險 （Physical Clima…",
+        "match": "類別5-6 下游"
+      },
+      {
+        "subj": "middle_115_2_2",
         "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第二次中級 - 第二科 Q40",
+        "preview": "公司規劃導入內部碳基金（Internal Carbon Fund），要求各事業單位依排放量提撥 資金，再用於減碳…",
+        "match": "類別5-6 下游"
       }
     ]
   },
@@ -21483,21 +22935,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -21521,21 +22976,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 39,
-        "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、報告書架構、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067、不確定性評估、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "primary_115_3_2",
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
       }
     ]
   },
@@ -21556,22 +23014,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 49,
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -21594,21 +23055,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_2_2",
         "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       }
     ]
   },
@@ -21631,22 +23095,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
-      },
-      {
         "subj": "middle_115_2_1",
         "id": 19,
         "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067、再生能源/綠電"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "middle_115_2_1",
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、廢棄物/焚化、再生能源/綠電"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067、運輸距離、供應商/BOM"
       }
     ]
   },
@@ -21669,22 +23136,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "subj": "primary_115_2_2",
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -21706,22 +23176,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "單元重點回顧清單",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、功能/宣告單位、系統邊界"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_2",
+        "id": 4,
+        "label": "115年第二次中級 - 第二科 Q4",
+        "preview": "甲公司為臺灣一家傳統高能耗、高碳排的製程企業，因產品出口面臨國際碳關稅 壓力，被環境部認定為「高碳洩漏風險行業」…",
+        "match": "氣候變遷因應法"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 16,
+        "label": "115年第一次中級 - 第二科 Q16",
+        "preview": "某事業為碳費徵收對象，經主管機關查核發現其以偽造、變造或其他不正當方式 短報或漏報與碳費計算有關之資料，致實際應…",
+        "match": "氣候變遷因應法"
       }
     ]
   },
@@ -21743,21 +23216,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -21779,22 +23255,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、系譜矩陣/DQR"
       }
     ]
   },
@@ -21817,22 +23296,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "碳足跡計算公式與 H 型鋼案例表",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "primary_115_2_2",
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067、活動數據"
       }
     ]
   },
@@ -21855,22 +23337,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_2_2",
+        "id": 21,
+        "label": "115年第二次中級 - 第二科 Q21",
+        "preview": "關於碳抵換之使用原則，下列敘述何者不正確？",
+        "match": "ISO 14068-1、禁止碳抵換"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_3_1",
+        "id": 42,
+        "label": "115年第三次初級 - 第一科 Q42",
+        "preview": "某企業計畫透過購買碳抵換額度，抵銷部分營運活動產生的溫室氣體排放。評估 不同減量專案時，發現部分專案即使沒有碳權…",
+        "match": "ISO 14068-1、禁止碳抵換"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_2",
+        "id": 22,
+        "label": "115年第二次中級 - 第二科 Q22",
+        "preview": "某企業在推動內部減碳策略時，規劃同時參與自願碳市場並評估未來碳費與排放 管制之財務衝擊。關於碳抵換（Carbon…",
+        "match": "ISO 14068-1、禁止碳抵換"
       }
     ]
   },
@@ -21894,21 +23379,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067、系譜矩陣/DQR"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -21930,22 +23418,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、排放係數、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、活動數據、生命週期評估 LCA"
       }
     ]
   },
@@ -21968,22 +23459,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14064-1、ISO 14067、排放係數"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "id": 2,
+        "label": "115年第三次初級 - 第二科 Q2",
+        "preview": "關於溫室氣體盤查中一級數據、二級數據及特定場所數據，下列敘述何者不正 確？",
+        "match": "ISO 14064-1、排放係數、活動數據"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "ISO 14064-1、排放係數、活動數據"
       }
     ]
   },
@@ -22006,22 +23500,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_2_2",
+        "id": 3,
+        "label": "115年第二次中級 - 第二科 Q3",
+        "preview": "某電子組裝廠在 2015 年曾透過環境部（原行政院環境保護署）先期減量專案取得 一批碳權。該廠欲使用這批「先期減…"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、活動數據"
       }
     ]
   },
@@ -22044,22 +23540,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、功能/宣告單位"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067、功能/宣告單位、分配原則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 35,
         "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 32,
-        "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -22082,22 +23581,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、活動數據"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067、活動數據"
       }
     ]
   },
@@ -22120,22 +23622,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 47,
+        "label": "115年第三次初級 - 第二科 Q47",
+        "preview": "關於產品生命週期中溫室氣體排放抵換機制（Offsetting）的應用，下列敘述何者 正確？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -22159,21 +23664,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067、生命週期評估 LCA、廢棄物/焚化"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -22194,22 +23702,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 29,
         "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 35,
+        "label": "115年第二次初級 - 第二科 Q35",
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -22232,22 +23743,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "middle_115_2_1",
+        "id": 27,
+        "label": "115年第二次中級 - 第一科 Q27",
+        "preview": "關於 2025 年啟動的「綠電市場彈性分配試行計畫」，下列敘述何者正確？",
+        "match": "分配原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "middle_115_1_2",
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 32,
-        "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "分配原則"
       }
     ]
   },
@@ -22270,22 +23784,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "middle_115_1_2",
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 27,
+        "label": "115年第二次中級 - 第一科 Q27",
+        "preview": "關於 2025 年啟動的「綠電市場彈性分配試行計畫」，下列敘述何者正確？",
+        "match": "分配原則"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
-      },
-      {
-        "subj": "primary_115_3_2",
         "id": 33,
-        "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 30,
-        "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "分配原則"
       }
     ]
   },
@@ -22308,22 +23825,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 33,
         "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、分配原則"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 30,
-        "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "subj": "primary_115_1_2",
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -22346,22 +23866,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "middle_115_2_1",
+        "id": 39,
+        "label": "115年第二次中級 - 第一科 Q39",
+        "preview": "在三重制度約束下，關於廠商 B 設定 2030 年碳排放量的目標建議，下列設定方式 何者較佳？",
+        "match": "類別5-6 下游"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 33,
-        "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "類別5-6 下游、分配原則"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 30,
-        "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "subj": "middle_115_2_1",
+        "id": 41,
+        "label": "115年第二次中級 - 第一科 Q41",
+        "preview": "廠商 B 為加速達成 2030 年 Scope 3 減碳 40%的目標，計畫與其主要晶圓代工廠 （廠商 C）協商…",
+        "match": "類別5-6 下游"
       }
     ]
   },
@@ -22384,22 +23907,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "subj": "primary_115_2_2",
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、分配原則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 33,
         "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -22422,22 +23948,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
-      },
-      {
         "subj": "primary_115_2_2",
         "id": 32,
         "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067、功能/宣告單位"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -22459,21 +23988,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -22495,21 +24027,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 49,
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -22531,21 +24066,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、盤查表單/匯入表"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 4,
+        "label": "115年第二次初級 - 第二科 Q4",
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       }
     ]
   },
@@ -22567,21 +24105,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 4,
+        "label": "115年第二次初級 - 第二科 Q4",
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 17,
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       }
     ]
   },
@@ -22603,22 +24144,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 4,
+        "label": "115年第二次初級 - 第二科 Q4",
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       }
     ]
   },
@@ -22641,21 +24185,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 17,
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "逸散排放/冷媒、化糞池/廢水"
       }
     ]
   },
@@ -22678,21 +24225,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 2,
+        "label": "115年第二次初級 - 第二科 Q2",
+        "preview": "組織型溫室氣體盤查在排放量計算中，下列哪一項屬於「活動數據」？",
+        "match": "活動數據"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 4,
+        "label": "115年第二次初級 - 第二科 Q4",
+        "preview": "進行組織型溫室氣體盤查時，若燃料使用量缺乏直接量測數據，而企業須採用估 算方式取得活動數據，下列何者最符合資料品…",
+        "match": "活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 17,
+        "label": "115年第二次初級 - 第二科 Q17",
+        "preview": "進行溫室氣體排放量化時，若缺乏燃料實際重量資料，僅取得採購發票金額及平 均單價，下列何者最符合活動數據管理原則？",
+        "match": "活動數據"
       }
     ]
   },
@@ -22714,21 +24264,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、盤查表單/匯入表"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 46,
+        "label": "115年第三次初級 - 第二科 Q46",
+        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡 （…",
+        "match": "ISO 14067、活動數據"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
       }
     ]
   },
@@ -22751,22 +24304,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 46,
-        "label": "115年第二次初級 - 第二科 Q46",
-        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究…"
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
         "subj": "primary_115_1_2",
         "id": 35,
         "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067、功能/宣告單位"
       },
       {
         "subj": "primary_115_2_2",
         "id": 32,
         "label": "115年第二次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -22789,22 +24345,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_3_2",
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -22827,22 +24386,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據、供應商/BOM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 43,
+        "label": "115年第一次中級 - 第二科 Q43",
+        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 A 替換為東南亞…",
+        "match": "供應商/BOM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據"
       }
     ]
   },
@@ -22865,22 +24427,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_3_2",
+        "id": 21,
+        "label": "115年第三次初級 - 第二科 Q21",
+        "preview": "某排放源活動數據同時來自流量計紀錄與供應商帳單。下列說法何者最合理？",
+        "match": "活動數據、供應商/BOM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 43,
+        "label": "115年第二次初級 - 第二科 Q43",
+        "preview": "產品碳足跡（CFP）生命終期（End-of-life）階段進行量化時，下列何者通常為主 要活動數據或資訊來源？",
+        "match": "ISO 14067、活動數據、廢棄物/焚化"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 43,
+        "label": "115年第一次中級 - 第二科 Q43",
+        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 A 替換為東南亞…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -22901,22 +24466,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
         "subj": "middle_115_2_1",
         "id": 19,
         "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -22938,21 +24506,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、盤查表單/匯入表"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -22975,22 +24546,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_1",
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、廢棄物/焚化"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067、供應商/BOM"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23013,22 +24587,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067、功能/宣告單位、分配原則"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067、功能/宣告單位"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 40,
-        "label": "115年第三次初級 - 第二科 Q40",
-        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Pro…"
-      },
-      {
-        "subj": "primary_115_1_2",
         "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 37,
-        "label": "115年第一次初級 - 第二科 Q37",
-        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 …"
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067、功能/宣告單位"
       }
     ]
   },
@@ -23051,22 +24628,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067、運輸距離"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067、運輸距離、供應商/BOM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23089,22 +24669,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、運輸距離"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067、運輸距離"
       }
     ]
   },
@@ -23126,21 +24709,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
         "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067、運輸距離"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067、運輸距離"
       }
     ]
   },
@@ -23163,21 +24749,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_1_2",
         "id": 49,
         "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23200,22 +24789,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、供應商/BOM"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
-      },
-      {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_1_1",
         "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "label": "115年第一次初級 - 第一科 Q48",
+        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫室氣 體減量的優先順序？",
+        "match": "排放係數"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "排放係數、活動數據"
       }
     ]
   },
@@ -23237,22 +24829,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
         "subj": "middle_115_1_2",
         "id": 25,
         "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "排放係數、五大盤查原則、生命週期評估 LCA"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 8,
+        "label": "115年第三次初級 - 第二科 Q8",
+        "preview": "某公司依據 GHG Protocol 在計算 Scope 3 類別 1「購買之商品及服務」時，因供應 商數量多且…",
+        "match": "排放係數、供應商/BOM"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 43,
+        "label": "115年第一次中級 - 第二科 Q43",
+        "preview": "假設供應商 A 和供應商 B 的生產效率完全相同，且皆使用購買的電力進行生產。 將供應商從臺灣 A 替換為東南亞…",
+        "match": "排放係數、生命週期評估 LCA、供應商/BOM"
       }
     ]
   },
@@ -23275,22 +24870,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "subj": "middle_115_2_1",
+        "id": 19,
+        "label": "115年第二次中級 - 第一科 Q19",
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_1_2",
         "id": 47,
         "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -23312,22 +24910,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "id": 14,
+        "label": "115年第一次初級 - 第二科 Q14",
+        "preview": "企業採購一台射出成型機（資本物品），由設備商負責從國外運送到工廠。試問： （1）射出成型機製造過程的排放、（2）…"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 26,
+        "label": "115年第一次中級 - 第二科 Q26",
+        "preview": "下列何者最可能屬於 GHG protocol 的 C10 售出產品加工的排放來源？"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 36,
+        "label": "115年第三次初級 - 第一科 Q36",
+        "preview": "關於建築部門淨零轉型之階段性里程碑，2030 年公有新建建築物應達成下列何種 目標？",
+        "match": "運輸距離"
       }
     ]
   },
@@ -23350,22 +24949,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23388,22 +24990,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "ISO 14067、運輸距離、供應商/BOM"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23427,21 +25032,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 35,
         "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_3_2",
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23464,22 +25072,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 33,
-        "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "固定燃燒、分配原則"
       },
       {
         "subj": "primary_115_2_2",
         "id": 30,
         "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、分配原則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -23502,22 +25113,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067、化糞池/廢水、廢棄物/焚化"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "id": 49,
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067、活動數據"
       }
     ]
   },
@@ -23540,22 +25154,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 40,
+        "label": "115年第三次初級 - 第二科 Q40",
+        "preview": "根據壓床（衝床）的產品碳足跡類別規則（Carbon Footprint of Products - Produc…",
+        "match": "ISO 14067、分配原則"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14067、分配原則"
       },
       {
         "subj": "primary_115_3_2",
         "id": 33,
         "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 30,
-        "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -23578,22 +25195,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
         "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、廢棄物/焚化"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23616,22 +25236,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 31,
-        "label": "115年第一次初級 - 第二科 Q31",
-        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占…"
-      },
-      {
         "subj": "primary_115_3_2",
-        "id": 33,
-        "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
         "id": 30,
         "label": "115年第二次初級 - 第二科 Q30",
-        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品…"
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、分配原則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 30,
+        "label": "115年第三次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018，當有數個替代分配程序可供選擇時，應進行下列何項分 析，以說明選擇不同分配方法…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -23654,22 +25277,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 33,
         "label": "115年第三次初級 - 第二科 Q33",
-        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系…"
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當聯產品系統需要分配環境負 荷時，下列…",
+        "match": "ISO 14067、分配原則"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067、廢棄物/焚化"
       }
     ]
   },
@@ -23692,22 +25318,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、系譜矩陣/DQR"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23730,22 +25359,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_2_2",
         "id": 39,
         "label": "115年第二次初級 - 第二科 Q39",
-        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者…"
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "ISO 14067、系譜矩陣/DQR"
       }
     ]
   },
@@ -23768,21 +25400,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "ISO 14067、系譜矩陣/DQR、查證75%覆蓋"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "排放係數、系譜矩陣/DQR"
       }
     ]
   },
@@ -23803,22 +25438,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "ISO 14067、系譜矩陣/DQR"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 36,
+        "label": "115年第二次中級 - 第二科 Q36",
+        "preview": "關於碳移除專案品質的評估，下列敘述哪些正確？（複選）",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23839,22 +25477,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 29,
         "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "ISO 14067、系譜矩陣/DQR"
       }
     ]
   },
@@ -23875,22 +25516,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "primary_115_1_2",
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_1_2",
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23912,22 +25556,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、排放係數"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 28,
+        "label": "115年第二次初級 - 第二科 Q28",
+        "preview": "在執行產品碳足跡盤查的數據檢核程序中，關於資料品質管理原則的作法，下列 何者通常不符合？",
+        "match": "ISO 14067、活動數據"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -23950,22 +25597,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、系譜矩陣/DQR"
+      },
+      {
         "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 4,
-        "label": "115年第一次中級 - 第一科 Q4",
-        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？"
-      },
-      {
-        "subj": "middle_115_1_2",
         "id": 41,
-        "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別…"
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？",
+        "match": "ISO 14067、系譜矩陣/DQR"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 26,
+        "label": "115年第二次中級 - 第二科 Q26",
+        "preview": "某企業發現前 20 家供應商貢獻超過 75%之 Scope 3 排放量，但多數供應商尚未建 立完整碳盤查制度。若…",
+        "match": "ISO 14067、系譜矩陣/DQR"
       }
     ]
   },
@@ -23988,22 +25638,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 4,
-        "label": "115年第一次中級 - 第一科 Q4",
-        "preview": "企業在建立減碳專案現金流時，應如何處理未來碳成本的不確定性？"
+        "subj": "primary_115_3_2",
+        "id": 49,
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       },
       {
         "subj": "middle_115_1_2",
         "id": 41,
         "label": "115年第一次中級 - 第二科 Q41",
-        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別…"
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "五大盤查原則、系譜矩陣/DQR"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067、五大盤查原則"
       }
     ]
   },
@@ -24026,22 +25679,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "middle_115_1_2",
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "排放係數、五大盤查原則、系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "subj": "middle_115_2_2",
+        "id": 35,
+        "label": "115年第二次中級 - 第二科 Q35",
+        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and Storage,…",
+        "match": "五大盤查原則、系譜矩陣/DQR"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "middle_115_1_2",
+        "id": 34,
+        "label": "115年第一次中級 - 第二科 Q34",
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "五大盤查原則"
       }
     ]
   },
@@ -24065,21 +25721,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
+        "id": 41,
+        "label": "115年第一次中級 - 第二科 Q41",
+        "preview": "當半導體廠從使用供應商 A 的數據，轉為使用東南亞供應商 B 的數據進行範疇三 類別 1（購買的商品和服務）的盤…",
+        "match": "排放係數、五大盤查原則、系譜矩陣/DQR"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "id": 30,
+        "label": "115年第一次初級 - 第二科 Q30",
+        "preview": "在查核一份盤查報告書時，發現其電力排放係數引用來源僅寫「經濟部能源署」。 依據 ISO14064-1 對於資訊透…",
+        "match": "電力排放係數、排放係數、五大盤查原則"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 35,
+        "label": "115年第二次中級 - 第二科 Q35",
+        "preview": "關於生質能結合碳捕捉與封存（Bioenergy with Carbon Capture and Storage,…",
+        "match": "五大盤查原則、系譜矩陣/DQR"
       }
     ]
   },
@@ -24101,22 +25760,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "單元重點回顧清單",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "middle_115_2_2",
+        "id": 21,
+        "label": "115年第二次中級 - 第二科 Q21",
+        "preview": "關於碳抵換之使用原則，下列敘述何者不正確？",
+        "match": "禁止碳抵換"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
-      },
-      {
-        "subj": "primary_115_2_2",
+        "subj": "primary_115_3_1",
         "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "label": "115年第三次初級 - 第一科 Q42",
+        "preview": "某企業計畫透過購買碳抵換額度，抵銷部分營運活動產生的溫室氣體排放。評估 不同減量專案時，發現部分專案即使沒有碳權…",
+        "match": "禁止碳抵換"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14067、分配原則"
       }
     ]
   },
@@ -24137,22 +25799,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "模組架構總覽圖",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_2_2",
+        "id": 33,
+        "label": "115年第二次初級 - 第二科 Q33",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -24175,22 +25840,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24214,21 +25882,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "subj": "primary_115_3_2",
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24250,22 +25921,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "碳足跡計算公式與 H 型鋼案例表",
     "related_questions": [
       {
+        "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 47,
         "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
         "id": 31,
         "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24289,21 +25963,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_1_2",
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 1,
+        "label": "115年第二次初級 - 第二科 Q1",
+        "preview": "依據《溫室氣體排放量盤查登錄及查驗管理辦法》，下列何者最符合盤查、登錄及 查驗三者之關係？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24324,22 +26001,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
-      },
-      {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 49,
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24363,19 +26043,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_2",
         "id": 25,
         "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
+        "subj": "primary_115_1_1",
+        "id": 48,
+        "label": "115年第一次初級 - 第一科 Q48",
+        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫室氣 體減量的優先順序？",
+        "match": "排放係數"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -24398,22 +26081,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_1",
+        "id": 19,
+        "label": "115年第二次中級 - 第一科 Q19",
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
         "subj": "primary_115_3_2",
         "id": 48,
         "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 32,
+        "label": "115年第一次初級 - 第二科 Q32",
+        "preview": "根據《氣候變遷因應法》第三十七條，中央主管機關審查核定產品碳足跡後，業 者應於規定期限內依核定內容對產品進行何種…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -24435,22 +26121,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "subj": "primary_115_3_2",
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
         "id": 44,
         "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -24471,22 +26160,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、盤查表單/匯入表"
+      },
+      {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "id": 49,
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24507,22 +26199,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "primary_115_2_2",
+        "id": 35,
+        "label": "115年第二次初級 - 第二科 Q35",
+        "preview": "關於產品類別規則（PCR）之適用原則及國際通用性，下列何者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
+        "id": 29,
+        "label": "115年第三次初級 - 第二科 Q29",
+        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -24543,22 +26238,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "subj": "primary_115_3_2",
+        "id": 37,
+        "label": "115年第三次初級 - 第二科 Q37",
+        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何 者正確？",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
+        "subj": "primary_115_3_2",
+        "id": 39,
+        "label": "115年第三次初級 - 第二科 Q39",
+        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint of Pro…",
+        "match": "ISO 14067、PCR 產品類別規則"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "subj": "primary_115_2_2",
+        "id": 40,
+        "label": "115年第二次初級 - 第二科 Q40",
+        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （Primary Data）蒐集…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -24579,22 +26277,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24615,22 +26316,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 32,
+        "label": "115年第三次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正 確？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24651,22 +26355,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
-      },
-      {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 31,
+        "label": "115年第二次初級 - 第二科 Q31",
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24690,19 +26397,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_2",
         "id": 25,
         "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24726,21 +26436,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067、運輸距離"
       },
       {
         "subj": "primary_115_2_2",
         "id": 31,
         "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）時，為何不能直接使用組織 型…",
+        "match": "ISO 14067、電力排放係數"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 23,
+        "label": "115年第二次中級 - 第一科 Q23",
+        "preview": "關於生質能（Biomass）相較於其他再生能源（如太陽能、風能）的「獨特優勢與 限制」，下列敘述何者正確？",
+        "match": "ISO 14067、廢棄物/焚化"
       }
     ]
   },
@@ -24761,22 +26474,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
-      },
-      {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "ISO 14067、PCR 產品類別規則"
       }
     ]
   },
@@ -24797,22 +26513,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_1_2",
         "id": 35,
         "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24834,21 +26553,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "id": 38,
+        "label": "115年第一次初級 - 第二科 Q38",
+        "preview": "下列哪一項屬於生命週期評估（Life Cycle Assessment, LCA）的限制？",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_2",
+        "id": 32,
+        "label": "115年第二次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -24870,22 +26592,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 13,
-        "label": "115年第一次中級 - 第二科 Q13",
-        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該…"
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "碳標籤/減碳標籤"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "碳標籤/減碳標籤、盤查表單/匯入表"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 48,
-        "label": "115年第一次初級 - 第一科 Q48",
-        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫…"
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "碳標籤/減碳標籤"
       }
     ]
   },
@@ -24906,22 +26631,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 13,
-        "label": "115年第一次中級 - 第二科 Q13",
-        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該…"
+        "subj": "primary_115_1_2",
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
-        "subj": "primary_115_1_1",
-        "id": 48,
-        "label": "115年第一次初級 - 第一科 Q48",
-        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       }
     ]
   },
@@ -24942,22 +26670,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       }
     ]
   },
@@ -24978,22 +26709,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "subj": "primary_115_2_2",
+        "id": 39,
+        "label": "115年第二次初級 - 第二科 Q39",
+        "preview": "關於在臺灣申請碳足跡標籤與使用碳足跡產品類別規則（CFP-PCR）上，下列敘 述何者不正確？",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "id": 46,
+        "label": "115年第一次初級 - 第二科 Q46",
+        "preview": "下列哪一項產品類型無法向環境部申請取得產品碳足跡標籤？",
+        "match": "ISO 14067、碳標籤/減碳標籤"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、PCR 產品類別規則、碳標籤/減碳標籤"
       }
     ]
   },
@@ -25017,21 +26751,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、排放係數、生命週期評估 LCA"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "subj": "primary_115_1_1",
+        "id": 48,
+        "label": "115年第一次初級 - 第一科 Q48",
+        "preview": "根據 ISO14068-1：2023 碳中和管理計畫碳足跡抵換要求，下列何者為執行溫室氣 體減量的優先順序？",
+        "match": "排放係數"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 46,
-        "label": "115年第二次初級 - 第二科 Q46",
-        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究…"
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、生命週期評估 LCA"
       }
     ]
   },
@@ -25053,22 +26790,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性…"
+        "subj": "primary_115_2_2",
+        "id": 33,
+        "label": "115年第二次初級 - 第二科 Q33",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_1_1",
-        "id": 1,
-        "label": "115年第一次中級 - 第一科 Q1",
-        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 …"
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_1_2",
-        "id": 8,
-        "label": "115年第一次初級 - 第二科 Q8",
-        "preview": "某企業使用 10,000 度的電力，每度電排放係數為 0.5kgCO2e，以及 1,…"
+        "subj": "primary_115_2_2",
+        "id": 45,
+        "label": "115年第二次初級 - 第二科 Q45",
+        "preview": "關於商品（Goods）與服務（Services）之生命週期製程地圖（Process Map），下列 哪一階段在兩…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -25089,22 +26829,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "middle_115_1_2",
+        "id": 37,
+        "label": "115年第一次中級 - 第二科 Q37",
+        "preview": "負排放（Negative Emissions Technologies, NETs）於技術可行性與環境風險仍需審…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_1_2",
+        "id": 9,
+        "label": "115年第一次中級 - 第二科 Q9",
+        "preview": "某碳捕獲、利用與封存(Carbon Capture Utilisation and Storage, CCUS）…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "primary_115_2_1",
+        "id": 15,
+        "label": "115年第二次初級 - 第一科 Q15",
+        "preview": "關於「負碳技術（Carbon Negative Technologies）」的判定原則，下列何者正確？"
       }
     ]
   },
@@ -25126,22 +26866,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Produ…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 47,
-        "label": "115年第一次初級 - 第二科 Q47",
-        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、碳標籤/減碳標籤、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_2_2",
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_3_2",
         "id": 31,
-        "label": "115年第二次初級 - 第二科 Q31",
-        "preview": "在計算產品碳足跡（Carbon Footprint of Product, CFP）…"
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -25163,22 +26906,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、報告書架構"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 47,
+        "label": "115年第二次初級 - 第二科 Q47",
+        "preview": "關於產品碳足跡結果闡釋（Interpretation）階段，下列何者為其主要目的？",
+        "match": "ISO 14067"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 50,
+        "label": "115年第二次初級 - 第二科 Q50",
+        "preview": "在產品生命週期的碳排評估中，若企業購買了碳權，是否可以直接將該產品的碳 足跡計算為零？",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -25202,21 +26948,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
-      },
-      {
-        "subj": "primary_115_2_2",
         "id": 44,
         "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、系統邊界、運輸距離"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067、系統邊界、運輸距離"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067、系統邊界"
       }
     ]
   },
@@ -25238,22 +26987,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 48,
+        "label": "115年第一次初級 - 第二科 Q48",
+        "preview": "關於作為碳足跡溝通所需依據 ISO 標準，下列何者不正確？"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 41,
+        "label": "115年第二次初級 - 第二科 Q41",
+        "preview": "若某產品的碳足跡計算中，某輔助材料碳排放量極低（低於 1%），此時可依據何 種原則予以排除？"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "盤查表單/匯入表"
       }
     ]
   },
@@ -25276,22 +27026,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067、熱點分析"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、系譜矩陣/DQR、熱點分析"
       },
       {
-        "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "subj": "primary_115_3_2",
+        "id": 36,
+        "label": "115年第三次初級 - 第二科 Q36",
+        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的 環境影響。依據生命週期評估（Life C…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -25313,22 +27066,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "生命週期熱點統計圖表",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
-      },
-      {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "primary_115_3_2",
+        "id": 47,
+        "label": "115年第三次初級 - 第二科 Q47",
+        "preview": "關於產品生命週期中溫室氣體排放抵換機制（Offsetting）的應用，下列敘述何者 正確？",
+        "match": "生命週期評估 LCA"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "生命週期評估 LCA、熱點分析"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 34,
+        "label": "115年第二次初級 - 第二科 Q34",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「使用階段」之溫室氣體排 放，下列何種…",
+        "match": "生命週期評估 LCA"
       }
     ]
   },
@@ -25350,22 +27106,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "生命週期熱點統計圖表",
     "related_questions": [
       {
+        "subj": "middle_115_1_1",
+        "id": 3,
+        "label": "115年第一次中級 - 第一科 Q3",
+        "preview": "在進行熱點分析時，實務上多半會先採用 80／20 法則分析下列哪一項指標？",
+        "match": "熱點分析"
+      },
+      {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "id": 47,
+        "label": "115年第三次初級 - 第二科 Q47",
+        "preview": "關於產品生命週期中溫室氣體排放抵換機制（Offsetting）的應用，下列敘述何者 正確？",
+        "match": "生命週期評估 LCA"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "subj": "middle_115_2_2",
+        "id": 49,
+        "label": "115年第二次中級 - 第二科 Q49",
+        "preview": "甲公司依據董事會決議啟動 1,200 家供應商的分級管理。為有效管理 Scope 3 溫室 氣體熱點，在制定「T…",
+        "match": "熱點分析"
       }
     ]
   },
@@ -25386,22 +27145,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "結構化重點圖解",
     "related_questions": [
       {
-        "subj": "primary_115_1_2",
-        "id": 49,
-        "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "subj": "primary_115_3_2",
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "ISO 14067、生命週期評估 LCA"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 19,
+        "label": "115年第二次中級 - 第一科 Q19",
+        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為準確？",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "id": 41,
+        "label": "115年第三次初級 - 第二科 Q41",
+        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟 為何?",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -25424,22 +27186,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙欄對照分析圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_1",
+        "id": 6,
+        "label": "115年第二次初級 - 第一科 Q6",
+        "preview": "某大型跨國製造企業 M 為了向投資人展現其氣候風險管理和永續績效，決定編寫 一份符合國際標準的永續報告書。下列何…",
+        "match": "ISO 14067、報告書架構"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 49,
         "label": "115年第一次初級 - 第二科 Q49",
-        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon…"
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、報告書架構"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Fo…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Fo…"
+        "subj": "middle_115_2_2",
+        "id": 34,
+        "label": "115年第二次中級 - 第二科 Q34",
+        "preview": "H 科技集團依據氣候相關財務揭露（TCFD）框架與氣候相關揭露（IFRS S2）規 劃氣候財務衝擊評估。關於四核…",
+        "match": "報告書架構"
       }
     ]
   },
@@ -25462,22 +27227,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067、生命週期評估 LCA、功能/宣告單位"
+      },
+      {
         "subj": "primary_115_1_2",
         "id": 39,
         "label": "115年第一次初級 - 第二科 Q39",
-        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Catego…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 38,
-        "label": "115年第二次初級 - 第二科 Q38",
-        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應…"
-      },
-      {
-        "subj": "primary_115_2_2",
-        "id": 40,
-        "label": "115年第二次初級 - 第二科 Q40",
-        "preview": "某食品公司辦理蛋糕產品碳足跡（CFP）盤查。依國內 CFP-PCR 對一級數據 （P…"
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則、生命週期評估 LCA"
       }
     ]
   },
@@ -25500,22 +27268,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "步驟流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_2_2",
-        "id": 33,
-        "label": "115年第二次初級 - 第二科 Q33",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設…"
+        "subj": "primary_115_1_2",
+        "id": 49,
+        "label": "115年第一次初級 - 第二科 Q49",
+        "preview": "關於依據 ISO14067：2018 進行之產品碳足跡（Product Carbon Footprint, CF…",
+        "match": "ISO 14067、報告書架構、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 42,
-        "label": "115年第二次初級 - 第二科 Q42",
-        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，…"
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_2_2",
-        "id": 44,
-        "label": "115年第二次初級 - 第二科 Q44",
-        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算…"
+        "id": 49,
+        "label": "115年第二次初級 - 第二科 Q49",
+        "preview": "依據 ISO 14067：2018 產品碳足跡報告揭露原則，下列何者資訊通常不須單獨揭 露？",
+        "match": "ISO 14067、生命週期評估 LCA、飛機/空運排放"
       }
     ]
   },
@@ -25537,22 +27308,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "單元重點回顧清單",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產…"
+        "subj": "primary_115_1_2",
+        "id": 34,
+        "label": "115年第一次初級 - 第二科 Q34",
+        "preview": "下列何者為使用「排放係數法」計算燃料燃燒所產生之溫室氣體排放量時，所必 須具備的數據？",
+        "match": "排放係數、報告書架構"
       },
       {
-        "subj": "middle_115_2_1",
-        "id": 19,
-        "label": "115年第二次中級 - 第一科 Q19",
-        "preview": "從碳足跡和生命週期評估（LCA）角度看，關於各類再生能源環保效益，下列敘 述何者最為…"
+        "subj": "middle_115_1_2",
+        "id": 25,
+        "label": "115年第一次中級 - 第二科 Q25",
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、盤查表單/匯入表"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 35,
-        "label": "115年第一次初級 - 第二科 Q35",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（…"
+        "id": 33,
+        "label": "115年第一次初級 - 第二科 Q33",
+        "preview": "依據 ISO14067：2018 標準，於進行碳排放數據量化時，若存在需分配的排放源， 則下列關於排放分配原則之…",
+        "match": "ISO 14067、排放係數"
       }
     ]
   },
@@ -25574,22 +27348,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "雙軸實務演練入口圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 28,
-        "label": "115年第三次初級 - 第二科 Q28",
-        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？"
+        "subj": "primary_115_1_2",
+        "id": 39,
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "ISO 14067、PCR 產品類別規則、功能/宣告單位"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 45,
-        "label": "115年第三次初級 - 第二科 Q45",
-        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP），採…"
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "ISO 14067、PCR 產品類別規則、功能/宣告單位"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 32,
-        "label": "115年第三次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正確？"
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "ISO 14067、排放係數、功能/宣告單位"
       }
     ]
   },
@@ -25611,22 +27388,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "課程能力對照矩陣表",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 28,
-        "label": "115年第三次初級 - 第二科 Q28",
-        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？"
+        "subj": "middle_115_1_2",
+        "id": 22,
+        "label": "115年第一次中級 - 第二科 Q22",
+        "preview": "依環境部發布之《企業宣告碳中和指引》，企業於宣告碳中和時，若使用碳信用／ 減量額度（Carbon Credits…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 45,
-        "label": "115年第三次初級 - 第二科 Q45",
-        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP），採…"
+        "subj": "primary_115_2_2",
+        "id": 15,
+        "label": "115年第二次初級 - 第二科 Q15",
+        "preview": "某公司 2 位員工出差拜訪客戶。員工甲騎乘機車 4 公里至捷運站，員工乙駕駛自用 車 4 公里至同一捷運站；兩人…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 32,
-        "label": "115年第三次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正確？"
+        "subj": "middle_115_2_1",
+        "id": 10,
+        "label": "115年第二次中級 - 第一科 Q10",
+        "preview": "依據碳回收年限（Carbon Payback Period, CPP）方法學的「每年約定參數」概念， 下列何者最…"
       }
     ]
   },
@@ -25649,21 +27426,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 28,
-        "label": "115年第三次初級 - 第二科 Q28",
-        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？"
-      },
-      {
-        "subj": "primary_115_3_2",
         "id": 45,
         "label": "115年第三次初級 - 第二科 Q45",
-        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP），採…"
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 32,
-        "label": "115年第三次初級 - 第二科 Q32",
-        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中各階段，下列敘述何者不正確？"
+        "subj": "primary_115_2_2",
+        "id": 33,
+        "label": "115年第二次初級 - 第二科 Q33",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）之系統邊界設定，下列何者通常 不需納入產…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 44,
+        "label": "115年第二次初級 - 第二科 Q44",
+        "preview": "關於產品碳足跡（CFP）系統邊界之規範，下列何者通常需納入 B2C 產品碳足跡 計算，但 B2B 產品通常可不納…",
+        "match": "ISO 14067、生命週期評估 LCA、系統邊界"
       }
     ]
   },
@@ -25685,22 +27465,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "投入產出與供應鏈追溯樹狀圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 13,
-        "label": "115年第一次中級 - 第二科 Q13",
-        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產品碳足跡。該製造業應優先採用哪種方法來估…"
+        "subj": "primary_115_1_2",
+        "id": 42,
+        "label": "115年第一次初級 - 第二科 Q42",
+        "preview": "根據 ISO14067：2018 的條文更新，當產品碳足跡的量化涉及能源屬性憑證 （EACs），在電網相互連接的…",
+        "match": "ISO 14067、查證與抽樣"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "排放係數、活動數據"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 46,
-        "label": "115年第三次初級 - 第二科 Q46",
-        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡（…"
+        "id": 44,
+        "label": "115年第一次中級 - 第二科 Q44",
+        "preview": "面對供應商 B 導入後可能導致 GHG Protocol 範疇三排放量顯著增加，該半導體廠 若欲有效且精準地實踐…",
+        "match": "ISO 14067、供應商/BOM"
       }
     ]
   },
@@ -25722,22 +27505,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "階段切換焦點圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint ofPro…"
+        "subj": "primary_115_2_2",
+        "id": 8,
+        "label": "115年第二次初級 - 第二科 Q8",
+        "preview": "關於金管會（永續報告書）與環境部（氣候變遷因應法列管事業）對溫室氣體盤 查邊界之要求，下列敘述何者正確？",
+        "match": "報告書架構"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 25,
+        "label": "115年第一次初級 - 第二科 Q25",
+        "preview": "在撰寫 ISO14064-1 盤查報告書時，若因數據無法取得而排除了某些次要排放源。 依據指引及 ISO 原則，…",
+        "match": "報告書架構"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 37,
-        "label": "115年第三次初級 - 第二科 Q37",
-        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何者正確？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 41,
-        "label": "115年第三次初級 - 第二科 Q41",
-        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟為何?"
+        "id": 25,
+        "label": "115年第三次初級 - 第二科 Q25",
+        "preview": "符合 ISO14064-1：2018 溫室氣體盤查報告若有經過查證，下列何者為盤查報告書 中應提及的內容？",
+        "match": "報告書架構"
       }
     ]
   },
@@ -25759,22 +27545,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "工具下載與實務雙軌圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint ofPro…"
-      },
-      {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_1_1",
         "id": 37,
-        "label": "115年第三次初級 - 第二科 Q37",
-        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何者正確？"
+        "label": "115年第一次初級 - 第一科 Q37",
+        "preview": "下列何者為臺灣推動碳捕捉、利用與封存（Carbon Capture, Utilization and Stora…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 41,
-        "label": "115年第三次初級 - 第二科 Q41",
-        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟為何?"
+        "subj": "primary_115_3_1",
+        "id": 11,
+        "label": "115年第三次初級 - 第一科 Q11",
+        "preview": "國際能源署淨零路線圖列出能源效率提升、電氣化、再生能源、生物能源、氫與 氫基燃料、及碳捕捉、利用與封存（Carb…"
+      },
+      {
+        "subj": "primary_115_3_1",
+        "id": 14,
+        "label": "115年第三次初級 - 第一科 Q14",
+        "preview": "關於碳捕捉、利用及封存技術（Carbon Capture, Utilization and Storage, C…"
       }
     ]
   },
@@ -25797,22 +27583,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "四步驟循環階梯流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint ofPro…"
+        "subj": "middle_115_1_2",
+        "id": 8,
+        "label": "115年第一次中級 - 第二科 Q8",
+        "preview": "某工廠汰換舊冰水主機為高效率冰水主機，舊冰水主機設備功率為 190kW、基準 年運轉 2,128 小時、電力排碳…",
+        "match": "電力排放係數"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 24,
+        "label": "115年第二次中級 - 第一科 Q24",
+        "preview": "根據臺灣現行再生能源自由化市場架構與台電調度實務，關於發電設備全面轉入 企業綠電購售電合約（Corporate …",
+        "match": "電力排放係數"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 37,
-        "label": "115年第三次初級 - 第二科 Q37",
-        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何者正確？"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 41,
-        "label": "115年第三次初級 - 第二科 Q41",
-        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟為何?"
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067、電力排放係數"
       }
     ]
   },
@@ -25834,22 +27623,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "案例封面與基本資料導覽圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力之間接排放量合計為 250,00…"
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "分配原則"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e／Kcal，某鋼鐵廠基準年單…"
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則"
       },
       {
-        "subj": "primary_115_3_1",
-        "id": 32,
-        "label": "115年第三次初級 - 第一科 Q32",
-        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism,CBA…"
+        "subj": "middle_115_1_1",
+        "id": 22,
+        "label": "115年第一次中級 - 第一科 Q22",
+        "preview": "量測與驗證（Measurement & Verification, M&V）是 ESCO 合約中用以認定節能績 …"
       }
     ]
   },
@@ -25871,22 +27662,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "廠區基本資料與三段製程圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 2,
-        "label": "115年第一次中級 - 第二科 Q2",
-        "preview": "依據《自主減量管理作業指引》，某鋼鐵業 2021 年溫室氣體直接排放及使用電力之間接排放量合計為 250,00…"
+        "subj": "middle_115_1_1",
+        "id": 13,
+        "label": "115年第一次中級 - 第一科 Q13",
+        "preview": "某公司使用 ISO 50001 系統進行能源績效指標（EnPI）設計。其 2024 年生產產品 1,000,00…"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 7,
+        "label": "115年第一次初級 - 第二科 Q7",
+        "preview": "依據 ISO14064-1：2018 之規範，除了傳統的燃燒與製程排放外，直接排放 （Category 1）還額…",
+        "match": "工業製程排放"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 3,
-        "label": "115年第一次中級 - 第二科 Q3",
-        "preview": "依據《自主減量管理作業指引》可知，鋼鐵業目標年燃料排放標竿為 0.235gCO₂e／Kcal，某鋼鐵廠基準年單…"
-      },
-      {
-        "subj": "primary_115_3_1",
-        "id": 32,
-        "label": "115年第三次初級 - 第一科 Q32",
-        "preview": "某鋼鐵企業生產歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism,CBA…"
+        "id": 26,
+        "label": "115年第一次中級 - 第二科 Q26",
+        "preview": "下列何者最可能屬於 GHG protocol 的 C10 售出產品加工的排放來源？",
+        "match": "工業製程排放"
       }
     ]
   },
@@ -25908,22 +27701,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "PCR 封面與系統界限流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 29,
-        "label": "115年第三次初級 - 第二科 Q29",
-        "preview": "依據 ISO 14067：2018 標準，關於產品碳足跡類別規則（Carbon Footprint ofPro…"
+        "subj": "primary_115_2_2",
+        "id": 38,
+        "label": "115年第二次初級 - 第二科 Q38",
+        "preview": "依據產品類別規則（PCR）之生命週期系統邊界，下列何者通常不屬於產品「製 造階段」應納入評估之流程？",
+        "match": "PCR 產品類別規則、系統邊界、運輸距離"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 37,
-        "label": "115年第三次初級 - 第二科 Q37",
-        "preview": "根據環境部產品類別規則（Product Category Rules, PCR）申請流程，下列敘述何者正確？"
+        "id": 44,
+        "label": "115年第三次初級 - 第二科 Q44",
+        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（Product Category Rules, P…",
+        "match": "PCR 產品類別規則、運輸距離"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 41,
-        "label": "115年第三次初級 - 第二科 Q41",
-        "preview": "進行產品生命週期製程流程圖（Life Cycle Process Flowchart）繪製時，首要步驟為何?"
+        "subj": "primary_115_3_1",
+        "id": 31,
+        "label": "115年第三次初級 - 第一科 Q31",
+        "preview": "關於歐盟碳邊境調整機制（Carbon Border Adjustment Mechanism, CBAM）商品生…",
+        "match": "系統邊界、運輸距離"
       }
     ]
   },
@@ -25945,22 +27741,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "PCR 條文對應宣告單位圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 36,
-        "label": "115年第三次初級 - 第二科 Q36",
-        "preview": "某公司欲比較一次性紙杯與可重複使用陶瓷杯在一年內提供相同飲品盛裝服務的環境影響。依據生命週期評估（Life C…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 42,
-        "label": "115年第三次初級 - 第二科 Q42",
-        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決定下列何者…"
-      },
-      {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_1_2",
         "id": 39,
-        "label": "115年第三次初級 - 第二科 Q39",
-        "preview": "依據 ISO 14067：2018，當無適用之產品碳足跡類別規則（Carbon Footprint ofPro…"
+        "label": "115年第一次初級 - 第二科 Q39",
+        "preview": "根據 ISO14025：2006 的規定，產品類別規則（Product Category Rules, PCR）…",
+        "match": "PCR 產品類別規則、功能/宣告單位"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 37,
+        "label": "115年第二次初級 - 第二科 Q37",
+        "preview": "依據 CNS 14027《環境標誌與宣告－產品類別規則（PCR）之制定》，關於產品類 別規則（PCR）應包含之必…",
+        "match": "PCR 產品類別規則、功能/宣告單位、分配原則"
+      },
+      {
+        "subj": "primary_115_1_1",
+        "id": 23,
+        "label": "115年第一次初級 - 第一科 Q23",
+        "preview": "依據科學基礎減量目標倡議（Science Based Targets initiative, SBTi）的要求，…"
       }
     ]
   },
@@ -25982,22 +27780,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "原料階段盤查架構導覽圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業者提供的數據格式與完整性差異大…"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "生命週期評估 LCA、分配原則、供應商/BOM"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 32,
+        "label": "115年第二次初級 - 第二科 Q32",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）中「功能單位（Functional Un…",
+        "match": "生命週期評估 LCA、功能/宣告單位"
       },
       {
         "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車輛之控制權，則該運輸產生之溫室氣體排放應…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category…"
+        "id": 35,
+        "label": "115年第一次初級 - 第二科 Q35",
+        "preview": "關於生命週期評估（Life Cycle Assessment, LCA）的功能單位（Functional Uni…",
+        "match": "生命週期評估 LCA、功能/宣告單位"
       }
     ]
   },
@@ -26019,22 +27820,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "原物料表單與單位換算圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業者提供的數據格式與完整性差異大…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車輛之控制權，則該運輸產生之溫室氣體排放應…"
-      },
-      {
         "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category…"
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "分配原則、供應商/BOM"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "分配原則"
+      },
+      {
+        "subj": "middle_115_1_2",
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則、供應商/BOM"
       }
     ]
   },
@@ -26056,22 +27860,23 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "Excel 格式切換與科學記號對照圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
+        "subj": "primary_115_2_1",
+        "id": 43,
+        "label": "115年第二次初級 - 第一科 Q43",
+        "preview": "關於臺灣碳權交易所（Taiwan Carbon Solution Exchange, TCX）之功能，下列敘述 …",
+        "match": "分配原則"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 9,
+        "label": "115年第二次中級 - 第一科 Q9",
+        "preview": "某企業評估一項節能設備汰換計畫，已知其「簡單回收期（Simple Payback Period）」設定為 3 年…"
+      },
+      {
+        "subj": "middle_115_2_1",
         "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
-      },
-      {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "label": "115年第二次中級 - 第一科 Q16",
+        "preview": "某鋼鐵廠具有高溫製程餘熱來源，評估導入綠氫設備以降低電解製氫之電力需 求。相較於傳統鹼性電解（Alkaline …"
       }
     ]
   },
@@ -26094,21 +27899,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 34,
-        "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業者提供的數據格式與完整性差異大…"
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "分配原則"
       },
       {
         "subj": "primary_115_1_2",
         "id": 3,
         "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車輛之控制權，則該運輸產生之溫室氣體排放應…"
-      },
-      {
-        "subj": "middle_115_2_2",
-        "id": 46,
-        "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category…"
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "運輸距離"
       }
     ]
   },
@@ -26133,19 +27941,22 @@ window.NETZERO_DETAILED_SLIDES = [
         "subj": "middle_115_1_2",
         "id": 34,
         "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業者提供的數據格式與完整性差異大…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車輛之控制權，則該運輸產生之溫室氣體排放應…"
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "運輸距離"
       },
       {
         "subj": "middle_115_2_2",
         "id": 46,
         "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category…"
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "運輸距離"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 3,
+        "label": "115年第一次初級 - 第二科 Q3",
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "運輸距離"
       }
     ]
   },
@@ -26168,21 +27979,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "middle_115_1_2",
-        "id": 13,
-        "label": "115年第一次中級 - 第二科 Q13",
-        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產品碳足跡。該製造業應優先採用哪種方法來估…"
+        "id": 38,
+        "label": "115年第一次中級 - 第二科 Q38",
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…",
+        "match": "供應商/BOM"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "id": 14,
+        "label": "115年第一次中級 - 第二科 Q14",
+        "preview": "某企業有兩家主要供應商，供應商 A 年排放 60,000 噸 CO₂e，供應商 B 年排放 90,000 噸 C…",
+        "match": "分配原則、供應商/BOM"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 46,
-        "label": "115年第三次初級 - 第二科 Q46",
-        "preview": "在進行產品碳足跡（Carbon Footprint of Product, CFP）活動數據盤查時，質量平衡（…"
+        "subj": "middle_115_2_1",
+        "id": 21,
+        "label": "115年第二次中級 - 第一科 Q21",
+        "preview": "某食品加工業欲運用再生能源，其廠房位於台中平原、面積 2 公頃、周遭為工業 區、全年日照充足、無地震高風險。關於…",
+        "match": "工業製程排放"
       }
     ]
   },
@@ -26205,22 +28019,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "四大注意事項檢核卡片圖",
     "related_questions": [
       {
+        "subj": "middle_115_2_2",
+        "id": 50,
+        "label": "115年第二次中級 - 第二科 Q50",
+        "preview": "甲公司為加入 CDP Supply Chain Programme，預計對 Top 50 關鍵供應商發出官方 數…",
+        "match": "供應商/BOM"
+      },
+      {
         "subj": "middle_115_1_2",
         "id": 34,
         "label": "115年第一次中級 - 第二科 Q34",
-        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業者提供的數據格式與完整性差異大…"
-      },
-      {
-        "subj": "primary_115_1_2",
-        "id": 3,
-        "label": "115年第一次初級 - 第二科 Q3",
-        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車輛之控制權，則該運輸產生之溫室氣體排放應…"
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "運輸距離"
       },
       {
         "subj": "middle_115_2_2",
         "id": 46,
         "label": "115年第二次中級 - 第二科 Q46",
-        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category…"
+        "preview": "為降低上游運輸（Scope 3, Category 4）與生豆／乳製品採購（Scope 3, Category …",
+        "match": "運輸距離"
       }
     ]
   },
@@ -26242,22 +28059,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "製造階段能源盤點導覽圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排放屬於「範疇二（Scope …"
+        "subj": "primary_115_3_2",
+        "id": 48,
+        "label": "115年第三次初級 - 第二科 Q48",
+        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用 能…",
+        "match": "ISO 14067、電力排放係數、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 17,
-        "label": "115年第三次初級 - 第二科 Q17",
-        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排放係…"
+        "id": 15,
+        "label": "115年第三次初級 - 第二科 Q15",
+        "preview": "某企業欲計算其 Scope 2（外購電力）排放。若該企業已購買再生能源憑證 （Renewable Energy …",
+        "match": "類別2 能源間接"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油1,000 …"
+        "subj": "middle_115_2_2",
+        "id": 9,
+        "label": "115年第二次中級 - 第二科 Q9",
+        "preview": "某企業已通過科學基礎目標倡議（SBTi）v1.3 近程目標驗證：2030 年 Scope 1+Scope 2 減…",
+        "match": "類別2 能源間接、供應商/BOM"
       }
     ]
   },
@@ -26279,22 +28099,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "製造能源盤查明細表",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排放屬於「範疇二（Scope …"
-      },
-      {
         "subj": "primary_115_3_2",
         "id": 17,
         "label": "115年第三次初級 - 第二科 Q17",
-        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排放係…"
+        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排 放係…",
+        "match": "固定燃燒、移動燃燒"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油1,000 …"
+        "subj": "middle_115_2_1",
+        "id": 24,
+        "label": "115年第二次中級 - 第一科 Q24",
+        "preview": "根據臺灣現行再生能源自由化市場架構與台電調度實務，關於發電設備全面轉入 企業綠電購售電合約（Corporate …",
+        "match": "電力排放係數"
+      },
+      {
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "固定燃燒、分配原則"
       }
     ]
   },
@@ -26317,22 +28140,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "能源注意事項與跨月天數分攤圖",
     "related_questions": [
       {
-        "subj": "middle_115_1_1",
-        "id": 2,
-        "label": "115年第一次中級 - 第一科 Q2",
-        "preview": "根據溫室氣體盤查標準（GHG Protocol）之分類邏輯，下列哪一項活動產生的排放屬於「範疇二（Scope …"
+        "subj": "primary_115_2_2",
+        "id": 10,
+        "label": "115年第二次初級 - 第二科 Q10",
+        "preview": "組織採用「股權比例法」設定溫室氣體盤查邊界時，對於合資企業（Joint Venture）之排放量，應如何認列？",
+        "match": "ISO 14064-1、分配原則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 17,
-        "label": "115年第三次初級 - 第二科 Q17",
-        "preview": "某工廠一年內使用電力 500,000 kWh、柴油 20,000 L 及天然氣 100,000 m³，其排放係…"
+        "subj": "primary_115_1_2",
+        "id": 20,
+        "label": "115年第一次初級 - 第二科 Q20",
+        "preview": "計算燃料燃燒排放時，若供應商僅提供「高位熱值（HHV）」，依據指引建議的轉 換公式，針對「天然氣（氣態燃料）」與…",
+        "match": "ISO 14064-1"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 18,
-        "label": "115年第三次初級 - 第二科 Q18",
-        "preview": "某企業使用外購電力 10,000 kWh，每 kWh 的排放係數為 0.5kgCO₂e；另使用柴油1,000 …"
+        "subj": "middle_115_2_2",
+        "id": 44,
+        "label": "115年第二次中級 - 第二科 Q44",
+        "preview": "若 C-Corp 的「400 家加盟店」中，有 100 家因當地法規與商場租賃合約限制，其 電力採購合約（PPA…",
+        "match": "ISO 14064-1"
       }
     ]
   },
@@ -26354,22 +28180,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "製造階段排放與廢棄物導覽圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 14,
-        "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消耗柴油，其生命週期各…"
+        "subj": "primary_115_2_2",
+        "id": 12,
+        "label": "115年第二次初級 - 第二科 Q12",
+        "preview": "某工業園區同一地址內，同時登記有「甲公司」與「乙公司」兩家不同工廠登記 證。甲公司進行環境部列管事業溫室氣體盤查…",
+        "match": "化糞池/廢水、分配原則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 34,
-        "label": "115年第三次初級 - 第二科 Q34",
-        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類（Cl…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "類別4 使用產品、化糞池/廢水、廢棄物/焚化"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 44,
-        "label": "115年第三次初級 - 第二科 Q44",
-        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（ProductCategory Rules, P…"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "生命週期評估 LCA、分配原則"
       }
     ]
   },
@@ -26391,22 +28220,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "廢水處理路徑與分攤圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 14,
-        "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消耗柴油，其生命週期各…"
+        "subj": "primary_115_2_2",
+        "id": 12,
+        "label": "115年第二次初級 - 第二科 Q12",
+        "preview": "某工業園區同一地址內，同時登記有「甲公司」與「乙公司」兩家不同工廠登記 證。甲公司進行環境部列管事業溫室氣體盤查…",
+        "match": "分配原則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 34,
-        "label": "115年第三次初級 - 第二科 Q34",
-        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類（Cl…"
+        "subj": "middle_115_2_1",
+        "id": 4,
+        "label": "115年第二次中級 - 第一科 Q4",
+        "preview": "依據環境部《溫室氣體排放量盤查作業指引（113 年版）》附錄二「汽電共生廠排 放量分攤方法（先熱後電法）」之規定…",
+        "match": "分配原則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 44,
-        "label": "115年第三次初級 - 第二科 Q44",
-        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（ProductCategory Rules, P…"
+        "subj": "middle_115_2_2",
+        "id": 27,
+        "label": "115年第二次中級 - 第二科 Q27",
+        "preview": "某大型電子製造服務（EMS）代工廠進行碳盤查後發現，其 Scope 3 溫室氣體排放 量高達 9,000,000…",
+        "match": "分配原則"
       }
     ]
   },
@@ -26428,22 +28260,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "事業廢棄物清理與處置明細表",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 14,
-        "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消耗柴油，其生命週期各…"
+        "subj": "middle_115_1_2",
+        "id": 27,
+        "label": "115年第一次中級 - 第二科 Q27",
+        "preview": "在企業推動供應鏈 ESG 管理與風險盤點時，常使用供應商自我評估問卷（Self- Assessment Ques…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 34,
-        "label": "115年第三次初級 - 第二科 Q34",
-        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類（Cl…"
+        "subj": "middle_115_1_1",
+        "id": 37,
+        "label": "115年第一次中級 - 第一科 Q37",
+        "preview": "某企業規劃自建再生能源以降低用電成本並提升綠電占比，初步評估於廠區周邊 設置地面型太陽光電案場。下列哪些敘述較符…"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 44,
-        "label": "115年第三次初級 - 第二科 Q44",
-        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（ProductCategory Rules, P…"
+        "subj": "middle_115_1_2",
+        "id": 38,
+        "label": "115年第一次中級 - 第二科 Q38",
+        "preview": "供應商宣稱已完成範疇一和範疇二盤查，但自我評估問卷（Self-Assessment Questionnaire,…"
       }
     ]
   },
@@ -26465,22 +28297,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "化糞池甲烷逸散參數與分攤圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 14,
-        "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消耗柴油，其生命週期各…"
+        "subj": "primary_115_2_2",
+        "id": 16,
+        "label": "115年第二次初級 - 第二科 Q16",
+        "preview": "某公司有員工 45 人，已知化糞池逸散 CH₄排放數為 3.825 公斤 CH₄ ／人年，本次 盤查 GWP 採…",
+        "match": "化糞池/廢水、GWP/AR版本"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 34,
-        "label": "115年第三次初級 - 第二科 Q34",
-        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類（Cl…"
+        "subj": "primary_115_2_2",
+        "id": 12,
+        "label": "115年第二次初級 - 第二科 Q12",
+        "preview": "某工業園區同一地址內，同時登記有「甲公司」與「乙公司」兩家不同工廠登記 證。甲公司進行環境部列管事業溫室氣體盤查…",
+        "match": "化糞池/廢水、分配原則"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 44,
-        "label": "115年第三次初級 - 第二科 Q44",
-        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（ProductCategory Rules, P…"
+        "subj": "primary_115_2_2",
+        "id": 13,
+        "label": "115年第二次初級 - 第二科 Q13",
+        "preview": "某石化廠將廠內廢水處理設施及其操作人員全權委由專業環保公司管理，但該設 施位於石化廠圍牆內，產權仍屬石化廠，且水…",
+        "match": "化糞池/廢水"
       }
     ]
   },
@@ -26502,22 +28337,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "空水廢三大注意事項圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 14,
-        "label": "115年第三次初級 - 第二科 Q14",
-        "preview": "依據 ISO 14064-1：2018 對溫室氣體排放類別之定義，某事業使用緊急發電機所消耗柴油，其生命週期各…"
-      },
-      {
-        "subj": "primary_115_3_2",
+        "subj": "middle_115_1_2",
         "id": 34,
-        "label": "115年第三次初級 - 第二科 Q34",
-        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類（Cl…"
+        "label": "115年第一次中級 - 第二科 Q34",
+        "preview": "某企業盤查 Scope 3 物流排放，已蒐集運輸距離與燃料用量資料，但不同物流業 者提供的數據格式與完整性差異大…",
+        "match": "運輸距離"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 44,
-        "label": "115年第三次初級 - 第二科 Q44",
-        "preview": "在界定產品系統界限時，以機械／伺服壓床（衝床）的產品類別規則（ProductCategory Rules, P…"
+        "subj": "middle_115_2_1",
+        "id": 26,
+        "label": "115年第二次中級 - 第一科 Q26",
+        "preview": "企業欲於其場所設置再生能源發電設備，採取自發自用模式，下列注意事項何者 不正確？"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 3,
+        "label": "115年第一次初級 - 第二科 Q3",
+        "preview": "關於組織型溫室氣體盤查中，企業使用「委外物流」運輸產品，但不具有物流車 輛之控制權，則該運輸產生之溫室氣體排放應…",
+        "match": "運輸距離"
       }
     ]
   },
@@ -26539,22 +28376,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "環境部匯入表左半部 (A-G 欄) 結構圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用能…"
+        "subj": "primary_115_1_2",
+        "id": 31,
+        "label": "115年第一次初級 - 第二科 Q31",
+        "preview": "關於國內產品碳足跡計算的相關指引，在設定切斷原則時，任何單一溫室氣體源 之排放貢獻占產品預期之生命週期內溫室氣體…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行「公開對外…"
+        "id": 49,
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 22,
-        "label": "115年第一次中級 - 第二科 Q22",
-        "preview": "依環境部發布之《企業宣告碳中和指引》，企業於宣告碳中和時，若使用碳信用／減量額度（Carbon Credits…"
+        "subj": "primary_115_3_2",
+        "id": 28,
+        "label": "115年第三次初級 - 第二科 Q28",
+        "preview": "關於產品「從搖籃到大門（Cradle-to-Gate）」的邊界範圍，下列敘述何者正確？",
+        "match": "ISO 14067、生命週期評估 LCA、運輸距離"
       }
     ]
   },
@@ -26576,22 +28416,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "階段二切換焦點圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
+        "subj": "primary_115_1_2",
+        "id": 23,
+        "label": "115年第一次初級 - 第二科 Q23",
+        "preview": "關於事業購買再生能源電力，若該筆電力之排放係數以 0 計算，則下列敘述何者 正確？",
+        "match": "排放係數"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
+        "subj": "primary_115_1_2",
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "排放係數、活動數據"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "subj": "middle_115_1_1",
+        "id": 1,
+        "label": "115年第一次中級 - 第一科 Q1",
+        "preview": "A 企業擬使用再生能源取代現有 20%的化石燃料用量，其年度能源消耗為 1,000 萬千瓦時（kWh），碳排放係…",
+        "match": "排放係數"
       }
     ]
   },
@@ -26613,22 +28456,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "匯入表右半部 (H-K 欄) 與單位比對圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
+        "subj": "primary_115_1_2",
+        "id": 23,
+        "label": "115年第一次初級 - 第二科 Q23",
+        "preview": "關於事業購買再生能源電力，若該筆電力之排放係數以 0 計算，則下列敘述何者 正確？",
+        "match": "排放係數"
       },
       {
         "subj": "middle_115_1_2",
         "id": 25,
         "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "排放係數、五大盤查原則、盤查表單/匯入表"
+      },
+      {
+        "subj": "primary_115_1_2",
+        "id": 18,
+        "label": "115年第一次初級 - 第二科 Q18",
+        "preview": "下列何者為排放係數法的公式？",
+        "match": "排放係數、活動數據"
       }
     ]
   },
@@ -26650,22 +28496,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "係數查詢單元導覽圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
-      },
-      {
         "subj": "middle_115_1_2",
         "id": 25,
         "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性， 排放係數的選用具有明確的…",
+        "match": "ISO 14067、排放係數、盤查表單/匯入表"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 35,
+        "label": "115年第三次初級 - 第二科 Q35",
+        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行 「公開對外…",
+        "match": "ISO 14067"
+      },
+      {
+        "subj": "primary_115_2_2",
+        "id": 30,
+        "label": "115年第二次初級 - 第二科 Q30",
+        "preview": "依據 ISO 14067：2018 標準要求，於進行數據量化時，排放源計算至標的產品之 分配原則，其引用優先順序…",
+        "match": "ISO 14067、排放係數"
       }
     ]
   },
@@ -26687,22 +28536,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "平台導覽列操作路徑圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
+        "subj": "primary_115_1_2",
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
+        "subj": "primary_115_1_2",
+        "id": 45,
+        "label": "115年第一次初級 - 第二科 Q45",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，下列哪一項資訊於闡釋階段可 不用進行說…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "subj": "primary_115_2_2",
+        "id": 36,
+        "label": "115年第二次初級 - 第二科 Q36",
+        "preview": "國內某公司擬向環境部申請產品碳足跡標籤，於碳足跡資訊網查得該產品對應之 CCC Code 已有國內產品類別規則（…",
+        "match": "ISO 14067、盤查表單/匯入表"
       }
     ]
   },
@@ -26724,22 +28576,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "平台雙軌查詢介面模擬圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
+        "subj": "primary_115_1_1",
+        "id": 49,
+        "label": "115年第一次初級 - 第一科 Q49",
+        "preview": "根據 ISO14068-1：2023 標準，在碳中和計畫中衡量溫室氣體排放減量，可採用下 列哪兩種方法？"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
+        "subj": "middle_115_2_2",
+        "id": 6,
+        "label": "115年第二次中級 - 第二科 Q6",
+        "preview": "有兩家企業皆計畫依永續會計準則委員會（SASB）準則挑選其永續揭露指標，以 回應投資人對營運風險與長期財務影響之…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "subj": "middle_115_2_2",
+        "id": 28,
+        "label": "115年第二次中級 - 第二科 Q28",
+        "preview": "企業在進行 Scope 3 上游供應鏈氣候風險評估時，必須精確區分「實體氣候風險 （Physical Clima…"
       }
     ]
   },
@@ -26761,22 +28613,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "關鍵字改搜材質前後對照圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
-      },
-      {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "id": 11,
+        "label": "115年第一次中級 - 第二科 Q11",
+        "preview": "臺灣一家出口導向的製造業，其碳資產組合中持有 5 萬噸國內核可碳權，以及 10 萬張 T-REC。公司預計在未來…"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 37,
+        "label": "115年第二次中級 - 第二科 Q37",
+        "preview": "某電子公司發現在 Scope 3 C1「購買商品與服務」類別中，90%排放來自印刷電路 板、電源供應器與鋁外殼。…"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 24,
+        "label": "115年第二次中級 - 第二科 Q24",
+        "preview": "某保險公司依氣候相關揭露（IFRS S2）規劃氣候情境分析，評估極端氣候與低碳 轉型對投資組合的影響。下列敘述何…"
       }
     ]
   },
@@ -26798,22 +28650,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "平台係數揭露項目檢視表",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
+        "subj": "primary_115_2_2",
+        "id": 46,
+        "label": "115年第二次初級 - 第二科 Q46",
+        "preview": "關於產品碳足跡（CFP）研究中，若相同產品採用不同的系統邊界進行量化，最 可能對研究結果造成下列何種影響？",
+        "match": "排放係數、生命週期評估 LCA、功能/宣告單位"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
+        "id": 42,
+        "label": "115年第三次初級 - 第二科 Q42",
+        "preview": "生命週期評估（Life Cycle Assessment, LCA）的「目標與範疇界定」階段，主要決 定下列何者…",
+        "match": "生命週期評估 LCA、功能/宣告單位、系統邊界"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "subj": "primary_115_2_2",
+        "id": 48,
+        "label": "115年第二次初級 - 第二科 Q48",
+        "preview": "企業欲依 ISO 14067：2018 進行產品碳足跡比較，下列何項條件最重要？",
+        "match": "生命週期評估 LCA、功能/宣告單位、系統邊界"
       }
     ]
   },
@@ -26836,21 +28691,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行「公開對外…"
+        "id": 24,
+        "label": "115年第三次初級 - 第二科 Q24",
+        "preview": "某工廠的溫室氣體盤查清冊包含 3 筆排放數據，排放量分別為 0.15、0.20 及 0.65 tCO₂e，其數據…",
+        "match": "系譜矩陣/DQR"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 49,
-        "label": "115年第三次初級 - 第二科 Q49",
-        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進…"
+        "id": 45,
+        "label": "115年第三次初級 - 第二科 Q45",
+        "preview": "若無法評估從搖籃到墳墓的完整產品碳足跡（Carbon Footprint of Product, CFP）， 採…",
+        "match": "系統邊界"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 47,
-        "label": "115年第三次初級 - 第二科 Q47",
-        "preview": "關於產品生命週期中溫室氣體排放抵換機制（Offsetting）的應用，下列敘述何者正確？"
+        "subj": "primary_115_2_2",
+        "id": 42,
+        "label": "115年第二次初級 - 第二科 Q42",
+        "preview": "產品碳足跡（CFP）採用「搖籃到墳墓（Cradle to Grave）」系統邊界時，下列何者 通常不納入碳足跡盤…",
+        "match": "系統邊界"
       }
     ]
   },
@@ -26872,22 +28730,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "多管道係數補充架構圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
+        "subj": "middle_115_1_2",
+        "id": 13,
+        "label": "115年第一次中級 - 第二科 Q13",
+        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估…",
+        "match": "供應商/BOM"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "id": 44,
+        "label": "115年第一次中級 - 第二科 Q44",
+        "preview": "面對供應商 B 導入後可能導致 GHG Protocol 範疇三排放量顯著增加，該半導體廠 若欲有效且精準地實踐…",
+        "match": "ISO 14067、供應商/BOM"
+      },
+      {
+        "subj": "primary_115_3_2",
+        "id": 8,
+        "label": "115年第三次初級 - 第二科 Q8",
+        "preview": "某公司依據 GHG Protocol 在計算 Scope 3 類別 1「購買之商品及服務」時，因供應 商數量多且…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -26910,21 +28771,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "related_questions": [
       {
         "subj": "primary_115_3_2",
-        "id": 16,
-        "label": "115年第三次初級 - 第二科 Q16",
-        "preview": "某事業完成排放源鑑別後，發現部分排放源已有環境部公告排放係數，部分特殊製程則無公告係數，但可取得原料碳含量檢測…"
-      },
-      {
-        "subj": "primary_115_3_2",
-        "id": 27,
-        "label": "115年第三次初級 - 第二科 Q27",
-        "preview": "某公司使用自廠檢測係數計算製程排放，但報告書僅註明「採用自廠係數」。為確保排放係數的可追溯性與適用性，最應補充…"
+        "id": 8,
+        "label": "115年第三次初級 - 第二科 Q8",
+        "preview": "某公司依據 GHG Protocol 在計算 Scope 3 類別 1「購買之商品及服務」時，因供應 商數量多且…",
+        "match": "供應商/BOM"
       },
       {
         "subj": "middle_115_1_2",
-        "id": 25,
-        "label": "115年第一次中級 - 第二科 Q25",
-        "preview": "依據 GHG Protocol 進行溫室氣體盤查時，為提高排放量計算的準確性與代表性，排放係數的選用具有明確的…"
+        "id": 13,
+        "label": "115年第一次中級 - 第二科 Q13",
+        "preview": "某電子製造業向其供應商購買一批電子零組件，在盤查時發現供應商無法提供產 品碳足跡。該製造業應優先採用哪種方法來估…",
+        "match": "供應商/BOM"
+      },
+      {
+        "subj": "middle_115_2_2",
+        "id": 50,
+        "label": "115年第二次中級 - 第二科 Q50",
+        "preview": "甲公司為加入 CDP Supply Chain Programme，預計對 Top 50 關鍵供應商發出官方 數…",
+        "match": "供應商/BOM"
       }
     ]
   },
@@ -26946,22 +28810,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "上平台操作資源與流程圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用能…"
+        "subj": "primary_115_1_2",
+        "id": 43,
+        "label": "115年第一次初級 - 第二科 Q43",
+        "preview": "在生命週期評估（Life Cycle Assessment, LCA）中，當進行敏感性分析時，應主要 關注哪一類…",
+        "match": "ISO 14067、生命週期評估 LCA、熱點分析"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行「公開對外…"
+        "id": 31,
+        "label": "115年第三次初級 - 第二科 Q31",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）研究中的截斷準則（Cut-of…",
+        "match": "ISO 14067、生命週期評估 LCA"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 22,
-        "label": "115年第一次中級 - 第二科 Q22",
-        "preview": "依環境部發布之《企業宣告碳中和指引》，企業於宣告碳中和時，若使用碳信用／減量額度（Carbon Credits…"
+        "subj": "primary_115_3_2",
+        "id": 34,
+        "label": "115年第三次初級 - 第二科 Q34",
+        "preview": "在進行生命週期影響評估（Life Cycle Impact Assessment, LCIA）時，「分類 （Cl…",
+        "match": "ISO 14067、生命週期評估 LCA"
       }
     ]
   },
@@ -26983,22 +28850,25 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "工業局環境足跡專區資源圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用能…"
+        "subj": "primary_115_2_2",
+        "id": 29,
+        "label": "115年第二次初級 - 第二科 Q29",
+        "preview": "關於產品生命週期終結階段納入產品碳足跡（Carbon Footprint of Product, CFP）研 究…",
+        "match": "ISO 14067、化糞池/廢水"
       },
       {
         "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行「公開對外…"
+        "id": 49,
+        "label": "115年第三次初級 - 第二科 Q49",
+        "preview": "關於產品碳足跡（Carbon Footprint of Product, CFP）依據 ISO 14067 進行…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 22,
-        "label": "115年第一次中級 - 第二科 Q22",
-        "preview": "依環境部發布之《企業宣告碳中和指引》，企業於宣告碳中和時，若使用碳信用／減量額度（Carbon Credits…"
+        "subj": "primary_115_1_2",
+        "id": 37,
+        "label": "115年第一次初級 - 第二科 Q37",
+        "preview": "關於產品碳足跡（Product Carbon Footprint, CFP）或部分 CFP 之生命週期衝擊評 估…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -27020,22 +28890,24 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "課後複習雙資源連結圖",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用能…"
+        "subj": "primary_115_1_2",
+        "id": 36,
+        "label": "115年第一次初級 - 第二科 Q36",
+        "preview": "在生命週期衝擊評估（Life Cycle Impact Assessment, LCIA）中，將生命週期盤查 （…",
+        "match": "ISO 14067"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行「公開對外…"
+        "subj": "middle_115_2_2",
+        "id": 13,
+        "label": "115年第二次中級 - 第二科 Q13",
+        "preview": "乙食品加工廠（非 Forest, Land, and Agriculture 企業）為達成科學基礎減量目標倡 議…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 22,
-        "label": "115年第一次中級 - 第二科 Q22",
-        "preview": "依環境部發布之《企業宣告碳中和指引》，企業於宣告碳中和時，若使用碳信用／減量額度（Carbon Credits…"
+        "subj": "primary_115_1_2",
+        "id": 47,
+        "label": "115年第一次初級 - 第二科 Q47",
+        "preview": "在計算產品碳足跡（Product Carbon Footprint, CFP）時，為何不建議使用組織型碳 盤查（…",
+        "match": "ISO 14067"
       }
     ]
   },
@@ -27057,22 +28929,22 @@ window.NETZERO_DETAILED_SLIDES = [
     "layout": "官方諮詢窗口資訊卡",
     "related_questions": [
       {
-        "subj": "primary_115_3_2",
-        "id": 48,
-        "label": "115年第三次初級 - 第二科 Q48",
-        "preview": "某電子零件製造商在計算產品碳足跡（Carbon Footprint of Product, CFP）時，使用能…"
+        "subj": "primary_115_2_1",
+        "id": 11,
+        "label": "115年第二次初級 - 第一科 Q11",
+        "preview": "關於淨零排放（Net Zero Emissions）之概念，下列敘述何者正確？"
       },
       {
-        "subj": "primary_115_3_2",
-        "id": 35,
-        "label": "115年第三次初級 - 第二科 Q35",
-        "preview": "進行生命週期評估（Life Cycle Assessment, LCA）時，若要將產品碳足跡結果進行「公開對外…"
+        "subj": "middle_115_2_1",
+        "id": 36,
+        "label": "115年第二次中級 - 第一科 Q36",
+        "preview": "儲能系統（Energy Storage System, ESS）在用戶端（Behind-the-Meter）與電…"
       },
       {
-        "subj": "middle_115_1_2",
-        "id": 22,
-        "label": "115年第一次中級 - 第二科 Q22",
-        "preview": "依環境部發布之《企業宣告碳中和指引》，企業於宣告碳中和時，若使用碳信用／減量額度（Carbon Credits…"
+        "subj": "middle_115_2_1",
+        "id": 38,
+        "label": "115年第二次中級 - 第一科 Q38",
+        "preview": "某企業同年度執行下列措施： ＊購買 5,000 張再生能源憑證（T-REC）。 ＊自建太陽能發電 300 萬度並…"
       }
     ]
   }
