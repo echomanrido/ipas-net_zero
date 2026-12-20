@@ -552,3 +552,156 @@ code {
 .cs-roadmap-tag.mid { background: var(--accent-blue-bg); color: var(--accent-blue); }
 .cs-roadmap-tag.long { background: var(--accent-purple-bg); color: var(--accent-purple); }
 
+/* Mega Step-by-Step Enhancements */
+.cs-toc-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cs-toc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cs-toc-link {
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 7px 10px;
+  transition: all 0.15s;
+}
+
+.cs-toc-link:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.cs-progress-wrap {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.cs-progress-track {
+  flex: 1;
+  height: 10px;
+  background: var(--border-color);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.cs-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #059669, #0284c7);
+  transition: width 0.25s ease;
+}
+
+.cs-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 8px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 900;
+  margin-right: 8px;
+}
+
+.cs-step-card.u2 .cs-step-num { background: #0284c7; }
+.cs-step-card.u3 .cs-step-num { background: #7c3aed; }
+.cs-step-card.u4 .cs-step-num { background: #d97706; }
+.cs-step-card.u5 .cs-step-num { background: #e11d48; }
+
+.cs-formula-box {
+  background: var(--bg-soft);
+  border: 1.5px solid var(--border-color);
+  border-left: 4px solid var(--accent-blue);
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-top: 12px;
+  font-size: 0.92rem;
+}
+
+.cs-formula-box .eq {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-weight: 800;
+  color: var(--accent-blue);
+  margin: 4px 0;
+  font-size: 0.94rem;
+}
+
+.cs-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 8px;
+}
+
+.cs-check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 8px 11px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.cs-check-item input[type="checkbox"] {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  accent-color: #059669;
+  flex-shrink: 0;
+}
+
+.cs-check-item.checked {
+  background: var(--primary-light);
+  border-color: var(--primary-border);
+}
+
+.cs-tip-box {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: var(--accent-amber-bg);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  font-size: 0.89rem;
+}
+
+.cs-status-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 9999px;
+}
+
+.cs-status-pill.pass { background: var(--primary-light); color: var(--primary); }
+.cs-status-pill.warn { background: var(--accent-amber-bg); color: var(--accent-amber); }
+.cs-status-pill.fail { background: var(--accent-rose-bg); color: var(--accent-rose); }
+
+

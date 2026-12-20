@@ -3,16 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>工業實例一：H型鋼廠組織盤查 × 產品碳足跡 × CBAM｜淨零碳規劃管理師</title>
+  <title>工業實例一：靜玲鋼鐵（H型鋼）組織盤查 × CFP × CBAM Step-by-Step｜淨零碳規劃管理師</title>
   <link rel="stylesheet" href="case_study.css">
 </head>
 <body>
   <header class="cs-topbar">
     <div class="cs-topbar-inner">
-      <a class="cs-brand" href="index.html">
-        <span class="cs-brand-icon">NZ</span>
-        <span>淨零實例演練</span>
-      </a>
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">NZ</span><span>淨零實例演練</span></a>
       <nav class="cs-nav-links">
         <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
         <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
@@ -29,271 +26,124 @@
 
   <main class="cs-container">
     <section class="cs-hero industry">
-      <div class="cs-hero-badge-row">
-        <span class="cs-hero-badge">🏭 工業實例 1 / 2</span>
-        <span class="cs-hero-badge">ISO 14064-1 + ISO 14067 + EU CBAM + 台灣碳費</span>
-        <span class="cs-hero-badge">完整貫穿五大單元・含 3 張圖解與完整手算</span>
-      </div>
-      <h1>中小型鋼鐵廠「靜玲鋼鐵（H 型鋼）」：從組織總帳到 CBAM 外銷申報</h1>
-      <p>深化課程 Day 2 實務講習的 H 型鋼案例（350×350 mm、135 kg/m、7.4 m ＝ 1 公噸），一次打通「邊界設定 → 類別 1–4 量化（含化糞池 249 天 × 35 人、乙炔焊條質量平衡與共用柴油槽切割）→ 內部查證門檻與缺失剖析 → ISO 14067 B2B 搖籃至大門 → CBAM SEEg 與台灣碳費試算」。</p>
+      <div class="cs-hero-badge-row"><span class="cs-hero-badge">🏭 工業實例 1 / 2</span><span class="cs-hero-badge">10 步驟 Step-by-Step</span><span class="cs-hero-badge">6 張 SVG 圖解</span><span class="cs-hero-badge">12 題考古題對應</span></div>
+      <h1>中小型鋼鐵廠「靜玲鋼鐵（H 型鋼）」：從組織總帳到 CBAM 與台灣碳費實戰</h1>
+      <p>深度延伸課程 Day 2 實務講習的 H 型鋼案例（350×350 mm、135 kg/m、7.4 m ＝ 1 公噸），完整 10 步驟涵蓋：推行委員會、工廠登記證邊界與共用柴油槽切割、質量平衡手算、化糞池 249 天×35 人公式、內部查證 4 法、14064-1 vs 14067 vs CBAM 三軌對照、平台匯入表 G/J 欄單位檢核與台灣碳費優惠費率試算。</p>
     </section>
 
-    <section class="cs-kpi-grid">
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">全廠年排放量（範疇 1+2）</div>
-        <div class="cs-kpi-value">42,000 tCO₂e</div>
-        <div class="cs-kpi-note">達環境部 2.5 萬噸碳費起徵門檻</div>
+    <section class="cs-kpi-grid"><div class="cs-kpi-card"><div class="cs-kpi-label">全廠年排放（範疇 1+2）</div><div class="cs-kpi-value">42,000 tCO₂e</div><div class="cs-kpi-note">達 2.5 萬噸碳費起徵門檻</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">1 公噸 H 型鋼 CFP</div><div class="cs-kpi-value">890 kgCO₂e/t</div><div class="cs-kpi-note">電弧爐鋼胚佔 69.1%</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">台灣碳費（一般 300 元）</div><div class="cs-kpi-value">NT$ 510 萬</div><div class="cs-kpi-note">達標優惠 50 元僅 NT$ 85 萬</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">實質性門檻（5% / 0.5%）</div><div class="cs-kpi-value">2,100 / 210 t</div><div class="cs-kpi-note">須取得合理保證查證聲明</div></div></section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 Step-by-Step 實作地圖（共 10 關卡，點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>實作檢核進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
       </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">1 公噸 H 型鋼 CFP（B2B）</div>
-        <div class="cs-kpi-value">890 kgCO₂e/t</div>
-        <div class="cs-kpi-note">電弧爐鋼胚佔 69.1%（最大熱點）</div>
-      </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">台灣碳費（免徵額 2.5 萬 t）</div>
-        <div class="cs-kpi-value">NT$ 510 萬</div>
-        <div class="cs-kpi-note">一般費率 300 元（優惠 50 元僅 85 萬）</div>
-      </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">查證門檻（5% / 3% / 0.5%）</div>
-        <div class="cs-kpi-value">2,100 / 1,260 / 210</div>
-        <div class="cs-kpi-note">單位：tCO₂e（合理保證查證）</div>
-      </div>
+      <div class="cs-toc-grid"><a class="cs-toc-link" href="#step-0">Step 0｜成立盤查推行委員會與分工</a><a class="cs-toc-link" href="#step-1">Step 1｜組織邊界與共用柴油槽切割</a><a class="cs-toc-link" href="#step-2">Step 2｜全廠排放源鑑別清冊（類別 1～4）</a><a class="cs-toc-link" href="#step-3">Step 3｜活動數據蒐集與 Google Map 里程佐證</a><a class="cs-toc-link" href="#step-4">Step 4｜係數優先序與熱值單位確認</a><a class="cs-toc-link" href="#step-5">Step 5｜逐步手算（天然氣/焊條/乙炔/化糞池）</a><a class="cs-toc-link" href="#step-6">Step 6｜不確定性與 0.5% / 3% / 5% 門檻判定</a><a class="cs-toc-link" href="#step-7">Step 7｜內部查證四法與 6 大常見缺失</a><a class="cs-toc-link" href="#step-8">Step 8｜1 公噸 H 型鋼 B2B CFP 與 CBAM SEEg</a><a class="cs-toc-link" href="#step-9">Step 9｜平台匯入表檢核與台灣碳費互動試算器</a></div>
     </section>
 
-    <!-- 圖 1 -->
-    <section class="cs-diagram-card">
-      <h2 class="cs-diagram-title">🗺️ 圖 1：H 型鋼廠三軌整合流程圖（組織 × 產品 × CBAM）</h2>
-      <div class="cs-svg-wrap">
-        <svg viewBox="0 0 920 215" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <marker id="arr_steel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-              <path d="M0 1 L10 5 L0 9 z" fill="#0369a1"/>
-            </marker>
-          </defs>
-          <rect x="15" y="28" width="165" height="150" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-          <text x="97" y="55" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Step 1｜單元一</text>
-          <text x="97" y="77" text-anchor="middle" fill="#0369a1" font-size="11.5">廠區邊界與基準年</text>
-          <text x="97" y="98" text-anchor="middle" fill="#0369a1" font-size="11">工廠登記證地號</text>
-          <text x="97" y="118" text-anchor="middle" fill="#0369a1" font-size="11">營運控制權法</text>
-          <text x="97" y="148" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">避免共用設施混算</text>
+    <section class="cs-diagram-card"><h2 class="cs-diagram-title">🗺️ 圖 1：靜玲鋼鐵 H 型鋼 Step 0～9 三軌整合流程圖</h2><div class="cs-svg-wrap"><svg viewBox="0 0 920 235" xmlns="http://www.w3.org/2000/svg"><defs><marker id="m10_6071" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#0369a1"/></marker></defs><rect x="18" y="18" width="158" height="84" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="97" y="44" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 0｜啟動</text><text x="97" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">成立溫室氣體推行委員會</text><line x1="176" y1="60" x2="196" y2="60" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="198" y="18" width="158" height="84" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/><text x="277" y="44" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 1｜單元一</text><text x="277" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">工登邊界與共用柴油槽切割</text><line x1="356" y1="60" x2="376" y2="60" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="378" y="18" width="158" height="84" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="457" y="44" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 2｜單元一</text><text x="457" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">類別1–4全廠排放源鑑別</text><line x1="536" y1="60" x2="556" y2="60" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="558" y="18" width="158" height="84" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="637" y="44" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 3｜單元二</text><text x="637" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">活動數據與Google距離</text><text x="637" y="84" text-anchor="middle" fill="#475569" font-size="10.2">截圖</text><line x1="716" y1="60" x2="736" y2="60" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="738" y="18" width="158" height="84" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="817" y="44" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 4｜單元二</text><text x="817" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">6層係數優先序與熱值確認</text><line x1="817" y1="102" x2="817" y2="134" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="738" y="136" width="158" height="84" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="817" y="162" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 5｜單元二</text><text x="817" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">加熱爐/焊條/乙炔/化糞池</text><text x="817" y="202" text-anchor="middle" fill="#475569" font-size="10.2">手算</text><line x1="738" y1="178" x2="718" y2="178" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="558" y="136" width="158" height="84" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/><text x="637" y="162" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 6｜單元三</text><text x="637" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">0.5%/3%/5%門檻與</text><text x="637" y="202" text-anchor="middle" fill="#475569" font-size="10.2">不確定性</text><line x1="558" y1="178" x2="538" y2="178" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="378" y="136" width="158" height="84" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="457" y="162" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 7｜單元三</text><text x="457" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">查證4法與6大常見缺失</text><line x1="378" y1="178" x2="358" y2="178" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="198" y="136" width="158" height="84" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="277" y="162" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 8｜單元四</text><text x="277" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">1公噸B2B CFP與CB</text><text x="277" y="202" text-anchor="middle" fill="#475569" font-size="10.2">AM區分</text><line x1="198" y1="178" x2="178" y2="178" stroke="#0369a1" stroke-width="2" marker-end="url(#m10_6071)"/><rect x="18" y="136" width="158" height="84" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="97" y="162" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 9｜單元五</text><text x="97" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">匯入表G/J欄與碳費試算器</text></svg></div></section>
 
-          <line x1="180" y1="103" x2="203" y2="103" stroke="#0369a1" stroke-width="2.2" marker-end="url(#arr_steel)"/>
-
-          <rect x="205" y="28" width="165" height="150" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-          <text x="287" y="55" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Step 2｜單元二</text>
-          <text x="287" y="77" text-anchor="middle" fill="#047857" font-size="11.5">製程/燃料/逸散量化</text>
-          <text x="287" y="98" text-anchor="middle" fill="#047857" font-size="11">天然氣加熱爐＋發電機</text>
-          <text x="287" y="118" text-anchor="middle" fill="#047857" font-size="11">焊條/乙炔/化糞池 CH₄</text>
-          <text x="287" y="148" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">質量平衡＋係數法</text>
-
-          <line x1="370" y1="103" x2="393" y2="103" stroke="#0369a1" stroke-width="2.2" marker-end="url(#arr_steel)"/>
-
-          <rect x="395" y="28" width="165" height="150" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-          <text x="477" y="55" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Step 3｜單元三</text>
-          <text x="477" y="77" text-anchor="middle" fill="#5b21b6" font-size="11.5">內部查證與實質性</text>
-          <text x="477" y="98" text-anchor="middle" fill="#5b21b6" font-size="11">合理保證查證等級</text>
-          <text x="477" y="118" text-anchor="middle" fill="#5b21b6" font-size="11">重算跨月電費天數</text>
-          <text x="477" y="148" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">柴油槽分攤稽核</text>
-
-          <line x1="560" y1="103" x2="583" y2="103" stroke="#0369a1" stroke-width="2.2" marker-end="url(#arr_steel)"/>
-
-          <rect x="585" y="28" width="160" height="150" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-          <text x="665" y="55" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">Step 4｜單元四</text>
-          <text x="665" y="77" text-anchor="middle" fill="#92400e" font-size="11.5">CFP 與 CBAM 區分</text>
-          <text x="665" y="98" text-anchor="middle" fill="#92400e" font-size="11">宣告單位：1 公噸</text>
-          <text x="665" y="118" text-anchor="middle" fill="#92400e" font-size="11">B2B 搖籃至大門</text>
-          <text x="665" y="148" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="700">前 75% 抽樣覆蓋</text>
-
-          <line x1="745" y1="103" x2="768" y2="103" stroke="#0369a1" stroke-width="2.2" marker-end="url(#arr_steel)"/>
-
-          <rect x="770" y="28" width="135" height="150" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
-          <text x="837" y="55" text-anchor="middle" fill="#881337" font-size="13" font-weight="700">Step 5｜單元五</text>
-          <text x="837" y="77" text-anchor="middle" fill="#be123c" font-size="11.5">匯入表與碳費</text>
-          <text x="837" y="98" text-anchor="middle" fill="#be123c" font-size="11">G/J 欄單位檢核</text>
-          <text x="837" y="118" text-anchor="middle" fill="#be123c" font-size="11">D-0902 廢棄物</text>
-          <text x="837" y="148" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="700">自主減量降費率</text>
-        </svg>
-      </div>
-    </section>
-
-    <!-- 圖 2 + 圖 3 -->
     <section class="cs-svg-grid">
-      <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">📊 圖 2：1 公噸 H 型鋼 CFP 結構（890 kgCO₂e/t）</h2>
-        <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg">
-            <text x="16" y="34" fill="#334155" font-size="12" font-weight="700">電弧爐鋼胚＋輔料＋來料運輸</text>
-            <rect x="16" y="42" width="320" height="24" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="42" width="221" height="24" rx="5" fill="#e11d48"/>
-            <text x="344" y="59" fill="#881337" font-size="12" font-weight="700">615 kg (69.1%)</text>
-
-            <text x="16" y="100" fill="#334155" font-size="12" font-weight="700">製造電力＋加熱爐天然氣＋柴油</text>
-            <rect x="16" y="108" width="320" height="24" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="108" width="93" height="24" rx="5" fill="#0284c7"/>
-            <text x="344" y="125" fill="#0c4a6e" font-size="12" font-weight="700">258 kg (29.0%)</text>
-
-            <text x="16" y="166" fill="#334155" font-size="12" font-weight="700">D-0902 廢棄物＋化糞池 CH₄</text>
-            <rect x="16" y="174" width="320" height="24" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="174" width="12" height="24" rx="5" fill="#059669"/>
-            <text x="344" y="191" fill="#065f46" font-size="12" font-weight="700">17 kg (1.9%)</text>
-          </svg>
-        </div>
-      </div>
-
-      <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">⚖️ 圖 3：三種碳管理邊界對照（範圍大小）</h2>
-        <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg">
-            <rect x="18" y="20" width="424" height="54" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-            <text x="32" y="42" fill="#0c4a6e" font-size="12.5" font-weight="700">ISO 14064-1 組織碳盤查（年度全廠總量）</text>
-            <text x="32" y="61" fill="#0369a1" font-size="11">類別 1（直接）＋類別 2（電力）＋重大間接類別 3–6</text>
-
-            <rect x="18" y="84" width="424" height="54" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-            <text x="32" y="106" fill="#065f46" font-size="12.5" font-weight="700">ISO 14067 產品碳足跡（1 公噸 H 型鋼）</text>
-            <text x="32" y="125" fill="#047857" font-size="11">含全生命週期類別 1–6（B2B 搖籃至大門 / B2C 至墳墓）</text>
-
-            <rect x="18" y="148" width="424" height="54" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-            <text x="32" y="170" fill="#78350f" font-size="12.5" font-weight="700">EU CBAM 碳含量（CN 代碼 SEEg）</text>
-            <text x="32" y="189" fill="#92400e" font-size="11">僅製程類別 1＋2，以及前驅物（鋼胚）類別 1＋2</text>
-          </svg>
-        </div>
-      </div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">📊 圖 2：1 公噸 H 型鋼 CFP 結構（890 kgCO₂e/t）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 178" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">電弧爐鋼胚＋輔料＋來料運輸</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="265" height="18" rx="4" fill="#e11d48"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">615 kg (69.1%)</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">製造電力＋加熱爐天然氣＋柴油</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="111" height="18" rx="4" fill="#0284c7"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">258 kg (29.0%)</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">D-0902 廢棄物＋化糞池 CH₄</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="8" height="18" rx="4" fill="#059669"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">17 kg (1.9%)</text></svg></div></div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">💰 圖 3：台灣碳費不同費率對比（42,000 t，免徵 25,000 t）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 178" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">一般費率（300 元/t）</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="260" height="18" rx="4" fill="#e11d48"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">NT$ 510 萬</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">優惠費率 B（100 元/t）</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="87" height="18" rx="4" fill="#d97706"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">NT$ 170 萬</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">優惠費率 A（50 元/t）</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="43" height="18" rx="4" fill="#059669"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">NT$ 85 萬</text></svg></div></div>
     </section>
 
-    <article class="cs-step-card">
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">🏗️ 圖 4：鋼鐵廠邊界與前驅物/能源流向圖</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg"><rect x="135" y="20" width="190" height="175" rx="12" fill="none" stroke="#0369a1" stroke-width="2.2" stroke-dasharray="6,4"/><text x="230" y="39" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="800">靜玲鋼鐵（工廠登記證邊界）</text><rect x="152" y="54" width="156" height="122" rx="10" fill="#f8fafc" stroke="#0369a1" stroke-width="1.6"/><text x="230" y="108" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="800">H 型鋼軋延廠</text><text x="230" y="128" text-anchor="middle" fill="#64748b" font-size="10">質量／能量平衡核心區</text><rect x="10" y="40" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="58" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">電弧爐鋼胚</text><line x1="118" y1="54" x2="150" y2="54" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="78" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="96" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">天然氣/柴油</text><line x1="118" y1="92" x2="150" y2="92" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="116" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="134" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">台電高壓電力</text><line x1="118" y1="130" x2="150" y2="130" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="154" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="172" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">焊條/乙炔/油漆</text><line x1="118" y1="168" x2="150" y2="168" stroke="#0284c7" stroke-width="1.6"/><rect x="342" y="40" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="58" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">1 公噸 H 型鋼</text><line x1="308" y1="54" x2="340" y2="54" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="78" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="96" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">CBAM SEEg</text><line x1="308" y1="92" x2="340" y2="92" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="116" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="134" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">D-0902 廢棄物</text><line x1="308" y1="130" x2="340" y2="130" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="154" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="172" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">化糞池 CH₄</text><line x1="308" y1="168" x2="340" y2="168" stroke="#e11d48" stroke-width="1.6"/></svg></div></div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">🔍 圖 5：鋼鐵廠垂直與水平查證路徑</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg"><text x="18" y="24" fill="#4c1d95" font-size="11.5" font-weight="800">↕ 垂直查證路徑（源頭追溯）</text><rect x="18" y="34" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="54" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">盤查報告書 42,000 t</text><line x1="120" y1="66" x2="120" y2="78" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="78" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="98" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">環境部申報清冊表一~九</text><line x1="120" y1="110" x2="120" y2="122" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="122" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="142" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">發票/領料單/電費單</text><line x1="120" y1="154" x2="120" y2="166" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="166" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="186" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">共用柴油槽與電錶銘牌</text><text x="242" y="24" fill="#065f46" font-size="11.5" font-weight="800">↔ 水平查證（跨部門比對）</text><rect x="242" y="34" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="54" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">鋼胚進料 ↔ H型鋼產量</text><rect x="242" y="78" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="98" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">發電機時數 ↔ 柴油領用量</text><rect x="242" y="122" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="142" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">員工數249天 ↔ 化糞池</text><rect x="242" y="166" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="186" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">清運聯單 ↔ 廢棄物重量</text></svg></div></div>
+    </section>
+
+    <div class="cs-diagram-card"><h2 class="cs-diagram-title">⚖️ 圖 6：三大碳管理標準涵蓋範圍對比（示意）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 178" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">ISO 14067 產品碳足跡（Cat.1–6）</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="255" height="18" rx="4" fill="#059669"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">全生命週期</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">ISO 14064-1 組織盤查（年度廠區）</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="204" height="18" rx="4" fill="#0284c7"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">Cat.1+2+重大間接</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">EU CBAM 碳含量（SEEg）</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="140" height="18" rx="4" fill="#d97706"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">僅 Cat.1+2+前驅物</text></svg></div></div>
+
+    
+    <article class="cs-step-card " id="step-0">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 1：組織邊界與共用柴油槽／電表切割</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 對應：單元一 GHG Day 1（P.76–150）</a>
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 0</span>成立盤查推行委員會與分工</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.108–150）</a>
       </div>
-      <p>鋼鐵廠區依「工廠登記證」範圍採營運控制權法。常見陷阱：若廠區內有<strong>共用柴油貯槽</strong>同時供應「緊急發電機（固定燃燒）」與「廠內堆高機（移動燃燒）」，必須分別依運轉時數／加油領料單拆分，<strong>不可整筆混歸於單一設備</strong>。同時若廠區與關係企業共用圍牆或公用變電站，須依契約與獨立電表切割。</p>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>組織角色</th><th>部門</th><th>職責</th></tr></thead><tbody><tr><td>主任委員</td><td>廠長</td><td>核定邊界、基準年與自主減量計畫</td></tr><tr><td>執行秘書</td><td>安環室主管</td><td>統籌盤查清冊、報告書與查驗機構窗口</td></tr><tr><td>數據小組</td><td>廠務/採購/品保</td><td>提供電錶、領料單、鋼胚重量與廢棄物聯單</td></tr><tr><td>內部查核組</td><td>跨部門稽核員</td><td>執行 ISO 14064-1 內部查證並開立矯正單</td></tr></tbody></table></div><ul class="cs-checklist"><label class="cs-check-item"><input type="checkbox" id="steel_s0_0"><span>已訂定年度盤查管理程序書</span></label><label class="cs-check-item"><input type="checkbox" id="steel_s0_1"><span>已建立 6 年文件歸檔機制</span></label><label class="cs-check-item"><input type="checkbox" id="steel_s0_2"><span>已確認工廠登記證範圍</span></label></ul>
+    </article>
+    <article class="cs-step-card u2" id="step-1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 1</span>組織邊界與共用柴油槽切割</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.76–150）</a>
+      </div>
+      <p>依「工廠登記證」採營運控制權法。若廠內<strong>共用柴油貯槽</strong>同時供應「緊急發電機（固定燃燒）」與「廠內堆高機（移動燃燒）」，必須依領油紀錄或運轉時數拆開，嚴禁混為「柴油設備」。</p>
+    </article>
+    <article class="cs-step-card u3" id="step-2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 2</span>全廠排放源鑑別清冊（類別 1～4）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.18–53）</a>
+      </div>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>排放源</th><th>類別</th><th>量化方法</th><th>備註</th></tr></thead><tbody><tr><td>加熱爐天然氣</td><td>類別 1 固定</td><td>排放係數法</td><td>採購庫存法驗證</td></tr><tr><td>緊急發電機柴油</td><td>類別 1 固定</td><td>排放係數法</td><td>與堆高機拆開</td></tr><tr><td>廠內柴油堆高機</td><td>類別 1 移動</td><td>排放係數法</td><td>密度 0.84 kg/L 轉重</td></tr><tr><td>電焊條與乙炔</td><td>類別 1 製程</td><td>質量平衡法</td><td>依含碳量/化學計量</td></tr><tr><td>化糞池（249天×35人）</td><td>類別 1 逸散</td><td>係數法</td><td>未納管下水道</td></tr><tr><td>台電外購電力</td><td>類別 2 電力</td><td>地點別/市場別</td><td>按重量比例分攤</td></tr><tr><td>鋼胚/輔料/D-0902</td><td>類別 4 產品</td><td>生命週期係數</td><td>單位統一為 kg</td></tr></tbody></table></div>
+    </article>
+    <article class="cs-step-card u4" id="step-3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 3</span>活動數據蒐集與 Google Map 里程佐證</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.10–25）</a>
+      </div>
+      <ul class="cs-checklist"><label class="cs-check-item"><input type="checkbox" id="steel_s3_0"><span>保留電弧爐鋼胚領用單與進貨磅單</span></label><label class="cs-check-item"><input type="checkbox" id="steel_s3_1"><span>截圖 Google Map 供應商至本廠運輸距離（計算 tKM）</span></label><label class="cs-check-item"><input type="checkbox" id="steel_s3_2"><span>保留 D-0902 廢棄物清除處理聯單</span></label><label class="cs-check-item"><input type="checkbox" id="steel_s3_3"><span>保留發電機與堆高機獨立加油紀錄</span></label></ul>
+    </article>
+    <article class="cs-step-card u5" id="step-4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 4</span>係數優先序與熱值單位確認</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.12–17）</a>
+      </div>
+      <p>優先順序：自廠實測檢測係數 → 同製程/設備 → 製造廠 → 區域 → 國家（環境部 2024 公告係數與熱值表）→ 國際。使用燃料低位熱值（LHV）時需乘上轉換因子 <code>4.1868×10⁻⁹</code>。</p>
+    </article>
+    <article class="cs-step-card " id="step-5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 5</span>逐步手算（天然氣/焊條/乙炔/化糞池）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.18–62）</a>
+      </div>
+      <div class="cs-formula-box"><div class="eq">① 電焊條：100 kg × 0.08% C × (44/12) ＝ 0.293 kgCO₂</div><div class="eq">② 乙炔 C₂H₂：2 × 44 ÷ 26 ＝ 3.385 kgCO₂ / kgC₂H₂</div><div class="eq">③ 化糞池作業人年：249 × 35 × (8/24) ÷ 365 ＝ 7.96 人年</div><div class="eq">④ 化糞池 CH₄：7.96 × 0.00140625 tCH₄/人年 ＝ 0.0112 tCH₄</div></div>
+    </article>
+    <article class="cs-step-card u2" id="step-6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 6</span>不確定性與 0.5% / 3% / 5% 門檻判定</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3（P.10–11）</a>
+      </div>
+      <p>全廠 42,000 tCO₂e → 排除門檻 <strong>0.5% ＝ 210 t</strong>、顯著性門檻 <strong>3% ＝ 1,260 t</strong>、實質性門檻 <strong>5% ＝ 2,100 t</strong>。若進行基準年重算（如出售整條舊軋延線），超過顯著性門檻即須重算基準年。</p>
+    </article>
+    <article class="cs-step-card u3" id="step-7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 7</span>內部查證四法與 6 大常見缺失</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3（P.17–122）</a>
+      </div>
+      <div class="cs-mistake-grid"><div class="cs-mistake-card"><strong>❌ 共用柴油槽全歸類發電機</strong><div class="fix">✅ 固定與移動源之 CH₄/N₂O 係數不同，必須拆分。</div></div><div class="cs-mistake-card"><strong>❌ 匯入表 G 欄(L)直接乘 J 欄(kg)</strong><div class="fix">✅ 須乘密度 0.84 kg/L 轉成重量單位。</div></div><div class="cs-mistake-card"><strong>❌ 漏存 Google Map 運輸距離截圖</strong><div class="fix">✅ 缺乏佐證會被查驗員要求補件或開缺失。</div></div><div class="cs-mistake-card"><strong>❌ CBAM 與 14067 邊界混為一談</strong><div class="fix">✅ CBAM 僅計製程＋前驅物類別 1 與 2。</div></div><div class="cs-mistake-card"><strong>❌ 自廠係數未註明檢測報告編號</strong><div class="fix">✅ 須保留第三方實驗室報告與有效日期。</div></div><div class="cs-mistake-card"><strong>❌ 資料保存未滿 6 年</strong><div class="fix">✅ 環境部規定盤查與查證紀錄保存至少 6 年。</div></div></div>
+    </article>
+    <article class="cs-step-card u4" id="step-8">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>1 公噸 H 型鋼 B2B CFP 與 CBAM SEEg</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 單元四 CFP Day 1（P.14–224）</a>
+      </div>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>階段</th><th>主要投入</th><th>來源優先序</th><th>kgCO₂e/t</th></tr></thead><tbody><tr><td>原料取得</td><td>電弧爐鋼胚、油漆、焊條、來料運輸</td><td>供應商實測 → 平台係數</td><td>615</td></tr><tr><td>製造階段</td><td>電力、天然氣、發電機柴油</td><td>一級實測帳單</td><td>258</td></tr><tr><td>製造附屬</td><td>D-0902 廢棄物焚化、化糞池 CH₄</td><td>環境部公告係數</td><td>17</td></tr><tr class="total-row"><td>合計</td><td>1 公噸 H 型鋼（350×350 mm, 7.4 m）</td><td></td><td>890 kgCO₂e/t</td></tr></tbody></table></div>
+    </article>
+    <article class="cs-step-card u5" id="step-9">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 9</span>平台匯入表檢核與台灣碳費互動試算器</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 單元五 CFP Day 2（P.1–41）</a>
+      </div>
+      <div class="cs-box green"><h4>🧮 試算台灣碳費（非高碳洩漏事業，免徵額 25,000 tCO₂e）</h4><div class="cs-calc-grid"><div class="cs-calc-field"><label for="steel-em">年度總排放量（tCO₂e）</label><input type="number" id="steel-em" value="42000" min="0" step="1000"></div><div class="cs-calc-field"><label for="steel-rate">適用費率（300一般 / 100或50優惠）</label><input type="number" id="steel-rate" value="300" min="50" max="300" step="50"></div></div><div class="cs-calc-result" id="steel-result">計算中...</div></div>
     </article>
 
-    <article class="cs-step-card u2">
+    <section class="cs-step-card u5">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 2：逐步手算教學（固定／製程／質量平衡／化糞池）</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 對應：單元二 GHG Day 2（P.18–62）</a>
+        <h2 class="cs-step-title">🎯 關聯歷屆考古題全對應（12 題，點擊直達刷題）</h2>
+        <a class="cs-ch-tag" href="index.html">返回題庫總覽</a>
       </div>
-      <div class="cs-grid-2">
-        <div class="cs-box green">
-          <h4>🔥 固定燃燒與電焊條／乙炔質量平衡</h4>
-          <ol class="cs-walk-list">
-            <li><strong>加熱爐天然氣</strong>：<code>採購量 + 年初庫存 − 年底庫存</code> × 熱值 × EF × <code>4.1868×10⁻⁹</code> × GWP。</li>
-            <li><strong>電焊條（含碳量法）</strong>：<code>100 kg 焊條 × 0.08% C × (44/12) ＝ 0.293 kgCO₂</code>。</li>
-            <li><strong>乙炔（C₂H₂）</strong>：分子量 26，<code>2 × 44 ÷ 26 ＝ 3.385 kgCO₂ / kgC₂H₂</code>。</li>
-          </ol>
-        </div>
-        <div class="cs-box blue">
-          <h4>🚽 化糞池逸散（Day 2 實作參數）</h4>
-          <ol class="cs-walk-list">
-            <li><strong>作業人年數</strong>：<code>249 工作天 × 35 位員工 × (8hr ÷ 24hr) ÷ 365 天 ＝ 7.96 人年</code>。</li>
-            <li><strong>甲烷 CH₄ 逸散量</strong>：<code>7.96 × 0.00140625 tCH₄/人年 ＝ 0.0112 tCH₄</code>。</li>
-            <li><strong>換算 CO₂e</strong>：乘上 GWP（AR5＝28 / AR6＝27.9），最後依 H 型鋼產量重量比例分攤至每公噸。</li>
-          </ol>
-        </div>
-      </div>
-    </article>
-
-    <article class="cs-step-card u3">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 3：內部查證四法與常見缺失剖析</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 對應：單元三 GHG Day 3（P.9–122）</a>
-      </div>
-      <div class="cs-mistake-grid">
-        <div class="cs-mistake-card">
-          <strong>❌ 缺失 1：共用柴油槽全歸類「發電機」</strong>
-          <div class="fix">✅ 修正：必須依領油紀錄將固定燃燒（發電機）與移動燃燒（堆高機）拆開，兩者的 CH₄／N₂O 係數不同。</div>
-        </div>
-        <div class="cs-mistake-card">
-          <strong>❌ 缺失 2：匯入表 G 欄（公升）直接乘 J 欄（kg 係數）</strong>
-          <div class="fix">✅ 修正：柴油需乘上密度（約 0.84 kg/L）完成體積轉重量，再進行係數相乘與科學記號檢核。</div>
-        </div>
-        <div class="cs-mistake-card">
-          <strong>❌ 缺失 3：未保留 Google Map 來料運輸里程截圖</strong>
-          <div class="fix">✅ 修正：原物料運輸延噸公里（tKM）必須保留起迄點地圖距離佐證、貨車噸數與聯單，並保存 <strong>6 年</strong>。</div>
-        </div>
-      </div>
-    </article>
-
-    <article class="cs-step-card u4">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 4：H 型鋼 1 公噸 B2B 產品碳足跡明細表</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 對應：單元四 CFP Day 1（P.14–224）</a>
-      </div>
-      <div class="cs-table-wrap">
-        <table class="cs-table">
-          <thead>
-            <tr><th>生命週期階段</th><th>主要項目</th><th>引用來源優先序</th><th>單位排放 (kgCO₂e/t)</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>原料取得</td><td>電弧爐碳鋼鋼胚、油漆、焊條、來料運輸</td><td>供應商實測 → 平台公用係數</td><td>615</td></tr>
-            <tr><td>製造階段</td><td>台電電力（重量/天數分攤）、加熱爐天然氣、發電機柴油</td><td>一級實測電費／天然氣帳單</td><td>258</td></tr>
-            <tr><td>製造附屬</td><td>D-0902 廢棄物清運焚化、生活污水／化糞池</td><td>環境部公告係數（單位轉 kg）</td><td>17</td></tr>
-            <tr class="total-row"><td colspan="3">1 公噸 H 型鋼（350×350 mm, 7.4 m, B2B 搖籃至大門）合計</td><td>890 kgCO₂e/t</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </article>
-
-    <article class="cs-step-card u5">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 5：互動式台灣碳費試算器與減碳路徑</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 對應：單元五 CFP Day 2（P.1–41）</a>
-      </div>
-      <div class="cs-box green">
-        <h4>🧮 試算台灣碳費（假設非高碳洩漏風險事業，免徵額 25,000 tCO₂e）</h4>
-        <div class="cs-calc-grid">
-          <div class="cs-calc-field">
-            <label for="steel-em">年度總排放量（tCO₂e）</label>
-            <input type="number" id="steel-em" value="42000" min="0" step="1000">
-          </div>
-          <div class="cs-calc-field">
-            <label for="steel-rate">適用費率（300一般 / 100或50優惠）</label>
-            <input type="number" id="steel-rate" value="300" min="50" max="300" step="50">
-          </div>
-        </div>
-        <div class="cs-calc-result" id="steel-result">計算中...</div>
-      </div>
-
-      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（8 題完整對應，點擊直達刷題）</h3>
-      <div class="cs-exam-links">
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=1" target="_blank">115-1 中級二 Q1｜台灣碳費制度邏輯 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=2" target="_blank">115-1 中級二 Q2｜鋼鐵業自主減量計算 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=3" target="_blank">115-1 中級二 Q3｜鋼鐵業燃料排放標竿 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=25" target="_blank">115-2 中級二 Q25｜歐盟 CBAM 申報策略 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=23" target="_blank">115-3 初級二 Q23｜發電機/堆高機/公務車柴油分類 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=16" target="_blank">115-3 初級二 Q16｜無公告係數之含碳量檢測 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=50" target="_blank">115-3 初級二 Q50｜同址共用設施邊界切割 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=25" target="_blank">115-3 初級二 Q25｜查證後報告書應載內容 ↗</a>
-      </div>
-    </article>
+      <div class="cs-exam-links"><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=1" target="_blank">115-1 中級二 Q1｜台灣碳費制度邏輯 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=2" target="_blank">115-1 中級二 Q2｜鋼鐵業自主減量計算 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=3" target="_blank">115-1 中級二 Q3｜鋼鐵業燃料排放標竿 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=25" target="_blank">115-2 中級二 Q25｜歐盟 CBAM 申報策略 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=23" target="_blank">115-3 初級二 Q23｜發電機/堆高機/公務車分類 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=16" target="_blank">115-3 初級二 Q16｜無公告係數含碳量檢測 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=50" target="_blank">115-3 初級二 Q50｜同址共用設施邊界切割 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=25" target="_blank">115-3 初級二 Q25｜查證後報告書應載內容 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=4" target="_blank">115-1 中級二 Q4｜永續報告書作業辦法 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=26" target="_blank">115-3 初級二 Q26｜出售設備基準年判斷 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=37" target="_blank">115-2 初級二 Q37｜CNS 14027 PCR 內容 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=39" target="_blank">115-2 初級二 Q39｜台灣碳標籤與 PCR 規定 ↗</a></div>
+    </section>
 
     <footer class="cs-footer">
-      <span><a href="case_life_home.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">← 上一個實例：家庭碳帳本</a></span>
-      <span><a href="case_ind_pcb.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">下一個實例：工業2 PCB電子廠 →</a></span>
+      <span><a href="case_life_home.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一個實例：家庭碳帳本</a></span>
+      <span><a href="case_ind_pcb.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一個實例：工業2 PCB電子廠 →</a></span>
     </footer>
   </main>
 
   <script src="case_study.js"></script>
-  <script>
-    window.initCaseCalc = function () {
-      var emEl = document.getElementById("steel-em");
-      var rateEl = document.getElementById("steel-rate");
-      var outEl = document.getElementById("steel-result");
-      function calc() {
-        var em = Math.max(0, Number(emEl.value) || 0);
-        var rate = Math.max(0, Number(rateEl.value) || 0);
-        var taxable = Math.max(0, em - 25000);
-        var fee = taxable * rate;
-        var feeOpt50 = taxable * 50;
-        outEl.innerHTML =
-          "<span>💰 應繳費排放量：" + taxable.toLocaleString("zh-TW") + " tCO₂e</span>" +
-          "<span>📄 預估碳費：NT$ " + (fee / 10000).toFixed(1) + " 萬</span>" +
-          "<span style='color:var(--primary)'>✨ 達標優惠 50 元：NT$ " + (feeOpt50 / 10000).toFixed(1) + " 萬（省 NT$ " + ((fee - feeOpt50) / 10000).toFixed(1) + " 萬）</span>";
-      }
-      [emEl, rateEl].forEach(function (el) { el.addEventListener("input", calc); });
-      calc();
-    };
-  </script>
+  <script>window.initCaseCalc=function(){var e=document.getElementById("steel-em"),r=document.getElementById("steel-rate"),o=document.getElementById("steel-result");function f(){var em=Math.max(0,+e.value||0),rt=Math.max(0,+r.value||0),tx=Math.max(0,em-25000),fe=tx*rt,f50=tx*50;o.innerHTML="<span>💰 應繳費量："+tx.toLocaleString("zh-TW")+" tCO₂e</span><span>📄 預估碳費：NT$ "+(fe/10000).toFixed(1)+" 萬</span><span style='color:var(--primary)'>✨ 優惠50元：NT$ "+(f50/10000).toFixed(1)+" 萬（省 "+((fe-f50)/10000).toFixed(1)+" 萬）</span>";}[e,r].forEach(function(el){el.addEventListener("input",f);});f();};</script>
 </body>
 </html>

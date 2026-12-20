@@ -3,16 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>生活實例一：社區手搖飲店從頭到尾碳盤查與碳足跡｜淨零碳規劃管理師</title>
+  <title>生活實例一：社區手搖飲店 Step-by-Step 完整碳盤查與碳足跡｜淨零碳規劃管理師</title>
   <link rel="stylesheet" href="case_study.css">
 </head>
 <body>
   <header class="cs-topbar">
     <div class="cs-topbar-inner">
-      <a class="cs-brand" href="index.html">
-        <span class="cs-brand-icon">NZ</span>
-        <span>淨零實例演練</span>
-      </a>
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">NZ</span><span>淨零實例演練</span></a>
       <nav class="cs-nav-links">
         <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
         <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
@@ -29,406 +26,124 @@
 
   <main class="cs-container">
     <section class="cs-hero life">
-      <div class="cs-hero-badge-row">
-        <span class="cs-hero-badge">🏠 生活實例 1 / 2</span>
-        <span class="cs-hero-badge">組織碳盤查 (ISO 14064-1) + 產品碳足跡 (ISO 14067)</span>
-        <span class="cs-hero-badge">完整貫穿五大單元・含 3 張圖解與完整手算</span>
-      </div>
-      <h1>社區手搖飲店「綠葉茶飲」：從開店記帳到一杯珍奶的碳足跡</h1>
-      <p>以一間月銷 12,000 杯（年銷 144,000 杯）、5 位員工、1 台外送燃油機車的社區手搖飲店為例，完整走過「組織邊界 → 類別 1–4 量化 → 逐步手算示範 → 內部查證與常見缺失 → 1 杯 500ml 珍奶 LCA/DQR → 環境部平台匯入與短中長期減碳 ROI 路線圖」。</p>
+      <div class="cs-hero-badge-row"><span class="cs-hero-badge">🏠 生活實例 1 / 2</span><span class="cs-hero-badge">10 步驟 Step-by-Step</span><span class="cs-hero-badge">6 張 SVG 圖解</span><span class="cs-hero-badge">12 題考古題對應</span></div>
+      <h1>社區手搖飲店「綠葉茶飲」：從開店籌備到一杯珍奶的完整碳管理指南</h1>
+      <p>以月銷 12,000 杯（年銷 144,000 杯）、5 位員工、1 台燃油外送機車的社區手搖飲店為實戰案例，手把手走完 Step 0～Step 9 共 10 大關卡：組織啟動、邊界與租賃判定、排放源鑑別、單據蒐集、係數挑選、完整手算、不確定性與門檻、內部查證、1 杯珍奶 LCA/DQR、平台匯入表與短中長期減碳 ROI。</p>
     </section>
 
-    <section class="cs-kpi-grid">
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">年度組織盤查總排放（範疇 1+2）</div>
-        <div class="cs-kpi-value">24.80 tCO₂e</div>
-        <div class="cs-kpi-note">外購電力佔比 76.0%（最大熱點）</div>
+    <section class="cs-kpi-grid"><div class="cs-kpi-card"><div class="cs-kpi-label">年度組織排放（範疇 1+2）</div><div class="cs-kpi-value">24.80 tCO₂e</div><div class="cs-kpi-note">電力佔 76.0%，為首要減碳熱點</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">1 杯 500ml 珍奶 CFP</div><div class="cs-kpi-value">0.48 kgCO₂e</div><div class="cs-kpi-note">鮮奶原料 0.21 kg 佔 44%</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">實質性門檻（5% / 0.5%）</div><div class="cs-kpi-value">1.24 / 0.124</div><div class="cs-kpi-note">tCO₂e（低於 0.5% 可評估排除）</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">轉型總減碳潛力</div><div class="cs-kpi-value">-7.6 tCO₂e</div><div class="cs-kpi-note">短中長期合計降幅約 30.6%</div></div></section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 Step-by-Step 實作地圖（共 10 關卡，點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>實作檢核進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
       </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">一杯 500ml 珍奶碳足跡（CFP）</div>
-        <div class="cs-kpi-value">0.48 kgCO₂e</div>
-        <div class="cs-kpi-note">鮮奶與杯材原料合計佔 62%</div>
-      </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">實質性查證門檻（5% / 0.5%）</div>
-        <div class="cs-kpi-value">1.24 / 0.124</div>
-        <div class="cs-kpi-note">單位：tCO₂e（低於 0.5% 可評估排除）</div>
-      </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">全年度減碳潛力（短＋中期）</div>
-        <div class="cs-kpi-value">-6.4 tCO₂e</div>
-        <div class="cs-kpi-note">節電＋環保杯折 5 元，約降 26%</div>
-      </div>
+      <div class="cs-toc-grid"><a class="cs-toc-link" href="#step-0">Step 0｜專案啟動與盤查小組分工</a><a class="cs-toc-link" href="#step-1">Step 1｜設定組織邊界、報告邊界與基準年</a><a class="cs-toc-link" href="#step-2">Step 2｜排放源鑑別清冊（類別 1～4 完整盤點）</a><a class="cs-toc-link" href="#step-3">Step 3｜活動數據蒐集表與佐證單據檢核</a><a class="cs-toc-link" href="#step-4">Step 4｜排放係數挑選（6 層優先序）與 GWP 版本</a><a class="cs-toc-link" href="#step-5">Step 5｜逐步手算示範（跨月電費＋庫存法＋量化總表）</a><a class="cs-toc-link" href="#step-6">Step 6｜不確定性評估與 0.5% / 3% / 5% 門檻</a><a class="cs-toc-link" href="#step-7">Step 7｜內部查證模擬與常見缺失矯正表</a><a class="cs-toc-link" href="#step-8">Step 8｜ISO 14067：1 杯 500ml 珍奶碳足跡與 DQR 矩陣</a><a class="cs-toc-link" href="#step-9">Step 9｜平台匯入表 G/J 欄檢核、減碳 ROI 與互動試算</a></div>
     </section>
 
-    <!-- 圖 1：全流程端到端架構圖 -->
-    <section class="cs-diagram-card">
-      <h2 class="cs-diagram-title">🗺️ 圖 1：手搖飲店端到端碳管理流程圖（對應五大單元章節）</h2>
-      <div class="cs-svg-wrap">
-        <svg viewBox="0 0 920 210" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <marker id="arr_cafe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-              <path d="M0 1 L10 5 L0 9 z" fill="#059669"/>
-            </marker>
-          </defs>
-          <rect x="15" y="30" width="160" height="140" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-          <text x="95" y="58" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Step 1｜單元一</text>
-          <text x="95" y="80" text-anchor="middle" fill="#047857" font-size="11.5">營運控制權邊界</text>
-          <text x="95" y="100" text-anchor="middle" fill="#047857" font-size="11">1 間店面 + 1 台外送車</text>
-          <text x="95" y="120" text-anchor="middle" fill="#047857" font-size="11">基準年：2024 年</text>
-          <text x="95" y="148" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">ISO 14064-1 邊界</text>
+    <section class="cs-diagram-card"><h2 class="cs-diagram-title">🗺️ 圖 1：手搖飲店 Step 0～9 端到端完整實作流程圖</h2><div class="cs-svg-wrap"><svg viewBox="0 0 920 235" xmlns="http://www.w3.org/2000/svg"><defs><marker id="m10_36230" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#059669"/></marker></defs><rect x="18" y="18" width="158" height="84" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="97" y="44" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 0｜啟動</text><text x="97" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">組成盤查小組制定年度時程</text><line x1="176" y1="60" x2="196" y2="60" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="198" y="18" width="158" height="84" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/><text x="277" y="44" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 1｜單元一</text><text x="277" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">營運控制權法設定租賃邊界</text><line x1="356" y1="60" x2="376" y2="60" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="378" y="18" width="158" height="84" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="457" y="44" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 2｜單元一</text><text x="457" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">鑑別類別1–4全店排放源清</text><text x="457" y="84" text-anchor="middle" fill="#475569" font-size="10.2">冊</text><line x1="536" y1="60" x2="556" y2="60" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="558" y="18" width="158" height="84" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="637" y="44" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 3｜單元二</text><text x="637" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">蒐集台電/瓦斯/油料/維修</text><text x="637" y="84" text-anchor="middle" fill="#475569" font-size="10.2">單</text><line x1="716" y1="60" x2="736" y2="60" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="738" y="18" width="158" height="84" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="817" y="44" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 4｜單元二</text><text x="817" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">挑選係數6層優先序與GWP</text><line x1="817" y1="102" x2="817" y2="134" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="738" y="136" width="158" height="84" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="817" y="162" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 5｜單元二</text><text x="817" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">跨月電費拆算與庫存法手算</text><line x1="738" y1="178" x2="718" y2="178" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="558" y="136" width="158" height="84" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/><text x="637" y="162" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 6｜單元三</text><text x="637" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">0.5%/3%/5%門檻與</text><text x="637" y="202" text-anchor="middle" fill="#475569" font-size="10.2">不確定性</text><line x1="558" y1="178" x2="538" y2="178" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="378" y="136" width="158" height="84" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="457" y="162" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 7｜單元三</text><text x="457" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">垂直/水平查證與6項缺失修</text><text x="457" y="202" text-anchor="middle" fill="#475569" font-size="10.2">正</text><line x1="378" y1="178" x2="358" y2="178" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="198" y="136" width="158" height="84" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="277" y="162" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 8｜單元四</text><text x="277" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">珍奶LCA拆解與DQR品質</text><text x="277" y="202" text-anchor="middle" fill="#475569" font-size="10.2">矩陣</text><line x1="198" y1="178" x2="178" y2="178" stroke="#059669" stroke-width="2" marker-end="url(#m10_36230)"/><rect x="18" y="136" width="158" height="84" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="97" y="162" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 9｜單元五</text><text x="97" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">匯入表G/J欄與減碳ROI</text><text x="97" y="202" text-anchor="middle" fill="#475569" font-size="10.2">試算</text></svg></div></section>
 
-          <line x1="175" y1="100" x2="198" y2="100" stroke="#059669" stroke-width="2.2" marker-end="url(#arr_cafe)"/>
-
-          <rect x="200" y="30" width="160" height="140" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-          <text x="280" y="58" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Step 2｜單元二</text>
-          <text x="280" y="80" text-anchor="middle" fill="#0369a1" font-size="11.5">類別 1–4 量化</text>
-          <text x="280" y="100" text-anchor="middle" fill="#0369a1" font-size="11">瓦斯/冷媒/外送機車</text>
-          <text x="280" y="120" text-anchor="middle" fill="#0369a1" font-size="11">台電電力 + 鮮奶原料</text>
-          <text x="280" y="148" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">AD × EF × GWP</text>
-
-          <line x1="360" y1="100" x2="383" y2="100" stroke="#059669" stroke-width="2.2" marker-end="url(#arr_cafe)"/>
-
-          <rect x="385" y="30" width="160" height="140" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-          <text x="465" y="58" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Step 3｜單元三</text>
-          <text x="465" y="80" text-anchor="middle" fill="#5b21b6" font-size="11.5">內部查證與保存</text>
-          <text x="465" y="100" text-anchor="middle" fill="#5b21b6" font-size="11">核對電費單/瓦斯發票</text>
-          <text x="465" y="120" text-anchor="middle" fill="#5b21b6" font-size="11">0.5%/3%/5% 門檻</text>
-          <text x="465" y="148" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">佐證文件保存 6 年</text>
-
-          <line x1="545" y1="100" x2="568" y2="100" stroke="#059669" stroke-width="2.2" marker-end="url(#arr_cafe)"/>
-
-          <rect x="570" y="30" width="160" height="140" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-          <text x="650" y="58" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">Step 4｜單元四</text>
-          <text x="650" y="80" text-anchor="middle" fill="#92400e" font-size="11.5">1 杯珍奶碳足跡</text>
-          <text x="650" y="100" text-anchor="middle" fill="#92400e" font-size="11">搖籃到墳墓 LCA</text>
-          <text x="650" y="120" text-anchor="middle" fill="#92400e" font-size="11">宣告單位：500ml/杯</text>
-          <text x="650" y="148" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="700">DQR 品質矩陣評分</text>
-
-          <line x1="730" y1="100" x2="753" y2="100" stroke="#059669" stroke-width="2.2" marker-end="url(#arr_cafe)"/>
-
-          <rect x="755" y="30" width="150" height="140" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
-          <text x="830" y="58" text-anchor="middle" fill="#881337" font-size="13" font-weight="700">Step 5｜單元五</text>
-          <text x="830" y="80" text-anchor="middle" fill="#be123c" font-size="11.5">匯入表與減碳</text>
-          <text x="830" y="100" text-anchor="middle" fill="#be123c" font-size="11">G/J 欄單位一致性</text>
-          <text x="830" y="120" text-anchor="middle" fill="#be123c" font-size="11">自備環保杯/在地乳</text>
-          <text x="830" y="148" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="700">禁止用碳權降 CFP</text>
-        </svg>
-      </div>
-    </section>
-
-    <!-- 圖 2 + 圖 3：雙圖並排 -->
     <section class="cs-svg-grid">
-      <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">📊 圖 2：年度組織碳排佔比（24.80 tCO₂e）</h2>
-        <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg">
-            <text x="16" y="28" fill="#334155" font-size="12" font-weight="700">台電外購電力 (Cat.2)</text>
-            <rect x="16" y="36" width="320" height="22" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="36" width="243" height="22" rx="5" fill="#0284c7"/>
-            <text x="344" y="52" fill="#0c4a6e" font-size="12" font-weight="700">18.84 t (76.0%)</text>
-
-            <text x="16" y="82" fill="#334155" font-size="12" font-weight="700">桶裝瓦斯 LPG (Cat.1 固定)</text>
-            <rect x="16" y="90" width="320" height="22" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="90" width="46" height="22" rx="5" fill="#059669"/>
-            <text x="344" y="106" fill="#065f46" font-size="12" font-weight="700">3.58 t (14.4%)</text>
-
-            <text x="16" y="136" fill="#334155" font-size="12" font-weight="700">製冰機冷媒 R-410A (Cat.1 逸散)</text>
-            <rect x="16" y="144" width="320" height="22" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="144" width="16" height="22" rx="5" fill="#7c3aed"/>
-            <text x="344" y="160" fill="#4c1d95" font-size="12" font-weight="700">1.25 t (5.0%)</text>
-
-            <text x="16" y="190" fill="#334155" font-size="12" font-weight="700">外送機車汽油 (Cat.1 移動)</text>
-            <rect x="16" y="198" width="320" height="16" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="198" width="15" height="16" rx="5" fill="#d97706"/>
-            <text x="344" y="211" fill="#78350f" font-size="12" font-weight="700">1.13 t (4.6%)</text>
-          </svg>
-        </div>
-      </div>
-
-      <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">🧋 圖 3：1 杯 500ml 珍奶碳足跡結構（0.48 kgCO₂e）</h2>
-        <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg">
-            <text x="16" y="28" fill="#334155" font-size="12" font-weight="700">鮮奶原料 150ml（畜牧排放熱點）</text>
-            <rect x="16" y="36" width="320" height="22" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="36" width="141" height="22" rx="5" fill="#e11d48"/>
-            <text x="344" y="52" fill="#881337" font-size="12" font-weight="700">0.21 kg (44%)</text>
-
-            <text x="16" y="82" fill="#334155" font-size="12" font-weight="700">門市製造（用電＋煮茶瓦斯分攤）</text>
-            <rect x="16" y="90" width="320" height="22" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="90" width="93" height="22" rx="5" fill="#0284c7"/>
-            <text x="344" y="106" fill="#0c4a6e" font-size="12" font-weight="700">0.14 kg (29%)</text>
-
-            <text x="16" y="136" fill="#334155" font-size="12" font-weight="700">紙杯＋封膜＋粗吸管＋茶葉黑糖</text>
-            <rect x="16" y="144" width="320" height="22" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="144" width="58" height="22" rx="5" fill="#d97706"/>
-            <text x="344" y="160" fill="#78350f" font-size="12" font-weight="700">0.09 kg (18%)</text>
-
-            <text x="16" y="190" fill="#334155" font-size="12" font-weight="700">冷鏈配送＋廢杯焚化處理</text>
-            <rect x="16" y="198" width="320" height="16" rx="5" fill="#e2e8f0"/>
-            <rect x="16" y="198" width="29" height="16" rx="5" fill="#059669"/>
-            <text x="344" y="211" fill="#065f46" font-size="12" font-weight="700">0.04 kg (9%)</text>
-          </svg>
-        </div>
-      </div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">📊 圖 2：年度組織碳排佔比（24.80 tCO₂e）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 222" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">台電外購電力（Cat.2）</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="264" height="18" rx="4" fill="#0284c7"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">18.84 t (76.0%)</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">桶裝瓦斯 LPG（Cat.1 固定）</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="50" height="18" rx="4" fill="#059669"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">3.58 t (14.4%)</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">製冰機冷媒 R-410A（Cat.1 逸散）</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="18" height="18" rx="4" fill="#7c3aed"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">1.25 t (5.0%)</text><text x="14" y="162" fill="#334155" font-size="11.5" font-weight="700">外送機車汽油（Cat.1 移動）</text><rect x="14" y="168" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="168" width="16" height="18" rx="4" fill="#d97706"/><text x="302" y="181" fill="#0f172a" font-size="11.5" font-weight="700">1.13 t (4.6%)</text></svg></div></div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">🧋 圖 3：1 杯 500ml 珍奶 CFP 結構（0.48 kg）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 222" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">鮮奶 150ml（畜牧排放熱點）</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="245" height="18" rx="4" fill="#e11d48"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">0.21 kg (44%)</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">門市製造（電力＋煮茶瓦斯）</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="163" height="18" rx="4" fill="#0284c7"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">0.14 kg (29%)</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">紙杯＋封膜＋吸管＋茶葉黑糖</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="105" height="18" rx="4" fill="#d97706"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">0.09 kg (18%)</text><text x="14" y="162" fill="#334155" font-size="11.5" font-weight="700">冷鏈配送＋廢杯焚化處理</text><rect x="14" y="168" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="168" width="47" height="18" rx="4" fill="#059669"/><text x="302" y="181" fill="#0f172a" font-size="11.5" font-weight="700">0.04 kg (9%)</text></svg></div></div>
     </section>
 
-    <article class="cs-step-card">
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">🏪 圖 4：門市實體邊界與投入／產出流向圖</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg"><rect x="135" y="20" width="190" height="175" rx="12" fill="none" stroke="#059669" stroke-width="2.2" stroke-dasharray="6,4"/><text x="230" y="39" text-anchor="middle" fill="#059669" font-size="11" font-weight="800">營運控制權邊界（承租店面）</text><rect x="152" y="54" width="156" height="122" rx="10" fill="#f8fafc" stroke="#059669" stroke-width="1.6"/><text x="230" y="108" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="800">綠葉茶飲門市</text><text x="230" y="128" text-anchor="middle" fill="#64748b" font-size="10">質量／能量平衡核心區</text><rect x="10" y="40" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="58" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">台電電力 kWh</text><line x1="118" y1="54" x2="150" y2="54" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="78" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="96" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">桶裝瓦斯 LPG</text><line x1="118" y1="92" x2="150" y2="92" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="116" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="134" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">鮮奶/茶葉/杯材</text><line x1="118" y1="130" x2="150" y2="130" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="154" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="172" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">外送汽油 L</text><line x1="118" y1="168" x2="150" y2="168" stroke="#0284c7" stroke-width="1.6"/><rect x="342" y="40" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="58" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">500ml 珍奶</text><line x1="308" y1="54" x2="340" y2="54" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="78" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="96" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">CO₂e 直接/間接</text><line x1="308" y1="92" x2="340" y2="92" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="116" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="134" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">廢紙杯焚化</text><line x1="308" y1="130" x2="340" y2="130" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="154" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="172" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">洗杯廢水納管</text><line x1="308" y1="168" x2="340" y2="168" stroke="#e11d48" stroke-width="1.6"/></svg></div></div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">🔍 圖 5：門市內部查證垂直與水平追溯路徑</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg"><text x="18" y="24" fill="#4c1d95" font-size="11.5" font-weight="800">↕ 垂直查證路徑（源頭追溯）</text><rect x="18" y="34" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="54" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">盤查報告書 24.80 tCO₂e</text><line x1="120" y1="66" x2="120" y2="78" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="78" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="98" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">年度彙總清冊 Excel 表</text><line x1="120" y1="110" x2="120" y2="122" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="122" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="142" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">12 期台電電費/簽收單</text><line x1="120" y1="154" x2="120" y2="166" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="166" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="186" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">現場電錶與冷媒維修貼紙</text><text x="242" y="24" fill="#065f46" font-size="11.5" font-weight="800">↔ 水平查證（跨部門比對）</text><rect x="242" y="34" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="54" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">POS 杯數 ↔ 鮮奶叫貨量</text><rect x="242" y="78" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="98" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">煮茶鍋數 ↔ 瓦斯桶數</text><rect x="242" y="122" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="142" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">外送單數 ↔ 加油公升數</text><rect x="242" y="166" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="186" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">員工班表 ↔ 電力離峰耗用</text></svg></div></div>
+    </section>
+
+    <div class="cs-diagram-card"><h2 class="cs-diagram-title">📉 圖 6：手搖飲店基準年 vs 短中長期減碳路徑圖（tCO₂e/年）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 222" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">2024 基準年（未改善）</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="267" height="18" rx="4" fill="#64748b"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">24.80 t (100%)</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">短期：LED＋門簾＋26°C</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="251" height="18" rx="4" fill="#0284c7"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">23.30 t (-6.0%)</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">中期：＋環保杯折 5 元 (25%)</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="226" height="18" rx="4" fill="#d97706"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">21.00 t (-15.3%)</text><text x="14" y="162" fill="#334155" font-size="11.5" font-weight="700">長期：＋變頻製冰機＋電動外送</text><rect x="14" y="168" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="168" width="185" height="18" rx="4" fill="#059669"/><text x="302" y="181" fill="#0f172a" font-size="11.5" font-weight="700">17.20 t (-30.6%)</text></svg></div></div>
+
+    
+    <article class="cs-step-card " id="step-0">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 1：設定店面組織邊界、報告邊界與基準年</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 對應：單元一 GHG Day 1（P.59–144）</a>
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 0</span>專案啟動與盤查小組分工</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.108–150）</a>
       </div>
-      <p>老闆雖然是向房東「租用」店面，但每天的冰箱開關、冷氣溫度、煮茶與營業決策皆由老闆主導，因此採用 <strong>營運控制權法（Operational Control）</strong> 界定組織邊界；將「店內所有設備＋自備外送機車」納入 2024 基準年。若未來擴展為 2 間分店或增設中央廚房，屬於重大結構改變，依 ISO 14064-1 規定必須<strong>重新計算基準年</strong>，以維持跨年度比較的一致性。</p>
-      <div class="cs-grid-2">
-        <div class="cs-box green">
-          <h4>📍 直接排放（類別 1）</h4>
-          煮珍珠桶裝瓦斯（LPG）、營業用冷氣／製冰機冷媒（R-410A）逸散、店面自備燃油外送機車。
-        </div>
-        <div class="cs-box blue">
-          <h4>⚡ 間接排放（類別 2–4）</h4>
-          類別 2：台電外購電力（製冰機、封口機、冷藏櫃、空調、照明）。<br>
-          類別 3–4：鮮奶／茶葉／黑糖／紙杯原物料配送與一次性杯具焚化處理。
-        </div>
+      <p>即便是 5 人小店，也要明確指派責任人避免資料遺漏：</p><div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>角色</th><th>負責人員</th><th>核心任務</th><th>交付物</th></tr></thead><tbody><tr><td>負責人/店長</td><td>老闆</td><td>核准邊界、基準年與減碳預算</td><td>管理審查簽核紀錄</td></tr><tr><td>數據蒐集員</td><td>吧檯領班</td><td>彙整雙月電費單、瓦斯單與 POS 報表</td><td>活動數據蒐集表</td></tr><tr><td>查核員</td><td>外場資深員工</td><td>獨立交叉核對發票與盤點庫存</td><td>內部查檢表</td></tr></tbody></table></div><ul class="cs-checklist"><label class="cs-check-item"><input type="checkbox" id="cafe_s0_0"><span>已指派獨立查核員（避免球員兼裁判）</span></label><label class="cs-check-item"><input type="checkbox" id="cafe_s0_1"><span>已排定 12 個月單據收集時程表</span></label><label class="cs-check-item"><input type="checkbox" id="cafe_s0_2"><span>已建立雲端資料夾備份 6 年單據</span></label></ul>
+    </article>
+    <article class="cs-step-card u2" id="step-1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 1</span>設定組織邊界、報告邊界與基準年</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.59–144）</a>
       </div>
+      <div class="cs-grid-2"><div class="cs-box green"><h4>✅ 納入邊界</h4>店面所有冷凍冷藏、製冰機、封口機、空調照明與自備 1 台外送燃油機車。</div><div class="cs-box rose"><h4>⛔ 排除／另列</h4>房東其他樓層住戶電錶（獨立分錶排除）；員工上下班通勤（屬類別 3，不可混入類別 1）。</div></div><div class="cs-tip-box">⚠️ <strong>易錯提醒</strong>：擴店（有機成長）是否重算基準年？依 GHG Protocol 與 ISO 14064-1，新設據點與併購既有據點不同，應於管理程序書中明訂重算政策與顯著性門檻（通常為 3%–5%）。</div>
+    </article>
+    <article class="cs-step-card u3" id="step-2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 2</span>排放源鑑別清冊（類別 1～4 完整盤點）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.80–120）</a>
+      </div>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>編號</th><th>設備/活動</th><th>ISO 類別</th><th>排放氣體</th><th>重大性判斷</th></tr></thead><tbody><tr><td>E-01</td><td>煮茶/煮珍珠桶裝瓦斯爐</td><td>類別 1（固定燃燒）</td><td>CO₂, CH₄, N₂O</td><td>必算（主要製程）</td></tr><tr><td>T-01</td><td>自備外送燃油機車</td><td>類別 1（移動燃燒）</td><td>CO₂, CH₄, N₂O</td><td>必算</td></tr><tr><td>F-01</td><td>製冰機/冷藏櫃/冷氣 R-410A</td><td>類別 1（逸散排放）</td><td>HFCs</td><td>必算（高 GWP）</td></tr><tr><td>E-02</td><td>台電外購電力</td><td>類別 2（能源間接）</td><td>CO₂e</td><td>必算（最大熱點）</td></tr><tr><td>O-01</td><td>鮮奶/茶葉/杯材上游生產與配送</td><td>類別 4 / 3</td><td>CO₂e</td><td>重大（CFP 核心）</td></tr><tr><td>O-02</td><td>洗杯廢水（納管污水下水道）</td><td>類別 4（委外處理）</td><td>CH₄</td><td>非直接排放</td></tr></tbody></table></div>
+    </article>
+    <article class="cs-step-card u4" id="step-3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 3</span>活動數據蒐集表與佐證單據檢核</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.10–25）</a>
+      </div>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>項目</th><th>年活動數據</th><th>單位</th><th>佐證單據</th><th>蒐集頻率</th><th>保存年限</th></tr></thead><tbody><tr><td>台電外購電力</td><td>38,140</td><td>kWh</td><td>台電電子/紙本繳費單（含起迄日）</td><td>雙月</td><td>6 年</td></tr><tr><td>桶裝瓦斯 LPG</td><td>1,200</td><td>kg</td><td>瓦斯行送貨簽收單＋月初/底盤點</td><td>每月</td><td>6 年</td></tr><tr><td>外送機車汽油</td><td>480</td><td>L</td><td>電子發票明細（須顯示公升數）</td><td>每月</td><td>6 年</td></tr><tr><td>冷媒補充量</td><td>0.6</td><td>kg</td><td>冷凍空調廠商維修保養工單</td><td>每次維修</td><td>6 年</td></tr><tr><td>鮮奶採購量</td><td>21,600</td><td>L</td><td>供應商出貨單＋POS 銷售紀錄</td><td>每月</td><td>6 年</td></tr></tbody></table></div><ul class="cs-checklist"><label class="cs-check-item"><input type="checkbox" id="cafe_s3_0"><span>電費單確認為 kWh 度數而非金額</span></label><label class="cs-check-item"><input type="checkbox" id="cafe_s3_1"><span>所有瓦斯與油品發票皆標示實際重量/公升數</span></label><label class="cs-check-item"><input type="checkbox" id="cafe_s3_2"><span>冷媒維修工單已確認冷媒種類（R-410A vs R-32）</span></label></ul>
+    </article>
+    <article class="cs-step-card u5" id="step-4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 4</span>排放係數挑選（6 層優先序）與 GWP 版本</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.12–17）</a>
+      </div>
+      <p>係數挑選優先序：<strong>① 自廠實測 → ② 同製程/設備 → ③ 製造廠公告 → ④ 區域係數 → ⑤ 國家公告（能源署／環境部）→ ⑥ 國際資料庫（IPCC/LCA）</strong>。</p><div class="cs-formula-box"><div class="eq">R-410A 同一筆補充量 0.6 kg，不同 GWP 版本結果比較：</div><div>• IPCC AR4（舊版）：<code>0.6 × 2,088 ＝ 1,252.8 kgCO₂e</code><br>• IPCC AR5（台灣環境部 113 年後採用）：<code>0.6 × 1,924 ＝ 1,154.4 kgCO₂e</code><br>• 報告書必須明文揭露所使用的 AR 版本，嚴禁混用！</div></div>
+    </article>
+    <article class="cs-step-card " id="step-5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 5</span>逐步手算示範（跨月電費＋庫存法＋量化總表）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.18–36）</a>
+      </div>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>類別</th><th>排放源</th><th>活動數據</th><th>計算式</th><th>排放量 (tCO₂e)</th></tr></thead><tbody><tr><td>類別 1</td><td>桶裝瓦斯 LPG</td><td>1,200 kg</td><td>1,200 × 2.98 ÷ 1,000</td><td>3.58</td></tr><tr><td>類別 1</td><td>外送汽油 95</td><td>480 L</td><td>480 × 2.36 ÷ 1,000</td><td>1.13</td></tr><tr><td>類別 1</td><td>冷媒 R-410A</td><td>0.6 kg</td><td>0.6 × 2,088 ÷ 1,000</td><td>1.25</td></tr><tr><td>類別 2</td><td>台電外購電力</td><td>38,140 kWh</td><td>38,140 × 0.494 ÷ 1,000</td><td>18.84</td></tr><tr class="total-row"><td>合計</td><td>年度範疇 1 + 2 總排放量</td><td></td><td></td><td>24.80 tCO₂e</td></tr></tbody></table></div><div class="cs-box blue" style="margin-top:12px;"><h4>✏️ 逐步推導</h4><ol class="cs-walk-list"><li><strong>跨月電費拆算</strong>：12/20～01/19 帳單共 30 天、3,000 kWh → 2024 年佔 12 天 → <code>3,000 × (12 ÷ 30) ＝ 1,200 kWh</code>。</li><li><strong>採購庫存法驗證瓦斯</strong>：年初 2 桶（40 kg）＋全年叫貨 1,180 kg − 年底 1 桶（20 kg）＝ <code>1,200 kg</code>。</li></ol></div>
+    </article>
+    <article class="cs-step-card u2" id="step-6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 6</span>不確定性評估與 0.5% / 3% / 5% 門檻</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3（P.10–11）</a>
+      </div>
+      <p>本案總排放 <code>24.80 tCO₂e</code>：<strong>單一排除門檻（0.5%）＝ 0.124 tCO₂e</strong>、<strong>顯著性門檻（3%）＝ 0.744 tCO₂e</strong>、<strong>實質性門檻（5%）＝ 1.24 tCO₂e</strong>。</p><div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>排放源</th><th>數據等級</th><th>不確定性評估</th><th>結論</th></tr></thead><tbody><tr><td>台電外購電力</td><td>連續式電錶＋帳單</td><td>低（±2%）</td><td>高品質，必算</td></tr><tr><td>瓦斯採購庫存</td><td>簽收單＋盤點</td><td>中（±5%）</td><td>符合管理要求</td></tr><tr><td>冷媒補充量</td><td>維修工單實測</td><td>中（±10%）</td><td>須持續留存工單</td></tr><tr><td>店內乾粉滅火器</td><td>無溫室氣體</td><td>—</td><td>< 0.5%，不計排放</td></tr></tbody></table></div>
+    </article>
+    <article class="cs-step-card u3" id="step-7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 7</span>內部查證模擬與常見缺失矯正表</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3（P.17–122）</a>
+      </div>
+      <div class="cs-mistake-grid"><div class="cs-mistake-card"><strong>❌ 只記電費金額沒記度數</strong><div class="fix">✅ 夏季/非夏季電價不同，必須以帳單 <strong>kWh 度數</strong>為準。</div></div><div class="cs-mistake-card"><strong>❌ 漏列製冰機冷媒逸散</strong><div class="fix">✅ 即使低於 0.5% 門檻，仍須列出設備清冊證明「已評估」。</div></div><div class="cs-mistake-card"><strong>❌ 外送機車混算員工通勤</strong><div class="fix">✅ 自有外送車為類別 1，員工通勤為類別 3，應分開統計。</div></div><div class="cs-mistake-card"><strong>❌ 瓦斯單據缺少年度庫存盤點</strong><div class="fix">✅ 補齊年初與年底剩餘桶數拍照紀錄，避免高估/低估。</div></div><div class="cs-mistake-card"><strong>❌ 跨月電費直接全算在繳費月</strong><div class="fix">✅ 應按帳單起迄日天數比例拆算至正確年度。</div></div><div class="cs-mistake-card"><strong>❌ 報告書缺少係數來源年份</strong><div class="fix">✅ 明註「經濟部能源署公告電力排碳係數」及年份版本。</div></div></div>
+    </article>
+    <article class="cs-step-card u4" id="step-8">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>ISO 14067：1 杯 500ml 珍奶碳足跡與 DQR 矩陣</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 單元四 CFP Day 1（P.14–198）</a>
+      </div>
+      <p>宣告單位：<strong>1 杯 500ml 珍珠奶茶（含紙杯、封膜、粗吸管）</strong>，B2C「搖籃到墳墓」。若要與「燕麥奶珍奶」對外比較，須採用相同<strong>功能單位</strong>並通過<strong>關鍵性審查</strong>。</p><div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>項目</th><th>Re</th><th>Co</th><th>Ti</th><th>Ge</th><th>Te</th><th>平均 / 品質</th></tr></thead><tbody><tr><td>門市台電用電（帳單實測）</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td><strong>1.0 高品質</strong></td></tr><tr><td>煮茶瓦斯 LPG（簽收單）</td><td>1</td><td>2</td><td>1</td><td>1</td><td>1</td><td><strong>1.2 高品質</strong></td></tr><tr><td>鮮奶係數（資訊網公用值）</td><td>2</td><td>2</td><td>3</td><td>1</td><td>2</td><td><strong>2.0 基本品質</strong></td></tr><tr><td>紙杯焚化係數（文獻推估）</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td><strong>2.6 基本品質</strong></td></tr></tbody></table></div>
+    </article>
+    <article class="cs-step-card u5" id="step-9">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 9</span>平台匯入表 G/J 欄檢核、減碳 ROI 與互動試算</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 單元五 CFP Day 2（P.12–41）</a>
+      </div>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>階段</th><th>減碳措施</th><th>預估成本</th><th>年減碳量</th><th>回收期</th></tr></thead><tbody><tr><td><span class="cs-roadmap-tag short">短期</span></td><td>LED＋門簾＋冷氣定溫 26°C</td><td>NT$ 1.8 萬</td><td>1.5 tCO₂e</td><td>約 1.1 年</td></tr><tr><td><span class="cs-roadmap-tag mid">中期</span></td><td>自備環保杯折 5 元（達 25%）</td><td>省杯材抵銷補貼</td><td>2.3 tCO₂e</td><td>立即正效益</td></tr><tr><td><span class="cs-roadmap-tag long">長期</span></td><td>變頻製冰機＋外送改電動機車</td><td>NT$ 14 萬</td><td>3.8 tCO₂e</td><td>約 3.5 年</td></tr></tbody></table></div><div class="cs-box green" style="margin-top:12px;"><h4>🧮 互動試算：調整杯數、環保杯比例與節電率</h4><div class="cs-calc-grid"><div class="cs-calc-field"><label for="cafe-cups">月銷售杯數（杯/月）</label><input type="number" id="cafe-cups" value="12000" min="100" step="500"></div><div class="cs-calc-field"><label for="cafe-reusable">環保杯比例（%）</label><input type="number" id="cafe-reusable" value="25" min="0" max="100" step="5"></div><div class="cs-calc-field"><label for="cafe-save">節電率（%）</label><input type="number" id="cafe-save" value="18" min="0" max="50" step="2"></div></div><div class="cs-calc-result" id="cafe-result">計算中...</div></div>
     </article>
 
-    <article class="cs-step-card u2">
+    <section class="cs-step-card u5">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 2：量化年度排放量（類別 1＋2 清冊與逐步手算教學）</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 對應：單元二 GHG Day 2（P.18–53）</a>
+        <h2 class="cs-step-title">🎯 關聯歷屆考古題全對應（12 題，點擊直達刷題）</h2>
+        <a class="cs-ch-tag" href="index.html">返回題庫總覽</a>
       </div>
-      <p>套用核心公式 <code>排放量 (kgCO₂e) = 活動數據 (AD) × 排放係數 (EF) × 全球暖化潛勢 (GWP)</code>：</p>
-      <div class="cs-table-wrap">
-        <table class="cs-table">
-          <thead>
-            <tr>
-              <th>排放類別</th>
-              <th>排放源</th>
-              <th>年活動數據（佐證）</th>
-              <th>計算方式與係數（示意）</th>
-              <th>年排放量 (tCO₂e)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>類別 1（固定燃燒）</td>
-              <td>煮茶／煮珍珠桶裝瓦斯 LPG</td>
-              <td>1,200 kg/年（瓦斯行收據）</td>
-              <td>1,200 × 2.98 kgCO₂e/kg</td>
-              <td>3.58</td>
-            </tr>
-            <tr>
-              <td>類別 1（移動燃燒）</td>
-              <td>外送機車汽油（95無鉛）</td>
-              <td>480 L/年（加油發票）</td>
-              <td>480 × 2.36 kgCO₂e/L</td>
-              <td>1.13</td>
-            </tr>
-            <tr>
-              <td>類別 1（逸散排放）</td>
-              <td>製冰機與冷藏櫃冷媒（R-410A）</td>
-              <td>年補充 0.6 kg（維修工單）</td>
-              <td>0.6 × 2,088 (AR4 GWP)</td>
-              <td>1.25</td>
-            </tr>
-            <tr>
-              <td>類別 2（外購電力）</td>
-              <td>台電電表總用電</td>
-              <td>38,140 kWh/年（台電電費單）</td>
-              <td>38,140 × 0.494 kgCO₂e/kWh（地點別）</td>
-              <td>18.84</td>
-            </tr>
-            <tr class="total-row">
-              <td colspan="4">年度組織範疇 1 + 2 合計</td>
-              <td>24.80 tCO₂e</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="cs-box blue" style="margin-top: 12px;">
-        <h4>✏️ 逐步手算示範：跨月電費天數拆算＋冷媒補充法</h4>
-        <ol class="cs-walk-list">
-          <li><strong>跨月電費拆算</strong>：若 2024/12/20～2025/01/19 電費單共 30 天、用電 3,000 kWh，則屬於 2024 年度（12/20～12/31 共 12 天）的電量為 <code>3,000 × (12 ÷ 30) = 1,200 kWh</code>，其餘 1,800 kWh 應計入 2025 年。</li>
-          <li><strong>冷媒逸散計算法</strong>：本例取得維修師傅「年度實際填充量 0.6 kg」工單（方法一，優先度高），乘上 R-410A 之 AR4 GWP 2,088（若改採 IPCC AR5 則為 1,924，報告書須明註版本！）得出 <code>1,252.8 kgCO₂e ＝ 1.25 tCO₂e</code>。</li>
-          <li><strong>採購庫存法驗證瓦斯</strong>：若年初有 2 桶（40 kg）、年底剩 1 桶（20 kg）、全年叫貨 1,180 kg，實際耗用量為 <code>1,180 + 40 − 20 = 1,200 kg</code>。</li>
-        </ol>
-      </div>
-    </article>
-
-    <article class="cs-step-card u3">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 3：內部查證、數據蒐集清單與常見缺失剖析</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 對應：單元三 GHG Day 3（P.9–51）</a>
-      </div>
-      <div class="cs-table-wrap">
-        <table class="cs-table">
-          <thead>
-            <tr>
-              <th>盤查項目</th>
-              <th>佐證單據（文件性證據）</th>
-              <th>蒐集頻率</th>
-              <th>負責人員</th>
-              <th>保存年限</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>台電外購電力</td><td>台電紙本/電子繳費通知單（含起迄日）</td><td>雙月</td><td>店長</td><td>6 年</td></tr>
-            <tr><td>桶裝瓦斯 LPG</td><td>瓦斯行送貨簽收單＋盤點庫存表</td><td>每月</td><td>廚務組長</td><td>6 年</td></tr>
-            <tr><td>外送機車汽油</td><td>載具電子發票明細（須標示公升數）</td><td>每月</td><td>外送員工</td><td>6 年</td></tr>
-            <tr><td>冷媒補充</td><td>冷氣／製冰機廠商維修保養工單</td><td>每次維修</td><td>店長</td><td>6 年</td></tr>
-            <tr><td>鮮奶／杯材進貨</td><td>供應商出貨單＋POS 銷售杯數報表</td><td>每月</td><td>採購</td><td>6 年</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="cs-mistake-grid">
-        <div class="cs-mistake-card">
-          <strong>❌ 常見缺失 1：只記錄電費「金額」沒記「度數」</strong>
-          <div class="fix">✅ 正確作法：夏季電價與非夏季電價每度單價不同，必須以台電帳單上的 <strong>kWh 度數</strong>為準，避免金額回推誤差。</div>
-        </div>
-        <div class="cs-mistake-card">
-          <strong>❌ 常見缺失 2：漏列冷媒或滅火器逸散</strong>
-          <div class="fix">✅ 正確作法：即使未超過 0.5%（0.124 tCO₂e）排除門檻，仍須在清冊列出設備清單與檢修紀錄，證明「已評估」。</div>
-        </div>
-        <div class="cs-mistake-card">
-          <strong>❌ 常見缺失 3：外送機車混算員工上下班通勤</strong>
-          <div class="fix">✅ 正確作法：店家自有外送機車油料屬「類別 1 移動源」；員工自用車通勤屬「類別 3 其他間接排放」，兩者不得混寫。</div>
-        </div>
-      </div>
-    </article>
-
-    <article class="cs-step-card u4">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 4：1 杯 500ml 珍珠奶茶 LCA 拆解與 DQR 數據品質矩陣</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 對應：單元四 CFP Day 1（P.14–198）</a>
-      </div>
-      <p>設定宣告單位為「<strong>1 杯 500ml 珍珠奶茶（含紙杯、封膜、粗吸管）</strong>」，邊界採 B2C「搖籃到墳墓」。若要與「燕麥奶珍奶」進行環保宣稱比較，依 ISO 14067 必須使用相同的<strong>功能單位</strong>（例如：提供 500ml 含糖珍珠風味飲品）。</p>
-      <div class="cs-table-wrap">
-        <table class="cs-table">
-          <thead>
-            <tr>
-              <th>項目</th>
-              <th>可靠性 Re</th>
-              <th>完整性 Co</th>
-              <th>時間相關 Ti</th>
-              <th>地理相關 Ge</th>
-              <th>技術相關 Te</th>
-              <th>平均 / 品質等級</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>門市台電用電（帳單實測）</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td><strong>1.0 高品質</strong></td></tr>
-            <tr><td>煮茶瓦斯 LPG（簽收單）</td><td>1</td><td>2</td><td>1</td><td>1</td><td>1</td><td><strong>1.2 高品質</strong></td></tr>
-            <tr><td>鮮奶係數（資訊網公用值）</td><td>2</td><td>2</td><td>3</td><td>1</td><td>2</td><td><strong>2.0 基本品質</strong></td></tr>
-            <tr><td>紙杯焚化係數（文獻推估）</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td><strong>2.6 基本品質</strong></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </article>
-
-    <article class="cs-step-card u5">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 5：平台匯入檢核、短中長期減碳路線圖與互動試算</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 對應：單元五 CFP Day 2（P.12–41）</a>
-      </div>
-      <div class="cs-table-wrap">
-        <table class="cs-table">
-          <thead>
-            <tr>
-              <th>階段</th>
-              <th>減碳行動</th>
-              <th>預估投入成本</th>
-              <th>年減碳量</th>
-              <th>回收期與效益</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="cs-roadmap-tag short">短期</span></td>
-              <td>LED 照明＋冷藏櫃加裝門簾＋空調定溫 26°C</td>
-              <td>約 NT$ 1.8 萬</td>
-              <td>1.5 tCO₂e</td>
-              <td>約 1.1 年回收，立即降電費</td>
-            </tr>
-            <tr>
-              <td><span class="cs-roadmap-tag mid">中期</span></td>
-              <td>推廣自備環保杯折 5 元（提升至 25% 比例）</td>
-              <td>行銷補貼（可由省杯材抵銷）</td>
-              <td>2.3 tCO₂e</td>
-              <td>減少紙杯與焚化排放，提升形象</td>
-            </tr>
-            <tr>
-              <td><span class="cs-roadmap-tag long">長期</span></td>
-              <td>汰換老舊製冰機為變頻高效機種＋外送改電動機車</td>
-              <td>約 NT$ 14 萬</td>
-              <td>3.8 tCO₂e</td>
-              <td>約 3.5 年回收，同步降低冷媒逸散</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="cs-box green" style="margin-top: 14px;">
-        <h4>🧮 互動試算：調整門市「環保杯比例」與「節能比例」，即時看年減碳與省錢效益</h4>
-        <div class="cs-calc-grid">
-          <div class="cs-calc-field">
-            <label for="cafe-cups">月銷售杯數（杯/月）</label>
-            <input type="number" id="cafe-cups" value="12000" min="100" step="500">
-          </div>
-          <div class="cs-calc-field">
-            <label for="cafe-reusable">顧客自備環保杯比例（%）</label>
-            <input type="number" id="cafe-reusable" value="25" min="0" max="100" step="5">
-          </div>
-          <div class="cs-calc-field">
-            <label for="cafe-save">變頻冰箱＋LED 節電率（%）</label>
-            <input type="number" id="cafe-save" value="18" min="0" max="50" step="2">
-          </div>
-        </div>
-        <div class="cs-calc-result" id="cafe-result">計算中...</div>
-      </div>
-
-      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（8 題完整對應，點擊直達刷題）</h3>
-      <div class="cs-exam-links">
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=47" target="_blank">115-1 初級二 Q47｜組織盤查 vs 產品碳足跡差異 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=38" target="_blank">115-2 初級二 Q38｜PCR 製造階段系統邊界 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=50" target="_blank">115-2 初級二 Q50｜禁止使用碳權扣減 CFP ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=13" target="_blank">115-3 初級二 Q13｜租賃邊界與 5% 實質性 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=24" target="_blank">115-2 初級二 Q24｜冷媒逸散與公務車完整性 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=28" target="_blank">115-2 初級二 Q28｜數據品質管理原則檢核 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=30" target="_blank">115-1 初級二 Q30｜電力排放係數透明度 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=27" target="_blank">115-3 初級二 Q27｜自廠係數可追溯性 ↗</a>
-      </div>
-    </article>
+      <div class="cs-exam-links"><a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=47" target="_blank">115-1 初級二 Q47｜組織盤查 vs CFP 差異 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=38" target="_blank">115-2 初級二 Q38｜PCR 製造階段系統邊界 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=50" target="_blank">115-2 初級二 Q50｜禁止用碳權扣減 CFP ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=13" target="_blank">115-3 初級二 Q13｜租賃邊界與 5% 實質性 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=24" target="_blank">115-2 初級二 Q24｜冷媒逸散與公務車完整性 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=28" target="_blank">115-2 初級二 Q28｜數據品質管理檢核 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=30" target="_blank">115-1 初級二 Q30｜電力係數透明度 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=27" target="_blank">115-3 初級二 Q27｜自廠係數可追溯性 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=7" target="_blank">115-2 初級二 Q7｜盤查六步驟流程 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=36" target="_blank">115-2 初級二 Q36｜CCC Code 查詢國內 PCR ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=35" target="_blank">115-3 初級二 Q35｜公開對外比較須關鍵性審查 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=48" target="_blank">115-3 初級二 Q48｜CFP 電力係數選用 ↗</a></div>
+    </section>
 
     <footer class="cs-footer">
-      <span><a href="netzero_courses_slides.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">← 返回互動簡報</a></span>
-      <span><a href="case_life_home.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">下一個實例：家庭碳帳本 →</a></span>
+      <span><a href="netzero_courses_slides.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 返回互動簡報</a></span>
+      <span><a href="case_life_home.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一個實例：家庭碳帳本 →</a></span>
     </footer>
   </main>
 
   <script src="case_study.js"></script>
-  <script>
-    window.initCaseCalc = function () {
-      var cupsEl = document.getElementById("cafe-cups");
-      var reuseEl = document.getElementById("cafe-reusable");
-      var saveEl = document.getElementById("cafe-save");
-      var outEl = document.getElementById("cafe-result");
-      function calc() {
-        var yearlyCups = Math.max(0, Number(cupsEl.value) || 0) * 12;
-        var reusePct = Math.min(100, Math.max(0, Number(reuseEl.value) || 0)) / 100;
-        var savePct = Math.min(100, Math.max(0, Number(saveEl.value) || 0)) / 100;
-        var cupCut = yearlyCups * reusePct * 0.065 / 1000;
-        var elecCut = 18.84 * savePct;
-        var totalCut = cupCut + elecCut;
-        var moneySaved = Math.round(38140 * savePct * 4.2);
-        outEl.innerHTML =
-          "<span>🧋 省杯材減碳：" + cupCut.toFixed(2) + " tCO₂e/年</span>" +
-          "<span>⚡ 門市節電減碳：" + elecCut.toFixed(2) + " tCO₂e/年</span>" +
-          "<span style='color:var(--primary)'>🌱 合計年減碳：" + totalCut.toFixed(2) + " tCO₂e（年省電費約 NT$ " + moneySaved.toLocaleString("zh-TW") + "）</span>";
-      }
-      [cupsEl, reuseEl, saveEl].forEach(function (el) { el.addEventListener("input", calc); });
-      calc();
-    };
-  </script>
+  <script>window.initCaseCalc=function(){var c=document.getElementById("cafe-cups"),r=document.getElementById("cafe-reusable"),s=document.getElementById("cafe-save"),o=document.getElementById("cafe-result");function f(){var y=Math.max(0,+c.value||0)*12,rp=Math.min(100,Math.max(0,+r.value||0))/100,sp=Math.min(100,Math.max(0,+s.value||0))/100,cc=y*rp*0.065/1000,ec=18.84*sp,m=Math.round(38140*sp*4.2);o.innerHTML="<span>🧋 省杯材："+cc.toFixed(2)+" tCO₂e/年</span><span>⚡ 節電："+ec.toFixed(2)+" tCO₂e/年</span><span style='color:var(--primary)'>🌱 合計減碳："+(cc+ec).toFixed(2)+" tCO₂e（省 NT$ "+m.toLocaleString("zh-TW")+"）</span>";}[c,r,s].forEach(function(e){e.addEventListener("input",f);});f();};</script>
 </body>
 </html>

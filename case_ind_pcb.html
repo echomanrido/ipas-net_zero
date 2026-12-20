@@ -3,16 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>工業實例二：PCB電子廠雙軌盤查與綠電減碳｜淨零碳規劃管理師</title>
+  <title>工業實例二：宏光 PCB 電子廠雙軌盤查與綠電減碳 Step-by-Step｜淨零碳規劃管理師</title>
   <link rel="stylesheet" href="case_study.css">
 </head>
 <body>
   <header class="cs-topbar">
     <div class="cs-topbar-inner">
-      <a class="cs-brand" href="index.html">
-        <span class="cs-brand-icon">NZ</span>
-        <span>淨零實例演練</span>
-      </a>
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">NZ</span><span>淨零實例演練</span></a>
       <nav class="cs-nav-links">
         <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
         <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
@@ -29,262 +26,124 @@
 
   <main class="cs-container">
     <section class="cs-hero industry">
-      <div class="cs-hero-badge-row">
-        <span class="cs-hero-badge">🏭 工業實例 2 / 2</span>
-        <span class="cs-hero-badge">地點別 vs 市場別（CPPA/T-REC）+ Scope 3 + IFRS S2</span>
-        <span class="cs-hero-badge">完整貫穿五大單元・含 3 張圖解與完整手算</span>
-      </div>
-      <h1>電子零組件「宏光 PCB 製造廠」：綠電雙軌盤查、SF₆ 逸散與供應鏈碳管理</h1>
-      <p>面向國際品牌客戶（SBTi / RE100）與金管會 IFRS S2 揭露要求，從「資本 vs 營運租賃邊界 → 雙軌電力與高 GWP 氣體量化 → T-REC 註銷查證與常見缺失 → 飛機空運單獨揭露 → ESCO＋CPPA 短中長期減碳路線圖」完整演練。</p>
+      <div class="cs-hero-badge-row"><span class="cs-hero-badge">🏭 工業實例 2 / 2</span><span class="cs-hero-badge">10 步驟 Step-by-Step</span><span class="cs-hero-badge">6 張 SVG 圖解</span><span class="cs-hero-badge">12 題考古題對應</span></div>
+      <h1>電子零組件「宏光 PCB 製造廠」：雙軌電力、SF₆ 逸散與供應鏈碳管理指南</h1>
+      <p>對齊國際品牌客戶（SBTi / RE100）與金管會 IFRS S2 揭露規範，完整走完 Step 0～Step 9：資本/營運租賃邊界、重大間接排放篩選、地點別 vs 市場別雙軌電力（CPPA/T-REC）、SF₆ 高壓斷路器與厭氧廢水 COD 手算、T-REC 註銷查證、飛機空運 5 項分開描述與 ESCO＋綠電減碳試算。</p>
     </section>
 
-    <section class="cs-kpi-grid">
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">類別 2 地點別（電網平均）</div>
-        <div class="cs-kpi-value">14,820 tCO₂e</div>
-        <div class="cs-kpi-note">年度用電 3,000 萬 kWh × 0.494</div>
+    <section class="cs-kpi-grid"><div class="cs-kpi-card"><div class="cs-kpi-label">地點別電力排碳（電網）</div><div class="cs-kpi-value">14,820 tCO₂e</div><div class="cs-kpi-note">3,000 萬 kWh × 0.494</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">市場別電力排碳（20%綠電）</div><div class="cs-kpi-value">11,856 tCO₂e</div><div class="cs-kpi-note">600 萬 kWh CPPA 計 0</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">SF₆ 高壓斷路器 GWP</div><div class="cs-kpi-value">24,300 (AR6)</div><div class="cs-kpi-note">僅 1 kg 逸散即達 24.3 tCO₂e</div></div><div class="cs-kpi-card"><div class="cs-kpi-label">Scope 3 核心熱點</div><div class="cs-kpi-value">CCL＋空運</div><div class="cs-kpi-note">SBTi 1.5°C 審查必看項目</div></div></section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 Step-by-Step 實作地圖（共 10 關卡，點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>實作檢核進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
       </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">類別 2 市場別（含 20% 綠電）</div>
-        <div class="cs-kpi-value">11,856 tCO₂e</div>
-        <div class="cs-kpi-note">CPPA 直供綠電 600 萬 kWh 計 0</div>
-      </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">高 GWP 氣體重點（SF₆）</div>
-        <div class="cs-kpi-value">GWP 24,300</div>
-        <div class="cs-kpi-note">AR6 基準，1kg 逸散即 24.3 tCO₂e</div>
-      </div>
-      <div class="cs-kpi-card">
-        <div class="cs-kpi-label">Scope 3 最大熱點</div>
-        <div class="cs-kpi-value">CCL＋空運</div>
-        <div class="cs-kpi-note">符合 SBTi 近程目標審查重點</div>
-      </div>
+      <div class="cs-toc-grid"><a class="cs-toc-link" href="#step-0">Step 0｜IFRS S2 治理架構與跨部門啟動</a><a class="cs-toc-link" href="#step-1">Step 1｜資本租賃 vs 營運租賃邊界判定</a><a class="cs-toc-link" href="#step-2">Step 2｜重大間接排放篩選（三大準則）</a><a class="cs-toc-link" href="#step-3">Step 3｜雙軌電力與憑證單據蒐集</a><a class="cs-toc-link" href="#step-4">Step 4｜SF₆、R-410A 與厭氧廢水係數確認</a><a class="cs-toc-link" href="#step-5">Step 5｜逐步手算（雙軌電力 / SF₆ / COD）</a><a class="cs-toc-link" href="#step-6">Step 6｜不確定性與 0.5% / 3% / 5% 門檻</a><a class="cs-toc-link" href="#step-7">Step 7｜內部查證模擬與 6 大常見缺失</a><a class="cs-toc-link" href="#step-8">Step 8｜ISO 14067：5 項必須分開描述項目</a><a class="cs-toc-link" href="#step-9">Step 9｜ESCO＋CPPA 互動試算器</a></div>
     </section>
 
-    <!-- 圖 1 -->
-    <section class="cs-diagram-card">
-      <h2 class="cs-diagram-title">🗺️ 圖 1：PCB 電子廠雙軌盤查與綠電減碳流程圖</h2>
-      <div class="cs-svg-wrap">
-        <svg viewBox="0 0 920 210" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <marker id="arr_pcb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-              <path d="M0 1 L10 5 L0 9 z" fill="#0f766e"/>
-            </marker>
-          </defs>
-          <rect x="15" y="28" width="165" height="145" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
-          <text x="97" y="55" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="700">Step 1｜單元一</text>
-          <text x="97" y="77" text-anchor="middle" fill="#0369a1" font-size="11.5">股權/租賃邊界</text>
-          <text x="97" y="98" text-anchor="middle" fill="#0369a1" font-size="11">本廠＋資本租賃倉庫</text>
-          <text x="97" y="118" text-anchor="middle" fill="#0369a1" font-size="11">重大間接排放篩選</text>
-          <text x="97" y="146" text-anchor="middle" fill="#0c4a6e" font-size="10.5" font-weight="700">好算/量大/關注高</text>
+    <section class="cs-diagram-card"><h2 class="cs-diagram-title">🗺️ 圖 1：宏光 PCB 廠 Step 0～9 雙軌盤查與 SBTi 減碳流程</h2><div class="cs-svg-wrap"><svg viewBox="0 0 920 235" xmlns="http://www.w3.org/2000/svg"><defs><marker id="m10_12344" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#0f766e"/></marker></defs><rect x="18" y="18" width="158" height="84" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="97" y="44" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 0｜啟動</text><text x="97" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">IFRS S2 治理與小組</text><text x="97" y="84" text-anchor="middle" fill="#475569" font-size="10.2">成立</text><line x1="176" y1="60" x2="196" y2="60" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="198" y="18" width="158" height="84" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/><text x="277" y="44" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 1｜單元一</text><text x="277" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">資本/營運租賃邊界判定</text><line x1="356" y1="60" x2="376" y2="60" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="378" y="18" width="158" height="84" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="457" y="44" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 2｜單元一</text><text x="457" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">三大準則篩選重大間接排放</text><line x1="536" y1="60" x2="556" y2="60" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="558" y="18" width="158" height="84" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="637" y="44" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 3｜單元二</text><text x="637" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">蒐集電錶/T-REC/空運</text><text x="637" y="84" text-anchor="middle" fill="#475569" font-size="10.2">提單</text><line x1="716" y1="60" x2="736" y2="60" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="738" y="18" width="158" height="84" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="817" y="44" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 4｜單元二</text><text x="817" y="66" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">雙軌係數與 SF₆ GWP</text><text x="817" y="84" text-anchor="middle" fill="#475569" font-size="10.2"> 確認</text><line x1="817" y1="102" x2="817" y2="134" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="738" y="136" width="158" height="84" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="817" y="162" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 5｜單元二</text><text x="817" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">雙軌電力/SF₆/COD </text><text x="817" y="202" text-anchor="middle" fill="#475569" font-size="10.2">手算</text><line x1="738" y1="178" x2="718" y2="178" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="558" y="136" width="158" height="84" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/><text x="637" y="162" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 6｜單元三</text><text x="637" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">不確定性與 0.5%/5%</text><text x="637" y="202" text-anchor="middle" fill="#475569" font-size="10.2"> 門檻</text><line x1="558" y1="178" x2="538" y2="178" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="378" y="136" width="158" height="84" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="457" y="162" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 7｜單元三</text><text x="457" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">T-REC 註銷查證與 6</text><text x="457" y="202" text-anchor="middle" fill="#475569" font-size="10.2"> 大缺失</text><line x1="378" y1="178" x2="358" y2="178" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="198" y="136" width="158" height="84" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="277" y="162" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 8｜單元四</text><text x="277" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">ISO 14067 飛機運</text><text x="277" y="202" text-anchor="middle" fill="#475569" font-size="10.2">輸單獨揭露</text><line x1="198" y1="178" x2="178" y2="178" stroke="#0f766e" stroke-width="2" marker-end="url(#m10_12344)"/><rect x="18" y="136" width="158" height="84" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="97" y="162" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 9｜單元五</text><text x="97" y="184" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">ESCO＋CPPA 互動試</text><text x="97" y="202" text-anchor="middle" fill="#475569" font-size="10.2">算器</text></svg></div></section>
 
-          <line x1="180" y1="100" x2="203" y2="100" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr_pcb)"/>
-
-          <rect x="205" y="28" width="165" height="145" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
-          <text x="287" y="55" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Step 2｜單元二</text>
-          <text x="287" y="77" text-anchor="middle" fill="#047857" font-size="11.5">電力雙軌與逸散</text>
-          <text x="287" y="98" text-anchor="middle" fill="#047857" font-size="11">地點別 vs 市場別</text>
-          <text x="287" y="118" text-anchor="middle" fill="#047857" font-size="11">SF₆ / R-410A / COD</text>
-          <text x="287" y="146" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">類別 3 空運 vs 海運</text>
-
-          <line x1="370" y1="100" x2="393" y2="100" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr_pcb)"/>
-
-          <rect x="395" y="28" width="165" height="145" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
-          <text x="477" y="55" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Step 3｜單元三</text>
-          <text x="477" y="77" text-anchor="middle" fill="#5b21b6" font-size="11.5">抽樣查證與程序書</text>
-          <text x="477" y="98" text-anchor="middle" fill="#5b21b6" font-size="11">T-REC 憑證註銷查核</text>
-          <text x="477" y="118" text-anchor="middle" fill="#5b21b6" font-size="11">跨部門水平比對</text>
-          <text x="477" y="146" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">ISO 14064-1 7章報告</text>
-
-          <line x1="560" y1="100" x2="583" y2="100" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr_pcb)"/>
-
-          <rect x="585" y="28" width="160" height="145" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
-          <text x="665" y="55" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">Step 4｜單元四</text>
-          <text x="665" y="77" text-anchor="middle" fill="#92400e" font-size="11.5">BOM 與係數挑選</text>
-          <text x="665" y="98" text-anchor="middle" fill="#92400e" font-size="11">CCL 銅箔基板熱點</text>
-          <text x="665" y="118" text-anchor="middle" fill="#92400e" font-size="11">空運排放須單獨揭露</text>
-          <text x="665" y="146" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="700">DQR ≤ 1.7 高品質</text>
-
-          <line x1="745" y1="100" x2="768" y2="100" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr_pcb)"/>
-
-          <rect x="770" y="28" width="135" height="145" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
-          <text x="837" y="55" text-anchor="middle" fill="#881337" font-size="13" font-weight="700">Step 5｜單元五</text>
-          <text x="837" y="77" text-anchor="middle" fill="#be123c" font-size="11.5">ESCO 與綠電路徑</text>
-          <text x="837" y="98" text-anchor="middle" fill="#be123c" font-size="11">冰水機變頻升級</text>
-          <text x="837" y="118" text-anchor="middle" fill="#be123c" font-size="11">SBTi 1.5°C 目標</text>
-          <text x="837" y="146" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="700">海運取代急件空運</text>
-        </svg>
-      </div>
-    </section>
-
-    <!-- 圖 2 + 圖 3 -->
     <section class="cs-svg-grid">
-      <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">⚡ 圖 2：地點別 vs 市場別電力碳排比較</h2>
-        <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg">
-            <text x="16" y="34" fill="#334155" font-size="12" font-weight="700">地點別 Location-based（3,000 萬 kWh × 0.494）</text>
-            <rect x="16" y="42" width="320" height="28" rx="6" fill="#e2e8f0"/>
-            <rect x="16" y="42" width="320" height="28" rx="6" fill="#e11d48"/>
-            <text x="344" y="61" fill="#881337" font-size="12" font-weight="700">14,820 t</text>
-
-            <text x="16" y="100" fill="#334155" font-size="12" font-weight="700">市場別 Market-based（20% CPPA 綠電計 0）</text>
-            <rect x="16" y="108" width="320" height="28" rx="6" fill="#e2e8f0"/>
-            <rect x="16" y="108" width="256" height="28" rx="6" fill="#0284c7"/>
-            <text x="344" y="127" fill="#0c4a6e" font-size="12" font-weight="700">11,856 t</text>
-
-            <text x="16" y="166" fill="#334155" font-size="12" font-weight="700">目標 2030：ESCO 12% + 綠電 50%</text>
-            <rect x="16" y="174" width="320" height="22" rx="6" fill="#e2e8f0"/>
-            <rect x="16" y="174" width="141" height="22" rx="6" fill="#059669"/>
-            <text x="344" y="190" fill="#065f46" font-size="12" font-weight="700">6,521 t</text>
-          </svg>
-        </div>
-      </div>
-
-      <div class="cs-diagram-card">
-        <h2 class="cs-diagram-title">✈️ 圖 3：空運 vs 海運碳排強度差距示意</h2>
-        <div class="cs-svg-wrap compact">
-          <svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg">
-            <text x="16" y="42" fill="#334155" font-size="12" font-weight="700">急件國際空運（約 0.50–0.80 kgCO₂e / tKM）</text>
-            <rect x="16" y="50" width="320" height="30" rx="6" fill="#e2e8f0"/>
-            <rect x="16" y="50" width="315" height="30" rx="6" fill="#e11d48"/>
-            <text x="344" y="70" fill="#881337" font-size="12" font-weight="700">~40× 倍</text>
-
-            <text x="16" y="122" fill="#334155" font-size="12" font-weight="700">國際貨櫃海運（約 0.015 kgCO₂e / tKM）</text>
-            <rect x="16" y="130" width="320" height="30" rx="6" fill="#e2e8f0"/>
-            <rect x="16" y="130" width="10" height="30" rx="6" fill="#059669"/>
-            <text x="344" y="150" fill="#065f46" font-size="12" font-weight="700">1× 基準</text>
-          </svg>
-        </div>
-      </div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">⚡ 圖 2：地點別 vs 市場別電力碳排（tCO₂e）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 178" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">地點別（3,000 萬 kWh × 0.494）</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="268" height="18" rx="4" fill="#e11d48"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">14,820 t</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">市場別（含 20% CPPA 綠電）</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="214" height="18" rx="4" fill="#0284c7"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">11,856 t</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">2030 目標（ESCO 12%＋綠電 50%）</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="118" height="18" rx="4" fill="#059669"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">6,521 t</text></svg></div></div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">✈️ 圖 3：國際空運 vs 貨櫃海運碳排強度倍數</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 134" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">急件國際空運（0.5–0.8 kg/tKM）</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="267" height="18" rx="4" fill="#e11d48"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">~40× 倍</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">國際貨櫃海運（~0.015 kg/tKM）</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="8" height="18" rx="4" fill="#059669"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">1× 基準</text></svg></div></div>
     </section>
 
-    <article class="cs-step-card">
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">💻 圖 4：PCB 廠租賃邊界與製程流向圖</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg"><rect x="135" y="20" width="190" height="175" rx="12" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="6,4"/><text x="230" y="39" text-anchor="middle" fill="#0f766e" font-size="11" font-weight="800">本廠＋資本租賃倉庫</text><rect x="152" y="54" width="156" height="122" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="1.6"/><text x="230" y="108" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="800">宏光 PCB 廠</text><text x="230" y="128" text-anchor="middle" fill="#64748b" font-size="10">質量／能量平衡核心區</text><rect x="10" y="40" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="58" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">CCL 銅箔基板</text><line x1="118" y1="54" x2="150" y2="54" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="78" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="96" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">台電＋CPPA綠電</text><line x1="118" y1="92" x2="150" y2="92" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="116" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="134" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">冰水冷媒/SF₆</text><line x1="118" y1="130" x2="150" y2="130" stroke="#0284c7" stroke-width="1.6"/><rect x="10" y="154" width="108" height="28" rx="6" fill="#eff6ff" stroke="#0284c7" stroke-width="1.4"/><text x="64" y="172" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">製程用水/藥液</text><line x1="118" y1="168" x2="150" y2="168" stroke="#0284c7" stroke-width="1.6"/><rect x="342" y="40" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="58" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">多層 PCB 板</text><line x1="308" y1="54" x2="340" y2="54" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="78" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="96" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">廢液委外焚化</text><line x1="308" y1="92" x2="340" y2="92" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="116" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="134" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">厭氧廢水 CH₄</text><line x1="308" y1="130" x2="340" y2="130" stroke="#e11d48" stroke-width="1.6"/><rect x="342" y="154" width="108" height="28" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/><text x="396" y="172" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">空運/海運出口</text><line x1="308" y1="168" x2="340" y2="168" stroke="#e11d48" stroke-width="1.6"/></svg></div></div>
+      <div class="cs-diagram-card"><h2 class="cs-diagram-title">🔍 圖 5：T-REC 綠電憑證與雙軌查證路徑</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg"><text x="18" y="24" fill="#4c1d95" font-size="11.5" font-weight="800">↕ 垂直查證路徑（源頭追溯）</text><rect x="18" y="34" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="54" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">IFRS S2 雙軌揭露報告</text><line x1="120" y1="66" x2="120" y2="78" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="78" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="98" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">地點別/市場別清冊</text><line x1="120" y1="110" x2="120" y2="122" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="122" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="142" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">CPPA 轉供帳單</text><line x1="120" y1="154" x2="120" y2="166" stroke="#7c3aed" stroke-width="1.8"/><rect x="18" y="166" width="205" height="32" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/><text x="120" y="186" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">T-REC 憑證註銷證明</text><text x="242" y="24" fill="#065f46" font-size="11.5" font-weight="800">↔ 水平查證（跨部門比對）</text><rect x="242" y="34" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="54" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">綠電總量 ↔ 憑證張數(1張=1000度)</text><rect x="242" y="78" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="98" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">斷路器銘牌 ↔ SF₆ 維修單</text><rect x="242" y="122" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="142" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">急件空運提單 ↔ 里程重量</text><rect x="242" y="166" width="200" height="32" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/><text x="342" y="186" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="700">廢水 COD ↔ 處理廠紀錄</text></svg></div></div>
+    </section>
+
+    <div class="cs-diagram-card"><h2 class="cs-diagram-title">📉 圖 6：PCB 廠邁向 SBTi 減碳路徑圖（tCO₂e）</h2><div class="cs-svg-wrap compact"><svg viewBox="0 0 460 222" xmlns="http://www.w3.org/2000/svg"><text x="14" y="30" fill="#334155" font-size="11.5" font-weight="700">2024 地點別基準</text><rect x="14" y="36" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="36" width="268" height="18" rx="4" fill="#64748b"/><text x="302" y="49" fill="#0f172a" font-size="11.5" font-weight="700">14,820 t (100%)</text><text x="14" y="74" fill="#334155" font-size="11.5" font-weight="700">2026：導入 20% CPPA</text><rect x="14" y="80" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="80" width="214" height="18" rx="4" fill="#0284c7"/><text x="302" y="93" fill="#0f172a" font-size="11.5" font-weight="700">11,856 t (-20%)</text><text x="14" y="118" fill="#334155" font-size="11.5" font-weight="700">2028：＋ESCO 冰水機 12%</text><rect x="14" y="124" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="124" width="188" height="18" rx="4" fill="#d97706"/><text x="302" y="137" fill="#0f172a" font-size="11.5" font-weight="700">10,433 t (-30%)</text><text x="14" y="162" fill="#334155" font-size="11.5" font-weight="700">2030：＋綠電達 50%</text><rect x="14" y="168" width="280" height="18" rx="4" fill="#e2e8f0"/><rect x="14" y="168" width="118" height="18" rx="4" fill="#059669"/><text x="302" y="181" fill="#0f172a" font-size="11.5" font-weight="700">6,521 t (-56%)</text></svg></div></div>
+
+    
+    <article class="cs-step-card " id="step-0">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 1：組織邊界（租賃資產判斷）與重大間接排放篩選</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 對應：單元一 GHG Day 1（P.80–120）</a>
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 0</span>IFRS S2 治理架構與跨部門啟動</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.40–70）</a>
       </div>
-      <p>宏光 PCB 廠除了自有桃園一廠，另有一個向物流商承租的倉庫。依資本租賃與營運租賃準則判定控制權歸屬；並對類別 3–6 間接排放依「<strong>好運算、排放量大、利害關係人關注度高</strong>」篩選出 3 大重大項目：<strong>CCL 銅箔基板（類別 4）、急件空運出口（類別 3）、廢液焚化委外處理（類別 4）</strong>。</p>
+      <p>董事會核定氣候治理小組，確保永續揭露與財務報表維持「<strong>同一報導期間、同一報導個體邊界</strong>」。</p><ul class="cs-checklist"><label class="cs-check-item"><input type="checkbox" id="pcb_s0_0"><span>已對應金管會 IFRS S1/S2 導入時程</span></label><label class="cs-check-item"><input type="checkbox" id="pcb_s0_1"><span>已盤點客戶 SBTi / RE100 問卷要求</span></label><label class="cs-check-item"><input type="checkbox" id="pcb_s0_2"><span>已建立集團多維度邊界主檔</span></label></ul>
+    </article>
+    <article class="cs-step-card u2" id="step-1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 1</span>資本租賃 vs 營運租賃邊界判定</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.80–120）</a>
+      </div>
+      <p>承租的物流倉庫若具實質控制權與設備維護義務（資本租賃），應計入類別 1/2；若僅短期倉儲外包（營運租賃），則歸為類別 4 上游租賃資產。</p>
+    </article>
+    <article class="cs-step-card u3" id="step-2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 2</span>重大間接排放篩選（三大準則）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1（P.80–84）</a>
+      </div>
+      <div class="cs-table-wrap"><table class="cs-table"><thead><tr><th>間接項目</th><th>類別</th><th>好運算</th><th>排放量大</th><th>關注度高</th><th>結論</th></tr></thead><tbody><tr><td>CCL 銅箔基板採購</td><td>類別 4</td><td>高</td><td>極高</td><td>極高</td><td><strong>納入重大</strong></td></tr><tr><td>急件空運出口</td><td>類別 3</td><td>高</td><td>高</td><td>極高</td><td><strong>納入重大</strong></td></tr><tr><td>廢液委外焚化</td><td>類別 4</td><td>高</td><td>中</td><td>高</td><td><strong>納入重大</strong></td></tr><tr><td>員工差旅住宿</td><td>類別 3</td><td>中</td><td>低</td><td>低</td><td>暫緩納入</td></tr></tbody></table></div>
+    </article>
+    <article class="cs-step-card u4" id="step-3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 3</span>雙軌電力與憑證單據蒐集</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.35–36）</a>
+      </div>
+      <ul class="cs-checklist"><label class="cs-check-item"><input type="checkbox" id="pcb_s3_0"><span>蒐集台電一般電費單（3,000 萬 kWh）</span></label><label class="cs-check-item"><input type="checkbox" id="pcb_s3_1"><span>蒐集 CPPA 綠電轉供合約與月報表（600 萬 kWh）</span></label><label class="cs-check-item"><input type="checkbox" id="pcb_s3_2"><span>確認 T-REC 平台完成移轉與宣告註銷</span></label><label class="cs-check-item"><input type="checkbox" id="pcb_s3_3"><span>保留變電站高壓斷路器 SF₆ 檢修紀錄</span></label></ul>
+    </article>
+    <article class="cs-step-card u5" id="step-4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 4</span>SF₆、R-410A 與厭氧廢水係數確認</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.12–34）</a>
+      </div>
+      <p>高 GWP 氣體必須明確區分 AR4/AR5/AR6；廢水處理若為「好氧處理」無直接 CH₄ 排放，唯有「厭氧處理」須依 COD 計算甲烷逸散。</p>
+    </article>
+    <article class="cs-step-card " id="step-5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 5</span>逐步手算（雙軌電力 / SF₆ / COD）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2（P.33–53）</a>
+      </div>
+      <div class="cs-formula-box"><div class="eq">① 地點別：30,000,000 × 0.494 ÷ 1,000 ＝ 14,820 tCO₂e</div><div class="eq">② 市場別：(30,000,000 − 6,000,000) × 0.494 ÷ 1,000 ＝ 11,856 tCO₂e</div><div class="eq">③ SF₆ 逸散：1 kg × 24,300 (AR6) ＝ 24.3 tCO₂e</div><div class="eq">④ 厭氧廢水 CH₄：Σ((P × W × COD) − S) × (Bo × MCFj) − Ri</div></div>
+    </article>
+    <article class="cs-step-card u2" id="step-6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 6</span>不確定性與 0.5% / 3% / 5% 門檻</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3（P.10–11）</a>
+      </div>
+      <p>僅看電力地點別 14,820 tCO₂e，0.5% 排除門檻約 74 t；1 kg SF₆ 雖只有 24.3 t，但若大型變電站漏氣 4 kg 即達 97.2 t，立刻突破門檻！</p>
+    </article>
+    <article class="cs-step-card u3" id="step-7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 7</span>內部查證模擬與 6 大常見缺失</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3（P.17–75）</a>
+      </div>
+      <div class="cs-mistake-grid"><div class="cs-mistake-card"><strong>❌ 只揭露市場別不揭露地點別</strong><div class="fix">✅ 必須<strong>雙軌同時揭露</strong>才符合 ISO 14064-1。</div></div><div class="cs-mistake-card"><strong>❌ T-REC 憑證尚未註銷就扣抵</strong><div class="fix">✅ 須保留國家再生能源憑證中心註銷證明。</div></div><div class="cs-mistake-card"><strong>❌ 同一張憑證被母子公司重複算</strong><div class="fix">✅ 應建立憑證序號唯一性控管表。</div></div><div class="cs-mistake-card"><strong>❌ 急件空運與海運混用同一係數</strong><div class="fix">✅ 空運碳排約為海運 40 倍，須分開計算。</div></div><div class="cs-mistake-card"><strong>❌ 漏列變電站 SF₆ 銘牌充填量</strong><div class="fix">✅ 應每季點檢壓力錶並留存檢修工單。</div></div><div class="cs-mistake-card"><strong>❌ 厭氧廢水未扣除沼氣回收 Ri</strong><div class="fix">✅ 有火炬/發電回收者應核實扣除。</div></div></div>
+    </article>
+    <article class="cs-step-card u4" id="step-8">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>ISO 14067：5 項必須分開描述項目</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 單元四 CFP Day 1（P.233–237）</a>
+      </div>
+      <p>依 ISO 14067 第 7.3 條，產品碳足跡研究報告必須將以下 5 項<strong>分開描述</strong>：① 各主要生命週期階段排放與移除、② 化石淨排放／移除、③ 生物淨排放／移除、④ dLUC 土地利用變化排放、⑤ <strong>飛機運輸排放</strong>。</p>
+    </article>
+    <article class="cs-step-card u5" id="step-9">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 9</span>ESCO＋CPPA 互動試算器</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 單元五 CFP Day 2（P.28–41）</a>
+      </div>
+      <div class="cs-box green"><h4>🧮 即時試算：調整綠電採購比例與冰水機節能率</h4><div class="cs-calc-grid"><div class="cs-calc-field"><label for="pcb-kwh">年總用電（萬 kWh）</label><input type="number" id="pcb-kwh" value="3000" min="100" step="100"></div><div class="cs-calc-field"><label for="pcb-re">CPPA / T-REC 綠電（%）</label><input type="number" id="pcb-re" value="20" min="0" max="100" step="5"></div><div class="cs-calc-field"><label for="pcb-esco">ESCO 冰水機節能（%）</label><input type="number" id="pcb-esco" value="12" min="0" max="40" step="2"></div></div><div class="cs-calc-result" id="pcb-result">計算中...</div></div>
     </article>
 
-    <article class="cs-step-card u2">
+    <section class="cs-step-card u5">
       <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 2：逐步手算——雙軌電力、SF₆ 與厭氧廢水 COD</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 對應：單元二 GHG Day 2（P.33–53）</a>
+        <h2 class="cs-step-title">🎯 關聯歷屆考古題全對應（12 題，點擊直達刷題）</h2>
+        <a class="cs-ch-tag" href="index.html">返回題庫總覽</a>
       </div>
-      <div class="cs-grid-2">
-        <div class="cs-box blue">
-          <h4>⚡ 外購電力雙軌揭露計算</h4>
-          <ol class="cs-walk-list">
-            <li><strong>地點別</strong>：<code>30,000,000 kWh × 0.494 ÷ 1,000 ＝ 14,820 tCO₂e</code>。</li>
-            <li><strong>市場別</strong>：扣除 CPPA 直供綠電 600 萬 kWh 後，<code>24,000,000 × 0.494 ÷ 1,000 ＝ 11,856 tCO₂e</code>（節省 2,964 tCO₂e）。</li>
-          </ol>
-        </div>
-        <div class="cs-box purple">
-          <h4>⚗️ SF₆ 斷路器與厭氧廢水處理</h4>
-          <ol class="cs-walk-list">
-            <li><strong>SF₆ 逸散</strong>：高壓斷路器補充 1 kg，<code>1 × 24,300 (AR6 GWP) ＝ 24,300 kgCO₂e ＝ 24.3 tCO₂e</code>。</li>
-            <li><strong>厭氧廢水 CH₄</strong>：<code>Σ((P × W × COD) − S) × (Bo × MCFj) − Ri</code>，若有沼氣回收燃燒須扣除 <code>Ri</code>。</li>
-          </ol>
-        </div>
-      </div>
-    </article>
-
-    <article class="cs-step-card u3">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 3：內部查證技巧——綠電憑證與抽樣查核缺失</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 對應：單元三 GHG Day 3（P.17–75）</a>
-      </div>
-      <div class="cs-mistake-grid">
-        <div class="cs-mistake-card">
-          <strong>❌ 缺失 1：買了綠電卻只揭露市場別數字</strong>
-          <div class="fix">✅ 修正：GHG Protocol 與 ISO 14064-1 要求<strong>同時揭露</strong>地點別與市場別，不可只秀好看的市場別數字。</div>
-        </div>
-        <div class="cs-mistake-card">
-          <strong>❌ 缺失 2：憑證尚未移轉註銷就先扣抵</strong>
-          <div class="fix">✅ 修正：必須查驗 T-REC 平台「宣告使用註銷證明」，確保沒有被母公司或供應鏈重複宣告。</div>
-        </div>
-        <div class="cs-mistake-card">
-          <strong>❌ 缺失 3：忽略變電站 SF₆ 設備銘牌檢查</strong>
-          <div class="fix">✅ 修正：SF₆ 屬極高 GWP 氣體，即便充填量僅 1 kg 也可能跨越 0.5% 排除門檻，應建立設備清冊與檢修紀錄。</div>
-        </div>
-      </div>
-    </article>
-
-    <article class="cs-step-card u4">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 4：ISO 14067 規定「5 項必須分開描述」與 DQR 評分</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">📘 對應：單元四 CFP Day 1（P.233–237）</a>
-      </div>
-      <p>ISO 14067 第 7.3 條規定研究報告中有 <strong>5 項必須分開描述項目</strong>：各主要生命週期階段排放與移除、化石淨排放／移除、生物淨排放／移除、dLUC 排放、<strong>飛機運輸排放</strong>。因此急件空運絕不能混在一般陸運數字內！</p>
-    </article>
-
-    <article class="cs-step-card u5">
-      <div class="cs-step-head">
-        <h2 class="cs-step-title">Step 5：減碳路線圖與 CPPA / ESCO 互動試算器</h2>
-        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 對應：單元五 CFP Day 2（P.28–41）</a>
-      </div>
-      <div class="cs-box green">
-        <h4>🧮 即時試算：調整綠電採購比例與冰水機節能率</h4>
-        <div class="cs-calc-grid">
-          <div class="cs-calc-field">
-            <label for="pcb-kwh">年總用電（萬 kWh）</label>
-            <input type="number" id="pcb-kwh" value="3000" min="100" step="100">
-          </div>
-          <div class="cs-calc-field">
-            <label for="pcb-re">CPPA / T-REC 綠電比例（%）</label>
-            <input type="number" id="pcb-re" value="20" min="0" max="100" step="5">
-          </div>
-          <div class="cs-calc-field">
-            <label for="pcb-esco">ESCO 冰水機節能率（%）</label>
-            <input type="number" id="pcb-esco" value="12" min="0" max="40" step="2">
-          </div>
-        </div>
-        <div class="cs-calc-result" id="pcb-result">計算中...</div>
-      </div>
-
-      <h3 style="margin: 18px 0 6px; font-size: 0.98rem;">🎯 關聯歷屆考古題練習（8 題完整對應，點擊直達刷題）</h3>
-      <div class="cs-exam-links">
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=6" target="_blank">115-1 中級二 Q6｜IFRS S1/S2 氣候揭露 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=20" target="_blank">115-1 中級二 Q20｜SBTi 科學基礎減量目標 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=28" target="_blank">115-2 中級二 Q28｜Scope 3 供應鏈氣候風險 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=45" target="_blank">115-2 中級二 Q45｜SBTi 1.5°C 目標與 Scope 3 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=47" target="_blank">115-2 中級二 Q47｜SBTi 減碳商業轉型評估 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=5" target="_blank">115-3 初級二 Q5｜類別 2–6 重大間接排放判定 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=25" target="_blank">115-1 中級二 Q25｜GHG Protocol 係數優先序 ↗</a>
-        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=14" target="_blank">115-1 中級一 Q14｜智慧電網需量反應 DR ↗</a>
-      </div>
-    </article>
+      <div class="cs-exam-links"><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=6" target="_blank">115-1 中級二 Q6｜IFRS S1/S2 氣候揭露 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=20" target="_blank">115-1 中級二 Q20｜SBTi 科學基礎減量目標 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=28" target="_blank">115-2 中級二 Q28｜Scope 3 供應鏈氣候風險 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=45" target="_blank">115-2 中級二 Q45｜SBTi 1.5°C 與 Scope 3 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=47" target="_blank">115-2 中級二 Q47｜SBTi 減碳商業轉型 ↗</a><a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=5" target="_blank">115-3 初級二 Q5｜類別 2–6 重大間接判定 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=25" target="_blank">115-1 中級二 Q25｜GHG Protocol 係數優先序 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=14" target="_blank">115-1 中級一 Q14｜智慧電網需量反應 DR ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=11" target="_blank">115-2 中級二 Q11｜金管會 2026 IFRS 適用 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=5" target="_blank">115-1 中級二 Q5｜永續財務資訊可比較性 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=30" target="_blank">115-1 中級二 Q30｜SBTi 制定流程與基準年 ↗</a><a class="cs-exam-pill" href="index.html?subj=middle_115_2_2&q=48" target="_blank">115-2 中級二 Q48｜SBTi v1.3 近程目標標準 ↗</a></div>
+    </section>
 
     <footer class="cs-footer">
-      <span><a href="case_ind_steel.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">← 上一個實例：H型鋼廠</a></span>
-      <span><a href="case_mecha_s1.html" style="color: var(--primary); font-weight: 700; text-decoration: none;">下一個實例：丙級1 第一站分揀 →</a></span>
+      <span><a href="case_ind_steel.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一個實例：H型鋼廠</a></span>
+      <span><a href="case_mecha_s1.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一個實例：丙級1 第一站分揀 →</a></span>
     </footer>
   </main>
 
   <script src="case_study.js"></script>
-  <script>
-    window.initCaseCalc = function () {
-      var kwhEl = document.getElementById("pcb-kwh");
-      var reEl = document.getElementById("pcb-re");
-      var escoEl = document.getElementById("pcb-esco");
-      var outEl = document.getElementById("pcb-result");
-      function calc() {
-        var totalKwh = Math.max(0, Number(kwhEl.value) || 0) * 10000;
-        var rePct = Math.min(100, Math.max(0, Number(reEl.value) || 0)) / 100;
-        var escoPct = Math.min(100, Math.max(0, Number(escoEl.value) || 0)) / 100;
-        var afterEsco = totalKwh * (1 - escoPct);
-        var locEm = afterEsco * 0.494 / 1000;
-        var mktEm = afterEsco * (1 - rePct) * 0.494 / 1000;
-        var baseEm = totalKwh * 0.494 / 1000;
-        outEl.innerHTML =
-          "<span>📍 地點別：" + locEm.toFixed(0) + " tCO₂e</span>" +
-          "<span>🏷️ 市場別：" + mktEm.toFixed(0) + " tCO₂e</span>" +
-          "<span style='color:var(--primary)'>📉 較基準減量：" + ((baseEm - mktEm) / Math.max(1, baseEm) * 100).toFixed(1) + "%</span>";
-      }
-      [kwhEl, reEl, escoEl].forEach(function (el) { el.addEventListener("input", calc); });
-      calc();
-    };
-  </script>
+  <script>window.initCaseCalc=function(){var k=document.getElementById("pcb-kwh"),r=document.getElementById("pcb-re"),e=document.getElementById("pcb-esco"),o=document.getElementById("pcb-result");function f(){var tk=Math.max(0,+k.value||0)*10000,rp=Math.min(100,Math.max(0,+r.value||0))/100,ep=Math.min(100,Math.max(0,+e.value||0))/100,af=tk*(1-ep),loc=af*0.494/1000,mkt=af*(1-rp)*0.494/1000,base=tk*0.494/1000;o.innerHTML="<span>📍 地點別："+loc.toFixed(0)+" tCO₂e</span><span>🏷️ 市場別："+mkt.toFixed(0)+" tCO₂e</span><span style='color:var(--primary)'>📉 較基準減量："+((base-mkt)/Math.max(1,base)*100).toFixed(1)+"%</span>";}[k,r,e].forEach(function(el){el.addEventListener("input",f);});f();};</script>
 </body>
 </html>
