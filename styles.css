@@ -1885,17 +1885,28 @@ div[style*="border-left: 4px solid #8e44ad"] ul li::before {
     }
 
     header {
+        position: static !important;
         flex-direction: column !important;
         align-items: stretch !important;
         gap: 0.65rem !important;
         padding: 0.75rem 0.9rem !important;
         height: auto !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
     }
 
     .logo-section {
         width: 100% !important;
+        max-width: 100% !important;
         min-width: 0 !important;
         align-items: center !important;
+        flex: none !important;
+    }
+
+    .logo-text {
+        flex: 1 !important;
+        min-width: 0 !important;
     }
 
     header .logo-text h1 {
