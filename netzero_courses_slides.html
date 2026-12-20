@@ -1298,7 +1298,7 @@
     <!-- Mode Switch -->
     <div class="tab-container">
       <button class="tab-btn" id="tab-overview" onclick="switchMode('overview')">簡報大綱 (Overview)</button>
-      <button class="tab-btn active" id="tab-detailed" onclick="switchMode('detailed')">詳細說明 (25 Slides)</button>
+      <button class="tab-btn active" id="tab-detailed" onclick="switchMode('detailed')">詳細說明 (1,404 Slides)</button>
     </div>
 
     <div class="header-controls">
@@ -1413,6 +1413,10 @@
     document.addEventListener("DOMContentLoaded", () => {
       initTheme();
       populateChapterSelect();
+      const tabDetailedBtn = document.getElementById("tab-detailed");
+      if (tabDetailedBtn) tabDetailedBtn.textContent = `詳細說明 (${detailedSlides.length.toLocaleString("zh-TW")} Slides)`;
+      const tabOverviewBtn = document.getElementById("tab-overview");
+      if (tabOverviewBtn) tabOverviewBtn.textContent = `簡報大綱 (${overviewSlides.length} Slides)`;
 
       const params = new URLSearchParams(window.location.search);
       let chParam = params.get("ch");
