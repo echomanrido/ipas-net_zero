@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISO 14067:2018 全條文圖解指南｜貫通實例教學</title>
+  <link rel="stylesheet" href="case_study.css">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">ISO</span><span>ISO 條文圖解</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link active" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="case_ind_steel.html">🏗️ H型鋼廠</a>
+        <a class="cs-nav-link" href="case_ind_pcb.html">💻 PCB電子廠</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero industry">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">📗 ISO 14067:2018（CNS 14067:2019）</span>
+        <span class="cs-hero-badge">第 1～7 章（含 6.1–6.6 與 7.1–7.3）全條文</span>
+        <span class="cs-hero-badge">單一範例重頭到尾貫通</span>
+      </div>
+      <h1>ISO 14067:2018 產品碳足跡（CFP）：全條文圖解指南</h1>
+      <p>以單一貫通範例 <strong>「1 支 6061 鋁合金自行車車架（重 1.8 kg，採 B2C 搖籃到墳墓邊界）」</strong>，逐條拆解 ISO 14067 第 1 章～第 7 章每一條文，包含 PCR、功能/宣告單位、分配優先序、dLUC/iLUC、DQR 數據品質矩陣、關鍵性審查與 5 項必須分開描述項目！</p>
+    </section>
+
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">貫通範例 CFP 總值</div><div class="cs-kpi-value">21.4 kgCO₂e</div><div class="cs-kpi-note">每支 1.8 kg 6061 鋁車架</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">環境衝擊類別數</div><div class="cs-kpi-value">僅 1 項</div><div class="cs-kpi-note">氣候變遷（kgCO₂e, 100yr GWP）</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">查證覆蓋門檻（台灣）</div><div class="cs-kpi-value">前 75%</div><div class="cs-kpi-note">合理保證等級取樣累積排放量</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">最高鐵律紅線</div><div class="cs-kpi-value">禁止抵換</div><div class="cs-kpi-note">不得以碳權將產品 CFP 扣減為零</div></div>
+    </section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 ISO 14067:2018 全條文導覽（點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>條文學習進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#s1">第 1–3 章｜範圍/標準/定義</a>
+        <a class="cs-toc-link" href="#s4">第 4–5 章｜原則與方法</a>
+        <a class="cs-toc-link" href="#s61">6.1–6.2｜通則與 CFP-PCR</a>
+        <a class="cs-toc-link" href="#s63">6.3｜目的範疇/單位/邊界</a>
+        <a class="cs-toc-link" href="#s64">6.4｜盤查/分配/特定排放</a>
+        <a class="cs-toc-link" href="#s65">6.5–6.6｜衝擊評估與闡釋</a>
+        <a class="cs-toc-link" href="#s7">7.1–7.3｜研究報告 5 分項</a>
+      </div>
+    </section>
+
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🗺️ 圖 1：1 支鋁合金車架 5 階段生命週期邊界</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 210" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="34" width="80" height="80" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="50" y="64" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">1.原料</text>
+            <text x="50" y="84" text-anchor="middle" fill="#be123c" font-size="10">鋁錠/烤漆</text>
+            <text x="50" y="102" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">15.2 kg</text>
+
+            <rect x="100" y="34" width="80" height="80" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="140" y="64" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">2.製造</text>
+            <text x="140" y="84" text-anchor="middle" fill="#0369a1" font-size="10">焊接/熱處理</text>
+            <text x="140" y="102" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="700">4.3 kg</text>
+
+            <rect x="190" y="34" width="80" height="80" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="230" y="64" text-anchor="middle" fill="#78350f" font-size="11" font-weight="800">3.配送</text>
+            <text x="230" y="84" text-anchor="middle" fill="#92400e" font-size="10">紙箱/海運</text>
+            <text x="230" y="102" text-anchor="middle" fill="#78350f" font-size="10" font-weight="700">1.2 kg</text>
+
+            <rect x="280" y="34" width="80" height="80" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="320" y="64" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">4.使用</text>
+            <text x="320" y="84" text-anchor="middle" fill="#047857" font-size="10">保養潤滑</text>
+            <text x="320" y="102" text-anchor="middle" fill="#065f46" font-size="10" font-weight="700">0.2 kg</text>
+
+            <rect x="370" y="34" width="80" height="80" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="410" y="64" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="800">5.廢棄</text>
+            <text x="410" y="84" text-anchor="middle" fill="#5b21b6" font-size="10">回收熔煉</text>
+            <text x="410" y="102" text-anchor="middle" fill="#4c1d95" font-size="10" font-weight="700">0.5 kg</text>
+
+            <rect x="10" y="138" width="170" height="36" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+            <text x="95" y="160" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="700">B2B 搖籃至大門 (1+2)</text>
+            <rect x="190" y="138" width="260" height="36" rx="6" fill="#dcfce7" stroke="#059669" stroke-width="1.4"/>
+            <text x="320" y="160" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">B2C 搖籃到墳墓 (1～5 全階段)</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔗 圖 2：ISO 14067 與 LCA / ISO 1406X 關聯圖</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 210" xmlns="http://www.w3.org/2000/svg">
+            <rect x="145" y="75" width="170" height="58" rx="10" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
+            <text x="230" y="100" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">ISO 14067:2018</text>
+            <text x="230" y="119" text-anchor="middle" fill="#e0f2fe" font-size="10.5">產品碳足跡量化與報告</text>
+
+            <rect x="14" y="14" width="130" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="79" y="34" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">ISO 14040/14044</text>
+            <text x="79" y="49" text-anchor="middle" fill="#047857" font-size="9.5">LCA 框架與要求</text>
+
+            <rect x="316" y="14" width="130" height="44" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+            <text x="381" y="34" text-anchor="middle" fill="#78350f" font-size="11" font-weight="800">ISO/TS 14027</text>
+            <text x="381" y="49" text-anchor="middle" fill="#92400e" font-size="9.5">PCR 制定規範</text>
+
+            <rect x="14" y="150" width="130" height="44" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="79" y="170" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="800">ISO 14026</text>
+            <text x="79" y="185" text-anchor="middle" fill="#5b21b6" font-size="9.5">足跡溝通規範</text>
+
+            <rect x="316" y="150" width="130" height="44" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+            <text x="381" y="170" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">ISO 14064-3 / 14071</text>
+            <text x="381" y="185" text-anchor="middle" fill="#be123c" font-size="9.5">查證 / 關鍵性審查</text>
+
+            <line x1="115" y1="58" x2="165" y2="75" stroke="#64748b" stroke-width="1.6"/>
+            <line x1="345" y1="58" x2="295" y2="75" stroke="#64748b" stroke-width="1.6"/>
+            <line x1="115" y1="150" x2="165" y2="133" stroke="#64748b" stroke-width="1.6"/>
+            <line x1="345" y1="150" x2="295" y2="133" stroke="#64748b" stroke-width="1.6"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <article class="cs-step-card" id="s1">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">1–3</span>適用範圍、引用標準與關鍵定義</h2><a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">對應：單元四 P.3–13</a></div>
+      <p>規定<strong>單一產品（實體商品或服務）</strong>碳足跡（CFP）與部分碳足跡（Partial CFP）之量化與報告原則，僅考量「<strong>氣候變遷</strong>」單一環境衝擊類別，並以 <strong>kgCO₂e</strong> 表示。</p>
+      <div class="cs-box green"><strong>🚲 鋁車架範例</strong>：本案計算 1 支 6061 鋁合金車架全生命週期排碳；<strong>不評估</strong>酸化或優養化等其他環境指標，也<strong>禁止</strong>使用碳權抵換降低該車架的 CFP 數值。</div>
+    </article>
+
+    <article class="cs-step-card u2" id="s4">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">4–5</span>原則與方法論（LCA 生命週期觀點）</h2><a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">對應：單元四 P.14–18</a></div>
+      <p>承襲 ISO 14040/14044 的核心原則：<strong>生命週期觀點、相對性與功能單位、反覆法（Iterative）、科學方法優先、相關性、完整性、一致性、連貫性、準確性、透明度與避免重複計算</strong>。</p>
+    </article>
+
+    <article class="cs-step-card u3" id="s61">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">6.1–6.2</span>通則與尋找適用 CFP-PCR</h2><a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">對應：單元四 P.45–84</a></div>
+      <p>進行產品碳足跡量化前，<strong>必須優先查找是否已有適用的 CFP-PCR（產品類別規則）</strong>。若申請台灣碳標籤，須依環境部產品碳足跡資訊網公告 PCR 執行；若無適用 PCR，可依 ISO 14027 程序制定，或於研究報告詳述自行選定之範疇與理由。</p>
+    </article>
+
+    <article class="cs-step-card u4" id="s63">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">6.3</span>研究目的、範疇、功能／宣告單位與數據品質</h2><a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">對應：單元四 P.14–32</a></div>
+      <div class="cs-table-wrap"><table class="cs-table">
+        <thead><tr><th>條文</th><th>規範要求</th><th>6061 鋁車架範例</th></tr></thead>
+        <tbody>
+          <tr><td><strong>6.3.1–6.3.2</strong></td><td>界定目的、目標對象與用途</td><td>申請台灣碳標籤＋回應歐盟品牌客戶減碳要求</td></tr>
+          <tr><td><strong>6.3.3</strong></td><td>功能單位 vs 宣告單位與參考流</td><td>不比較用「宣告單位：1 支 1.8 kg 車架」；與碳纖維車架比較須改用相同「功能單位」</td></tr>
+          <tr><td><strong>6.3.4</strong></td><td>系統邊界與切斷原則（Cut-off）</td><td>B2C 搖籃到墳墓；極微量螺絲防鬆膠低於 1% 可依 PCR 評估切斷</td></tr>
+          <tr><td><strong>6.3.5–6.3.6</strong></td><td>數據品質描述與要求（DQR）</td><td>時間/地理/技術涵蓋面、精密度、完整性、代表性、一致性</td></tr>
+          <tr><td><strong>6.3.7–6.3.8</strong></td><td>使用階段與生命終期情境設定</td><td>使用 10 年定期保養、廢棄後鋁材 85% 進入金屬回收熔煉</td></tr>
+        </tbody>
+      </table></div>
+      <label class="cs-check-item" style="margin-top:8px;"><input type="checkbox" id="i67_s63"><span>能清楚區分「宣告單位（不比較）」與「功能單位（要比較）」</span></label>
+    </article>
+
+    <article class="cs-step-card u5" id="s64">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">6.4</span>生命週期盤查分析、分配原則與特定 GHG 排放</h2><a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">對應：單元四 P.135–198</a></div>
+      <p><strong>6.4.6 分配原則（Allocation）優先順序</strong>：① <strong>細分單元製程避免分配</strong> → ② <strong>系統擴張</strong> → ③ <strong>物理關係分配（重量／數量／面積／體積）</strong> → ④ <strong>其他關係分配（經濟價值）</strong>。<br>
+      <strong>6.4.9 特定排放與移除</strong>：化石碳、生物碳、<strong>直接土地利用變化（dLUC）</strong>、飛機運輸排放、電力處理與碳儲存。</p>
+      <div class="cs-box purple"><strong>🚲 鋁車架範例</strong>：焊接爐同時加工車架與前叉 → 優先依獨立電錶拆分；無法拆分時，改以「<strong>產品重量（kg）</strong>」物理關係分配電力與瓦斯！</div>
+      <label class="cs-check-item" style="margin-top:8px;"><input type="checkbox" id="i67_s64"><span>已熟記分配原則 4 層優先順序（避免 → 擴張 → 物理 → 經濟）</span></label>
+    </article>
+
+    <article class="cs-step-card" id="s65">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">6.5–6.6</span>衝擊評估（GWP）與生命週期闡釋</h2><a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">對應：單元四 P.188–232</a></div>
+      <p><strong>6.5 衝擊評估</strong>：將各溫室氣體乘以 <strong>IPCC 最新 100 年 GWP</strong>，加總得到總 CFP（<code>21.4 kgCO₂e</code>）。<br>
+      <strong>6.6 闡釋</strong>：鑑別排放熱點（鋁錠原料佔 <strong>71%</strong>！）、執行<strong>敏感度分析</strong>（改採 50% 再生鋁錠可降 CFP 約 35%！）、評估不確定性並提出結論與限制。</p>
+    </article>
+
+    <article class="cs-step-card u2" id="s7">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">7.1–7.3</span>研究報告與「5 項必須分開描述項目」</h2><a class="cs-ch-tag" href="netzero_courses_slides.html?ch=5">對應：單元四 P.233–237</a></div>
+      <p>依 7.3 條規定，研究報告必須將下列 <strong>5 項分開描述</strong>，不得混為單一總數：</p>
+      <div class="cs-table-wrap"><table class="cs-table">
+        <thead><tr><th>編號</th><th>必須分開描述項目</th><th>6061 鋁車架範例數值</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>各主要生命週期階段排放與移除</td><td>原料 15.2 / 製造 4.3 / 配送 1.2 / 使用 0.2 / 廢棄 0.5 kg</td></tr>
+          <tr><td>2</td><td>化石淨排放與移除</td><td>20.9 kgCO₂e（含電力、天然氣、鋁冶煉）</td></tr>
+          <tr><td>3</td><td>生物淨排放與移除</td><td>0.5 kgCO₂e（外包裝紙箱生質來源）</td></tr>
+          <tr><td>4</td><td>直接土地利用變化（dLUC）</td><td>0 kgCO₂e（無土地轉用排放）</td></tr>
+          <tr><td>5</td><td>飛機運輸排放</td><td>0 kgCO₂e（本案採海運；若有急件空運須獨立列出！）</td></tr>
+        </tbody>
+      </table></div>
+      <h3 style="margin:18px 0 6px;font-size:0.98rem;">🎯 關聯歷屆考古題練習（點擊直達刷題）</h3>
+      <div class="cs-exam-links">
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=30" target="_blank">115-2 初級二 Q30｜ISO 14067 分配優先序 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=37" target="_blank">115-2 初級二 Q37｜CNS 14027 PCR 必備內容 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=38" target="_blank">115-2 初級二 Q38｜PCR 製造階段系統邊界 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=50" target="_blank">115-2 初級二 Q50｜禁止碳權扣減 CFP ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=29" target="_blank">115-3 初級二 Q29｜ISO 14067 CFP-PCR 規範 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=35" target="_blank">115-3 初級二 Q35｜公開對外比較關鍵性審查 ↗</a>
+      </div>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="iso_14064_1.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一篇：ISO 14064-1:2018 全條文圖解</a></span>
+      <span><a href="netzero_courses_slides.html" style="color:var(--primary);font-weight:700;text-decoration:none;">返回互動簡報 →</a></span>
+    </footer>
+  </main>
+
+  <script src="case_study.js"></script>
+</body>
+</html>
