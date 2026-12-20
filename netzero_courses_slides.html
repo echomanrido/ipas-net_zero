@@ -1199,6 +1199,92 @@
       background-color: rgba(245, 158, 11, 0.22);
       color: #fcd34d;
     }
+
+    @media (max-width: 768px) {
+      html, body {
+        overflow-x: hidden;
+      }
+      header {
+        flex-direction: column;
+        height: auto;
+        padding: 8px 12px;
+        gap: 8px;
+        align-items: stretch;
+      }
+      .header-logo {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .header-logo h1 {
+        font-size: 15px;
+      }
+      .version-badge {
+        display: none;
+      }
+      .tab-container {
+        width: 100%;
+        justify-content: center;
+      }
+      .tab-btn {
+        flex: 1;
+        justify-content: center;
+        padding: 6px 8px;
+        font-size: 12.5px;
+      }
+      .header-controls {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        gap: 6px;
+      }
+      .header-controls > * {
+        flex-shrink: 0;
+      }
+      .chapter-select {
+        max-width: 150px;
+      }
+      .sub-nav-strip {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding: 6px 12px;
+        scrollbar-width: thin;
+      }
+      .sub-nav-strip > * {
+        flex-shrink: 0;
+      }
+      .slide-area {
+        padding: 10px;
+      }
+      .slide-card {
+        padding: 14px;
+      }
+      .slide-content-columns {
+        grid-template-columns: 1fr !important;
+      }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 200;
+        width: 85vw;
+        max-width: 320px;
+        box-shadow: 6px 0 24px rgba(0, 0, 0, 0.25);
+      }
+      .sidebar.collapsed {
+        margin-left: -100vw;
+      }
+      .sidebar-reopen-btn {
+        top: 10px;
+        left: 10px;
+        padding: 6px 12px;
+        font-size: 12px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1346,6 +1432,10 @@
         }
       }
       buildSidebar();
+      if (window.innerWidth <= 768) {
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.classList.contains("collapsed")) toggleSidebar();
+      }
       renderSlide();
       setupKeyboardShortcuts();
     });
@@ -1356,6 +1446,10 @@
       document.getElementById("tab-detailed").classList.toggle("active", mode === 'detailed');
       document.getElementById("search-input").value = "";
       buildSidebar();
+      if (window.innerWidth <= 768) {
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.classList.contains("collapsed")) toggleSidebar();
+      }
       renderSlide();
     }
 
