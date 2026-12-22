@@ -138,8 +138,256 @@
         <main class="main-wrapper">
             <!-- SUBJECT SELECTOR (LANDING PAGE) -->
             <section class="landing-panel" id="landing-panel">
+                <h2 class="landing-title">淨零碳規劃管理師能力鑑定考古題系統</h2>
+                <p class="landing-desc">選擇下方任一官方指引速記模組或歷屆考科，即可進行重點導讀、模擬測驗或切換右上角「背題模式」直接檢視官方解答與學習指引出處。</p>
+
+                <!-- Official Study Guide & Quick Notes Feature Cards (Reference Style) -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.25rem; width: 100%; margin: 1.25rem 0 2rem 0;">
+                    <!-- Card -1: NetZero Course Interactive Slides -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #059669; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>🎓</span> 淨零課程五大單元互動簡報（GHG 3日 + CFP 2日）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                依《溫室氣體盤查 3 日班》與《碳足跡 2 日班》重製雙模式簡報（大綱 7 頁＋全域架構心智圖／詳細說明 1,404 頁，完整收錄 5 份 PDF 共 700 頁＋每頁補充教材），每頁皆含 SVG 流程圖、生活比喻、工業應用與關聯考古題直達連結。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="netzero_courses_slides.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #059669; border-color: #059669; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入淨零課程互動簡報 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 0: Full Official Guide Reader -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #0284c7; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>📚</span> 官方學習指引：四冊 35 章節完整內容精讀本
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                完整收錄初級（L11/L12）與中級（考科一/考科二）四冊官方教材共 35 個章節完整內文導讀、關鍵字螢光標記，並附 346 題官方隨堂演練與詳解。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="full_guide_reader.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #0284c7; border-color: #0284c7; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入完整章節導讀 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 1: Full Study Guide + Errata -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #7c3aed; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>📖</span> 官方學習指引：全科目精華導讀與勘誤特輯
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                深度提煉自官方學習指引四冊與 115.02 勘誤表。涵蓋 CCGTs 縮寫勘誤、鈉離子電池特性、自然碳匯最長 40 年修正、IFRS 永續揭露時程與歷屆真題直達。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #7c3aed; border-color: #7c3aed; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入學習指引速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Middle Subject 1 -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #2563eb; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：中級 考科一（節能減碳技術實務）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋 BAU 基準線與碳排熱區 80/20 法則、NPV/IRR/CPP 財務決策、HVAC/空壓變頻節能、ESCO 合約、ISO 50001 EnPI 與 CPPA/T-REC 綠電採購。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=mid1" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #2563eb; border-color: #2563eb; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入中級一考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Middle Subject 2 -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #059669; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：中級 考科二（碳管理制度實務）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋氣候變遷因應法與碳費三子法、GRI/SASB/IFRS S1-S2、SBTi 1.5°C、TCFD/TNFD、碳權交易所規則、BECCS/DAC 負碳與 Scope 3 供應鏈議合。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=mid2" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #059669; border-color: #059669; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入中級二考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Formula & Carbon Fee Calculator -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #d97706; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>🧮</span> 碳費與盤查計算公式寶典（含互動式試算器）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                彙整 8 大必考計算公式、雙層架構 SVG 圖解、台灣碳費免徵與減量額度扣抵比率表，並內建可即時驗證歷屆題組的碳費試算器。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="formula_notes.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #d97706; border-color: #d97706; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入計算公式速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Primary Subject 1 (L11) -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #8b5cf6; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：初級 科目一（L11 基礎概論）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋 UNFCCC / 京都議定書 / 巴黎協定、COP28/29/30 重點決議、CBDR-RC 原則、歐盟 CBAM 碳關稅、臺灣 2050 淨零路徑與 ISO 14068-1 碳中和標準。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=pri1" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #8b5cf6; border-color: #8b5cf6; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入初級一考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Primary Subject 2 (L12) -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #ec4899; text-align: left;">
+                        <div>
+                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
+                                <span>⚡</span> 淨零核心考點速記：初級 科目二（L12 盤查規範）
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+                                涵蓋 ISO 14064-1 組織邊界三法與六大類別、登錄小數點第三位規則、ISO 14067 產品碳足跡、搖籃到墳墓/大門、PCR 規則與 LCA 四階段評估。
+                            </div>
+                        </div>
+                        <div style="text-align: right; margin-top: 0.25rem;">
+                            <a href="study_guide_notes.html?cat=pri2" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #ec4899; border-color: #ec4899; display: inline-flex; align-items: center; gap: 0.35rem;">
+                                進入初級二考點速記 ➔
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3 style="font-size: 1.35rem; font-weight: 700; text-align: left; width: 100%; margin: 1.5rem 0 1rem 0; border-left: 4px solid var(--primary); padding-left: 0.75rem; color: var(--text-primary);">
+                    ⚙️ 中級能力鑑定考古題（四科・含單選、複選與題組）
+                </h3>
+                <div class="subjects-grid">
+                    <div class="subject-card" data-subject="middle_115_1_1">
+                        <span class="subject-tag ">第一科</span>
+                        <h3 class="subject-name">115 年第一次 節能減碳技術實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 04 月 11 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_1_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="middle_115_1_2">
+                        <span class="subject-tag ml-tag">第二科</span>
+                        <h3 class="subject-name">115 年第一次 碳管理制度實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 04 月 11 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_1_2">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="middle_115_2_1">
+                        <span class="subject-tag ">第一科</span>
+                        <h3 class="subject-name">115 年第二次 節能減碳技術實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 22 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_2_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="middle_115_2_2">
+                        <span class="subject-tag ml-tag">第二科</span>
+                        <h3 class="subject-name">115 年第二次 碳管理制度實務</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 22 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="middle_115_2_2">未開始</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 1.35rem; font-weight: 700; text-align: left; width: 100%; margin: 2rem 0 1rem 0; border-left: 4px solid var(--accent); padding-left: 0.75rem; color: var(--text-primary);">
+                    🎓 初級能力鑑定考古題（六科・L11 基礎概論 & L12 盤查規範）
+                </h3>
+                <div class="subjects-grid">
+                    <div class="subject-card" data-subject="primary_115_1_1">
+                        <span class="subject-tag ">第一科 (L11)</span>
+                        <h3 class="subject-name">115 年第一次 淨零碳規劃管理基礎概論</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 05 月 16 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_1_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_1_2">
+                        <span class="subject-tag ml-tag">第二科 (L12)</span>
+                        <h3 class="subject-name">115 年第一次 淨零碳盤查規範與程序概要</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 05 月 16 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_1_2">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_2_1">
+                        <span class="subject-tag ">第一科 (L11)</span>
+                        <h3 class="subject-name">115 年第二次 淨零碳規劃管理基礎概論</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 15 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_2_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_2_2">
+                        <span class="subject-tag ml-tag">第二科 (L12)</span>
+                        <h3 class="subject-name">115 年第二次 淨零碳盤查規範與程序概要</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 15 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_2_2">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_3_1">
+                        <span class="subject-tag ">第一科 (L11)</span>
+                        <h3 class="subject-name">115 年第三次 淨零碳規劃管理基礎概論</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 11 月 07 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_3_1">未開始</span>
+                        </div>
+                    </div>
+                    <div class="subject-card" data-subject="primary_115_3_2">
+                        <span class="subject-tag ml-tag">第二科 (L12)</span>
+                        <h3 class="subject-name">115 年第三次 淨零碳盤查規範與程序概要</h3>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 11 月 07 日</div>
+                        <div class="subject-info">
+                            <span>共 50 題</span>
+                            <span class="subj-progress-status" data-subj="primary_115_3_2">未開始</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="btn btn-secondary" id="btn-clear-all" style="margin-top: 1.75rem; color: var(--error)">
+                    🗑️ 清除所有答題紀錄
+                </button>
+
                 <!-- 精選推薦外部學習系統傳送門看板（對照參考設計 3 卡片版） -->
-                <div style="width: 100%; margin: 0 0 1.75rem 0;">
+                <div style="width: 100%; margin: 2.5rem 0 0 0;">
                     <style>
                         .ext-portal-box {
                             background: linear-gradient(135deg, #0b1f3a 0%, #112d58 48%, #182046 100%);
@@ -573,253 +821,6 @@
                     </div>
                 </div>
 
-                <h2 class="landing-title">淨零碳規劃管理師能力鑑定考古題系統</h2>
-                <p class="landing-desc">選擇下方任一官方指引速記模組或歷屆考科，即可進行重點導讀、模擬測驗或切換右上角「背題模式」直接檢視官方解答與學習指引出處。</p>
-
-                <!-- Official Study Guide & Quick Notes Feature Cards (Reference Style) -->
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.25rem; width: 100%; margin: 1.25rem 0 2rem 0;">
-                    <!-- Card -1: NetZero Course Interactive Slides -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #059669; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>🎓</span> 淨零課程五大單元互動簡報（GHG 3日 + CFP 2日）
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                依《溫室氣體盤查 3 日班》與《碳足跡 2 日班》重製雙模式簡報（大綱 7 頁＋全域架構心智圖／詳細說明 1,404 頁，完整收錄 5 份 PDF 共 700 頁＋每頁補充教材），每頁皆含 SVG 流程圖、生活比喻、工業應用與關聯考古題直達連結。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="netzero_courses_slides.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #059669; border-color: #059669; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入淨零課程互動簡報 ➔
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Card 0: Full Official Guide Reader -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #0284c7; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>📚</span> 官方學習指引：四冊 35 章節完整內容精讀本
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                完整收錄初級（L11/L12）與中級（考科一/考科二）四冊官方教材共 35 個章節完整內文導讀、關鍵字螢光標記，並附 346 題官方隨堂演練與詳解。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="full_guide_reader.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #0284c7; border-color: #0284c7; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入完整章節導讀 ➔
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Card 1: Full Study Guide + Errata -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #7c3aed; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>📖</span> 官方學習指引：全科目精華導讀與勘誤特輯
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                深度提煉自官方學習指引四冊與 115.02 勘誤表。涵蓋 CCGTs 縮寫勘誤、鈉離子電池特性、自然碳匯最長 40 年修正、IFRS 永續揭露時程與歷屆真題直達。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="study_guide_notes.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #7c3aed; border-color: #7c3aed; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入學習指引速記 ➔
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Card 2: Middle Subject 1 -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #2563eb; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>⚡</span> 淨零核心考點速記：中級 考科一（節能減碳技術實務）
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                涵蓋 BAU 基準線與碳排熱區 80/20 法則、NPV/IRR/CPP 財務決策、HVAC/空壓變頻節能、ESCO 合約、ISO 50001 EnPI 與 CPPA/T-REC 綠電採購。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="study_guide_notes.html?cat=mid1" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #2563eb; border-color: #2563eb; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入中級一考點速記 ➔
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Card 3: Middle Subject 2 -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #059669; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>⚡</span> 淨零核心考點速記：中級 考科二（碳管理制度實務）
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                涵蓋氣候變遷因應法與碳費三子法、GRI/SASB/IFRS S1-S2、SBTi 1.5°C、TCFD/TNFD、碳權交易所規則、BECCS/DAC 負碳與 Scope 3 供應鏈議合。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="study_guide_notes.html?cat=mid2" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #059669; border-color: #059669; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入中級二考點速記 ➔
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Card 4: Formula & Carbon Fee Calculator -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #d97706; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>🧮</span> 碳費與盤查計算公式寶典（含互動式試算器）
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                彙整 8 大必考計算公式、雙層架構 SVG 圖解、台灣碳費免徵與減量額度扣抵比率表，並內建可即時驗證歷屆題組的碳費試算器。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="formula_notes.html" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #d97706; border-color: #d97706; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入計算公式速記 ➔
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Card 5: Primary Subject 1 (L11) -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #8b5cf6; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>⚡</span> 淨零核心考點速記：初級 科目一（L11 基礎概論）
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                涵蓋 UNFCCC / 京都議定書 / 巴黎協定、COP28/29/30 重點決議、CBDR-RC 原則、歐盟 CBAM 碳關稅、臺灣 2050 淨零路徑與 ISO 14068-1 碳中和標準。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="study_guide_notes.html?cat=pri1" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #8b5cf6; border-color: #8b5cf6; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入初級一考點速記 ➔
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Card 6: Primary Subject 2 (L12) -->
-                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #ec4899; text-align: left;">
-                        <div>
-                            <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>⚡</span> 淨零核心考點速記：初級 科目二（L12 盤查規範）
-                            </div>
-                            <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                                涵蓋 ISO 14064-1 組織邊界三法與六大類別、登錄小數點第三位規則、ISO 14067 產品碳足跡、搖籃到墳墓/大門、PCR 規則與 LCA 四階段評估。
-                            </div>
-                        </div>
-                        <div style="text-align: right; margin-top: 0.25rem;">
-                            <a href="study_guide_notes.html?cat=pri2" class="btn btn-primary" style="text-decoration: none; font-size: 0.88rem; padding: 0.5rem 1.15rem; background: #ec4899; border-color: #ec4899; display: inline-flex; align-items: center; gap: 0.35rem;">
-                                進入初級二考點速記 ➔
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <h3 style="font-size: 1.35rem; font-weight: 700; text-align: left; width: 100%; margin: 1.5rem 0 1rem 0; border-left: 4px solid var(--primary); padding-left: 0.75rem; color: var(--text-primary);">
-                    ⚙️ 中級能力鑑定考古題（四科・含單選、複選與題組）
-                </h3>
-                <div class="subjects-grid">
-                    <div class="subject-card" data-subject="middle_115_1_1">
-                        <span class="subject-tag ">第一科</span>
-                        <h3 class="subject-name">115 年第一次 節能減碳技術實務</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 04 月 11 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="middle_115_1_1">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="middle_115_1_2">
-                        <span class="subject-tag ml-tag">第二科</span>
-                        <h3 class="subject-name">115 年第一次 碳管理制度實務</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 04 月 11 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="middle_115_1_2">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="middle_115_2_1">
-                        <span class="subject-tag ">第一科</span>
-                        <h3 class="subject-name">115 年第二次 節能減碳技術實務</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 22 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="middle_115_2_1">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="middle_115_2_2">
-                        <span class="subject-tag ml-tag">第二科</span>
-                        <h3 class="subject-name">115 年第二次 碳管理制度實務</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 22 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="middle_115_2_2">未開始</span>
-                        </div>
-                    </div>
-                </div>
-
-                <h3 style="font-size: 1.35rem; font-weight: 700; text-align: left; width: 100%; margin: 2rem 0 1rem 0; border-left: 4px solid var(--accent); padding-left: 0.75rem; color: var(--text-primary);">
-                    🎓 初級能力鑑定考古題（六科・L11 基礎概論 & L12 盤查規範）
-                </h3>
-                <div class="subjects-grid">
-                    <div class="subject-card" data-subject="primary_115_1_1">
-                        <span class="subject-tag ">第一科 (L11)</span>
-                        <h3 class="subject-name">115 年第一次 淨零碳規劃管理基礎概論</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 05 月 16 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="primary_115_1_1">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="primary_115_1_2">
-                        <span class="subject-tag ml-tag">第二科 (L12)</span>
-                        <h3 class="subject-name">115 年第一次 淨零碳盤查規範與程序概要</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 05 月 16 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="primary_115_1_2">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="primary_115_2_1">
-                        <span class="subject-tag ">第一科 (L11)</span>
-                        <h3 class="subject-name">115 年第二次 淨零碳規劃管理基礎概論</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 15 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="primary_115_2_1">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="primary_115_2_2">
-                        <span class="subject-tag ml-tag">第二科 (L12)</span>
-                        <h3 class="subject-name">115 年第二次 淨零碳盤查規範與程序概要</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 08 月 15 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="primary_115_2_2">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="primary_115_3_1">
-                        <span class="subject-tag ">第一科 (L11)</span>
-                        <h3 class="subject-name">115 年第三次 淨零碳規劃管理基礎概論</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 11 月 07 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="primary_115_3_1">未開始</span>
-                        </div>
-                    </div>
-                    <div class="subject-card" data-subject="primary_115_3_2">
-                        <span class="subject-tag ml-tag">第二科 (L12)</span>
-                        <h3 class="subject-name">115 年第三次 淨零碳盤查規範與程序概要</h3>
-                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.5rem;">考試日期：115 年 11 月 07 日</div>
-                        <div class="subject-info">
-                            <span>共 50 題</span>
-                            <span class="subj-progress-status" data-subj="primary_115_3_2">未開始</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <button class="btn btn-secondary" id="btn-clear-all" style="margin-top: 1.75rem; color: var(--error)">
-                    🗑️ 清除所有答題紀錄
-                </button>
             </section>
 
             <!-- PRACTICE CONTAINER -->
