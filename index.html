@@ -8,7 +8,7 @@
     <meta property="og:description" content="500 題官方試題解析、學習指引精讀、5日互動簡報與碳盤查實務案例一站式學習平台。">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <title>淨零碳規劃管理師 考古題學習系統（初級 & 中級）</title>
-    <link rel="stylesheet" href="styles.css?v=20261222m3">
+    <link rel="stylesheet" href="styles.css?v=20261222m4">
     <script>
         window.MathJax = {
             tex: {
@@ -141,6 +141,32 @@
             <section class="landing-panel" id="landing-panel">
                 <h2 class="landing-title">淨零碳規劃管理師能力鑑定考古題系統</h2>
                 <p class="landing-desc">選擇下方任一官方指引速記模組或歷屆考科，即可進行重點導讀、模擬測驗或切換右上角「背題模式」直接檢視官方解答與學習指引出處。</p>
+
+                <!-- Homepage Global Search -->
+                <div class="home-search-box" id="home-search-box" role="search" aria-label="全站搜尋">
+                    <div class="home-search-input-wrap">
+                        <span class="home-search-icon" aria-hidden="true">🔍</span>
+                        <input type="search" id="home-search-input" class="home-search-input" placeholder="搜尋 500 題考古題、知識百科、ISO 條文、公式或案例（例如：CBAM、範疇三、碳費）" autocomplete="off">
+                        <button type="button" id="home-search-clear" class="home-search-clear hidden" aria-label="清除搜尋">&times;</button>
+                    </div>
+                    <div class="home-search-meta-row">
+                        <div class="home-search-tabs" id="home-search-tabs">
+                            <button type="button" class="home-search-tab active" data-scope="all">全部</button>
+                            <button type="button" class="home-search-tab" data-scope="questions">📝 考古題</button>
+                            <button type="button" class="home-search-tab" data-scope="wiki">📚 百科</button>
+                            <button type="button" class="home-search-tab" data-scope="pages">🧭 指引與案例</button>
+                        </div>
+                        <div class="home-search-hot">
+                            <span>熱門：</span>
+                            <button type="button" class="hot-kw-chip" data-kw="ISO 14064-1">ISO 14064-1</button>
+                            <button type="button" class="hot-kw-chip" data-kw="CBAM">CBAM</button>
+                            <button type="button" class="hot-kw-chip" data-kw="範疇三">範疇三</button>
+                            <button type="button" class="hot-kw-chip" data-kw="碳費">碳費</button>
+                            <button type="button" class="hot-kw-chip" data-kw="GWP">GWP</button>
+                        </div>
+                    </div>
+                    <div id="home-search-results" class="home-search-results hidden" aria-live="polite"></div>
+                </div>
 
                 <!-- Official Study Guide & Quick Notes Feature Cards (Reference Style) -->
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.25rem; width: 100%; margin: 1.25rem 0 2rem 0;">
@@ -2257,6 +2283,218 @@
             }
 
             initVisitCounter();
+
+            // Homepage Global Search (Questions + Wiki + Guides/Cases)
+            const homeSearchInput = document.getElementById("home-search-input");
+            const homeSearchClear = document.getElementById("home-search-clear");
+            const homeSearchResults = document.getElementById("home-search-results");
+            const homeSearchTabs = document.querySelectorAll(".home-search-tab");
+            let homeSearchScope = "all";
+            let homeSearchTimer = null;
+
+            const SITE_PAGES_INDEX = [
+                { title: "淨零課程五大單元互動簡報（GHG 3日 + CFP 2日）", url: "netzero_courses_slides.html", desc: "700頁PDF重製雙模式簡報、1,404頁詳細說明與SVG流程圖", kw: "簡報 課程 GHG CFP 溫室氣體 碳足跡" },
+                { title: "官方學習指引完整內容導讀（4冊35章）", url: "full_guide_reader.html", desc: "初級與中級四冊完整精讀、346題隨堂演練與流程圖解", kw: "學習指引 精讀 官方 隨堂演練 考點" },
+                { title: "官方學習指引速記卡總覽（30張高頻卡）", url: "study_guide_notes.html", desc: "依初級／中級分類之高頻考點速記卡與勘誤提醒", kw: "速記 速記卡 重點 勘誤 考前" },
+                { title: "碳費與碳盤查計算公式速記寶典", url: "formula_notes.html", desc: "互動式碳費試算器、排放量公式與雙層計算架構圖", kw: "公式 計算 碳費 試算 排放係數 GWP 優惠費率" },
+                { title: "ISO 14064-1:2018 條文與稽查重點", url: "iso_14064_1.html", desc: "組織型溫室氣體盤查、六大類別與重大性準則", kw: "ISO 14064-1 組織 盤查 範疇一 範疇二 範疇三 重大性" },
+                { title: "ISO 14067:2018 條文與稽查重點", url: "iso_14067.html", desc: "產品碳足跡、生命週期界定、PCR與分配原則", kw: "ISO 14067 碳足跡 CFP LCA PCR 功能單位 分配" },
+                { title: "ISO 主導查證員養成與實戰指南", url: "iso_lead_verifier.html", desc: "主導查證員資格、查證流程與實戰核心能力", kw: "主導查證員 ISO 14064-3 查證 確證 實質性" },
+                { title: "ISO 內稽重點全攻略", url: "iso_internal_audit.html", desc: "內部稽核查檢表手法與常見缺失實例", kw: "內稽 內部稽核 缺失 查檢表" },
+                { title: "ISO 外稽重點全攻略", url: "iso_external_audit.html", desc: "第三方查證攻防與發證實務攻略", kw: "外稽 外部查證 第三方 查證聲明書" },
+                { title: "溫室氣體盤查報告書完整實例", url: "report_ghg_sample.html", desc: "綠鋁科技 2024 年度 ISO 14064-1 盤查報告書範本", kw: "報告書 範本 盤查報告 綠鋁" },
+                { title: "產品碳足跡研究報告書完整實例", url: "report_cfp_sample.html", desc: "6061 鋁合金自行車車架 ISO 14067 碳足跡報告書範本", kw: "報告書 範本 碳足跡報告 自行車" },
+                { title: "環境部 113 年盤查指引（製造業）", url: "guide_moenv_113_mfg.html", desc: "製造業排放源辨識、製程排放與計算教學", kw: "環境部 113 製造業 指引 盤查 排放源" },
+                { title: "環保署 2022 盤查指引（中小／服務業）", url: "guide_epa_2022_sme.html", desc: "中小企業、金融與連鎖零售算例與簡易試算器", kw: "環保署 2022 中小企業 服務業 零售 金融" },
+                { title: "生活實例一：社區手搖飲店碳盤查", url: "case_life_cafe.html", desc: "生活化碳盤查與產品碳足跡 Step-by-Step 計算", kw: "案例 手搖飲 生活 咖啡 飲料" },
+                { title: "生活實例二：四口之家低碳碳帳本", url: "case_life_home.html", desc: "家庭用電、交通與低碳轉型減碳效益", kw: "案例 家庭 生活 碳帳本 用電" },
+                { title: "工業實例一：H型鋼廠盤查 × CFP × CBAM", url: "case_ind_steel.html", desc: "靜玲鋼鐵組織盤查、產品碳足跡與歐盟 CBAM 申報", kw: "案例 鋼鐵 CBAM 工業 H型鋼" },
+                { title: "工業實例二：PCB 電子廠雙軌盤查與綠電", url: "case_ind_pcb.html", desc: "宏光 PCB 電子廠盤查與綠電減碳實務", kw: "案例 PCB 電子 綠電 工業 REC" },
+                { title: "機電丙級實例一：第一站（形狀判別與分揀）", url: "case_mecha_s1.html", desc: "機電整合丙級設備能耗與碳盤查計算", kw: "機電 丙級 分揀 氣壓 能耗" },
+                { title: "機電丙級實例二：第二站（顏色判別與加工）", url: "case_mecha_s2.html", desc: "機電整合丙級加工裝配站碳盤查實務", kw: "機電 丙級 加工 裝配 馬達" },
+            ];
+
+            const escapeHtml = (str) => String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+
+            const highlightMatch = (text, rawKw) => {
+                const safe = escapeHtml(text);
+                if (!rawKw) return safe;
+                const escKw = rawKw.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+                return safe.replace(new RegExp(`(${escKw})`, "ig"), "<mark>$1</mark>");
+            };
+
+            const makeSnippet = (text, rawKw, maxLen = 96) => {
+                const clean = String(text || "").replace(/\s+/g, " ").trim();
+                if (!clean) return "";
+                const idx = clean.toLowerCase().indexOf(rawKw.toLowerCase());
+                if (idx === -1 || clean.length <= maxLen) return clean.slice(0, maxLen) + (clean.length > maxLen ? "…" : "");
+                const start = Math.max(0, idx - 26);
+                const end = Math.min(clean.length, start + maxLen);
+                return (start > 0 ? "…" : "") + clean.slice(start, end) + (end < clean.length ? "…" : "");
+            };
+
+            const runHomeSearch = () => {
+                if (!homeSearchInput || !homeSearchResults) return;
+                const rawKw = homeSearchInput.value.trim();
+                const kw = rawKw.toLowerCase();
+                if (homeSearchClear) homeSearchClear.classList.toggle("hidden", !rawKw);
+
+                if (!rawKw) {
+                    homeSearchResults.classList.add("hidden");
+                    homeSearchResults.innerHTML = "";
+                    return;
+                }
+
+                const wikiMatches = [];
+                const pageMatches = [];
+                const qMatches = [];
+
+                if ((homeSearchScope === "all" || homeSearchScope === "wiki") && typeof WIKI_DATA !== "undefined") {
+                    Object.keys(WIKI_DATA).forEach(key => {
+                        const item = WIKI_DATA[key];
+                        const hay = [key, item.title, item.summary, (item.keywords || []).join(" "), String(item.content || "").replace(/<[^>]+>/g, " ")].join(" ").toLowerCase();
+                        if (hay.includes(kw)) {
+                            wikiMatches.push({ key, item });
+                        }
+                    });
+                }
+
+                if (homeSearchScope === "all" || homeSearchScope === "pages") {
+                    SITE_PAGES_INDEX.forEach(p => {
+                        const hay = `${p.title} ${p.desc} ${p.kw}`.toLowerCase();
+                        if (hay.includes(kw)) pageMatches.push(p);
+                    });
+                }
+
+                if ((homeSearchScope === "all" || homeSearchScope === "questions") && typeof EXAM_DATA !== "undefined") {
+                    Object.keys(EXAM_DATA).forEach(subjKey => {
+                        const subj = EXAM_DATA[subjKey];
+                        subj.questions.forEach((q, idx) => {
+                            const optsText = Object.values(q.options || {}).join(" ");
+                            const hay = [q.question, optsText, q.explanation, q.ml_method, (q.keywords || []).join(" "), (q.terminology || []).join(" "), q.group_context || ""].join(" ").toLowerCase();
+                            if (hay.includes(kw)) {
+                                qMatches.push({ subjKey, subj, q, idx });
+                            }
+                        });
+                    });
+                }
+
+                const total = wikiMatches.length + pageMatches.length + qMatches.length;
+                homeSearchResults.innerHTML = "";
+                homeSearchResults.classList.remove("hidden");
+
+                const summaryBar = document.createElement("div");
+                summaryBar.className = "hs-summary";
+                summaryBar.innerHTML = `找到 <strong>${total}</strong> 筆「${escapeHtml(rawKw)}」相關結果（百科 ${wikiMatches.length}・指引/案例 ${pageMatches.length}・考古題 ${qMatches.length}）`;
+                homeSearchResults.appendChild(summaryBar);
+
+                if (total === 0) {
+                    const empty = document.createElement("div");
+                    empty.className = "hs-empty";
+                    empty.textContent = "找不到完全符合的內容，試試更短的關鍵字（如「範疇」、「CBAM」、「GWP」、「盤查」）。";
+                    homeSearchResults.appendChild(empty);
+                    return;
+                }
+
+                if (wikiMatches.length > 0) {
+                    const sec = document.createElement("div");
+                    sec.className = "hs-section";
+                    sec.innerHTML = `<div class="hs-section-title">📚 淨零碳知識百科（${wikiMatches.length}）</div>`;
+                    wikiMatches.slice(0, 6).forEach(({ key, item }) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "hs-item";
+                        btn.innerHTML = `<div class="hs-item-title">${highlightMatch(item.title, rawKw)}</div><div class="hs-item-desc">${highlightMatch(makeSnippet(item.summary, rawKw, 88), rawKw)}</div>`;
+                        btn.addEventListener("click", () => {
+                            switchToWikiView(key);
+                            window.scrollTo({ top: 0, behavior: "smooth" });
+                        });
+                        sec.appendChild(btn);
+                    });
+                    homeSearchResults.appendChild(sec);
+                }
+
+                if (pageMatches.length > 0) {
+                    const sec = document.createElement("div");
+                    sec.className = "hs-section";
+                    sec.innerHTML = `<div class="hs-section-title">🧭 學習指引・簡報與實務案例（${pageMatches.length}）</div>`;
+                    pageMatches.slice(0, 8).forEach(p => {
+                        const a = document.createElement("a");
+                        a.className = "hs-item";
+                        a.href = p.url;
+                        a.innerHTML = `<div class="hs-item-title">${highlightMatch(p.title, rawKw)} <span class="hs-item-arrow">➔</span></div><div class="hs-item-desc">${highlightMatch(p.desc, rawKw)}</div>`;
+                        sec.appendChild(a);
+                    });
+                    homeSearchResults.appendChild(sec);
+                }
+
+                if (qMatches.length > 0) {
+                    const sec = document.createElement("div");
+                    sec.className = "hs-section";
+                    const maxShow = 30;
+                    sec.innerHTML = `<div class="hs-section-title">📝 歷屆考古題（${qMatches.length}${qMatches.length > maxShow ? `，顯示前 ${maxShow} 題` : ""}）</div>`;
+                    qMatches.slice(0, maxShow).forEach(({ subjKey, subj, q, idx }) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "hs-item";
+                        const snippetSrc = q.question.toLowerCase().includes(kw) ? q.question : (q.explanation || q.question);
+                        btn.innerHTML = `<div class="hs-item-top"><span class="hs-q-badge">${escapeHtml(subj.short_name || subj.title)} 第 ${q.id} 題</span>${q.type === "multi" ? '<span class="hs-q-type">複選</span>' : ""}</div><div class="hs-item-desc">${highlightMatch(makeSnippet(snippetSrc, rawKw, 108), rawKw)}</div>`;
+                        btn.addEventListener("click", () => {
+                            loadSubject(subjKey);
+                            currentQuestionIdx = idx;
+                            multiSelection = new Set();
+                            renderSidebarGrid();
+                            renderQuestion();
+                            updateStats();
+                            window.scrollTo({ top: 0, behavior: "smooth" });
+                        });
+                        sec.appendChild(btn);
+                    });
+                    homeSearchResults.appendChild(sec);
+                }
+            };
+
+            if (homeSearchInput) {
+                homeSearchInput.addEventListener("input", () => {
+                    clearTimeout(homeSearchTimer);
+                    homeSearchTimer = setTimeout(runHomeSearch, 140);
+                });
+                homeSearchInput.addEventListener("keydown", (e) => {
+                    if (e.key === "Enter") {
+                        clearTimeout(homeSearchTimer);
+                        runHomeSearch();
+                    } else if (e.key === "Escape") {
+                        homeSearchInput.value = "";
+                        runHomeSearch();
+                    }
+                });
+            }
+            if (homeSearchClear) {
+                homeSearchClear.addEventListener("click", () => {
+                    homeSearchInput.value = "";
+                    runHomeSearch();
+                    homeSearchInput.focus();
+                });
+            }
+            homeSearchTabs.forEach(tab => {
+                tab.addEventListener("click", () => {
+                    homeSearchTabs.forEach(t => t.classList.remove("active"));
+                    tab.classList.add("active");
+                    homeSearchScope = tab.dataset.scope;
+                    runHomeSearch();
+                });
+            });
+            document.querySelectorAll(".hot-kw-chip").forEach(chip => {
+                chip.addEventListener("click", () => {
+                    if (!homeSearchInput) return;
+                    homeSearchInput.value = chip.dataset.kw || "";
+                    runHomeSearch();
+                });
+            });
 
             // URL Deep Linking (?subj=xxx&q=yyy or ?subj=xxx&qid=yyy or ?wiki=xxx)
             const urlParams = new URLSearchParams(window.location.search);
