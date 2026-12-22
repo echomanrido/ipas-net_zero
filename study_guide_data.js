@@ -301,7 +301,7 @@ const STUDY_GUIDE_DATA = [
       "變頻控制",
       "空壓系統",
       "鍋爐效率",
-      "似定律"
+      "相似定律"
     ],
     "examRefs": [
       {

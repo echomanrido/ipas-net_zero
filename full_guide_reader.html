@@ -319,17 +319,60 @@
         @media (max-width: 960px) {
             .guide-layout {
                 flex-direction: column;
+                padding: 0.75rem;
+                max-width: 100%;
+                overflow-x: clip;
             }
             .guide-sidebar {
                 width: 100%;
                 position: static;
                 max-height: none;
             }
+            .guide-main,
+            .reader-card,
+            .svg-diagram-card,
+            .section-svg-box {
+                width: 100%;
+                min-width: 0;
+                max-width: 100%;
+                box-sizing: border-box;
+            }
+            .svg-scroll-wrap {
+                width: 100%;
+                max-width: 100%;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
             .reader-card {
-                padding: 1.35rem 1.2rem;
+                padding: 1.15rem 0.95rem;
+            }
+            header {
+                flex-wrap: wrap !important;
+                height: auto !important;
+                min-height: 56px;
+                padding: 0.5rem 0.75rem !important;
+            }
+            header .logo-text h1 {
+                white-space: normal !important;
+                font-size: 0.98rem !important;
             }
         }
+        .guide-main,
+        .reader-card,
+        .svg-diagram-card,
+        .section-svg-box {
+            min-width: 0;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+        .svg-scroll-wrap {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
     </style>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 </head>
 <body>
     <header>

@@ -3,8 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="iPAS 淨零碳規劃管理師（初級 L11/L12、中級考科一/二）免費互動式考古題學習系統，完整收錄 500 題官方試題、四冊學習指引精讀、ISO 14064-1/14067 條文解析與實務案例。">
+    <meta property="og:title" content="淨零碳規劃管理師 考古題學習系統（初級 & 中級）">
+    <meta property="og:description" content="500 題官方試題解析、學習指引精讀、5日互動簡報與碳盤查實務案例一站式學習平台。">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <title>淨零碳規劃管理師 考古題學習系統（初級 & 中級）</title>
-    <link rel="stylesheet" href="styles.css?v=20261220m3">
+    <link rel="stylesheet" href="styles.css?v=20261222m2">
     <script>
         window.MathJax = {
             tex: {
@@ -50,66 +54,73 @@
                         <span class="slider"></span>
                     </div>
                 </label>
+
+                <div class="header-nav-backdrop hidden" id="header-nav-backdrop"></div>
+                <nav class="header-nav-group" id="header-nav-group" aria-label="主要導覽">
+                    <div class="header-nav-drawer-head">
+                        <span>📚 網站導覽</span>
+                        <button type="button" class="drawer-close-btn" id="btn-close-mobile-menu" aria-label="關閉選單">&times;</button>
+                    </div>
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-btn" style="color: #7dd3fc;">📚 指引與速記 ▾</button>
+                        <div class="nav-dropdown-menu">
+                            <button type="button" class="nav-dropdown-item" id="btn-jump-syllabus">📋 評鑑大綱與勘誤表</button>
+                            <a href="full_guide_reader.html" class="nav-dropdown-item">📚 指引完整章節精讀</a>
+                            <a href="netzero_courses_slides.html" class="nav-dropdown-item">🎓 淨零課程互動簡報</a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="study_guide_notes.html" class="nav-dropdown-item">📖 學習指引速記總覽</a>
+                            <a href="study_guide_notes.html?cat=mid1" class="nav-dropdown-item">⚡ 中級一速記（節能減碳）</a>
+                            <a href="study_guide_notes.html?cat=mid2" class="nav-dropdown-item">⚡ 中級二速記（碳管理）</a>
+                            <a href="study_guide_notes.html?cat=pri1" class="nav-dropdown-item">⚡ 初級一速記（基礎概論）</a>
+                            <a href="study_guide_notes.html?cat=pri2" class="nav-dropdown-item">⚡ 初級二速記（盤查規範）</a>
+                            <a href="formula_notes.html" class="nav-dropdown-item">🧮 計算公式速記寶典</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-btn" style="color: #6ee7b7;">🧭 ISO・稽核與官方指引 ▾</button>
+                        <div class="nav-dropdown-menu">
+                            <a href="iso_14064_1.html" class="nav-dropdown-item">📘 ISO 14064-1 條文與稽查</a>
+                            <a href="iso_14067.html" class="nav-dropdown-item">📗 ISO 14067 條文與稽查</a>
+                            <a href="iso_lead_verifier.html" class="nav-dropdown-item">🎓 主導查證員指南</a>
+                            <a href="iso_internal_audit.html" class="nav-dropdown-item">🔍 內稽重點全攻略</a>
+                            <a href="iso_external_audit.html" class="nav-dropdown-item">🏢 外稽重點全攻略</a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="report_ghg_sample.html" class="nav-dropdown-item">📄 碳盤查報告書實例</a>
+                            <a href="report_cfp_sample.html" class="nav-dropdown-item">📋 碳足跡報告書實例</a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="guide_moenv_113_mfg.html" class="nav-dropdown-item">🏭 113年盤查指引（製造業）</a>
+                            <a href="guide_epa_2022_sme.html" class="nav-dropdown-item">🏪 2022盤查指引（中小/服務）</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-btn" style="color: #c4b5fd;">🏭 實務案例 ▾</button>
+                        <div class="nav-dropdown-menu">
+                            <a href="case_life_cafe.html" class="nav-dropdown-item">🧋 生活1：手搖飲店</a>
+                            <a href="case_life_home.html" class="nav-dropdown-item">🏡 生活2：家庭碳帳本</a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="case_ind_steel.html" class="nav-dropdown-item">🏗️ 工業1：H型鋼廠</a>
+                            <a href="case_ind_pcb.html" class="nav-dropdown-item">💻 工業2：PCB電子廠</a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="case_mecha_s1.html" class="nav-dropdown-item">🤖 丙級1：第一站分揀</a>
+                            <a href="case_mecha_s2.html" class="nav-dropdown-item">⚙️ 丙級2：第二站加工</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-btn" style="color: #f9a8d4;">🌐 相關網站 ▾</button>
+                        <div class="nav-dropdown-menu">
+                            <a href="https://wugu-mechatronics-ai.web.app" target="_blank" rel="noopener noreferrer" class="nav-dropdown-item">🤖 智慧機電 AI ↗</a>
+                            <a href="https://echomanrido.github.io/ipas-ai-mid-exam/index.html" target="_blank" rel="noopener noreferrer" class="nav-dropdown-item">👑 iPAS AI 考古題 ↗</a>
+                            <a href="https://ipas-ai-note-7913.web.app/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-item">📝 AI 學習筆記 ↗</a>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-secondary" id="btn-toggle-view">📚 淨零碳百科</button>
+                </nav>
                 
-                <div class="nav-dropdown">
-                    <button type="button" class="nav-dropdown-btn" style="color: #0284c7;">📚 指引與速記 ▾</button>
-                    <div class="nav-dropdown-menu">
-                        <button type="button" class="nav-dropdown-item" id="btn-jump-syllabus">📋 評鑑大綱與勘誤表</button>
-                        <a href="full_guide_reader.html" class="nav-dropdown-item">📚 指引完整章節精讀</a>
-                        <a href="netzero_courses_slides.html" class="nav-dropdown-item">🎓 淨零課程互動簡報</a>
-                        <div class="nav-dropdown-divider"></div>
-                        <a href="study_guide_notes.html" class="nav-dropdown-item">📖 學習指引速記總覽</a>
-                        <a href="study_guide_notes.html?cat=mid1" class="nav-dropdown-item">⚡ 中級一速記（節能減碳）</a>
-                        <a href="study_guide_notes.html?cat=mid2" class="nav-dropdown-item">⚡ 中級二速記（碳管理）</a>
-                        <a href="study_guide_notes.html?cat=pri1" class="nav-dropdown-item">⚡ 初級一速記（基礎概論）</a>
-                        <a href="study_guide_notes.html?cat=pri2" class="nav-dropdown-item">⚡ 初級二速記（盤查規範）</a>
-                        <a href="formula_notes.html" class="nav-dropdown-item">🧮 計算公式速記寶典</a>
-                    </div>
-                </div>
-
-                <div class="nav-dropdown">
-                    <button type="button" class="nav-dropdown-btn" style="color: #059669;">🧭 ISO・稽核與官方指引 ▾</button>
-                    <div class="nav-dropdown-menu">
-                        <a href="iso_14064_1.html" class="nav-dropdown-item">📘 ISO 14064-1 條文與稽查</a>
-                        <a href="iso_14067.html" class="nav-dropdown-item">📗 ISO 14067 條文與稽查</a>
-                        <a href="iso_lead_verifier.html" class="nav-dropdown-item">🎓 主導查證員指南</a>
-                        <a href="iso_internal_audit.html" class="nav-dropdown-item">🔍 內稽重點全攻略</a>
-                        <a href="iso_external_audit.html" class="nav-dropdown-item">🏢 外稽重點全攻略</a>
-                        <div class="nav-dropdown-divider"></div>
-                        <a href="report_ghg_sample.html" class="nav-dropdown-item">📄 碳盤查報告書實例</a>
-                        <a href="report_cfp_sample.html" class="nav-dropdown-item">📋 碳足跡報告書實例</a>
-                        <div class="nav-dropdown-divider"></div>
-                        <a href="guide_moenv_113_mfg.html" class="nav-dropdown-item">🏭 113年盤查指引（製造業）</a>
-                        <a href="guide_epa_2022_sme.html" class="nav-dropdown-item">🏪 2022盤查指引（中小/服務）</a>
-                    </div>
-                </div>
-
-                <div class="nav-dropdown">
-                    <button type="button" class="nav-dropdown-btn" style="color: #7c3aed;">🏭 實務案例 ▾</button>
-                    <div class="nav-dropdown-menu">
-                        <a href="case_life_cafe.html" class="nav-dropdown-item">🧋 生活1：手搖飲店</a>
-                        <a href="case_life_home.html" class="nav-dropdown-item">🏡 生活2：家庭碳帳本</a>
-                        <div class="nav-dropdown-divider"></div>
-                        <a href="case_ind_steel.html" class="nav-dropdown-item">🏗️ 工業1：H型鋼廠</a>
-                        <a href="case_ind_pcb.html" class="nav-dropdown-item">💻 工業2：PCB電子廠</a>
-                        <div class="nav-dropdown-divider"></div>
-                        <a href="case_mecha_s1.html" class="nav-dropdown-item">🤖 丙級1：第一站分揀</a>
-                        <a href="case_mecha_s2.html" class="nav-dropdown-item">⚙️ 丙級2：第二站加工</a>
-                    </div>
-                </div>
-
-                <div class="nav-dropdown">
-                    <button type="button" class="nav-dropdown-btn" style="color: #db2777;">🌐 相關網站 ▾</button>
-                    <div class="nav-dropdown-menu">
-                        <a href="https://wugu-mechatronics-ai.web.app" target="_blank" rel="noopener noreferrer" class="nav-dropdown-item">🤖 智慧機電 AI ↗</a>
-                        <a href="https://echomanrido.github.io/ipas-ai-mid-exam/index.html" target="_blank" rel="noopener noreferrer" class="nav-dropdown-item">👑 iPAS AI 考古題 ↗</a>
-                        <a href="https://ipas-ai-note-7913.web.app/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-item">📝 AI 學習筆記 ↗</a>
-                    </div>
-                </div>
-
-                <button class="btn btn-secondary" id="btn-toggle-view">📚 淨零碳百科</button>
-                
-                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換主題">
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換主題" aria-label="切換深淺色主題">
                     <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
                     </svg>
@@ -119,6 +130,7 @@
                 </button>
                 
                 <button class="btn btn-secondary hidden" id="btn-back-landing">返回大綱</button>
+                <button type="button" class="btn-mobile-menu" id="btn-mobile-menu" aria-label="開啟導覽選單" aria-expanded="false">☰</button>
             </div>
         </header>
 
@@ -861,6 +873,25 @@
                             <button class="btn btn-secondary btn-mobile-sheet" id="btn-mobile-sheet-toggle" title="開啟題號清單">📋 題號清單</button>
                         </div>
                     </div>
+
+                    <!-- Exam Simulation Mode Bar -->
+                    <div class="exam-sim-bar" id="exam-sim-bar">
+                        <div class="exam-sim-idle" id="exam-sim-idle">
+                            <span class="exam-sim-hint">💡 想測真實實力？切換模擬考隱藏解析，交卷後自動算分</span>
+                            <button type="button" class="btn btn-primary btn-exam-start" id="btn-start-exam-sim">⏱️ 開始模擬考</button>
+                        </div>
+                        <div class="exam-sim-running hidden" id="exam-sim-running">
+                            <div class="exam-sim-status">
+                                <span class="exam-sim-badge">⏱️ 模擬考進行中</span>
+                                <strong id="exam-sim-timer">00:00</strong>
+                                <span class="exam-sim-count" id="exam-sim-progress">已答 0/50</span>
+                            </div>
+                            <div class="exam-sim-actions">
+                                <button type="button" class="btn btn-primary btn-exam-submit" id="btn-submit-exam-sim">🏁 交卷結算</button>
+                                <button type="button" class="btn btn-secondary btn-exam-cancel" id="btn-cancel-exam-sim">取消</button>
+                            </div>
+                        </div>
+                    </div>
                     
                     <!-- Question Card -->
                     <div class="card" id="question-card">
@@ -977,13 +1008,17 @@
 
             <!-- WIKI CONTAINER -->
             <section class="practice-container" id="wiki-container" style="display: none;">
-                <aside class="question-sidebar">
+                <div class="wiki-sidebar-backdrop hidden" id="wiki-sidebar-backdrop"></div>
+                <aside class="question-sidebar" id="wiki-sidebar">
                     <div class="sidebar-header">
-                        <h3 class="sidebar-title">📚 淨零碳知識百科</h3>
-                        <p style="font-size: 0.75rem; color: var(--text-muted);">整理自官方學習指引（初級/中級）與勘誤表，提供標準對比、計算公式與歷屆相關考題跳轉。</p>
+                        <div class="wiki-sidebar-header-row">
+                            <h3 class="sidebar-title" style="margin-bottom: 0;">📚 淨零碳知識百科</h3>
+                            <button type="button" class="drawer-close-btn" id="btn-close-wiki-drawer" aria-label="關閉百科目錄">&times;</button>
+                        </div>
+                        <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.5rem;">整理自官方學習指引（初級/中級）與勘誤表，提供標準對比、計算公式與歷屆相關考題跳轉。</p>
                     </div>
                     <div class="questions-grid-wrapper" style="padding-top: 0.5rem;">
-                        <input type="text" id="wiki-search-input" placeholder="🔍 搜尋標準、法規或關鍵字..." style="width: 100%; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background-color: var(--bg-main); color: var(--text-primary); font-size: 0.88rem; margin-bottom: 0.6rem; box-sizing: border-box; outline: none;">
+                        <input type="text" id="wiki-search-input" placeholder="🔍 搜尋標準、法規或關鍵字..." style="width: 100%; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background-color: var(--bg-main); color: var(--text-primary); font-size: 16px; margin-bottom: 0.6rem; box-sizing: border-box; outline: none;">
                         
                         <div class="wiki-category-tabs" id="wiki-category-tabs">
                             <button class="wiki-cat-tab active" data-category="all">全部</button>
@@ -998,8 +1033,11 @@
                 </aside>
 
                 <div class="workspace-area">
-                    <div class="nav-breadcrumb">
-                        <a id="wiki-breadcrumb-home">首頁</a> &gt; <span>淨零碳百科</span> &gt; <span id="wiki-breadcrumb-algo" style="color: var(--primary); font-weight: 600;">主題名稱</span>
+                    <div class="wiki-top-toolbar">
+                        <div class="nav-breadcrumb">
+                            <a id="wiki-breadcrumb-home">首頁</a> &gt; <span>淨零碳百科</span> &gt; <span id="wiki-breadcrumb-algo" style="color: var(--primary); font-weight: 600;">主題名稱</span>
+                        </div>
+                        <button type="button" class="btn btn-secondary btn-wiki-mobile-menu" id="btn-wiki-mobile-menu">☰ 百科目錄與搜尋</button>
                     </div>
                     
                     <div class="card" style="padding: 2.5rem; margin-bottom: 2rem;">
@@ -1040,6 +1078,10 @@
             let searchKeyword = "";
             let userProgress = {};
             let studyMode = false;
+            let examSimMode = false;
+            let examAnswers = {};
+            let examTimerId = null;
+            let examSeconds = 0;
             let activeWikiKey = "ExamSyllabus";
             let multiSelection = new Set();
 
@@ -1153,11 +1195,54 @@
                 renderQuestion();
             });
 
+            const quizMobileBottomBar = document.getElementById("quiz-mobile-bottom-bar");
+            const btnMobilePrev = document.getElementById("btn-mobile-prev");
+            const btnMobileNext = document.getElementById("btn-mobile-next");
+            const btnMobileSheetBottom = document.getElementById("btn-mobile-sheet-bottom");
+            const mobileBottomCounter = document.getElementById("mobile-bottom-counter");
+
+            const formatExamTime = (sec) => {
+                const m = String(Math.floor(sec / 60)).padStart(2, "0");
+                const s = String(sec % 60).padStart(2, "0");
+                return `${m}:${s}`;
+            };
+
+            const stopExamSimTimer = () => {
+                if (examTimerId) {
+                    clearInterval(examTimerId);
+                    examTimerId = null;
+                }
+            };
+
+            const resetExamSimUI = () => {
+                stopExamSimTimer();
+                examSimMode = false;
+                examAnswers = {};
+                examSeconds = 0;
+                const idleEl = document.getElementById("exam-sim-idle");
+                const runEl = document.getElementById("exam-sim-running");
+                const timerEl = document.getElementById("exam-sim-timer");
+                if (idleEl) idleEl.classList.remove("hidden");
+                if (runEl) runEl.classList.add("hidden");
+                if (timerEl) timerEl.textContent = "00:00";
+                if (modeToggleWrapper) modeToggleWrapper.style.opacity = "";
+            };
+
+            const updateExamSimProgress = () => {
+                if (!currentSubject || !EXAM_DATA[currentSubject]) return;
+                const total = EXAM_DATA[currentSubject].questions.length;
+                const answered = Object.keys(examAnswers).length;
+                const el = document.getElementById("exam-sim-progress");
+                if (el) el.textContent = `已答 ${answered}/${total}`;
+            };
+
             const switchToLandingView = () => {
+                resetExamSimUI();
                 currentView = "landing";
                 landingPanel.classList.remove("hidden");
                 practiceContainer.style.display = "none";
                 wikiContainer.style.display = "none";
+                if (quizMobileBottomBar) quizMobileBottomBar.classList.add("hidden");
                 btnBackLanding.classList.add("hidden");
                 modeToggleWrapper.classList.remove("hidden");
                 btnToggleView.textContent = "📚 淨零碳百科";
@@ -1171,6 +1256,7 @@
                 landingPanel.classList.add("hidden");
                 practiceContainer.style.display = "flex";
                 wikiContainer.style.display = "none";
+                if (quizMobileBottomBar) quizMobileBottomBar.classList.remove("hidden");
                 btnBackLanding.classList.remove("hidden");
                 modeToggleWrapper.classList.remove("hidden");
                 btnToggleView.textContent = "📚 淨零碳百科";
@@ -1178,11 +1264,13 @@
             };
 
             const switchToWikiView = (wikiKey = "ExamSyllabus") => {
+                resetExamSimUI();
                 currentView = "wiki";
                 activeWikiKey = wikiKey;
                 landingPanel.classList.add("hidden");
                 practiceContainer.style.display = "none";
                 wikiContainer.style.display = "flex";
+                if (quizMobileBottomBar) quizMobileBottomBar.classList.add("hidden");
                 btnBackLanding.classList.remove("hidden");
                 modeToggleWrapper.classList.add("hidden");
                 btnToggleView.textContent = "📝 考古題練習";
@@ -1191,7 +1279,40 @@
                 renderWikiArticle(activeWikiKey);
             };
 
+            // 手機版漢堡選單抽屜控制
+            const btnMobileMenu = document.getElementById("btn-mobile-menu");
+            const btnCloseMobileMenu = document.getElementById("btn-close-mobile-menu");
+            const headerNavGroup = document.getElementById("header-nav-group");
+            const headerNavBackdrop = document.getElementById("header-nav-backdrop");
+            const closeMobileMenu = () => {
+                if (!headerNavGroup) return;
+                headerNavGroup.classList.remove("drawer-open");
+                if (headerNavBackdrop) headerNavBackdrop.classList.add("hidden");
+                if (btnMobileMenu) btnMobileMenu.setAttribute("aria-expanded", "false");
+            };
+            const openMobileMenu = () => {
+                if (!headerNavGroup) return;
+                headerNavGroup.classList.add("drawer-open");
+                if (headerNavBackdrop) headerNavBackdrop.classList.remove("hidden");
+                if (btnMobileMenu) btnMobileMenu.setAttribute("aria-expanded", "true");
+            };
+            if (btnMobileMenu) {
+                btnMobileMenu.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    if (headerNavGroup && headerNavGroup.classList.contains("drawer-open")) closeMobileMenu();
+                    else openMobileMenu();
+                });
+            }
+            if (btnCloseMobileMenu) btnCloseMobileMenu.addEventListener("click", closeMobileMenu);
+            if (headerNavBackdrop) headerNavBackdrop.addEventListener("click", closeMobileMenu);
+            if (headerNavGroup) {
+                headerNavGroup.querySelectorAll("a.nav-dropdown-item").forEach(a => {
+                    a.addEventListener("click", closeMobileMenu);
+                });
+            }
+
             btnToggleView.addEventListener("click", () => {
+                closeMobileMenu();
                 if (currentView === "wiki") {
                     if (currentSubject) switchToPracticeView();
                     else switchToLandingView();
@@ -1202,21 +1323,26 @@
 
             document.getElementById("btn-jump-syllabus").addEventListener("click", () => {
                 document.querySelectorAll(".nav-dropdown.open").forEach(d => d.classList.remove("open"));
+                closeMobileMenu();
                 switchToWikiView("ExamSyllabus");
             });
 
-            // 精簡頂部下拉選單點擊支援（桌機懸停 + 行動裝置點擊）
+            // 精簡頂部下拉選單點擊支援（桌機懸停 + 行動裝置手風琴點擊）
             document.querySelectorAll(".nav-dropdown-btn").forEach(btn => {
                 btn.addEventListener("click", (e) => {
                     e.stopPropagation();
                     const parent = btn.closest(".nav-dropdown");
                     const isOpen = parent.classList.contains("open");
-                    document.querySelectorAll(".nav-dropdown.open").forEach(d => d.classList.remove("open"));
-                    if (!isOpen) parent.classList.add("open");
+                    document.querySelectorAll(".nav-dropdown.open").forEach(d => {
+                        if (d !== parent) d.classList.remove("open");
+                    });
+                    parent.classList.toggle("open", !isOpen);
                 });
             });
-            document.addEventListener("click", () => {
-                document.querySelectorAll(".nav-dropdown.open").forEach(d => d.classList.remove("open"));
+            document.addEventListener("click", (e) => {
+                if (!e.target.closest(".header-nav-group")) {
+                    document.querySelectorAll(".nav-dropdown.open").forEach(d => d.classList.remove("open"));
+                }
             });
             document.getElementById("btn-banner-wiki").addEventListener("click", () => switchToWikiView("ISO14064_1"));
             document.getElementById("btn-home").addEventListener("click", switchToLandingView);
@@ -1425,7 +1551,20 @@
                     optionItem.appendChild(optionLetter);
                     optionItem.appendChild(optionTextSpan);
 
-                    if (studyMode) {
+                    if (examSimMode) {
+                        const simChoice = examAnswers[q.id] || "";
+                        if (q.type === "multi") {
+                            if (multiSelection.has(letter)) optionItem.classList.add("selected-multi");
+                            optionItem.addEventListener("click", () => {
+                                if (multiSelection.has(letter)) multiSelection.delete(letter);
+                                else multiSelection.add(letter);
+                                renderQuestion();
+                            });
+                        } else {
+                            if (simChoice === letter) optionItem.classList.add("selected-exam");
+                            optionItem.addEventListener("click", () => handleSelectSingle(letter));
+                        }
+                    } else if (studyMode) {
                         if (q.answer === "送分" || validSingleSet.has(letter) || correctLetters.includes(letter)) {
                             optionItem.classList.add("correct");
                         }
@@ -1451,8 +1590,9 @@
                     optionsList.appendChild(optionItem);
                 });
 
-                if (q.type === "multi" && !studyMode && !isAnswered) {
+                if (q.type === "multi" && (examSimMode || (!studyMode && !isAnswered))) {
                     multiSubmitBar.style.display = "flex";
+                    btnSubmitMulti.textContent = examSimMode ? "儲存本題選項" : "確認送出答案";
                 } else {
                     multiSubmitBar.style.display = "none";
                 }
@@ -1462,7 +1602,7 @@
                 const wikiLink = document.getElementById("algo-wiki-link");
                 const wikiName = document.getElementById("algo-wiki-name");
                 const matchedWikiKey = q.wiki_key && WIKI_DATA[q.wiki_key] ? q.wiki_key : null;
-                if (matchedWikiKey) {
+                if (matchedWikiKey && !examSimMode) {
                     wikiLinkContainer.style.display = "block";
                     wikiName.textContent = WIKI_DATA[matchedWikiKey].title.split(" (")[0];
                     const newWikiLink = wikiLink.cloneNode(true);
@@ -1472,7 +1612,7 @@
                     wikiLinkContainer.style.display = "none";
                 }
 
-                if (studyMode || isAnswered) {
+                if (!examSimMode && (studyMode || isAnswered)) {
                     explanationPanel.style.display = "block";
                     explanationText.textContent = q.explanation;
 
@@ -1543,14 +1683,41 @@
                     explanationPanel.style.display = "none";
                 }
 
+                const isLastQ = currentQuestionIdx === subject.questions.length - 1;
                 btnPrevQ.disabled = currentQuestionIdx === 0;
-                btnNextQ.disabled = currentQuestionIdx === subject.questions.length - 1;
+                if (examSimMode && isLastQ) {
+                    btnNextQ.disabled = false;
+                    btnNextQ.textContent = "🏁 交卷結算";
+                } else {
+                    btnNextQ.disabled = isLastQ;
+                    btnNextQ.textContent = "下一題 ➡️";
+                }
+                if (btnMobilePrev) btnMobilePrev.disabled = currentQuestionIdx === 0;
+                if (btnMobileNext) {
+                    if (examSimMode && isLastQ) {
+                        btnMobileNext.disabled = false;
+                        btnMobileNext.textContent = "🏁 交卷";
+                    } else {
+                        btnMobileNext.disabled = isLastQ;
+                        btnMobileNext.textContent = "下一題 ➡️";
+                    }
+                }
+                if (mobileBottomCounter) {
+                    mobileBottomCounter.textContent = `${currentQuestionIdx + 1}/${subject.questions.length}`;
+                }
                 updateJumpSelects();
                 typesetMath();
             };
 
             const handleSelectSingle = (letter) => {
                 const q = EXAM_DATA[currentSubject].questions[currentQuestionIdx];
+                if (examSimMode) {
+                    examAnswers[q.id] = letter;
+                    updateExamSimProgress();
+                    renderQuestion();
+                    renderSidebarGrid();
+                    return;
+                }
                 const validSet = new Set(q.valid_answers || [q.answer]);
                 const isCorrect = q.answer === "送分" || validSet.has(letter);
                 userProgress[currentSubject][q.id] = {
@@ -1570,6 +1737,13 @@
                 }
                 const q = EXAM_DATA[currentSubject].questions[currentQuestionIdx];
                 const sortedAns = ["A", "B", "C", "D"].filter(l => multiSelection.has(l)).join("");
+                if (examSimMode) {
+                    examAnswers[q.id] = sortedAns;
+                    updateExamSimProgress();
+                    renderQuestion();
+                    renderSidebarGrid();
+                    return;
+                }
                 const isCorrect = q.answer === "送分" || sortedAns === q.answer;
                 userProgress[currentSubject][q.id] = {
                     userAnswer: sortedAns,
@@ -1599,24 +1773,179 @@
                 document.getElementById("stat-unanswered").textContent = unanswered;
             };
 
-            btnPrevQ.addEventListener("click", () => {
+            const examReportModal = document.getElementById("exam-report-modal");
+            const closeExamReportModal = () => {
+                if (examReportModal) examReportModal.classList.add("hidden");
+            };
+
+            const startExamSimulation = () => {
+                if (!currentSubject || !EXAM_DATA[currentSubject]) return;
+                stopExamSimTimer();
+                examSimMode = true;
+                examAnswers = {};
+                examSeconds = 0;
+                multiSelection = new Set();
+                if (studyMode) {
+                    studyMode = false;
+                    if (modeToggle) modeToggle.checked = false;
+                }
+                if (modeToggleWrapper) modeToggleWrapper.style.opacity = "0.45";
+                const idleEl = document.getElementById("exam-sim-idle");
+                const runEl = document.getElementById("exam-sim-running");
+                const timerEl = document.getElementById("exam-sim-timer");
+                if (idleEl) idleEl.classList.add("hidden");
+                if (runEl) runEl.classList.remove("hidden");
+                if (timerEl) timerEl.textContent = "00:00";
+                currentQuestionIdx = 0;
+                updateExamSimProgress();
+                examTimerId = setInterval(() => {
+                    examSeconds++;
+                    if (timerEl) timerEl.textContent = formatExamTime(examSeconds);
+                }, 1000);
+                renderSidebarGrid();
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            };
+
+            const submitExamSimulation = () => {
+                if (!currentSubject || !EXAM_DATA[currentSubject]) return;
+                const subject = EXAM_DATA[currentSubject];
+                const total = subject.questions.length;
+                const answeredCount = Object.keys(examAnswers).length;
+                if (answeredCount < total) {
+                    const ok = confirm(`尚有 ${total - answeredCount} 題未作答，確定要直接交卷結算嗎？`);
+                    if (!ok) return;
+                }
+                stopExamSimTimer();
+                const elapsed = examSeconds;
+                let correct = 0;
+                let wrong = 0;
+                let empty = 0;
+                const reviewItems = [];
+                if (!userProgress[currentSubject]) userProgress[currentSubject] = {};
+
+                subject.questions.forEach((q, idx) => {
+                    const ua = examAnswers[q.id];
+                    if (!ua) {
+                        empty++;
+                        reviewItems.push({ idx, q, status: "empty", ua: "未作答" });
+                        return;
+                    }
+                    let isCorrect = false;
+                    if (q.type === "multi") {
+                        isCorrect = q.answer === "送分" || ua === q.answer;
+                    } else {
+                        const validSet = new Set(q.valid_answers || [q.answer]);
+                        isCorrect = q.answer === "送分" || validSet.has(ua);
+                    }
+                    userProgress[currentSubject][q.id] = { userAnswer: ua, isCorrect };
+                    if (isCorrect) correct++;
+                    else {
+                        wrong++;
+                        reviewItems.push({ idx, q, status: "wrong", ua });
+                    }
+                });
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(userProgress));
+                const score = Math.round((correct / total) * 100);
+                const passed = score >= 70;
+
+                document.getElementById("report-score").textContent = String(score);
+                const badge = document.getElementById("report-pass-badge");
+                badge.textContent = passed ? "🎉 通過（達 70 分及格線）" : "💪 未達標（及格線 70 分）";
+                badge.className = passed ? "exam-report-pass-badge pass" : "exam-report-pass-badge fail";
+                document.getElementById("report-subj-name").textContent = subject.title;
+                document.getElementById("report-correct").textContent = String(correct);
+                document.getElementById("report-wrong").textContent = String(wrong);
+                document.getElementById("report-empty").textContent = String(empty);
+                document.getElementById("report-time").textContent = formatExamTime(elapsed);
+
+                const wrongList = document.getElementById("report-wrong-list");
+                wrongList.innerHTML = "";
+                if (reviewItems.length === 0) {
+                    wrongList.innerHTML = `<div style="color: var(--success); font-weight: 700; padding: 0.75rem 0;">🏆 恭喜滿分全對！太強了！</div>`;
+                } else {
+                    reviewItems.forEach(({ idx, q, status, ua }) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = `report-wrong-item ${status}`;
+                        btn.innerHTML = `<span><b>第 ${q.id} 題</b>（${status === "empty" ? "未作答" : `你的答案：${ua}｜正解：${q.raw_answer}`}）</span><span>檢視 &gt;</span>`;
+                        btn.addEventListener("click", () => {
+                            closeExamReportModal();
+                            currentQuestionIdx = idx;
+                            multiSelection = new Set();
+                            renderSidebarGrid();
+                            renderQuestion();
+                            window.scrollTo({ top: 0, behavior: "smooth" });
+                        });
+                        wrongList.appendChild(btn);
+                    });
+                }
+
+                resetExamSimUI();
+                renderSidebarGrid();
+                renderQuestion();
+                updateStats();
+                if (examReportModal) examReportModal.classList.remove("hidden");
+            };
+
+            const btnStartExamSim = document.getElementById("btn-start-exam-sim");
+            const btnSubmitExamSim = document.getElementById("btn-submit-exam-sim");
+            const btnCancelExamSim = document.getElementById("btn-cancel-exam-sim");
+            if (btnStartExamSim) btnStartExamSim.addEventListener("click", startExamSimulation);
+            if (btnSubmitExamSim) btnSubmitExamSim.addEventListener("click", submitExamSimulation);
+            if (btnCancelExamSim) {
+                btnCancelExamSim.addEventListener("click", () => {
+                    if (confirm("確定要取消這次模擬考嗎？目前的模擬作答將不會儲存。")) {
+                        resetExamSimUI();
+                        renderSidebarGrid();
+                        renderQuestion();
+                    }
+                });
+            }
+            const btnCloseExamReport = document.getElementById("btn-close-exam-report");
+            const examReportBackdrop = document.getElementById("exam-report-backdrop");
+            const btnReviewExamSim = document.getElementById("btn-review-exam-sim");
+            const btnRetryExamSim = document.getElementById("btn-retry-exam-sim");
+            if (btnCloseExamReport) btnCloseExamReport.addEventListener("click", closeExamReportModal);
+            if (examReportBackdrop) examReportBackdrop.addEventListener("click", closeExamReportModal);
+            if (btnReviewExamSim) btnReviewExamSim.addEventListener("click", closeExamReportModal);
+            if (btnRetryExamSim) {
+                btnRetryExamSim.addEventListener("click", () => {
+                    closeExamReportModal();
+                    startExamSimulation();
+                });
+            }
+
+            const goPrevQuestion = () => {
                 if (currentQuestionIdx > 0) {
                     currentQuestionIdx--;
                     multiSelection = new Set();
                     renderSidebarGrid();
                     renderQuestion();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
                 }
-            });
+            };
 
-            btnNextQ.addEventListener("click", () => {
+            const goNextQuestion = () => {
                 const subject = EXAM_DATA[currentSubject];
                 if (currentQuestionIdx < subject.questions.length - 1) {
                     currentQuestionIdx++;
                     multiSelection = new Set();
                     renderSidebarGrid();
                     renderQuestion();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                } else if (examSimMode) {
+                    submitExamSimulation();
                 }
-            });
+            };
+
+            btnPrevQ.addEventListener("click", goPrevQuestion);
+            btnNextQ.addEventListener("click", goNextQuestion);
+            if (btnMobilePrev) btnMobilePrev.addEventListener("click", goPrevQuestion);
+            if (btnMobileNext) btnMobileNext.addEventListener("click", goNextQuestion);
+            if (btnMobileSheetBottom && btnMobileSheetToggle) {
+                btnMobileSheetBottom.addEventListener("click", () => btnMobileSheetToggle.click());
+            }
 
             if (jumpQuestionSelect) {
                 jumpQuestionSelect.addEventListener("change", (e) => {
@@ -1677,6 +2006,23 @@
             const wikiRelatedQuestions = document.getElementById("wiki-related-questions");
             let activeWikiCategory = "all";
 
+            // 手機版百科目錄抽屜控制
+            const wikiSidebar = document.getElementById("wiki-sidebar");
+            const wikiSidebarBackdrop = document.getElementById("wiki-sidebar-backdrop");
+            const btnWikiMobileMenu = document.getElementById("btn-wiki-mobile-menu");
+            const btnCloseWikiDrawer = document.getElementById("btn-close-wiki-drawer");
+            const closeWikiDrawer = () => {
+                if (wikiSidebar) wikiSidebar.classList.remove("drawer-open");
+                if (wikiSidebarBackdrop) wikiSidebarBackdrop.classList.add("hidden");
+            };
+            const openWikiDrawer = () => {
+                if (wikiSidebar) wikiSidebar.classList.add("drawer-open");
+                if (wikiSidebarBackdrop) wikiSidebarBackdrop.classList.remove("hidden");
+            };
+            if (btnWikiMobileMenu) btnWikiMobileMenu.addEventListener("click", openWikiDrawer);
+            if (btnCloseWikiDrawer) btnCloseWikiDrawer.addEventListener("click", closeWikiDrawer);
+            if (wikiSidebarBackdrop) wikiSidebarBackdrop.addEventListener("click", closeWikiDrawer);
+
             const renderWikiMenu = (filterKw = "", category = activeWikiCategory) => {
                 wikiMenuList.innerHTML = "";
                 const kw = filterKw.trim().toLowerCase();
@@ -1698,6 +2044,8 @@
                         document.querySelectorAll(".wiki-menu-btn").forEach(b => b.classList.remove("active"));
                         btn.classList.add("active");
                         renderWikiArticle(key);
+                        closeWikiDrawer();
+                        window.scrollTo({ top: 0, behavior: "smooth" });
                     });
                     wikiMenuList.appendChild(btn);
                 });
@@ -1723,6 +2071,14 @@
                 wikiTitle.textContent = item.title;
                 wikiSummary.textContent = item.summary;
                 wikiContent.innerHTML = item.content;
+                wikiContent.querySelectorAll("table").forEach(tbl => {
+                    if (!tbl.parentElement.classList.contains("table-scroll")) {
+                        const wrap = document.createElement("div");
+                        wrap.className = "table-scroll";
+                        tbl.parentNode.insertBefore(wrap, tbl);
+                        wrap.appendChild(tbl);
+                    }
+                });
                 wikiBreadcrumbAlgo.textContent = item.title.split(" (")[0];
                 typesetMath();
                 renderRelatedQuestions(wikiKey);
@@ -1874,6 +2230,43 @@
             }
         });
     </script>
+
+    <!-- Mobile Sticky Bottom Quiz Bar -->
+    <div class="quiz-mobile-bottom-bar hidden" id="quiz-mobile-bottom-bar" aria-label="手機刷題快捷操作列">
+        <button type="button" class="btn btn-secondary" id="btn-mobile-prev">⬅️ 上一題</button>
+        <button type="button" class="btn btn-secondary" id="btn-mobile-sheet-bottom">📋 <span id="mobile-bottom-counter">1/50</span></button>
+        <button type="button" class="btn btn-primary" id="btn-mobile-next">下一題 ➡️</button>
+    </div>
+
+    <!-- Exam Simulation Score Report Modal -->
+    <div class="mobile-sheet-modal hidden" id="exam-report-modal">
+        <div class="mobile-sheet-backdrop" id="exam-report-backdrop"></div>
+        <div class="mobile-sheet-content exam-report-content">
+            <div class="mobile-sheet-header">
+                <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-primary); margin: 0;">🏁 模擬考成績結算報告</h3>
+                <button class="modal-close" id="btn-close-exam-report" aria-label="關閉">&times;</button>
+            </div>
+            <div class="exam-report-hero" id="exam-report-hero">
+                <div class="exam-report-score"><span id="report-score">0</span><small>分</small></div>
+                <div class="exam-report-pass-badge" id="report-pass-badge">未達標</div>
+                <div class="exam-report-subj" id="report-subj-name"></div>
+            </div>
+            <div class="exam-report-stats">
+                <div class="report-stat-box correct"><strong id="report-correct">0</strong><span>答對題數</span></div>
+                <div class="report-stat-box wrong"><strong id="report-wrong">0</strong><span>答錯題數</span></div>
+                <div class="report-stat-box empty"><strong id="report-empty">0</strong><span>未作答</span></div>
+                <div class="report-stat-box time"><strong id="report-time">00:00</strong><span>作答時間</span></div>
+            </div>
+            <div class="exam-report-review">
+                <div class="exam-report-review-title">📝 錯題與未作答檢討（點擊直達該題詳解）</div>
+                <div class="exam-report-wrong-list" id="report-wrong-list"></div>
+            </div>
+            <div class="exam-report-footer">
+                <button type="button" class="btn btn-secondary" id="btn-retry-exam-sim">🔁 再測一次</button>
+                <button type="button" class="btn btn-primary" id="btn-review-exam-sim">檢視詳解</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Mobile Question Sheet Modal -->
     <div class="mobile-sheet-modal hidden" id="mobile-sheet-modal">

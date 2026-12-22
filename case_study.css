@@ -533,17 +533,21 @@ code {
 /* Rich Visual & Walkthrough Additions */
 .cs-svg-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 16px;
   margin-bottom: 22px;
 }
 
 .cs-svg-grid .cs-diagram-card {
   margin-bottom: 0;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .cs-svg-wrap.compact svg {
-  min-width: 340px;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
 }
 
 .cs-walk-list {
