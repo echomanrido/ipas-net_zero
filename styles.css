@@ -2876,4 +2876,57 @@ header #btn-toggle-view:hover {
     }
 }
 
+/* 每題卡片右上角：同步背題模式切換鈕 */
+.question-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.btn-card-study-toggle {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.34rem 0.78rem;
+    min-height: 36px;
+    border-radius: 9999px;
+    border: 1.5px solid var(--border-color);
+    background-color: var(--bg-main);
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+    transition: all 0.18s ease;
+}
+
+.btn-card-study-toggle:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background-color: var(--primary-light);
+}
+
+.btn-card-study-toggle.active {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(5, 150, 105, 0.25);
+}
+
+[data-theme="dark"] .btn-card-study-toggle.active {
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+@media (max-width: 768px) {
+    .btn-card-study-toggle {
+        min-height: 40px;
+        font-size: 0.84rem;
+        padding: 0.38rem 0.85rem;
+    }
+}
+
+
 

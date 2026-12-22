@@ -8,7 +8,7 @@
     <meta property="og:description" content="500 題官方試題解析、學習指引精讀、5日互動簡報與碳盤查實務案例一站式學習平台。">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <title>淨零碳規劃管理師 考古題學習系統（初級 & 中級）</title>
-    <link rel="stylesheet" href="styles.css?v=20261222m2">
+    <link rel="stylesheet" href="styles.css?v=20261222m3">
     <script>
         window.MathJax = {
             tex: {
@@ -903,6 +903,9 @@
                             <span class="q-badge" id="question-number-badge">Question 1</span>
                             <span class="q-type-badge" id="question-type-badge" style="display: none;">複選題</span>
                             <span class="q-badge" id="question-ml-method-badge" style="background-color: var(--primary-light); color: var(--primary); display: none;">ISO 14064-1</span>
+                            <button type="button" class="btn-card-study-toggle" id="btn-card-study-toggle" aria-pressed="false" title="切換背題模式">
+                                📖 背題：關
+                            </button>
                         </div>
 
                         <!-- Group Question Context Box -->
@@ -1194,10 +1197,54 @@
             };
             updateLandingProgress();
 
+            const STUDY_MODE_KEY = "netzero_study_mode_v1";
+            const btnCardStudyToggle = document.getElementById("btn-card-study-toggle");
+
+            const syncStudyModeUI = () => {
+                if (modeToggle) modeToggle.checked = studyMode;
+                if (btnCardStudyToggle) {
+                    btnCardStudyToggle.classList.toggle("active", studyMode);
+                    btnCardStudyToggle.setAttribute("aria-pressed", studyMode ? "true" : "false");
+                    btnCardStudyToggle.textContent = studyMode ? "📖 背題：開" : "📖 背題：關";
+                }
+            };
+
+            const setStudyMode = (enabled, { rerender = true } = {}) => {
+                if (enabled && examSimMode) {
+                    const ok = confirm("目前正在進行模擬考，開啟背題模式會結束本次模擬考並顯示解析，確定要切換嗎？");
+                    if (!ok) {
+                        syncStudyModeUI();
+                        return false;
+                    }
+                    resetExamSimUI();
+                }
+                studyMode = Boolean(enabled);
+                try {
+                    localStorage.setItem(STUDY_MODE_KEY, studyMode ? "1" : "0");
+                } catch (_) {}
+                syncStudyModeUI();
+                if (rerender && currentSubject && EXAM_DATA[currentSubject]) {
+                    renderQuestion();
+                    renderSidebarGrid();
+                }
+                return true;
+            };
+
+            try {
+                if (localStorage.getItem(STUDY_MODE_KEY) === "1") {
+                    studyMode = true;
+                }
+            } catch (_) {}
+            syncStudyModeUI();
+
             modeToggle.addEventListener("change", (e) => {
-                studyMode = e.target.checked;
-                renderQuestion();
+                setStudyMode(e.target.checked);
             });
+            if (btnCardStudyToggle) {
+                btnCardStudyToggle.addEventListener("click", () => {
+                    setStudyMode(!studyMode);
+                });
+            }
 
             const quizMobileBottomBar = document.getElementById("quiz-mobile-bottom-bar");
             const btnMobilePrev = document.getElementById("btn-mobile-prev");
@@ -1501,6 +1548,7 @@
             };
 
             const renderQuestion = () => {
+                if (!currentSubject || !EXAM_DATA[currentSubject]) return;
                 const subject = EXAM_DATA[currentSubject];
                 const q = subject.questions[currentQuestionIdx];
 
@@ -1791,7 +1839,7 @@
                 multiSelection = new Set();
                 if (studyMode) {
                     studyMode = false;
-                    if (modeToggle) modeToggle.checked = false;
+                    syncStudyModeUI();
                 }
                 if (modeToggleWrapper) modeToggleWrapper.style.opacity = "0.45";
                 const idleEl = document.getElementById("exam-sim-idle");
@@ -2218,7 +2266,7 @@
             const targetWiki = urlParams.get("wiki");
             if (targetSubj && typeof EXAM_DATA !== 'undefined' && EXAM_DATA[targetSubj]) {
                 studyMode = true;
-                if (modeToggle) modeToggle.checked = true;
+                syncStudyModeUI();
                 loadSubject(targetSubj);
                 if (!isNaN(targetQid)) {
                     const qIdx = EXAM_DATA[targetSubj].questions.findIndex(q => q.id === targetQid);
