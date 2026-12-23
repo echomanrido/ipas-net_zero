@@ -8,7 +8,7 @@
     <meta property="og:description" content="500 題官方試題解析、學習指引精讀、5日互動簡報與碳盤查實務案例一站式學習平台。">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <title>淨零碳規劃管理師 考古題學習系統（初級 & 中級）</title>
-    <link rel="stylesheet" href="styles.css?v=20261222m4">
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
     <script>
         window.MathJax = {
             tex: {
@@ -34,6 +34,13 @@
     </script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "iPAS 淨零碳規劃管理師考古題學習系統", "url": "https://echomanrido.github.io/ipas-net_zero/", "description": "iPAS 淨零碳規劃管理師（初級 L11/L12、中級考科一/二）免費互動式考古題學習系統，完整收錄 500 題官方試題、四冊學習指引精讀、ISO 14064-1/14067 條文解析與實務案例。", "inLanguage": "zh-Hant", "publisher": {"@type": "Organization", "name": "echomanrido"}}</script>
 </head>
 <body>
     <div class="app-container">
@@ -167,6 +174,16 @@
                         </div>
                     </div>
                     <div id="home-search-results" class="home-search-results hidden" aria-live="polite"></div>
+                </div>
+
+                <!-- Cross-Subject Wrong Questions & Bookmarks Quick Bar -->
+                <div class="home-review-bar" id="home-review-bar">
+                    <button type="button" class="home-review-btn wrong" id="btn-open-cross-wrong">
+                        ❌ 跨科錯題本 <span class="home-review-count" id="cross-wrong-count">0</span>
+                    </button>
+                    <button type="button" class="home-review-btn bookmark" id="btn-open-bookmarks">
+                        ★ 收藏題目 <span class="home-review-count" id="bookmark-count">0</span>
+                    </button>
                 </div>
 
                 <!-- Official Study Guide & Quick Notes Feature Cards (Reference Style) -->
@@ -947,9 +964,14 @@
                             <span class="q-badge" id="question-number-badge">Question 1</span>
                             <span class="q-type-badge" id="question-type-badge" style="display: none;">複選題</span>
                             <span class="q-badge" id="question-ml-method-badge" style="background-color: var(--primary-light); color: var(--primary); display: none;">ISO 14064-1</span>
-                            <button type="button" class="btn-card-study-toggle" id="btn-card-study-toggle" aria-pressed="false" title="切換背題模式">
-                                📖 背題：關
-                            </button>
+                            <div class="q-header-actions">
+                                <button type="button" class="btn-card-bookmark" id="btn-card-bookmark" aria-pressed="false" title="收藏此題">
+                                    ☆ 收藏
+                                </button>
+                                <button type="button" class="btn-card-study-toggle" id="btn-card-study-toggle" aria-pressed="false" title="切換背題模式">
+                                    📖 背題：關
+                                </button>
+                            </div>
                         </div>
 
                         <!-- Group Question Context Box -->
@@ -1115,7 +1137,7 @@
                 <span title="全站總瀏覽次數">👀 總瀏覽次數：<strong id="site-view-count" style="color: #9333ea; font-weight: 800; font-variant-numeric: tabular-nums;">--</strong> 次</span>
             </div>
             <div id="site-last-updated" style="font-size: 0.82rem; color: var(--text-muted); font-variant-numeric: tabular-nums;">
-                🕒 最後更新：2026-12-23 15:22（台灣時間）
+                🕒 最後更新：2026-12-23 18:46（台灣時間）
             </div>
         </footer>
     </div>
@@ -2518,6 +2540,146 @@
                 });
             });
 
+            // Bookmarks & Cross-Subject Wrong Questions Review
+            const BOOKMARK_KEY = "netzero_bookmarks_v1";
+            let bookmarks = {};
+            try {
+                bookmarks = JSON.parse(localStorage.getItem(BOOKMARK_KEY) || "{}") || {};
+            } catch (_) {
+                bookmarks = {};
+            }
+            const btnCardBookmark = document.getElementById("btn-card-bookmark");
+            const reviewListModal = document.getElementById("review-list-modal");
+            const reviewModalBackdrop = document.getElementById("review-modal-backdrop");
+            const btnCloseReviewModal = document.getElementById("btn-close-review-modal");
+            const reviewModalTitle = document.getElementById("review-modal-title");
+            const reviewModalList = document.getElementById("review-modal-list");
+            const crossWrongCountEl = document.getElementById("cross-wrong-count");
+            const bookmarkCountEl = document.getElementById("bookmark-count");
+
+            const bmKey = (subjKey, qId) => `${subjKey}::${qId}`;
+
+            const syncBookmarkBtn = () => {
+                if (!btnCardBookmark || !currentSubject || !EXAM_DATA[currentSubject]) return;
+                const q = EXAM_DATA[currentSubject].questions[currentQuestionIdx];
+                if (!q) return;
+                const saved = Boolean(bookmarks[bmKey(currentSubject, q.id)]);
+                btnCardBookmark.classList.toggle("active", saved);
+                btnCardBookmark.setAttribute("aria-pressed", saved ? "true" : "false");
+                btnCardBookmark.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+            };
+
+            const updateReviewCounts = () => {
+                let wrongCount = 0;
+                Object.keys(userProgress || {}).forEach(subjKey => {
+                    const subjProg = userProgress[subjKey] || {};
+                    Object.values(subjProg).forEach(v => {
+                        if (v && v.isCorrect === false) wrongCount++;
+                    });
+                });
+                const bmCount = Object.keys(bookmarks).filter(k => bookmarks[k]).length;
+                if (crossWrongCountEl) crossWrongCountEl.textContent = String(wrongCount);
+                if (bookmarkCountEl) bookmarkCountEl.textContent = String(bmCount);
+            };
+
+            if (btnCardBookmark) {
+                btnCardBookmark.addEventListener("click", () => {
+                    if (!currentSubject || !EXAM_DATA[currentSubject]) return;
+                    const q = EXAM_DATA[currentSubject].questions[currentQuestionIdx];
+                    if (!q) return;
+                    const k = bmKey(currentSubject, q.id);
+                    if (bookmarks[k]) delete bookmarks[k];
+                    else bookmarks[k] = true;
+                    try { localStorage.setItem(BOOKMARK_KEY, JSON.stringify(bookmarks)); } catch (_) {}
+                    syncBookmarkBtn();
+                    updateReviewCounts();
+                });
+            }
+
+            const openReviewModal = (mode) => {
+                if (!reviewListModal || !reviewModalList || typeof EXAM_DATA === "undefined") return;
+                reviewModalList.innerHTML = "";
+                const items = [];
+                Object.keys(EXAM_DATA).forEach(subjKey => {
+                    const subj = EXAM_DATA[subjKey];
+                    subj.questions.forEach((q, idx) => {
+                        if (mode === "wrong") {
+                            const rec = userProgress[subjKey]?.[q.id];
+                            if (rec && rec.isCorrect === false) {
+                                items.push({ subjKey, subj, q, idx, rec });
+                            }
+                        } else if (bookmarks[bmKey(subjKey, q.id)]) {
+                            items.push({ subjKey, subj, q, idx });
+                        }
+                    });
+                });
+
+                reviewModalTitle.textContent = mode === "wrong"
+                    ? `❌ 跨科錯題本（共 ${items.length} 題）`
+                    : `★ 我的收藏題目（共 ${items.length} 題）`;
+
+                if (items.length === 0) {
+                    reviewModalList.innerHTML = `<div class="hs-empty">${mode === "wrong" ? "太棒了！目前沒有任何錯題紀錄。" : "尚未收藏任何題目。練習時點擊題卡右上角「☆ 收藏」即可加入！"}</div>`;
+                } else {
+                    items.forEach(({ subjKey, subj, q, idx, rec }) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "hs-item";
+                        const meta = mode === "wrong"
+                            ? `<span style="font-size:0.74rem;color:var(--error);font-weight:700;">你的答案：${escapeHtml(rec.userAnswer)}｜正解：${escapeHtml(q.raw_answer)}</span>`
+                            : `<span style="font-size:0.74rem;color:var(--accent);font-weight:700;">★ 已收藏</span>`;
+                        btn.innerHTML = `<div class="hs-item-top"><span class="hs-q-badge">${escapeHtml(subj.short_name || subj.title)} 第 ${q.id} 題</span>${meta}</div><div class="hs-item-desc">${escapeHtml(String(q.question || "").slice(0, 96))}${String(q.question || "").length > 96 ? "…" : ""}</div>`;
+                        btn.addEventListener("click", () => {
+                            reviewListModal.classList.add("hidden");
+                            loadSubject(subjKey);
+                            currentQuestionIdx = idx;
+                            multiSelection = new Set();
+                            renderSidebarGrid();
+                            renderQuestion();
+                            updateStats();
+                            window.scrollTo({ top: 0, behavior: "smooth" });
+                        });
+                        reviewModalList.appendChild(btn);
+                    });
+                }
+                reviewListModal.classList.remove("hidden");
+            };
+
+            const btnOpenCrossWrong = document.getElementById("btn-open-cross-wrong");
+            const btnOpenBookmarks = document.getElementById("btn-open-bookmarks");
+            if (btnOpenCrossWrong) btnOpenCrossWrong.addEventListener("click", () => openReviewModal("wrong"));
+            if (btnOpenBookmarks) btnOpenBookmarks.addEventListener("click", () => openReviewModal("bookmark"));
+            if (btnCloseReviewModal) btnCloseReviewModal.addEventListener("click", () => reviewListModal.classList.add("hidden"));
+            if (reviewModalBackdrop) reviewModalBackdrop.addEventListener("click", () => reviewListModal.classList.add("hidden"));
+
+            // Keep bookmark icon and review counts synced after question render & stats update
+            const _origRenderQuestion = renderQuestion;
+            window.addEventListener("click", () => {
+                setTimeout(() => { syncBookmarkBtn(); updateReviewCounts(); }, 0);
+            });
+            updateReviewCounts();
+
+            // Auto-format last modified timestamp in Taiwan time when served over HTTP(S)
+            const lastUpdEl = document.getElementById("site-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            // Register Service Worker for offline PWA support & fast repeat loading
+            if ("serviceWorker" in navigator && window.location.protocol === "https:") {
+                window.addEventListener("load", () => {
+                    navigator.serviceWorker.register("./sw.js").catch(() => {});
+                });
+            }
+
             // URL Deep Linking (?subj=xxx&q=yyy or ?subj=xxx&qid=yyy or ?wiki=xxx)
             const urlParams = new URLSearchParams(window.location.search);
             const targetSubj = urlParams.get("subj");
@@ -2537,6 +2699,7 @@
                         updateStats();
                     }
                 }
+                syncBookmarkBtn();
             } else if (targetWiki && typeof WIKI_DATA !== 'undefined' && WIKI_DATA[targetWiki]) {
                 switchToWikiView(targetWiki);
             }
@@ -2593,6 +2756,17 @@
             <div class="questions-grid-wrapper" style="max-height: 60vh; padding: 0.5rem 0;">
                 <div class="questions-grid" id="mobile-questions-grid"></div>
             </div>
+        </div>
+    </div>
+    <!-- Cross-Subject Wrong Questions & Bookmarks Modal -->
+    <div class="mobile-sheet-modal hidden" id="review-list-modal">
+        <div class="mobile-sheet-backdrop" id="review-modal-backdrop"></div>
+        <div class="mobile-sheet-content exam-report-content">
+            <div class="mobile-sheet-header">
+                <h3 id="review-modal-title" style="font-size: 1.12rem; font-weight: 800; color: var(--text-primary); margin: 0;">題目檢視</h3>
+                <button class="modal-close" id="btn-close-review-modal" aria-label="關閉">&times;</button>
+            </div>
+            <div class="exam-report-wrong-list" id="review-modal-list" style="max-height: 62dvh;"></div>
         </div>
     </div>
 </body>

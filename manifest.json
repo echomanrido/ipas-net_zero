@@ -1,0 +1,19 @@
+{
+  "name": "iPAS 淨零碳規劃管理師考古題學習系統",
+  "short_name": "淨零碳考古題",
+  "description": "完整收錄 500 題官方試題、四冊學習指引、ISO 14064-1/14067、5 日互動簡報、全站心智圖與實務案例。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1528",
+  "theme_color": "#059669",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
