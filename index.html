@@ -41,6 +41,7 @@
     <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/">
     <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "iPAS 淨零碳規劃管理師考古題學習系統", "url": "https://echomanrido.github.io/ipas-net_zero/", "description": "iPAS 淨零碳規劃管理師（初級 L11/L12、中級考科一/二）免費互動式考古題學習系統，完整收錄 500 題官方試題、四冊學習指引精讀、ISO 14064-1/14067 條文解析與實務案例。", "inLanguage": "zh-Hant", "publisher": {"@type": "Organization", "name": "echomanrido"}}</script>
+    <link rel="apple-touch-icon" href="./icon-192.png">
 </head>
 <body>
     <div class="app-container">
@@ -1827,6 +1828,7 @@
                     mobileBottomCounter.textContent = `${currentQuestionIdx + 1}/${subject.questions.length}`;
                 }
                 updateJumpSelects();
+                if (typeof syncBookmarkBtn === "function") syncBookmarkBtn();
                 typesetMath();
             };
 
@@ -1892,6 +1894,7 @@
                 document.getElementById("stat-correct").textContent = correct;
                 document.getElementById("stat-incorrect").textContent = incorrect;
                 document.getElementById("stat-unanswered").textContent = unanswered;
+                if (typeof updateReviewCounts === "function") updateReviewCounts();
             };
 
             const examReportModal = document.getElementById("exam-report-modal");
@@ -2652,11 +2655,6 @@
             if (btnCloseReviewModal) btnCloseReviewModal.addEventListener("click", () => reviewListModal.classList.add("hidden"));
             if (reviewModalBackdrop) reviewModalBackdrop.addEventListener("click", () => reviewListModal.classList.add("hidden"));
 
-            // Keep bookmark icon and review counts synced after question render & stats update
-            const _origRenderQuestion = renderQuestion;
-            window.addEventListener("click", () => {
-                setTimeout(() => { syncBookmarkBtn(); updateReviewCounts(); }, 0);
-            });
             updateReviewCounts();
 
             // Auto-format last modified timestamp in Taiwan time when served over HTTP(S)

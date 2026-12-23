@@ -1,9 +1,11 @@
-const CACHE_NAME = "ipas-netzero-v20261223";
+const CACHE_NAME = "ipas-netzero-v20261223p2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./styles.css?v=20261223m1",
   "./favicon.svg",
+  "./icon-192.png",
+  "./icon-512.png",
   "./manifest.json",
   "./site_mindmap.html",
   "./study_guide_notes.html",
