@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>衝刺練習中心｜隨機快刷・錯題複習・紀錄備份 | 淨零碳規劃管理師</title>
+    <meta name="description" content="iPAS 淨零碳規劃管理師衝刺練習中心：直連 500 題考古題庫，提供隨機快刷與模擬計時、跨科錯題集中複習、收藏題庫管理、各科正確率視覺圖表與學習紀錄 JSON 備份還原。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/sprint_practice.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/sprint_practice.html">
+    <meta property="og:title" content="衝刺練習中心｜隨機快刷・錯題複習・紀錄備份 | 淨零碳規劃管理師">
+    <meta property="og:description" content="直連 500 題歷屆試題庫，支援 10 科隨機混抽計時測驗、跨科錯題複習、收藏管理與學習紀錄一鍵備份還原。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "衝刺練習中心｜隨機快刷・錯題複習・紀錄備份 | 淨零碳規劃管理師",
+        "url": "https://echomanrido.github.io/ipas-net_zero/sprint_practice.html",
+        "description": "iPAS 淨零碳規劃管理師衝刺練習中心：直連 500 題考古題庫，提供隨機快刷與模擬計時、跨科錯題集中複習、收藏題庫管理與學習紀錄 JSON 備份還原。",
+        "inLanguage": "zh-Hant",
+        "educationalLevel": "iPAS 淨零碳規劃管理師",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "iPAS 淨零碳規劃管理師考古題學習系統",
+            "url": "https://echomanrido.github.io/ipas-net_zero/"
+        }
+    }
+    </script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <script>
+        (function() {
+            const saved = localStorage.getItem("theme");
+            const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+            document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+        })();
+    </script>
+    <style>
+        .sp-main {
+            display: block;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem 3rem;
+            width: 100%;
+        }
+        .sp-hero {
+            background: linear-gradient(135deg, #064e3b 0%, #0f172a 65%, #1e3a8a 100%);
+            border: 1.5px solid rgba(52, 211, 153, 0.55);
+            border-radius: 20px;
+            padding: 1.75rem 2rem;
+            color: #f8fafc;
+            margin-bottom: 1.35rem;
+            box-shadow: 0 14px 36px rgba(6, 78, 59, 0.25);
+        }
+        .sp-hero-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 0.6rem;
+        }
+        .sp-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.22rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(16, 185, 129, 0.22);
+            border: 1px solid rgba(52, 211, 153, 0.6);
+            color: #a7f3d0;
+        }
+        .sp-hero h2 { font-size: 1.6rem; font-weight: 800; margin: 0 0 0.45rem 0; }
+        .sp-hero p { margin: 0; color: #d1fae5; font-size: 0.94rem; line-height: 1.6; }
+
+        .sp-stats-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 0.75rem;
+            margin-bottom: 1.35rem;
+        }
+        .sp-stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 0.95rem 1.1rem;
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+        .sp-stat-val {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+        .sp-stat-val.err { color: var(--error); }
+        .sp-stat-val.acc { color: #d97706; }
+        .sp-stat-label {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-top: 0.25rem;
+        }
+
+        .sp-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            margin-bottom: 1.35rem;
+        }
+        .sp-tab-btn {
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            border-radius: var(--radius-md);
+            padding: 0.75rem 0.6rem;
+            font-size: 0.92rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            text-align: center;
+        }
+        .sp-tab-btn:hover { border-color: var(--primary); color: var(--primary); }
+        .sp-tab-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #ffffff;
+            box-shadow: var(--shadow-sm);
+        }
+        .sp-pill-count {
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 0.1rem 0.45rem;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.14);
+        }
+        .sp-tab-btn.active .sp-pill-count {
+            background: rgba(255, 255, 255, 0.26);
+            color: #ffffff;
+        }
+
+        .sp-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.4rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .sp-panel h3 {
+            margin: 0 0 0.4rem 0;
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        .sp-panel-sub {
+            margin: 0 0 1.15rem 0;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .sp-form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.1rem;
+        }
+        .sp-field label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 0.35rem;
+        }
+        .sp-field select, .sp-field input {
+            width: 100%;
+            padding: 0.65rem 0.8rem;
+            border-radius: var(--radius-sm);
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        .sp-field select:focus, .sp-field input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        /* Quiz Arena */
+        .qa-topbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            padding-bottom: 0.85rem;
+            margin-bottom: 0.95rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .qa-timer {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 1.05rem;
+            font-weight: 800;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+            border: 1px solid var(--primary);
+        }
+        .qa-timer.warn {
+            background: var(--error-light);
+            color: var(--error);
+            border-color: var(--error);
+        }
+        .qa-progress {
+            width: 100%;
+            height: 8px;
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            overflow: hidden;
+            margin-bottom: 1rem;
+        }
+        .qa-progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #059669, #3b82f6);
+            transition: width 0.25s ease;
+        }
+        .qa-group-ctx {
+            background: var(--accent-light);
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius-sm);
+            padding: 0.8rem 1rem;
+            font-size: 0.88rem;
+            line-height: 1.6;
+            margin-bottom: 0.9rem;
+            white-space: pre-line;
+        }
+        .qa-q-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.6rem;
+        }
+        .qa-subj-tag {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.2rem 0.65rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+        .qa-question-text {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.65;
+            margin-bottom: 1rem;
+            white-space: pre-line;
+        }
+        .qa-options {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            margin-bottom: 1rem;
+        }
+        .qa-opt {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.7rem;
+            text-align: left;
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border-radius: var(--radius-sm);
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            line-height: 1.5;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+        .qa-opt:hover:not(:disabled) {
+            border-color: var(--primary);
+            background: var(--primary-light);
+        }
+        .qa-opt.selected {
+            border-color: #2563eb;
+            background: rgba(37, 99, 235, 0.1);
+            font-weight: 600;
+        }
+        .qa-opt.correct {
+            border-color: #10b981;
+            background: rgba(16, 185, 129, 0.14);
+            font-weight: 700;
+        }
+        .qa-opt.wrong {
+            border-color: #ef4444;
+            background: rgba(239, 68, 68, 0.12);
+        }
+        .qa-opt-key {
+            font-weight: 800;
+            color: var(--primary);
+            min-width: 1.6rem;
+            flex-shrink: 0;
+        }
+        .qa-explain {
+            background: var(--bg-main);
+            border-left: 4px solid var(--primary);
+            border-radius: var(--radius-sm);
+            padding: 0.95rem 1.1rem;
+            font-size: 0.9rem;
+            line-height: 1.65;
+            margin: 0.9rem 0 1.1rem;
+            white-space: pre-line;
+            color: var(--text-secondary);
+        }
+        .qa-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 0.85rem;
+            border-top: 1px solid var(--border-color);
+        }
+        .qa-btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+        /* Score Report */
+        .qa-report {
+            text-align: center;
+            padding: 1.25rem 0.5rem;
+        }
+        .qa-score-big {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--primary);
+            line-height: 1.1;
+        }
+        .qa-pass-badge {
+            display: inline-block;
+            margin: 0.6rem 0 1rem;
+            padding: 0.35rem 1rem;
+            border-radius: 999px;
+            font-size: 0.92rem;
+            font-weight: 800;
+        }
+        .qa-pass-badge.pass {
+            background: rgba(16, 185, 129, 0.18);
+            color: #059669;
+            border: 1.5px solid #10b981;
+        }
+        .qa-pass-badge.fail {
+            background: rgba(239, 68, 68, 0.14);
+            color: #dc2626;
+            border: 1.5px solid #ef4444;
+        }
+
+        /* Review / Bookmark Item Cards */
+        .rv-card {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+            margin-bottom: 0.9rem;
+        }
+        .rv-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.55rem;
+        }
+        .rv-q {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin-bottom: 0.65rem;
+        }
+        .rv-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.7rem;
+            align-items: center;
+        }
+        .sp-empty {
+            text-align: center;
+            padding: 2.5rem 1rem;
+            background: var(--bg-main);
+            border: 1px dashed var(--border-color);
+            border-radius: var(--radius-md);
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* Backup */
+        .bk-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin-top: 1.1rem;
+        }
+        .bk-box {
+            background: var(--bg-main);
+            border: 1.5px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+        .bk-status {
+            padding: 0.7rem 0.9rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.88rem;
+            line-height: 1.55;
+            background: var(--primary-light);
+            border: 1px solid var(--primary);
+            color: var(--text-primary);
+        }
+        .bk-status.err {
+            background: var(--error-light);
+            border-color: var(--error);
+        }
+
+        .sp-footer {
+            text-align: center;
+            padding: 1.5rem 1rem 2rem;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 2rem;
+        }
+        .hidden { display: none !important; }
+        @media (max-width: 768px) {
+            .sp-main { padding: 1rem 0.85rem 2.5rem; }
+            .sp-hero { padding: 1.25rem 1.15rem; border-radius: 16px; }
+            .sp-hero h2 { font-size: 1.3rem; }
+            .sp-tabs { grid-template-columns: repeat(2, 1fr); }
+            .sp-panel { padding: 1.1rem 0.95rem; }
+            .btn, .sp-tab-btn, .qa-opt, .sp-field select, .sp-field input {
+                min-height: 44px;
+            }
+            .sp-field select, .sp-field input { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">🎯</div>
+                <div class="logo-text">
+                    <h1>衝刺練習中心</h1>
+                    <p>隨機快刷 · 錯題複習 · 紀錄備份</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回考古題系統</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" type="button" title="切換深淺色主題" aria-label="切換深淺色主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06-1.06m-13.78 0l1.06-1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="sp-main">
+            <section class="sp-hero">
+                <div class="sp-hero-badges">
+                    <span class="sp-badge">直連 10 科 500 題真題庫</span>
+                    <span class="sp-badge">與首頁進度・收藏即時同步</span>
+                </div>
+                <h2>🎯 iPAS 淨零碳衝刺練習中心</h2>
+                <p>
+                    整合全站 <code>questions_data.js</code> 歷屆考題與本機學習紀錄（<code>netzero_exam_user_progress_v1</code> / <code>netzero_bookmarks_v1</code>），提供跨科隨機快刷、模擬倒數計時、錯題集中消滅、收藏清單與一鍵 JSON 備份還原！
+                </p>
+            </section>
+
+            <!-- Live Summary Stats -->
+            <section class="sp-stats-row" aria-label="學習紀錄統計">
+                <div class="sp-stat-card">
+                    <div class="sp-stat-val" id="stat-answered">0</div>
+                    <div class="sp-stat-label">累計作答題數 / 500</div>
+                </div>
+                <div class="sp-stat-card">
+                    <div class="sp-stat-val" id="stat-accuracy">0%</div>
+                    <div class="sp-stat-label">整體作答正確率</div>
+                </div>
+                <div class="sp-stat-card">
+                    <div class="sp-stat-val err" id="stat-wrong">0</div>
+                    <div class="sp-stat-label">待消滅跨科錯題</div>
+                </div>
+                <div class="sp-stat-card">
+                    <div class="sp-stat-val acc" id="stat-bookmarks">0</div>
+                    <div class="sp-stat-label">★ 我的收藏題目</div>
+                </div>
+            </section>
+
+            <!-- 4 Interactive Tabs -->
+            <nav class="sp-tabs" role="tablist" aria-label="衝刺練習模式">
+                <button type="button" class="sp-tab-btn active" data-tab="quiz">🎲 隨機快刷 / 計時</button>
+                <button type="button" class="sp-tab-btn" data-tab="wrong">❌ 跨科錯題 <span class="sp-pill-count" id="pill-wrong">0</span></button>
+                <button type="button" class="sp-tab-btn" data-tab="bookmarks">★ 收藏題目 <span class="sp-pill-count" id="pill-bm">0</span></button>
+                <button type="button" class="sp-tab-btn" data-tab="backup">💾 備份與圖表</button>
+            </nav>
+
+            <!-- Tab 1: Random Sprint Quiz -->
+            <section class="sp-panel" id="tab-quiz">
+                <div id="quiz-setup">
+                    <h3>🎲 隨機快刷 / 模擬計時測驗</h3>
+                    <p class="sp-panel-sub">自選單科或 10 科混抽，答題結果會即時同步寫入首頁學習紀錄，方便隨時追蹤各科強弱項。</p>
+                    <div class="sp-form-grid">
+                        <div class="sp-field">
+                            <label for="cfg-subj">抽題範圍</label>
+                            <select id="cfg-subj">
+                                <option value="ALL">全部 10 科混合抽題（500 題）</option>
+                            </select>
+                        </div>
+                        <div class="sp-field">
+                            <label for="cfg-count">測驗題數</label>
+                            <select id="cfg-count">
+                                <option value="5">5 題（極速暖身）</option>
+                                <option value="10" selected>10 題（標準快刷）</option>
+                                <option value="20">20 題（強化訓練）</option>
+                                <option value="50">50 題（全真模擬）</option>
+                            </select>
+                        </div>
+                        <div class="sp-field">
+                            <label for="cfg-timer">倒數計時</label>
+                            <select id="cfg-timer">
+                                <option value="0" selected>不限時</option>
+                                <option value="5">5 分鐘</option>
+                                <option value="10">10 分鐘</option>
+                                <option value="20">20 分鐘</option>
+                                <option value="60">60 分鐘</option>
+                            </select>
+                        </div>
+                        <div class="sp-field">
+                            <label for="cfg-mode">批改模式</label>
+                            <select id="cfg-mode">
+                                <option value="instant" selected>即時批改（作答即看解析）</option>
+                                <option value="submit">交卷統一評分（模擬考模式）</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-primary" id="btn-start-quiz" style="padding: 0.75rem 1.75rem; font-size: 1rem; font-weight: 800;">🚀 開始抽題練習</button>
+                </div>
+
+                <div id="quiz-arena" class="hidden">
+                    <div class="qa-topbar">
+                        <span style="font-weight: 800; color: var(--text-primary);" id="qa-progress-label">第 1 / 10 題</span>
+                        <div style="display:flex; align-items:center; gap:0.5rem;">
+                            <span class="qa-timer hidden" id="qa-timer">10:00</span>
+                            <button type="button" class="btn btn-secondary" id="btn-quit-quiz">退出測驗</button>
+                        </div>
+                    </div>
+                    <div class="qa-progress"><div class="qa-progress-fill" id="qa-progress-fill" style="width:10%;"></div></div>
+                    <div id="qa-card-body"></div>
+                    <div class="qa-nav">
+                        <div class="qa-btn-row">
+                            <button type="button" class="btn btn-secondary" id="btn-q-prev">⬅️ 上一題</button>
+                            <button type="button" class="btn btn-secondary" id="btn-q-next">下一題 ➡️</button>
+                        </div>
+                        <button type="button" class="btn btn-primary" id="btn-q-finish">🏁 交卷看成績</button>
+                    </div>
+                </div>
+
+                <div id="quiz-result" class="hidden"></div>
+            </section>
+
+            <!-- Tab 2: Cross-Subject Wrong Questions -->
+            <section class="sp-panel hidden" id="tab-wrong">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:0.85rem;">
+                    <div>
+                        <h3 style="margin-bottom:0.2rem;">❌ 跨科錯題集中複習</h3>
+                        <p class="sp-panel-sub" style="margin:0;">匯總你在全站 10 個考科中所有答錯的題目，可直接原地重做或標記「已學會」移除！</p>
+                    </div>
+                    <select id="wrong-filter-subj" style="padding:0.55rem 0.75rem; border-radius:var(--radius-sm); border:1.5px solid var(--border-color); background:var(--bg-main); color:var(--text-primary); font-size:16px; min-height:44px;">
+                        <option value="ALL">全部考科</option>
+                    </select>
+                </div>
+                <div id="wrong-list"></div>
+            </section>
+
+            <!-- Tab 3: Bookmarked Questions -->
+            <section class="sp-panel hidden" id="tab-bookmarks">
+                <h3>★ 我的收藏題目</h3>
+                <p class="sp-panel-sub">管理你在首頁考古題系統與本頁中加星號收藏的重點題目，支援展開解答與一鍵跳轉原題。</p>
+                <div id="bm-list"></div>
+            </section>
+
+            <!-- Tab 4: Analytics SVG & JSON Backup/Restore -->
+            <section class="sp-panel hidden" id="tab-backup">
+                <h3>📊 各科作答進度與正確率總覽</h3>
+                <p class="sp-panel-sub">依據瀏覽器本機 <code>netzero_exam_user_progress_v1</code> 即時計算，快速掌握還需要補強的考科。</p>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:1.1rem; align-items:center; margin-bottom:1.5rem;">
+                    <div id="svg-ring-wrap" style="background:var(--bg-main); border:1px solid var(--border-color); border-radius:var(--radius-md); padding:1rem; text-align:center;"></div>
+                    <div id="svg-bars-wrap" style="background:var(--bg-main); border:1px solid var(--border-color); border-radius:var(--radius-md); padding:1rem; overflow-x:auto;"></div>
+                </div>
+
+                <h3>💾 學習紀錄 JSON 備份與還原</h3>
+                <p class="sp-panel-sub">跨裝置換手機／電腦前，可將所有 <code>netzero_*</code> 與 <code>ipas_*</code>（刷題進度、收藏、閃卡熟記、讀書計畫）打包下載保存。</p>
+                <div class="bk-grid">
+                    <div class="bk-box">
+                        <h4 style="margin:0; font-size:1.02rem; color:var(--primary);">⬇️ 匯出備份檔（.json）</h4>
+                        <p style="margin:0; font-size:0.86rem; color:var(--text-secondary); line-height:1.55;">將本機所有學習進度、收藏、閃卡熟記與讀書計畫匯出為 JSON 檔案，安全保存到電腦或雲端硬碟。</p>
+                        <button type="button" class="btn btn-primary" id="btn-export-json">📥 下載學習紀錄備份 (.json)</button>
+                    </div>
+                    <div class="bk-box">
+                        <h4 style="margin:0; font-size:1.02rem; color:var(--primary);">⬆️ 匯入還原備份檔</h4>
+                        <p style="margin:0; font-size:0.86rem; color:var(--text-secondary); line-height:1.55;">選擇先前匯出的 <code>.json</code> 備份檔，系統會先顯示筆數預覽並請你確認後才寫入瀏覽器。</p>
+                        <input type="file" id="import-file-input" accept=".json,application/json" style="font-size:16px;">
+                        <button type="button" class="btn btn-secondary" id="btn-apply-import" disabled>✅ 確認匯入還原</button>
+                    </div>
+                </div>
+                <div id="bk-status" class="bk-status hidden" style="margin-top:0.9rem;"></div>
+            </section>
+        </main>
+
+        <footer class="sp-footer">
+            <div>iPAS 淨零碳規劃管理師學習系統 ｜ 與首頁共用本機儲存，資料僅保留於你的瀏覽器不會上傳伺服器</div>
+            <div id="last-updated" style="margin-top: 0.35rem;">🕒 最後更新：2026-12-23 23:59（台灣時間）</div>
+        </footer>
+    </div>
+
+    <script src="questions_data.js"></script>
+    <script>
+        (function() {
+            const getPreferredTheme = () => {
+                const saved = localStorage.getItem("theme");
+                if (saved) return saved;
+                return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            };
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (theme === "dark") {
+                    sun.classList.remove("hidden");
+                    moon.classList.add("hidden");
+                } else {
+                    sun.classList.add("hidden");
+                    moon.classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+            });
+
+            const PROGRESS_KEY = "netzero_exam_user_progress_v1";
+            const BOOKMARK_KEY = "netzero_bookmarks_v1";
+            const bmKey = (subjKey, qId) => `${subjKey}::${qId}`;
+            const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+            let userProgress = {};
+            let bookmarks = {};
+            const loadState = () => {
+                try { userProgress = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}") || {}; } catch (_) { userProgress = {}; }
+                try { bookmarks = JSON.parse(localStorage.getItem(BOOKMARK_KEY) || "{}") || {}; } catch (_) { bookmarks = {}; }
+            };
+            const saveProgress = () => {
+                try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(userProgress)); } catch (_) {}
+            };
+            const saveBookmarks = () => {
+                try { localStorage.setItem(BOOKMARK_KEY, JSON.stringify(bookmarks)); } catch (_) {}
+            };
+            loadState();
+
+            const DB = (typeof EXAM_DATA !== "undefined" && EXAM_DATA) ? EXAM_DATA : {};
+            const SUBJ_KEYS = Object.keys(DB);
+
+            // Populate subject dropdowns
+            const cfgSubj = document.getElementById("cfg-subj");
+            const wrongFilterSubj = document.getElementById("wrong-filter-subj");
+            SUBJ_KEYS.forEach(k => {
+                const title = DB[k].title || k;
+                const opt1 = document.createElement("option");
+                opt1.value = k;
+                opt1.textContent = `${title} (${(DB[k].questions || []).length} 題)`;
+                cfgSubj.appendChild(opt1);
+
+                const opt2 = document.createElement("option");
+                opt2.value = k;
+                opt2.textContent = title;
+                wrongFilterSubj.appendChild(opt2);
+            });
+
+            const findQuestion = (subjKey, qId) => {
+                const subj = DB[subjKey];
+                if (!subj || !Array.isArray(subj.questions)) return null;
+                return subj.questions.find(q => String(q.id) === String(qId)) || null;
+            };
+
+            const isAnswerCorrect = (q, picked) => {
+                const valid = Array.isArray(q.valid_answers) && q.valid_answers.length ? q.valid_answers : [q.answer];
+                if (q.type === "multi") {
+                    const arr = Array.isArray(picked) ? picked.slice().sort() : String(picked || "").split("").filter(Boolean).sort();
+                    const tgt = String(q.answer || "").split("").filter(Boolean).sort();
+                    return arr.join("") === tgt.join("");
+                }
+                return valid.includes(picked);
+            };
+
+            function getStats() {
+                let totalQ = 0, answered = 0, correct = 0, wrong = 0;
+                const perSubj = [];
+                SUBJ_KEYS.forEach(sk => {
+                    const qs = DB[sk].questions || [];
+                    totalQ += qs.length;
+                    let sAns = 0, sCor = 0, sWrg = 0;
+                    const map = userProgress[sk] || {};
+                    qs.forEach(q => {
+                        const rec = map[q.id];
+                        if (rec) {
+                            answered++; sAns++;
+                            if (rec.isCorrect) { correct++; sCor++; }
+                            else { wrong++; sWrg++; }
+                        }
+                    });
+                    perSubj.push({ key: sk, title: DB[sk].title || sk, total: qs.length, answered: sAns, correct: sCor, wrong: sWrg });
+                });
+                const bmCount = Object.keys(bookmarks).filter(k => bookmarks[k]).length;
+                return { totalQ, answered, correct, wrong, bmCount, perSubj };
+            }
+
+            function refreshStatsUI() {
+                const s = getStats();
+                const acc = s.answered ? Math.round((s.correct / s.answered) * 100) : 0;
+                document.getElementById("stat-answered").textContent = s.answered;
+                document.getElementById("stat-accuracy").textContent = `${acc}%`;
+                document.getElementById("stat-wrong").textContent = s.wrong;
+                document.getElementById("stat-bookmarks").textContent = s.bmCount;
+                document.getElementById("pill-wrong").textContent = s.wrong;
+                document.getElementById("pill-bm").textContent = s.bmCount;
+                renderAnalyticsSVGs(s, acc);
+            }
+
+            function renderAnalyticsSVGs(s, acc) {
+                const ringWrap = document.getElementById("svg-ring-wrap");
+                const barsWrap = document.getElementById("svg-bars-wrap");
+                const r = 56, C = 2 * Math.PI * r;
+                const fillLen = (acc / 100) * C;
+                const color = acc >= 70 ? "#10b981" : (acc >= 50 ? "#f59e0b" : "#ef4444");
+                ringWrap.innerHTML = `
+                    <svg viewBox="0 0 220 175" style="width:100%; max-width:220px; height:auto; display:block; margin:0 auto;" role="img" aria-label="整體作答正確率圓環圖">
+                        <g transform="translate(110, 82) rotate(-90)">
+                            <circle r="${r}" cx="0" cy="0" fill="transparent" stroke="var(--border-color)" stroke-width="18"/>
+                            <circle r="${r}" cx="0" cy="0" fill="transparent" stroke="${color}" stroke-width="18" stroke-linecap="round" stroke-dasharray="${fillLen.toFixed(1)} ${C.toFixed(1)}"/>
+                        </g>
+                        <text x="110" y="80" text-anchor="middle" font-size="24" font-weight="900" fill="${color}">${acc}%</text>
+                        <text x="110" y="99" text-anchor="middle" font-size="11" fill="var(--text-secondary)">整體正確率</text>
+                        <text x="110" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="var(--text-primary)">已完成 ${s.answered} / ${s.totalQ} 題（對 ${s.correct} · 錯 ${s.wrong}）</text>
+                    </svg>
+                `;
+
+                const rows = s.perSubj.map((p, i) => {
+                    const y = 20 + i * 26;
+                    const shortTitle = p.title.replace("115 年", "").replace("第一科：", "科1:").replace("第二科：", "科2:").slice(0, 14);
+                    const pAcc = p.answered ? Math.round((p.correct / p.answered) * 100) : 0;
+                    const w = Math.round((pAcc / 100) * 200);
+                    const bc = p.answered === 0 ? "#94a3b8" : (pAcc >= 70 ? "#059669" : (pAcc >= 50 ? "#f59e0b" : "#ef4444"));
+                    return `
+                        <text x="148" y="${y + 13}" text-anchor="end" font-size="11" font-weight="600" fill="var(--text-primary)">${esc(shortTitle)}</text>
+                        <rect x="156" y="${y}" width="200" height="16" rx="4" fill="var(--bg-card)" stroke="var(--border-color)"/>
+                        <rect x="156" y="${y}" width="${w}" height="16" rx="4" fill="${bc}"/>
+                        <text x="364" y="${y + 12}" font-size="10.5" font-weight="700" fill="var(--text-secondary)">${p.answered ? `${pAcc}% (${p.answered}/${p.total})` : "未練習"}</text>
+                    `;
+                }).join("");
+                const h = Math.max(120, 30 + s.perSubj.length * 26);
+                barsWrap.innerHTML = `
+                    <svg viewBox="0 0 465 ${h}" style="width:100%; max-width:465px; height:auto; display:block; margin:0 auto;" role="img" aria-label="各科正確率長條圖">
+                        ${rows}
+                    </svg>
+                `;
+            }
+
+            // Tab switching
+            const tabBtns = Array.from(document.querySelectorAll(".sp-tab-btn"));
+            const panels = {
+                quiz: document.getElementById("tab-quiz"),
+                wrong: document.getElementById("tab-wrong"),
+                bookmarks: document.getElementById("tab-bookmarks"),
+                backup: document.getElementById("tab-backup")
+            };
+            const switchTab = (name) => {
+                tabBtns.forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+                Object.entries(panels).forEach(([k, el]) => el.classList.toggle("hidden", k !== name));
+                if (name === "wrong") renderWrongList();
+                if (name === "bookmarks") renderBookmarksList();
+                if (name === "backup") refreshStatsUI();
+            };
+            tabBtns.forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+
+            // ========= TAB 1: RANDOM SPRINT QUIZ =========
+            let quizSession = null;
+            let timerHandle = null;
+
+            const stopTimer = () => {
+                if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+            };
+            const fmtClock = (sec) => {
+                const m = Math.floor(sec / 60), s = sec % 60;
+                return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+            };
+
+            const qSetup = document.getElementById("quiz-setup");
+            const qArena = document.getElementById("quiz-arena");
+            const qResult = document.getElementById("quiz-result");
+            const qBody = document.getElementById("qa-card-body");
+            const qTimer = document.getElementById("qa-timer");
+
+            document.getElementById("btn-start-quiz").addEventListener("click", () => {
+                const subj = cfgSubj.value;
+                const wantCount = parseInt(document.getElementById("cfg-count").value, 10) || 10;
+                const mins = parseInt(document.getElementById("cfg-timer").value, 10) || 0;
+                const mode = document.getElementById("cfg-mode").value;
+
+                let pool = [];
+                const keys = subj === "ALL" ? SUBJ_KEYS : [subj];
+                keys.forEach(sk => {
+                    (DB[sk].questions || []).forEach(q => pool.push({ subjKey: sk, subjTitle: DB[sk].title || sk, q }));
+                });
+                for (let i = pool.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [pool[i], pool[j]] = [pool[j], pool[i]];
+                }
+                const items = pool.slice(0, Math.min(wantCount, pool.length));
+                if (!items.length) return;
+
+                quizSession = {
+                    items,
+                    idx: 0,
+                    mode,
+                    answers: {}, // idx -> letter or array
+                    graded: {},  // idx -> bool
+                    secondsLeft: mins > 0 ? mins * 60 : 0,
+                    hasTimer: mins > 0
+                };
+
+                qSetup.classList.add("hidden");
+                qResult.classList.add("hidden");
+                qArena.classList.remove("hidden");
+
+                stopTimer();
+                if (quizSession.hasTimer) {
+                    qTimer.classList.remove("hidden", "warn");
+                    qTimer.textContent = fmtClock(quizSession.secondsLeft);
+                    timerHandle = setInterval(() => {
+                        quizSession.secondsLeft--;
+                        qTimer.textContent = fmtClock(Math.max(0, quizSession.secondsLeft));
+                        if (quizSession.secondsLeft <= 60) qTimer.classList.add("warn");
+                        if (quizSession.secondsLeft <= 0) {
+                            stopTimer();
+                            finishQuiz();
+                        }
+                    }, 1000);
+                } else {
+                    qTimer.classList.add("hidden");
+                }
+                renderQuizQuestion();
+            });
+
+            function persistAnswer(subjKey, q, picked, ok) {
+                if (!userProgress[subjKey]) userProgress[subjKey] = {};
+                userProgress[subjKey][q.id] = {
+                    userAnswer: Array.isArray(picked) ? picked.join("") : picked,
+                    isCorrect: ok
+                };
+                saveProgress();
+                refreshStatsUI();
+            }
+
+            function renderQuizQuestion() {
+                if (!quizSession) return;
+                const { items, idx, mode, answers, graded } = quizSession;
+                const cur = items[idx];
+                const { subjKey, subjTitle, q } = cur;
+                const total = items.length;
+                document.getElementById("qa-progress-label").textContent = `第 ${idx + 1} / ${total} 題`;
+                document.getElementById("qa-progress-fill").style.width = `${((idx + 1) / total) * 100}%`;
+
+                const isSaved = Boolean(bookmarks[bmKey(subjKey, q.id)]);
+                const picked = answers[idx];
+                const isGraded = Boolean(graded[idx]);
+                const valid = Array.isArray(q.valid_answers) && q.valid_answers.length ? q.valid_answers : [q.answer];
+                const isMulti = q.type === "multi";
+
+                const optsHtml = Object.entries(q.options || {}).map(([k, text]) => {
+                    let cls = "qa-opt";
+                    const chosen = isMulti ? (Array.isArray(picked) && picked.includes(k)) : picked === k;
+                    if (isGraded) {
+                        if (valid.includes(k) || (isMulti && String(q.answer).includes(k))) cls += " correct";
+                        else if (chosen) cls += " wrong";
+                    } else if (chosen) {
+                        cls += " selected";
+                    }
+                    return `
+                        <button type="button" class="${cls}" data-opt="${esc(k)}" ${isGraded ? "disabled" : ""}>
+                            <span class="qa-opt-key">(${esc(k)})</span>
+                            <span>${esc(text)}</span>
+                        </button>
+                    `;
+                }).join("");
+
+                const multiSubmitBtn = (isMulti && !isGraded)
+                    ? `<button type="button" class="btn btn-primary" id="btn-multi-confirm">✅ 確認複選答案</button>`
+                    : "";
+
+                const expHtml = isGraded ? `
+                    <div class="qa-explain">
+                        <strong style="color:${isAnswerCorrect(q, picked) ? "#059669" : "#dc2626"};">
+                            ${isAnswerCorrect(q, picked) ? "✅ 答對了！" : `❌ 答錯了，正確答案為 (${esc(valid.join("、"))})`}
+                        </strong><br>
+                        ${esc(q.explanation || "尚無詳細解析。")}
+                    </div>
+                ` : "";
+
+                qBody.innerHTML = `
+                    ${q.group_context ? `<div class="qa-group-ctx"><strong>📋 題組情境：</strong>\n${esc(q.group_context)}</div>` : ""}
+                    <div class="qa-q-meta">
+                        <span class="qa-subj-tag">${esc(subjTitle)} ・ 第 ${esc(q.id)} 題 ${isMulti ? "（複選）" : ""}</span>
+                        <button type="button" class="btn btn-secondary" id="btn-qa-bm">${isSaved ? "★ 已收藏" : "☆ 收藏本題"}</button>
+                    </div>
+                    <div class="qa-question-text">${esc(q.question)}</div>
+                    <div class="qa-options">${optsHtml}</div>
+                    ${multiSubmitBtn}
+                    ${expHtml}
+                `;
+
+                document.getElementById("btn-qa-bm").addEventListener("click", () => {
+                    const key = bmKey(subjKey, q.id);
+                    if (bookmarks[key]) delete bookmarks[key];
+                    else bookmarks[key] = true;
+                    saveBookmarks();
+                    refreshStatsUI();
+                    renderQuizQuestion();
+                });
+
+                qBody.querySelectorAll(".qa-opt").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        if (isGraded) return;
+                        const k = btn.dataset.opt;
+                        if (isMulti) {
+                            const set = new Set(Array.isArray(answers[idx]) ? answers[idx] : []);
+                            if (set.has(k)) set.delete(k); else set.add(k);
+                            answers[idx] = Array.from(set).sort();
+                            renderQuizQuestion();
+                        } else {
+                            answers[idx] = k;
+                            if (mode === "instant") {
+                                graded[idx] = true;
+                                persistAnswer(subjKey, q, k, isAnswerCorrect(q, k));
+                            }
+                            renderQuizQuestion();
+                        }
+                    });
+                });
+
+                const mcBtn = document.getElementById("btn-multi-confirm");
+                if (mcBtn) {
+                    mcBtn.addEventListener("click", () => {
+                        if (!Array.isArray(answers[idx]) || !answers[idx].length) return;
+                        if (mode === "instant") {
+                            graded[idx] = true;
+                            persistAnswer(subjKey, q, answers[idx], isAnswerCorrect(q, answers[idx]));
+                        }
+                        renderQuizQuestion();
+                    });
+                }
+
+                document.getElementById("btn-q-prev").disabled = idx === 0;
+                document.getElementById("btn-q-next").disabled = idx === total - 1;
+            }
+
+            document.getElementById("btn-q-prev").addEventListener("click", () => {
+                if (quizSession && quizSession.idx > 0) { quizSession.idx--; renderQuizQuestion(); }
+            });
+            document.getElementById("btn-q-next").addEventListener("click", () => {
+                if (quizSession && quizSession.idx < quizSession.items.length - 1) { quizSession.idx++; renderQuizQuestion(); }
+            });
+            document.getElementById("btn-quit-quiz").addEventListener("click", () => {
+                stopTimer();
+                quizSession = null;
+                qArena.classList.add("hidden");
+                qResult.classList.add("hidden");
+                qSetup.classList.remove("hidden");
+            });
+
+            function finishQuiz() {
+                if (!quizSession) return;
+                stopTimer();
+                let right = 0, wrong = 0, unanswered = 0;
+                const wrongItems = [];
+                quizSession.items.forEach((it, i) => {
+                    const ans = quizSession.answers[i];
+                    if (ans === undefined || (Array.isArray(ans) && ans.length === 0)) {
+                        unanswered++;
+                        wrongItems.push({ ...it, picked: "未作答" });
+                        return;
+                    }
+                    const ok = isAnswerCorrect(it.q, ans);
+                    if (!quizSession.graded[i]) {
+                        persistAnswer(it.subjKey, it.q, ans, ok);
+                    }
+                    if (ok) right++;
+                    else { wrong++; wrongItems.push({ ...it, picked: Array.isArray(ans) ? ans.join("") : ans }); }
+                });
+                const total = quizSession.items.length;
+                const score = Math.round((right / total) * 100);
+                const pass = score >= 70;
+
+                qArena.classList.add("hidden");
+                qResult.classList.remove("hidden");
+                qResult.innerHTML = `
+                    <div class="qa-report">
+                        <h3 style="margin:0 0 0.5rem 0;">🏁 衝刺測驗結算</h3>
+                        <div class="qa-score-big">${score} 分</div>
+                        <div class="qa-pass-badge ${pass ? "pass" : "fail"}">
+                            ${pass ? "🎉 達到 70 分及格標準！" : "💪 未達 70 分，建議立刻複習錯題"}
+                        </div>
+                        <p style="color:var(--text-secondary); margin:0 0 1.25rem 0;">
+                            共 ${total} 題 ｜ 答對 <strong style="color:#059669;">${right}</strong> ｜ 答錯 <strong style="color:#dc2626;">${wrong}</strong> ｜ 未作答 <strong>${unanswered}</strong>
+                        </p>
+                        <div style="display:flex; flex-wrap:wrap; gap:0.6rem; justify-content:center; margin-bottom:1.25rem;">
+                            <button type="button" class="btn btn-primary" id="btn-retry-setup">🔁 再抽一回合</button>
+                            <button type="button" class="btn btn-secondary" id="btn-goto-wrong">❌ 前往跨科錯題複習</button>
+                        </div>
+                    </div>
+                    ${wrongItems.length ? `
+                        <h4 style="margin:0 0 0.7rem 0; color:var(--error);">本次錯題／未答檢討（${wrongItems.length} 題）</h4>
+                        ${wrongItems.map(it => `
+                            <div class="rv-card">
+                                <div class="rv-head">
+                                    <span class="qa-subj-tag">${esc(it.subjTitle)} ・ 第 ${esc(it.q.id)} 題</span>
+                                    <span style="font-size:0.82rem; font-weight:700; color:var(--error);">你選：${esc(it.picked)} ｜ 正解：${esc(it.q.answer)}</span>
+                                </div>
+                                <div class="rv-q">${esc(it.q.question)}</div>
+                                <div class="qa-explain" style="margin:0.4rem 0 0;">${esc(it.q.explanation || "")}</div>
+                            </div>
+                        `).join("")}
+                    ` : ""}
+                `;
+                document.getElementById("btn-retry-setup").addEventListener("click", () => {
+                    qResult.classList.add("hidden");
+                    qSetup.classList.remove("hidden");
+                });
+                document.getElementById("btn-goto-wrong").addEventListener("click", () => switchTab("wrong"));
+            }
+            document.getElementById("btn-q-finish").addEventListener("click", finishQuiz);
+
+            // ========= TAB 2: CROSS-SUBJECT WRONG QUESTIONS =========
+            function renderWrongList() {
+                const container = document.getElementById("wrong-list");
+                const fSubj = wrongFilterSubj.value;
+                const list = [];
+                SUBJ_KEYS.forEach(sk => {
+                    if (fSubj !== "ALL" && fSubj !== sk) return;
+                    const map = userProgress[sk] || {};
+                    Object.entries(map).forEach(([qId, rec]) => {
+                        if (rec && rec.isCorrect === false) {
+                            const q = findQuestion(sk, qId);
+                            if (q) list.push({ subjKey: sk, subjTitle: DB[sk].title || sk, q, userAnswer: rec.userAnswer });
+                        }
+                    });
+                });
+
+                if (!list.length) {
+                    container.innerHTML = `<div class="sp-empty">🎉 目前篩選範圍內沒有錯題紀錄！<br>你可以先到「🎲 隨機快刷 / 計時」刷題，答錯的題目會自動集中到這裡。</div>`;
+                    return;
+                }
+
+                container.innerHTML = list.map((it, idx) => `
+                    <div class="rv-card" id="wcard-${idx}">
+                        <div class="rv-head">
+                            <span class="qa-subj-tag">${esc(it.subjTitle)} ・ 第 ${esc(it.q.id)} 題</span>
+                            <span style="font-size:0.82rem; font-weight:700; color:var(--error);">上次誤選：${esc(it.userAnswer)}</span>
+                        </div>
+                        <div class="rv-q">${esc(it.q.question)}</div>
+                        <div class="qa-options">
+                            ${Object.entries(it.q.options || {}).map(([k, txt]) => `
+                                <button type="button" class="qa-opt" data-widx="${idx}" data-wk="${esc(k)}">
+                                    <span class="qa-opt-key">(${esc(k)})</span>
+                                    <span>${esc(txt)}</span>
+                                </button>
+                            `).join("")}
+                        </div>
+                        <div class="qa-explain hidden" id="wexp-${idx}"></div>
+                        <div class="rv-actions">
+                            <button type="button" class="btn btn-primary" data-wremove="${esc(it.subjKey)}::${esc(it.q.id)}">✅ 標記已學會並移除</button>
+                            <a href="index.html?subj=${encodeURIComponent(it.subjKey)}&qid=${encodeURIComponent(it.q.id)}" class="btn btn-secondary" style="text-decoration:none;">前往原題 →</a>
+                        </div>
+                    </div>
+                `).join("");
+
+                container.querySelectorAll("[data-widx]").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        const i = parseInt(btn.dataset.widx, 10);
+                        const k = btn.dataset.wk;
+                        const it = list[i];
+                        const ok = isAnswerCorrect(it.q, k);
+                        const card = document.getElementById(`wcard-${i}`);
+                        card.querySelectorAll("[data-widx]").forEach(b => {
+                            b.classList.remove("correct", "wrong");
+                            if (b.dataset.wk === k) b.classList.add(ok ? "correct" : "wrong");
+                        });
+                        const exp = document.getElementById(`wexp-${i}`);
+                        exp.classList.remove("hidden");
+                        exp.innerHTML = `<strong style="color:${ok ? "#059669" : "#dc2626"};">${ok ? "✅ 這次答對了！可點擊「標記已學會並移除」。" : `❌ 仍答錯，正確答案 (${esc(it.q.answer)})`}</strong><br>${esc(it.q.explanation || "")}`;
+                    });
+                });
+                container.querySelectorAll("[data-wremove]").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        const [sk, qid] = btn.dataset.wremove.split("::");
+                        if (userProgress[sk] && userProgress[sk][qid]) {
+                            userProgress[sk][qid].isCorrect = true;
+                            saveProgress();
+                            refreshStatsUI();
+                            renderWrongList();
+                        }
+                    });
+                });
+            }
+            wrongFilterSubj.addEventListener("change", renderWrongList);
+
+            // ========= TAB 3: BOOKMARKS =========
+            function renderBookmarksList() {
+                const container = document.getElementById("bm-list");
+                const keys = Object.keys(bookmarks).filter(k => bookmarks[k]);
+                const list = keys.map(k => {
+                    const [subjKey, qId] = k.split("::");
+                    const q = findQuestion(subjKey, qId);
+                    if (!q) return null;
+                    return { key: k, subjKey, subjTitle: (DB[subjKey] && DB[subjKey].title) || subjKey, q };
+                }).filter(Boolean);
+
+                if (!list.length) {
+                    container.innerHTML = `<div class="sp-empty">尚未收藏任何題目。<br>在練習題目時點擊「☆ 收藏本題」，即可把重點難題收進這裡反覆複習！</div>`;
+                    return;
+                }
+                container.innerHTML = list.map((it, idx) => `
+                    <div class="rv-card">
+                        <div class="rv-head">
+                            <span class="qa-subj-tag">${esc(it.subjTitle)} ・ 第 ${esc(it.q.id)} 題</span>
+                            <button type="button" class="btn btn-secondary" data-unbm="${esc(it.key)}">★ 取消收藏</button>
+                        </div>
+                        <div class="rv-q">${esc(it.q.question)}</div>
+                        <div class="qa-explain hidden" id="bmexp-${idx}">
+                            <strong style="color:#059669;">正確答案：(${esc(it.q.answer)})</strong><br>
+                            ${esc(it.q.explanation || "")}
+                        </div>
+                        <div class="rv-actions">
+                            <button type="button" class="btn btn-primary" data-bmtoggle="${idx}">👁️ 顯示 / 隱藏解析</button>
+                            <a href="index.html?subj=${encodeURIComponent(it.subjKey)}&qid=${encodeURIComponent(it.q.id)}" class="btn btn-secondary" style="text-decoration:none;">前往原題 →</a>
+                        </div>
+                    </div>
+                `).join("");
+
+                container.querySelectorAll("[data-unbm]").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        delete bookmarks[btn.dataset.unbm];
+                        saveBookmarks();
+                        refreshStatsUI();
+                        renderBookmarksList();
+                    });
+                });
+                container.querySelectorAll("[data-bmtoggle]").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        document.getElementById(`bmexp-${btn.dataset.bmtoggle}`).classList.toggle("hidden");
+                    });
+                });
+            }
+
+            // ========= TAB 4: EXPORT / IMPORT JSON =========
+            const bkStatus = document.getElementById("bk-status");
+            const showStatus = (msg, isErr) => {
+                bkStatus.classList.remove("hidden", "err");
+                if (isErr) bkStatus.classList.add("err");
+                bkStatus.innerHTML = msg;
+            };
+
+            document.getElementById("btn-export-json").addEventListener("click", () => {
+                const payload = {
+                    app: "ipas-net_zero",
+                    exportedAt: new Date().toISOString(),
+                    data: {}
+                };
+                for (let i = 0; i < localStorage.length; i++) {
+                    const k = localStorage.key(i);
+                    if (k && (k.startsWith("netzero_") || k.startsWith("ipas_"))) {
+                        payload.data[k] = localStorage.getItem(k);
+                    }
+                }
+                const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                const stamp = new Date().toISOString().slice(0, 10);
+                a.href = url;
+                a.download = `ipas-netzero-backup-${stamp}.json`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                showStatus(`✅ 已成功匯出 <strong>${Object.keys(payload.data).length}</strong> 項本機紀錄欄位！`, false);
+            });
+
+            let pendingImport = null;
+            const fileInput = document.getElementById("import-file-input");
+            const applyBtn = document.getElementById("btn-apply-import");
+
+            fileInput.addEventListener("change", () => {
+                pendingImport = null;
+                applyBtn.disabled = true;
+                const file = fileInput.files && fileInput.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = () => {
+                    try {
+                        const obj = JSON.parse(String(reader.result || "{}"));
+                        const data = obj && typeof obj.data === "object" ? obj.data : obj;
+                        const keys = Object.keys(data).filter(k => k.startsWith("netzero_") || k.startsWith("ipas_"));
+                        if (!keys.length) {
+                            showStatus("⚠️ 找不到任何有效的 <code>netzero_*</code> 或 <code>ipas_*</code> 紀錄欄位，請確認檔案格式。", true);
+                            return;
+                        }
+                        let ansCount = 0;
+                        if (data[PROGRESS_KEY]) {
+                            try {
+                                const p = JSON.parse(data[PROGRESS_KEY]);
+                                Object.values(p).forEach(m => { ansCount += Object.keys(m || {}).length; });
+                            } catch (_) {}
+                        }
+                        pendingImport = { data, keys };
+                        applyBtn.disabled = false;
+                        showStatus(`📄 預覽成功：共含 <strong>${keys.length}</strong> 個紀錄欄位（其中刷題進度約 <strong>${ansCount}</strong> 題）。點擊「確認匯入還原」即可套用。`, false);
+                    } catch (e) {
+                        showStatus("⚠️ JSON 檔案解析失敗，請確認檔案是否損毀。", true);
+                    }
+                };
+                reader.readAsText(file, "utf-8");
+            });
+
+            applyBtn.addEventListener("click", () => {
+                if (!pendingImport) return;
+                if (!confirm(`確定要匯入這 ${pendingImport.keys.length} 項備份紀錄並覆蓋目前瀏覽器的對應資料嗎？`)) return;
+                pendingImport.keys.forEach(k => localStorage.setItem(k, pendingImport.data[k]));
+                loadState();
+                refreshStatsUI();
+                showStatus(`🎉 還原成功！已寫入 <strong>${pendingImport.keys.length}</strong> 項紀錄並同步更新統計。`, false);
+                pendingImport = null;
+                applyBtn.disabled = true;
+                fileInput.value = "";
+            });
+
+            // Auto last-updated timestamp (Taiwan time)
+            const lastUpdEl = document.getElementById("last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            refreshStatsUI();
+        })();
+    </script>
+</body>
+</html>

@@ -89,12 +89,18 @@
                             <a href="glossary_flashcards.html" class="nav-dropdown-item">🗂️ 專有名詞雙語互動閃卡</a>
                             <a href="unit_converter.html" class="nav-dropdown-item">🔄 單位與熱值換算計算器</a>
                             <a href="study_planner.html" class="nav-dropdown-item">📅 考前 7/30 天讀書計畫表</a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="sprint_practice.html" class="nav-dropdown-item">🎯 衝刺練習中心</a>
+                            <a href="concept_pk_cards.html" class="nav-dropdown-item">⚔️ 易混淆觀念 PK 對照卡</a>
+                            <a href="errata_guide.html" class="nav-dropdown-item">⚠️ 官方學習指引勘誤表</a>
                         </div>
                     </div>
 
                     <div class="nav-dropdown">
                         <button type="button" class="nav-dropdown-btn" style="color: #6ee7b7;">🧭 ISO・法規與指引 ▾</button>
                         <div class="nav-dropdown-menu">
+                            <a href="regulation_quick_ref.html" class="nav-dropdown-item">⚖️ 淨零法規與治理速查表</a>
+                            <div class="nav-dropdown-divider"></div>
                             <a href="iso_14064_1.html" class="nav-dropdown-item">📘 ISO 14064-1 條文與稽查</a>
                             <a href="iso_14064_2.html" class="nav-dropdown-item">🌱 ISO 14064-2 減量專案</a>
                             <a href="iso_14067.html" class="nav-dropdown-item">📗 ISO 14067 條文與稽查</a>
@@ -203,13 +209,154 @@
                     </button>
                 </div>
 
+                <!-- 衝刺工具與高頻速查 2x3 Grid -->
+                <style>
+                    .sprint-hub-section {
+                        width: 100%;
+                        margin: 1.35rem 0 1.75rem 0;
+                        text-align: left;
+                    }
+                    .sprint-hub-hdr {
+                        display: flex;
+                        align-items: center;
+                        gap: 0.65rem;
+                        flex-wrap: wrap;
+                        margin-bottom: 0.9rem;
+                    }
+                    .sprint-hub-heading {
+                        font-size: 1.2rem;
+                        font-weight: 800;
+                        color: var(--text-primary);
+                        margin: 0;
+                    }
+                    .sprint-hub-badge {
+                        display: inline-flex;
+                        align-items: center;
+                        background: rgba(236, 72, 153, 0.14);
+                        border: 1px solid rgba(236, 72, 153, 0.45);
+                        color: #db2777;
+                        font-size: 0.74rem;
+                        font-weight: 800;
+                        padding: 0.18rem 0.65rem;
+                        border-radius: 999px;
+                        letter-spacing: 0.02em;
+                    }
+                    [data-theme="dark"] .sprint-hub-badge {
+                        background: rgba(244, 114, 182, 0.18);
+                        border-color: rgba(244, 114, 182, 0.5);
+                        color: #f9a8d4;
+                    }
+                    .sprint-hub-grid {
+                        display: grid;
+                        grid-template-columns: repeat(2, minmax(0, 1fr));
+                        gap: 0.95rem;
+                    }
+                    .sprint-hub-card {
+                        background: var(--bg-card);
+                        border: 1px solid var(--border-color);
+                        border-left: 4px solid var(--accent-color, #e11d48);
+                        border-radius: var(--radius-lg, 14px);
+                        padding: 1.05rem 1.2rem;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        gap: 0.55rem;
+                        text-decoration: none;
+                        color: inherit;
+                        box-shadow: var(--shadow-sm);
+                        transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+                        min-height: 44px;
+                    }
+                    .sprint-hub-card:hover {
+                        transform: translateY(-2px);
+                        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+                    }
+                    .sprint-hub-card-title {
+                        font-weight: 800;
+                        font-size: 1.02rem;
+                        color: var(--text-primary);
+                        display: flex;
+                        align-items: center;
+                        gap: 0.45rem;
+                    }
+                    .sprint-hub-card-desc {
+                        font-size: 0.85rem;
+                        color: var(--text-secondary);
+                        line-height: 1.5;
+                    }
+                    .sprint-hub-card-cta {
+                        font-size: 0.84rem;
+                        font-weight: 800;
+                        color: var(--accent-color, #e11d48);
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 0.25rem;
+                        margin-top: 0.15rem;
+                    }
+                    @media (max-width: 768px) {
+                        .sprint-hub-grid {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+                </style>
+                <section class="sprint-hub-section" aria-label="衝刺工具與高頻速查">
+                    <div class="sprint-hub-hdr">
+                        <h3 class="sprint-hub-heading">🚀 衝刺工具與高頻速查</h3>
+                        <span class="sprint-hub-badge">NEW・6 大備考神器</span>
+                    </div>
+                    <div class="sprint-hub-grid">
+                        <a href="sprint_practice.html" class="sprint-hub-card" style="--accent-color: #e11d48;">
+                            <div>
+                                <div class="sprint-hub-card-title">🎯 衝刺練習中心</div>
+                                <div class="sprint-hub-card-desc" style="margin-top: 0.3rem;">隨機 5/10/20/50 題快刷、模擬計時、跨科錯題集中複習、收藏清單與學習紀錄 JSON 備份還原。</div>
+                            </div>
+                            <div class="sprint-hub-card-cta">立即開刷 →</div>
+                        </a>
+                        <a href="study_planner.html" class="sprint-hub-card" style="--accent-color: #0284c7;">
+                            <div>
+                                <div class="sprint-hub-card-title">🗓️ 考前 30 天／7 天衝刺讀書計畫</div>
+                                <div class="sprint-hub-card-desc" style="margin-top: 0.3rem;">雙模式每日任務清單、完成率進度條、考試倒數與直達站內對應教材連結（localStorage 自動保存）。</div>
+                            </div>
+                            <div class="sprint-hub-card-cta">開始規劃 →</div>
+                        </a>
+                        <a href="formula_notes.html" class="sprint-hub-card" style="--accent-color: #059669;">
+                            <div>
+                                <div class="sprint-hub-card-title">🧮 計算題公式速查＋互動試算機</div>
+                                <div class="sprint-hub-card-desc" style="margin-top: 0.3rem;">碳盤查、排放係數、GWP 換算與台灣碳費優惠費率公式總整理，內建即時試算機。</div>
+                            </div>
+                            <div class="sprint-hub-card-cta">開啟試算機 →</div>
+                        </a>
+                        <a href="concept_pk_cards.html" class="sprint-hub-card" style="--accent-color: #7c3aed;">
+                            <div>
+                                <div class="sprint-hub-card-title">⚔️ 易混淆觀念 PK 對照卡</div>
+                                <div class="sprint-hub-card-desc" style="margin-top: 0.3rem;">18 組高頻考點雙欄 VS 對比（碳中和 vs 淨零、確證 vs 查證、位置別 vs 市場別等）＋ 3 張 SVG 與 10 題測驗。</div>
+                            </div>
+                            <div class="sprint-hub-card-cta">看對照卡 →</div>
+                        </a>
+                        <a href="regulation_quick_ref.html" class="sprint-hub-card" style="--accent-color: #d97706;">
+                            <div>
+                                <div class="sprint-hub-card-title">⚖️ 淨零法規與治理速查表</div>
+                                <div class="sprint-hub-card-desc" style="margin-top: 0.3rem;">整合台灣氣候法／碳費／用電大戶、歐盟 CBAM／CSRD 與 ISO 標準共 21 項法規義務、門檻與 10 題測驗。</div>
+                            </div>
+                            <div class="sprint-hub-card-cta">查閱法規 →</div>
+                        </a>
+                        <a href="errata_guide.html" class="sprint-hub-card" style="--accent-color: #dc2626;">
+                            <div>
+                                <div class="sprint-hub-card-title">⚠️ 官方學習指引勘誤表</div>
+                                <div class="sprint-hub-card-desc" style="margin-top: 0.3rem;">收錄 115.02 版 5 筆官方修訂與 8 筆高頻易誤讀項目，附防失分檢核表與 5 題勘誤陷阱測驗。</div>
+                            </div>
+                            <div class="sprint-hub-card-cta">檢視勘誤 →</div>
+                        </a>
+                    </div>
+                </section>
+
                 <!-- Official Study Guide & Quick Notes Feature Cards (Reference Style) -->
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.25rem; width: 100%; margin: 1.25rem 0 2rem 0;">
                     <!-- Card 0: Site-Wide Learning Mind Map -->
                     <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid #db2777; text-align: left;">
                         <div>
                             <div style="font-weight: 800; font-size: 1.1rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem;">
-                                <span>🧠</span> 全站學習心智圖（6 大模組・58 節點）
+                                <span>🧠</span> 全站學習心智圖（6 大模組・62 節點）
                             </div>
                             <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
                                 一張互動式心智圖串聯全站 500 題考古題、四冊官方學習指引、ISO 14064-1/2/14067/14068-1/50001、碳費與 CBAM 法規攻略、4 大考前衝刺工具、8 大實務案例與 12 篇知識百科；支援分支展開收合、縮放、即時搜尋與「分類總覽」模式。
@@ -2514,7 +2661,11 @@
             let homeSearchTimer = null;
 
             const SITE_PAGES_INDEX = [
-                { title: "全站學習心智圖（6 大模組・58 學習節點）", url: "site_mindmap.html", desc: "互動式樹狀心智圖與分類總覽，一圖直達全站考古題、指引、ISO、法規、衝刺工具、案例與百科", kw: "心智圖 學習地圖 架構 總覽 路線圖 mindmap" },
+                { title: "全站學習心智圖（6 大模組・62 學習節點）", url: "site_mindmap.html", desc: "互動式樹狀心智圖與分類總覽，一圖直達全站考古題、指引、ISO、法規、衝刺工具、案例與百科", kw: "心智圖 學習地圖 架構 總覽 路線圖 mindmap" },
+                { title: "衝刺練習中心（隨機快刷 / 模擬計時 / 錯題 / 備份）", url: "sprint_practice.html", desc: "跨 10 科隨機 5/10/20/50 題快刷、模擬計時、跨科錯題集中複習、收藏清單與學習紀錄 JSON 備份還原", kw: "衝刺 練習 模擬考 計時 隨機快刷 錯題本 收藏 備份 還原 json sprint practice" },
+                { title: "易混淆觀念 PK 對照卡（18 組雙欄對比＋10 題測驗）", url: "concept_pk_cards.html", desc: "碳中和 vs 淨零、確證 vs 查證、位置別 vs 市場別、合理 vs 有限保證等 18 組高頻考點 PK", kw: "PK 對照卡 易混淆 比較 碳中和 淨零 確證 查證 位置別 市場別 合理保證 有限保證 影子價格 碳稅 碳費" },
+                { title: "淨零法規與治理速查表（台灣 / 歐盟國際 / ISO 共 21 項）", url: "regulation_quick_ref.html", desc: "氣候變遷因應法、碳費三子法、用電大戶、歐盟 CBAM/CSRD、電池法與 ISO 標準總表＋門檻階梯圖", kw: "法規 治理 速查表 氣候變遷因應法 能源管理法 800kW 5000kW 用電大戶 CSRD ESRS 電池法 CORSIA SEC" },
+                { title: "官方學習指引與試題勘誤表（115.02 版修訂）", url: "errata_guide.html", desc: "5 筆官方學習指引修訂勘誤與 8 筆高頻易誤讀項目、防失分自我檢核清單與 5 題勘誤陷阱測驗", kw: "勘誤 勘誤表 修訂 修正 送分 115.02 CCGTs Na-ion 自然碳匯 40年 UNGC errata" },
                 { title: "淨零課程五大單元互動簡報（GHG 3日 + CFP 2日）", url: "netzero_courses_slides.html", desc: "700頁PDF重製雙模式簡報、1,404頁詳細說明與SVG流程圖", kw: "簡報 課程 GHG CFP 溫室氣體 碳足跡" },
                 { title: "官方學習指引完整內容導讀（4冊35章）", url: "full_guide_reader.html", desc: "初級與中級四冊完整精讀、346題隨堂演練與流程圖解", kw: "學習指引 精讀 官方 隨堂演練 考點" },
                 { title: "官方學習指引速記卡總覽（30張高頻卡）", url: "study_guide_notes.html", desc: "依初級／中級分類之高頻考點速記卡與勘誤提醒", kw: "速記 速記卡 重點 勘誤 考前" },

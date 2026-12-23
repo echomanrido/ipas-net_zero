@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>官方學習指引與試題勘誤表｜iPAS 淨零碳規劃管理師考前防失分必讀</title>
+    <meta name="description" content="經濟部 iPAS 淨零碳規劃管理師官方學習指引（115.02 版）真實勘誤彙整與常見易誤讀項目總整理：含 CCGTs 縮寫、鈉離子電池能量密度、金管會 IFRS 適用時程、自然碳匯展延型計入期 40 年上限、UNGC 定義等 5 項官方勘誤、8 項高頻易誤讀警示、3 張響應式 SVG 圖解、防失分檢核表與 5 題陷阱測驗。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/errata_guide.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/errata_guide.html">
+    <meta property="og:title" content="官方學習指引與試題勘誤表｜iPAS 淨零碳規劃管理師考前防失分必讀">
+    <meta property="og:description" content="100% 對應本系統資料庫之 iPAS 官方學習指引勘誤表（5 項官方勘誤＋8 項易誤讀警示＋500 題考古題查核紀錄），含原文與修正並排對照、SVG 圖解、檢核清單與 5 題陷阱測驗。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"官方學習指引與試題勘誤表｜iPAS 淨零碳規劃管理師","url":"https://echomanrido.github.io/ipas-net_zero/errata_guide.html","description":"經濟部 iPAS 淨零碳規劃管理師官方學習指引（115.02 版）勘誤彙整、原文與修正對照卡、常見易誤讀項目、3 張響應式 SVG 圖解、防失分檢核表與 5 題陷阱測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <style>
+        .page-main {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 1.25rem 1rem 2.5rem;
+            box-sizing: border-box;
+        }
+        .er-hero {
+            background: linear-gradient(135deg, #7c2d12 0%, #9a3412 40%, #0f172a 100%);
+            border: 1.5px solid rgba(251, 146, 60, 0.55);
+            border-radius: 18px;
+            padding: 1.65rem 1.5rem;
+            color: #f8fafc;
+            margin-bottom: 1.4rem;
+            box-shadow: 0 12px 32px rgba(124, 45, 18, 0.28);
+        }
+        .er-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .er-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(251, 146, 60, 0.22);
+            border: 1px solid #fb923c;
+            color: #ffedd5;
+        }
+        .er-badge.green {
+            background: rgba(16, 185, 129, 0.22);
+            border-color: #34d399;
+            color: #a7f3d0;
+        }
+        .er-badge.sky {
+            background: rgba(14, 165, 233, 0.22);
+            border-color: #38bdf8;
+            color: #bae6fd;
+        }
+        .er-hero h2 {
+            font-size: clamp(1.32rem, 3vw, 1.75rem);
+            font-weight: 800;
+            margin: 0 0 0.55rem;
+            line-height: 1.35;
+        }
+        .er-hero p {
+            margin: 0;
+            color: #e2e8f0;
+            line-height: 1.65;
+            font-size: 0.96rem;
+        }
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.4rem;
+        }
+        .kpi-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 1rem 1.1rem;
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+        }
+        .kpi-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            margin-bottom: 0.25rem;
+        }
+        .kpi-value {
+            font-size: 1.45rem;
+            font-weight: 900;
+            color: var(--primary);
+        }
+        .kpi-value.warn { color: #ea580c; }
+        .kpi-value.sky { color: #0284c7; }
+        .kpi-note {
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+            margin-top: 0.2rem;
+        }
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.35rem 1.4rem;
+            margin-bottom: 1.35rem;
+            box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+        }
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin: 0 0 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+        .svg-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+            gap: 1.1rem;
+            margin-bottom: 1.35rem;
+        }
+        .svg-wrap {
+            background: var(--bg-soft, var(--bg-hover, #f8fafc));
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 0.75rem;
+            overflow-x: auto;
+        }
+        .svg-wrap svg {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+        }
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .search-input {
+            flex: 1 1 240px;
+            min-height: 44px;
+            padding: 0.55rem 0.9rem;
+            border-radius: 10px;
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-main);
+            font-size: 16px;
+            font-weight: 600;
+        }
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        .tab-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+        .tab-btn {
+            min-height: 44px;
+            padding: 0.45rem 0.95rem;
+            border-radius: 999px;
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-size: 0.86rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.16s ease;
+        }
+        .tab-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        .tab-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #ffffff;
+        }
+        .errata-list {
+            display: grid;
+            gap: 1rem;
+        }
+        .er-card {
+            background: var(--bg-card);
+            border: 1.5px solid var(--border-color);
+            border-left: 5px solid #ea580c;
+            border-radius: 14px;
+            padding: 1.15rem 1.2rem;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+        }
+        .er-card.confusing {
+            border-left-color: #0284c7;
+        }
+        .er-card.exam {
+            border-left-color: #059669;
+        }
+        .er-card-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.65rem;
+        }
+        .er-card-title {
+            font-size: 1.04rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin: 0;
+        }
+        .er-pill {
+            font-size: 0.74rem;
+            font-weight: 800;
+            padding: 0.22rem 0.62rem;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+        .er-pill.official {
+            background: rgba(234, 88, 12, 0.14);
+            color: #c2410c;
+            border: 1px solid rgba(234, 88, 12, 0.4);
+        }
+        .er-pill.confusing {
+            background: rgba(2, 132, 199, 0.12);
+            color: #0369a1;
+            border: 1px solid rgba(2, 132, 199, 0.35);
+        }
+        .er-pill.source {
+            background: rgba(100, 116, 139, 0.12);
+            color: var(--text-secondary);
+            border: 1px solid var(--border-color);
+        }
+        [data-theme="dark"] .er-pill.official { color: #fdba74; }
+        [data-theme="dark"] .er-pill.confusing { color: #7dd3fc; }
+        .compare-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 0.75rem;
+            margin: 0.6rem 0 0.7rem;
+        }
+        .cmp-box {
+            border-radius: 10px;
+            padding: 0.8rem 0.95rem;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        .cmp-box.wrong {
+            background: rgba(225, 29, 72, 0.08);
+            border: 1px solid rgba(225, 29, 72, 0.32);
+        }
+        .cmp-box.right {
+            background: rgba(5, 150, 105, 0.09);
+            border: 1px solid rgba(5, 150, 105, 0.35);
+        }
+        .cmp-label {
+            font-size: 0.78rem;
+            font-weight: 800;
+            margin-bottom: 0.25rem;
+            display: block;
+        }
+        .cmp-box.wrong .cmp-label { color: #be123c; }
+        .cmp-box.right .cmp-label { color: #047857; }
+        [data-theme="dark"] .cmp-box.wrong .cmp-label { color: #fda4af; }
+        [data-theme="dark"] .cmp-box.right .cmp-label { color: #6ee7b7; }
+        .ref-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-top: 0.65rem;
+        }
+        .ref-pill {
+            text-decoration: none;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.35rem 0.7rem;
+            min-height: 36px;
+            display: inline-flex;
+            align-items: center;
+            border-radius: 8px;
+            background: rgba(2, 132, 199, 0.1);
+            color: #0284c7;
+            border: 1px solid rgba(2, 132, 199, 0.3);
+            transition: all 0.15s ease;
+        }
+        .ref-pill:hover {
+            background: #0284c7;
+            color: #ffffff;
+        }
+        [data-theme="dark"] .ref-pill { color: #7dd3fc; }
+        .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+            margin-top: 0.65rem;
+        }
+        .er-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            min-width: 640px;
+        }
+        .er-table th,
+        .er-table td {
+            padding: 0.65rem 0.75rem;
+            border: 1px solid var(--border-color);
+            text-align: left;
+            vertical-align: top;
+        }
+        .er-table th {
+            background: var(--primary-light, rgba(5, 150, 105, 0.1));
+            color: var(--text-main);
+            font-weight: 800;
+        }
+        .checklist {
+            display: grid;
+            gap: 0.55rem;
+            margin-top: 0.75rem;
+        }
+        .chk-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.65rem;
+            padding: 0.7rem 0.85rem;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-soft, var(--bg-hover, #f8fafc));
+            cursor: pointer;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        .chk-item input {
+            width: 18px;
+            height: 18px;
+            margin-top: 2px;
+            accent-color: #059669;
+            flex-shrink: 0;
+        }
+        .chk-item.checked {
+            background: rgba(5, 150, 105, 0.1);
+            border-color: rgba(5, 150, 105, 0.45);
+        }
+        .prog-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.86rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-top: 0.4rem;
+        }
+        .prog-track {
+            flex: 1;
+            height: 10px;
+            border-radius: 999px;
+            background: var(--border-color);
+            overflow: hidden;
+        }
+        .prog-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #ea580c, #059669);
+            transition: width 0.25s ease;
+        }
+        .quiz-card {
+            background: var(--bg-soft, var(--bg-hover, #f8fafc));
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1rem 1.05rem;
+            margin-bottom: 0.9rem;
+        }
+        .quiz-q {
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 0.65rem;
+            font-size: 0.95rem;
+        }
+        .quiz-opts {
+            display: grid;
+            gap: 0.5rem;
+        }
+        .quiz-opt {
+            width: 100%;
+            min-height: 44px;
+            text-align: left;
+            padding: 0.6rem 0.9rem;
+            border-radius: 9px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-main);
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .quiz-opt:hover:not(:disabled) {
+            border-color: var(--primary);
+            background: rgba(5, 150, 105, 0.08);
+        }
+        .quiz-opt.correct {
+            background: rgba(5, 150, 105, 0.14);
+            border-color: #059669;
+            font-weight: 800;
+        }
+        .quiz-opt.wrong {
+            background: rgba(225, 29, 72, 0.12);
+            border-color: #e11d48;
+        }
+        .quiz-exp {
+            margin-top: 0.6rem;
+            padding: 0.65rem 0.85rem;
+            border-radius: 8px;
+            background: rgba(2, 132, 199, 0.1);
+            border-left: 4px solid #0284c7;
+            font-size: 0.86rem;
+            display: none;
+        }
+        .quiz-exp.show { display: block; }
+        .score-pill {
+            font-size: 0.84rem;
+            font-weight: 800;
+            padding: 0.32rem 0.8rem;
+            border-radius: 999px;
+            background: rgba(5, 150, 105, 0.14);
+            border: 1px solid rgba(5, 150, 105, 0.4);
+            color: var(--primary);
+        }
+        .btn-reset {
+            min-height: 44px;
+            padding: 0.55rem 1.1rem;
+            border-radius: 9px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-main);
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .btn-reset:hover { border-color: var(--primary); color: var(--primary); }
+        .empty-state {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            border: 1.5px dashed var(--border-color);
+            border-radius: 12px;
+        }
+        .site-footer {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 1.25rem 1rem 2rem;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.6rem;
+        }
+        @media (max-width: 720px) {
+            .page-main { padding: 0.9rem 0.75rem 2rem; }
+            .section-card { padding: 1.05rem 0.9rem; }
+            .header-actions .btn-primary { min-height: 44px; padding: 0.4rem 0.75rem; font-size: 0.82rem; }
+            header .theme-toggle { min-width: 44px; min-height: 44px; }
+            .ref-pill { min-height: 44px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">⚠️</div>
+                <div class="logo-text">
+                    <h1>官方學習指引與試題勘誤表</h1>
+                    <p>115.02 版真實勘誤 × 500 題考古題查核 × 易誤讀防失分</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="study_guide_notes.html" class="btn-primary" style="text-decoration:none;">📘 指引筆記</a>
+                <a href="index.html" class="btn-primary" style="text-decoration:none;">← 回首頁</a>
+                <button class="theme-toggle" id="theme-toggle-btn" title="切換深色/淺色模式" aria-label="切換深色/淺色模式">🌙</button>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="er-hero">
+                <div class="er-badges">
+                    <span class="er-badge">⚠️ 官方勘誤 100% 源自本系統資料庫</span>
+                    <span class="er-badge green">✅ 已查核 10 科共 500 題考古題</span>
+                    <span class="er-badge sky">📌 含原文 vs 修正並排對照</span>
+                </div>
+                <h2>iPAS 淨零碳規劃管理師：官方學習指引勘誤與高頻易誤讀總表</h2>
+                <p>讀舊版紙本或網路流傳簡報，最怕把<strong>已被官方勘誤的錯誤縮寫、年份或上限數字</strong>背進考場。本頁 100% 依據本系統 <code>study_guide_data.js</code>、<code>wiki_data.js</code> 與 <code>questions_data.js</code>（共 10 科、500 題）整理出 <strong>5 項官方學習指引勘誤</strong>、<strong>0 筆考古題送分／官方更正答案紀錄（誠實揭露無捏造）</strong>，以及 <strong>8 項高頻易誤讀項目</strong>。</p>
+            </section>
+
+            <section class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-label">官方學習指引勘誤（115.02 版）</div>
+                    <div class="kpi-value warn">5 項</div>
+                    <div class="kpi-note">中級考科一 2 項＋中級考科二 3 項</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">考古題送分／更正答案紀錄</div>
+                    <div class="kpi-value">0 筆</div>
+                    <div class="kpi-note">已掃描 <code>questions_data.js</code> 全部 10 科 500 題</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">高頻易誤讀警示項目</div>
+                    <div class="kpi-value sky">8 項</div>
+                    <div class="kpi-note">跨初級一／二、中級一／二實測考點</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">考前防失分自我檢核</div>
+                    <div class="kpi-value" id="kpi-chk-pct">0%</div>
+                    <div class="kpi-note">本機 <code>localStorage</code> 自動保存進度</div>
+                </div>
+            </section>
+
+            <section class="svg-grid">
+                <div class="section-card" style="margin-bottom:0;">
+                    <h2 class="section-title">📊 圖 1：勘誤與易誤讀項目分布圖（共 13 項真實紀錄）</h2>
+                    <div class="svg-wrap">
+                        <svg viewBox="0 0 460 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="官方勘誤與易誤讀項目分布圖">
+                            <!-- Donut chart (total=13, C=364.42 for r=58) -->
+                            <g transform="translate(105,112) rotate(-90)">
+                                <circle r="58" cx="0" cy="0" fill="none" stroke="#e2e8f0" stroke-width="24"/>
+                                <!-- mid1 errata: 2/13 = 56.06 -->
+                                <circle r="58" cx="0" cy="0" fill="none" stroke="#ea580c" stroke-width="24" stroke-dasharray="56.06 364.42" stroke-dashoffset="0"/>
+                                <!-- mid2 errata: 3/13 = 84.10 -->
+                                <circle r="58" cx="0" cy="0" fill="none" stroke="#e11d48" stroke-width="24" stroke-dasharray="84.10 364.42" stroke-dashoffset="-56.06"/>
+                                <!-- confusing: 8/13 = 224.26 -->
+                                <circle r="58" cx="0" cy="0" fill="none" stroke="#0284c7" stroke-width="24" stroke-dasharray="224.26 364.42" stroke-dashoffset="-140.16"/>
+                            </g>
+                            <circle cx="105" cy="112" r="39" fill="#f8fafc"/>
+                            <text x="105" y="106" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="900">13</text>
+                            <text x="105" y="124" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">收錄項目</text>
+
+                            <rect x="200" y="30" width="242" height="36" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.3"/>
+                            <rect x="210" y="42" width="12" height="12" rx="3" fill="#ea580c"/>
+                            <text x="228" y="52" fill="#0f172a" font-size="11.2" font-weight="800">中級考科一官方勘誤</text>
+                            <text x="432" y="52" text-anchor="end" fill="#c2410c" font-size="11" font-weight="900">2 項</text>
+
+                            <rect x="200" y="74" width="242" height="36" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.3"/>
+                            <rect x="210" y="86" width="12" height="12" rx="3" fill="#e11d48"/>
+                            <text x="228" y="96" fill="#0f172a" font-size="11.2" font-weight="800">中級考科二官方勘誤</text>
+                            <text x="432" y="96" text-anchor="end" fill="#be123c" font-size="11" font-weight="900">3 項</text>
+
+                            <rect x="200" y="118" width="242" height="36" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.3"/>
+                            <rect x="210" y="130" width="12" height="12" rx="3" fill="#0284c7"/>
+                            <text x="228" y="140" fill="#0f172a" font-size="11.2" font-weight="800">高頻易誤讀警示項目</text>
+                            <text x="432" y="140" text-anchor="end" fill="#0369a1" font-size="11" font-weight="900">8 項</text>
+
+                            <rect x="200" y="162" width="242" height="36" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+                            <rect x="210" y="174" width="12" height="12" rx="3" fill="#059669"/>
+                            <text x="228" y="184" fill="#0f172a" font-size="11.2" font-weight="800">考古題送分／答案更正</text>
+                            <text x="432" y="184" text-anchor="end" fill="#047857" font-size="11" font-weight="900">0 筆</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="section-card" style="margin-bottom:0;">
+                    <h2 class="section-title">⏱️ 圖 2：errata_4 直擊！自願減量「計入期上限」對照圖</h2>
+                    <div class="svg-wrap">
+                        <svg viewBox="0 0 460 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自然碳匯與減量專案計入期上限比較圖">
+                            <text x="16" y="28" fill="#be123c" font-size="11" font-weight="800">❌ 自然碳匯「展延型」（舊書誤植上限）</text>
+                            <rect x="16" y="34" width="320" height="18" rx="4" fill="#e2e8f0"/>
+                            <rect x="16" y="34" width="320" height="18" rx="4" fill="#e11d48" fill-opacity="0.4" stroke="#e11d48" stroke-dasharray="4,3"/>
+                            <text x="344" y="47" fill="#be123c" font-size="10.8" font-weight="800">60 年 (誤)</text>
+
+                            <text x="16" y="72" fill="#047857" font-size="11" font-weight="800">✅ 自然碳匯「展延型」（官方更正｜20年×2次）</text>
+                            <rect x="16" y="78" width="320" height="18" rx="4" fill="#e2e8f0"/>
+                            <rect x="16" y="78" width="213.3" height="18" rx="4" fill="#059669"/>
+                            <text x="344" y="91" fill="#047857" font-size="10.8" font-weight="900">最長 40 年</text>
+
+                            <text x="16" y="116" fill="#334155" font-size="11" font-weight="700">自然碳匯「固定型」（一次核定）</text>
+                            <rect x="16" y="122" width="320" height="18" rx="4" fill="#e2e8f0"/>
+                            <rect x="16" y="122" width="160" height="18" rx="4" fill="#0284c7"/>
+                            <text x="344" y="135" fill="#0369a1" font-size="10.8" font-weight="800">30 年</text>
+
+                            <text x="16" y="160" fill="#334155" font-size="11" font-weight="700">減少／避免排放類「展延型」（5年×3期）</text>
+                            <rect x="16" y="166" width="320" height="18" rx="4" fill="#e2e8f0"/>
+                            <rect x="16" y="166" width="80" height="18" rx="4" fill="#d97706"/>
+                            <text x="344" y="179" fill="#b45309" font-size="10.8" font-weight="800">最長 15 年</text>
+
+                            <text x="16" y="200" fill="#334155" font-size="10.5" font-weight="700">減少／避免排放類「固定型」：10 年（單一矩形比例：1/6）</text>
+                            <rect x="16" y="206" width="320" height="10" rx="3" fill="#e2e8f0"/>
+                            <rect x="16" y="206" width="53.3" height="10" rx="3" fill="#64748b"/>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-card">
+                <h2 class="section-title">🧭 圖 3：避開過時教材陷阱的 4 步驟查核流程圖</h2>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="避開過時教材陷阱四步驟流程圖">
+                        <defs>
+                            <marker id="arr_er" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                                <path d="M0 1 L10 5 L0 9 z" fill="#ea580c"/>
+                            </marker>
+                        </defs>
+                        <rect x="14" y="16" width="194" height="86" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+                        <text x="111" y="42" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="800">Step 1｜確認版本</text>
+                        <text x="111" y="64" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">核對學習指引出版日期</text>
+                        <text x="111" y="83" text-anchor="middle" fill="#475569" font-size="10">目前基準：115.02 版</text>
+                        <line x1="208" y1="59" x2="230" y2="59" stroke="#ea580c" stroke-width="2.2" marker-end="url(#arr_er)"/>
+
+                        <rect x="232" y="16" width="194" height="86" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+                        <text x="329" y="42" text-anchor="middle" fill="#be123c" font-size="12" font-weight="800">Step 2｜套用勘誤</text>
+                        <text x="329" y="64" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">優先修正 5 大官方勘誤</text>
+                        <text x="329" y="83" text-anchor="middle" fill="#475569" font-size="10">CCGTs / 鈉離子 / 40年</text>
+                        <line x1="426" y1="59" x2="448" y2="59" stroke="#ea580c" stroke-width="2.2" marker-end="url(#arr_er)"/>
+
+                        <rect x="450" y="16" width="194" height="86" rx="12" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+                        <text x="547" y="42" text-anchor="middle" fill="#0369a1" font-size="12" font-weight="800">Step 3｜核對法規</text>
+                        <text x="547" y="64" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">追蹤環境部／金管會公告</text>
+                        <text x="547" y="83" text-anchor="middle" fill="#475569" font-size="10">IFRS 時程 / 碳費三子法</text>
+                        <line x1="644" y1="59" x2="666" y2="59" stroke="#ea580c" stroke-width="2.2" marker-end="url(#arr_er)"/>
+
+                        <rect x="668" y="16" width="198" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+                        <text x="767" y="42" text-anchor="middle" fill="#047857" font-size="12" font-weight="800">Step 4｜考場比對</text>
+                        <text x="767" y="64" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">試後查官方公告解答</text>
+                        <text x="767" y="83" text-anchor="middle" fill="#475569" font-size="10">遇爭議題保留申覆依據</text>
+                    </svg>
+                </div>
+            </section>
+
+            <section class="section-card">
+                <h2 class="section-title">🔎 勘誤與易誤讀互動篩選（點擊分類快速切換）</h2>
+                <div class="filter-bar">
+                    <input type="search" id="er-search" class="search-input" placeholder="搜尋關鍵字，例如：CCGTs、鈉離子、IFRS、40年、UNGC、AR5、碳費…" aria-label="搜尋勘誤關鍵字">
+                    <div class="tab-row" role="tablist">
+                        <button type="button" class="tab-btn active" data-cat="all">全部 (13)</button>
+                        <button type="button" class="tab-btn" data-cat="official">官方學習指引勘誤 (5)</button>
+                        <button type="button" class="tab-btn" data-cat="exam">考古題勘誤與送分 (0)</button>
+                        <button type="button" class="tab-btn" data-cat="confusing">常見易誤讀項目 (8)</button>
+                    </div>
+                </div>
+                <div id="errata-container" class="errata-list"></div>
+            </section>
+
+            <section class="section-card">
+                <h2 class="section-title">📋 5 項官方學習指引勘誤速覽總表</h2>
+                <div class="table-scroll">
+                    <table class="er-table">
+                        <thead>
+                            <tr>
+                                <th>編號</th>
+                                <th>頁碼／章節</th>
+                                <th>原書問題／易錯處</th>
+                                <th>官方勘誤修正重點</th>
+                                <th>對應考古題</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>errata_1</code></td>
+                                <td>中級考科一 P.2-32<br><small>2.5 節能相關前瞻技術</small></td>
+                                <td>複循環燃氣發電機組英文縮寫誤植為 <code>CCFTs</code></td>
+                                <td>更正為 <strong>CCGTs</strong>（Combined Cycle Gas Turbines），結合燃氣輪機＋蒸汽輪機</td>
+                                <td>初一 115-1 Q6/Q10、115-2 Q36</td>
+                            </tr>
+                            <tr>
+                                <td><code>errata_2</code></td>
+                                <td>中級考科一 P.2-37/41<br><small>2.5 節能相關前瞻技術</small></td>
+                                <td>第 10 題詳解易誤解鈉離子電池已全面超越鋰電池</td>
+                                <td>鈉離子電池（Na-ion）<strong>目前能量密度仍低於傳統鋰離子電池</strong>；硫化物全固態電解液遇水易生硫化氫</td>
+                                <td>中一 115-2 Q36</td>
+                            </tr>
+                            <tr>
+                                <td><code>errata_3</code></td>
+                                <td>中級考科二 P.1-18<br><small>1.2 國際揭露制度架構</small></td>
+                                <td>原書重複誤植文字，造成適用與報告年份混淆</td>
+                                <td><strong>2027 年</strong>適用：實收資本額 50–100 億元上市櫃（107 家），<strong>2028 年</strong>完成報告</td>
+                                <td>中二 115-1 Q5/Q19、115-2 Q10/Q34</td>
+                            </tr>
+                            <tr>
+                                <td><code>errata_4</code></td>
+                                <td>中級考科二 P.2-18<br><small>2.1 國內外自願減量專案</small></td>
+                                <td>自然碳匯「展延型」最長計入期誤植為 <code>60 年</code></td>
+                                <td>更正為每次 20 年、可展延 2 次，最長 <strong>40 年</strong>（固定型為 30 年）</td>
+                                <td>中二 115-1 Q7、115-2 Q14</td>
+                            </tr>
+                            <tr>
+                                <td><code>errata_5</code></td>
+                                <td>中級考科二 P.1-8/11<br><small>1.1 &amp; 1.2 碳規範與倡議</small></td>
+                                <td>未完整標註 UNGC 全名，且第 1 章 Q6 答案需補正</td>
+                                <td>補充 <strong>UNGC</strong> ＝ The United Nations Global Compact（聯合國全球盟約）；第 1 章 Q6 改為複選 <strong>(B)(C)</strong></td>
+                                <td>中二 115-1 Q19、115-2 Q9/Q10/Q11</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="section-card">
+                <h2 class="section-title">✅ 考前防失分自我檢核清單（自動保存於本機）</h2>
+                <div class="prog-wrap">
+                    <span>完成進度</span>
+                    <div class="prog-track"><div class="prog-fill" id="chk-prog-fill"></div></div>
+                    <span id="chk-prog-text">0 / 8</span>
+                </div>
+                <div class="checklist" id="er-checklist"></div>
+            </section>
+
+            <section class="section-card">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.6rem;margin-bottom:0.85rem;">
+                    <h2 class="section-title" style="margin:0;">🎯 勘誤防雷隨堂測驗（5 題，對應官方 5 項勘誤）</h2>
+                    <span class="score-pill" id="er-quiz-score">已答 0 / 5 題｜答對 0 題</span>
+                </div>
+                <div id="er-quiz-list"></div>
+                <button type="button" class="btn-reset" id="er-quiz-reset">🔄 重新作答</button>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <span>資料來源：經濟部 iPAS 淨零碳規劃管理師學習指引（115.02 版）勘誤表 &amp; 本站 <code>study_guide_data.js</code> / <code>questions_data.js</code> 實測掃描</span>
+            <span id="last-updated-tw">最後更新：載入中…</span>
+        </footer>
+    </div>
+
+    <script>
+        (function () {
+            // Theme toggle synced with index.html
+            var themeBtn = document.getElementById("theme-toggle-btn");
+            function applyTheme(t) {
+                document.documentElement.setAttribute("data-theme", t);
+                localStorage.setItem("theme", t);
+                if (themeBtn) themeBtn.textContent = t === "dark" ? "☀️" : "🌙";
+            }
+            applyTheme(localStorage.getItem("theme") || "light");
+            if (themeBtn) {
+                themeBtn.addEventListener("click", function () {
+                    var cur = document.documentElement.getAttribute("data-theme") || "light";
+                    applyTheme(cur === "dark" ? "light" : "dark");
+                });
+            }
+
+            // Taiwan time last-updated footer
+            var tsEl = document.getElementById("last-updated-tw");
+            if (tsEl) {
+                try {
+                    var fmt = new Intl.DateTimeFormat("zh-TW", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric",
+                        month: "2-digit",
+                        day: "2-digit",
+                        hour: "2-digit",
+                        minute: "2-digit",
+                        hour12: false
+                    });
+                    tsEl.textContent = "頁面檢視時間（台灣）：" + fmt.format(new Date());
+                } catch (e) {
+                    tsEl.textContent = "版本：115.02 官方勘誤彙整";
+                }
+            }
+
+            // Real verified data strictly grounded in study_guide_data.js / wiki_data.js
+            var ITEMS = [
+                {
+                    cat: "official",
+                    id: "errata_1",
+                    source: "中級考科一 P.2-32（2.5 節能相關前瞻技術）",
+                    title: "複循環燃氣發電機組英文縮寫勘誤（CCGTs）",
+                    wrong: "原書誤植縮寫為 <strong>CCFTs</strong>；或考生容易與碳捕捉封存 <strong>CCUS / CCS</strong> 混淆。",
+                    right: "英文縮寫應為 <strong>CCGTs</strong>（Combined Cycle Gas Turbines）。先以燃氣輪機發電，再利用高溫排氣產生蒸汽推動蒸汽輪機二次發電，熱效率可達 55%～60% 以上。",
+                    refs: [
+                        { label: "初級一 115-1 Q6 ↗", url: "index.html?subj=primary_115_1_1&qid=6" },
+                        { label: "初級一 115-1 Q10 ↗", url: "index.html?subj=primary_115_1_1&qid=10" },
+                        { label: "初級一 115-2 Q36 ↗", url: "index.html?subj=primary_115_2_1&qid=36" }
+                    ]
+                },
+                {
+                    cat: "official",
+                    id: "errata_2",
+                    source: "中級考科一 P.2-37 / P.2-41（2.5 節能相關前瞻技術）",
+                    title: "鈉離子電池（Na-ion）特性與全固態電池勘誤",
+                    wrong: "易誤以為鈉離子電池不依賴鋰與鈷，就能在能量密度上立刻取代三元鋰電池。",
+                    right: "官方勘誤修正第 10 題詳解：鈉離子電池因離子半徑較大與電位特性，<strong>目前能量密度仍低於傳統鋰離子電池</strong>，短期定位為定置型儲能與低速電動車之互補方案。硫化物系全固態電解液易與水氧反應生硫化氫，須嚴格無水無氧製程。",
+                    refs: [
+                        { label: "中級一 115-2 Q36 ↗", url: "index.html?subj=middle_115_2_1&qid=36" },
+                        { label: "前往官方指引筆記 ↗", url: "study_guide_notes.html" }
+                    ]
+                },
+                {
+                    cat: "official",
+                    id: "errata_3",
+                    source: "中級考科二 P.1-18（1.2 國際揭露制度架構）",
+                    title: "金管會 IFRS 永續揭露準則適用時程勘誤",
+                    wrong: "原書有重複誤植文字，容易把「適用年度」與「完成申報年度」記錯一年。",
+                    right: "官方勘誤確認：<strong>2027 年</strong>由實收資本額 <strong>50 億～100 億元</strong>之上市櫃公司（107 家）開始適用，並於 <strong>2028 年</strong>完成申報報告（第一階段 100 億以上為 2026 適用 / 2027 申報；第三階段其餘上市櫃為 2028 適用 / 2029 申報）。",
+                    refs: [
+                        { label: "中級二 115-1 Q5 ↗", url: "index.html?subj=middle_115_1_2&qid=5" },
+                        { label: "中級二 115-1 Q19 ↗", url: "index.html?subj=middle_115_1_2&qid=19" },
+                        { label: "中級二 115-2 Q10 ↗", url: "index.html?subj=middle_115_2_2&qid=10" },
+                        { label: "中級二 115-2 Q34 ↗", url: "index.html?subj=middle_115_2_2&qid=34" }
+                    ]
+                },
+                {
+                    cat: "official",
+                    id: "errata_4",
+                    source: "中級考科二 P.2-18（2.1 國內外自願減量專案）",
+                    title: "自然碳匯自願減量專案計入期上限勘誤（最長 40 年）",
+                    wrong: "原書將自然碳匯（造林與森林經營）專案「展延型」最長計入期誤植為 <strong>60 年</strong>。",
+                    right: "更正為最長 <strong>40 年</strong>：採「展延型」者每次以 <strong>20 年</strong>為限（可展延 2 次，合計 40 年）；採「固定型」者為 <strong>30 年</strong>。另減少/避免排放類：固定型 10 年；展延型 5 年（可展延 2 次，最長 15 年）。",
+                    refs: [
+                        { label: "中級二 115-1 Q7 ↗", url: "index.html?subj=middle_115_1_2&qid=7" },
+                        { label: "中級二 115-2 Q14 ↗", url: "index.html?subj=middle_115_2_2&qid=14" }
+                    ]
+                },
+                {
+                    cat: "official",
+                    id: "errata_5",
+                    source: "中級考科二 P.1-8 / P.1-11（1.1 & 1.2 碳規範與倡議）",
+                    title: "UNGC 聯合國全球盟約與複選題答案勘誤",
+                    wrong: "舊版未完整補充 UNGC 英文全名，且第一章第 6 題解答標示不完整。",
+                    right: "官方勘誤補充 <strong>UNGC</strong> 全名為 <strong>The United Nations Global Compact（聯合國全球盟約）</strong>，強調人權、勞工、環境與反貪腐十大原則（屬自願倡議非強制會計準則）；並修正第一章第 6 題答案為複選 <strong>(B)(C)</strong>。",
+                    refs: [
+                        { label: "中級二 115-1 Q19 ↗", url: "index.html?subj=middle_115_1_2&qid=19" },
+                        { label: "中級二 115-2 Q9 ↗", url: "index.html?subj=middle_115_2_2&qid=9" },
+                        { label: "中級二 115-2 Q11 ↗", url: "index.html?subj=middle_115_2_2&qid=11" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "pri2_1",
+                    source: "初級考科二 1.1 & 1.2（ISO 14064-1:2018）",
+                    title: "生物質燃燒產生的 CO₂ vs CH₄／N₂O 處理差異",
+                    wrong: "誤把生物質燃燒產生之 CO₂ 直接加總進類別 1 化石排放總量，或連同 CH₄/N₂O 一併忽略。",
+                    right: "生物質燃燒產生的 <strong>CO₂ 須單獨量化揭露</strong>（不計入類別 1 化石排放總量）；但生物質燃燒或分解產生的 <strong>CH₄ 與 N₂O 仍須計入</strong>類別 1。",
+                    refs: [
+                        { label: "中級二 115-2 Q46 ↗", url: "index.html?subj=middle_115_2_2&qid=46" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "pri2_2",
+                    source: "初級考科二 1.3（活動數據與資訊品質原則）",
+                    title: "資訊品質五大原則「相完一準透」與一級數據定義",
+                    wrong: "常誤選「可獲利性」或「經濟性」作為溫室氣體盤查品質原則。",
+                    right: "五大原則為：<strong>相關性、完整性、一致性、準確性、透明度</strong>。另「一級數據（Primary Data）」指直接量測或特定場所取得，供應商提供的實測排放係數亦屬一級數據。",
+                    refs: [
+                        { label: "初級二 115-3 Q2 ↗", url: "index.html?subj=primary_115_3_2&qid=2" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "pri2_3",
+                    source: "初級考科二 2.1（ISO 14067:2018 產品碳足跡）",
+                    title: "CFP 嚴禁扣除碳權抵換＆不可拿組織盤查直接除產量",
+                    wrong: "將組織型盤查（ISO 14064-1）總排放除以總產量直接充當產品碳足跡，或在 CFP 中扣掉購買的碳權。",
+                    right: "組織盤查未涵蓋原料開採與下游使用／廢棄階段，不可直接換算 CFP；且 <strong>ISO 14067 產品碳足跡計算結果不得扣除碳權抵換量</strong>。",
+                    refs: [
+                        { label: "初級二 115-1 Q42 ↗", url: "index.html?subj=primary_115_1_2&qid=42" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "pri1_5",
+                    source: "初級考科一 2.5（ISO 14068-1:2023 碳中和）",
+                    title: "碳中和宣告不等於物理零排放＆禁用舊年份碳權",
+                    wrong: "誤認產品取得「碳中和」宣告代表製造過程零排放，或可無限期沿用任何年份的碳權。",
+                    right: "碳權須於註冊處正式「註銷（Retirement）」以避免重複計算，且 <strong>ISO 14068-1 不建議使用 2020 年以前產生的舊年份碳權</strong>；取得宣告後仍須執行碳中和管理計畫並定期更新查證。",
+                    refs: [
+                        { label: "初級一 115-1 Q46 ↗", url: "index.html?subj=primary_115_1_1&qid=46" },
+                        { label: "ISO 14068-1 專頁 ↗", url: "iso_14068_1.html" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "pri1_2",
+                    source: "初級考科一 1.3（碳中和 vs 淨零 vs 碳洩漏）",
+                    title: "碳彙（Carbon Sink）與碳洩漏（Carbon Leakage）區分",
+                    wrong: "把碳管制嚴格導致高排碳產業外移的現象誤認為「碳抵換」或「碳匯」。",
+                    right: "<strong>碳彙</strong>是能吸收並儲存 CO₂ 的天然/人工系統（森林、海洋、土壤）；<strong>碳洩漏</strong>則是產業外移至寬鬆管制國，造成全球總排放未減反增。",
+                    refs: [
+                        { label: "初級一 115-2 Q14 ↗", url: "index.html?subj=primary_115_2_1&qid=14" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "mid1_6",
+                    source: "中級考科一 2.4（ISO 50001 能源管理系統）",
+                    title: "單純比較「今年 vs 去年總用電」不能當合格 EnPI",
+                    wrong: "只看年度總電度下降就宣稱能源績效提升，忽略產量或氣溫變動。",
+                    right: "必須納入<strong>相關變數（Relevant Variables）</strong>進行常態化迴歸分析，才能排除產量增減造成的失真，建立合格的 EnB 與 EnPI。",
+                    refs: [
+                        { label: "中級一 115-1 Q13 ↗", url: "index.html?subj=middle_115_1_1&qid=13" },
+                        { label: "ISO 50001 專頁 ↗", url: "iso_50001.html" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "mid2_1",
+                    source: "中級考科二 1.1（氣候變遷因應法與碳費三子法）",
+                    title: "碳費減量額度扣抵上限 10% vs 5% ＆ 高樓免環評增量抵換",
+                    wrong: "混淆國內自願減量額度與國外認可額度的扣抵比例，或誤認高樓建築皆須辦理增量抵換。",
+                    right: "國內自願減量（1:1.2）與先期減量（1:0.3）上限皆為收費排放量 <strong>10%</strong>；國外額度上限為 <strong>5%</strong>（高碳洩漏風險事業不得使用國外額度）。另<strong>高樓建築開發</strong>依法免辦環評增量抵換。",
+                    refs: [
+                        { label: "中級二 115-1 Q29 ↗", url: "index.html?subj=middle_115_1_2&qid=29" },
+                        { label: "台灣碳費攻略 ↗", url: "taiwan_carbon_fee.html" }
+                    ]
+                },
+                {
+                    cat: "confusing",
+                    id: "mid2_4",
+                    source: "中級考科二 2.1 & 2.3（TCX 碳權交易所規則）",
+                    title: "國內減量額度禁止次級轉售＆T-REC 綠電不得重複申請碳權",
+                    wrong: "以為在臺灣碳權交易所（TCX）買到的國內減量額度可隨時低買高賣賺價差。",
+                    right: "國內減量額度買入後僅限用於「抵減碳費」或「環評增量抵換」，<strong>買方不得再次轉售</strong>。已納入碳費徵收製程與已申請 T-REC 之綠電，皆排除於自願減量專案外。",
+                    refs: [
+                        { label: "中級二 115-1 Q49 ↗", url: "index.html?subj=middle_115_1_2&qid=49" }
+                    ]
+                }
+            ];
+
+            var activeCat = "all";
+            var searchEl = document.getElementById("er-search");
+            var container = document.getElementById("errata-container");
+            var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab-btn"));
+
+            function renderCards() {
+                var q = (searchEl.value || "").trim().toLowerCase();
+                var filtered = ITEMS.filter(function (it) {
+                    if (activeCat !== "all" && it.cat !== activeCat) return false;
+                    if (!q) return true;
+                    var hay = (it.id + " " + it.source + " " + it.title + " " + it.wrong + " " + it.right).toLowerCase();
+                    return hay.indexOf(q) !== -1;
+                });
+
+                if (activeCat === "exam" && filtered.length === 0) {
+                    container.innerHTML =
+                        '<div class="empty-state" style="border-color:rgba(5,150,105,0.45);background:rgba(5,150,105,0.06);color:var(--text-main);">' +
+                        '✅ <strong>已實際查核 <code>questions_data.js</code> 全部 10 科共 500 題公告試題：</strong>目前 <strong>0 筆</strong>標記「送分／一律給分／官方更正答案」。<br>' +
+                        '<span style="font-size:0.86rem;color:var(--text-secondary);">本站堅持不捏造假勘誤；每次正式測驗後，請務必再比對經濟部產業人才能力鑑定網最新公告解答。</span>' +
+                        '</div>';
+                    return;
+                }
+
+                if (!filtered.length) {
+                    container.innerHTML = '<div class="empty-state">找不到符合關鍵字的勘誤或易誤讀項目，請試試其他關鍵字。</div>';
+                    return;
+                }
+
+                container.innerHTML = filtered.map(function (it) {
+                    var badgeClass = it.cat === "official" ? "official" : "confusing";
+                    var badgeText = it.cat === "official" ? "⚠️ 官方勘誤" : "💡 易誤讀警示";
+                    var cardClass = it.cat === "official" ? "er-card" : "er-card confusing";
+                    var refsHtml = (it.refs || []).map(function (r) {
+                        return '<a class="ref-pill" href="' + r.url + '">' + r.label + '</a>';
+                    }).join("");
+                    return (
+                        '<article class="' + cardClass + '">' +
+                            '<div class="er-card-head">' +
+                                '<h3 class="er-card-title">' + it.title + '</h3>' +
+                                '<div style="display:flex;gap:0.4rem;flex-wrap:wrap;">' +
+                                    '<span class="er-pill ' + badgeClass + '">' + badgeText + '</span>' +
+                                    '<span class="er-pill source">' + it.source + '</span>' +
+                                '</div>' +
+                            '</div>' +
+                            '<div class="compare-grid">' +
+                                '<div class="cmp-box wrong"><span class="cmp-label">❌ 原文／易誤讀寫法</span>' + it.wrong + '</div>' +
+                                '<div class="cmp-box right"><span class="cmp-label">✅ 官方修正／正確觀念</span>' + it.right + '</div>' +
+                            '</div>' +
+                            '<div class="ref-links">' + refsHtml + '</div>' +
+                        '</article>'
+                    );
+                }).join("");
+            }
+
+            tabs.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    tabs.forEach(function (b) { b.classList.remove("active"); });
+                    btn.classList.add("active");
+                    activeCat = btn.getAttribute("data-cat");
+                    renderCards();
+                });
+            });
+            searchEl.addEventListener("input", renderCards);
+            renderCards();
+
+            // Self-check checklist persisted in localStorage
+            var CHECKS = [
+                "已確認複循環燃氣發電機組英文縮寫為 CCGTs（非 CCFTs）",
+                "已記住鈉離子電池目前能量密度仍「低於」傳統鋰離子電池",
+                "已背熟金管會 IFRS 適用時程：資本額 50–100 億於 2027 適用、2028 申報",
+                "已更正自然碳匯「展延型」最長計入期為 40 年（非 60 年），固定型 30 年",
+                "已記住 UNGC 全名＝聯合國全球盟約，且與 IFRS 強制監理性質不同",
+                "已區分生物質燃燒 CO₂ 單獨揭露，但 CH₄ / N₂O 仍須計入類別 1",
+                "已牢記 ISO 14067 產品碳足跡「不得扣除」購買之碳權抵換量",
+                "已分清國內碳權扣抵上限 10%（不得轉售）與國外額度上限 5%"
+            ];
+            var chkKey = "errata_checklist_v1";
+            var chkSaved = {};
+            try { chkSaved = JSON.parse(localStorage.getItem(chkKey) || "{}"); } catch (e) { chkSaved = {}; }
+            var chkWrap = document.getElementById("er-checklist");
+            var progFill = document.getElementById("chk-prog-fill");
+            var progText = document.getElementById("chk-prog-text");
+            var kpiPct = document.getElementById("kpi-chk-pct");
+
+            function updateChkProgress() {
+                var done = CHECKS.filter(function (_, i) { return !!chkSaved["c" + i]; }).length;
+                var pct = Math.round((done / CHECKS.length) * 100);
+                progFill.style.width = pct + "%";
+                progText.textContent = done + " / " + CHECKS.length + "（" + pct + "%）";
+                kpiPct.textContent = pct + "%";
+            }
+
+            CHECKS.forEach(function (labelText, idx) {
+                var id = "c" + idx;
+                var lbl = document.createElement("label");
+                lbl.className = "chk-item" + (chkSaved[id] ? " checked" : "");
+                var inp = document.createElement("input");
+                inp.type = "checkbox";
+                inp.checked = !!chkSaved[id];
+                inp.addEventListener("change", function () {
+                    chkSaved[id] = inp.checked;
+                    localStorage.setItem(chkKey, JSON.stringify(chkSaved));
+                    lbl.classList.toggle("checked", inp.checked);
+                    updateChkProgress();
+                });
+                var span = document.createElement("span");
+                span.textContent = labelText;
+                lbl.appendChild(inp);
+                lbl.appendChild(span);
+                chkWrap.appendChild(lbl);
+            });
+            updateChkProgress();
+
+            // 5-question errata trap quiz
+            var QUIZ = [
+                {
+                    q: "Q1.（對應 errata_1）結合「燃氣輪機」與「蒸汽輪機」兩種機制、熱效率可達 55%～60% 以上之發電機組，依官方學習指引勘誤表，正確英文縮寫為？",
+                    opts: ["CCFTs", "CCGTs", "CCUS", "CPPA"],
+                    ans: 1,
+                    exp: "原書誤植為 CCFTs，官方勘誤更正為 CCGTs（Combined Cycle Gas Turbines，複循環燃氣發電機組）。"
+                },
+                {
+                    q: "Q2.（對應 errata_2）依官方勘誤表修正，關於鈉離子電池（Na-ion）之敘述，下列何者正確？",
+                    opts: [
+                        "目前能量密度已全面高於三元鋰離子電池",
+                        "雖然不依賴稀缺鋰與鈷，但目前能量密度仍低於傳統鋰離子電池",
+                        "須依賴大量鈷金屬才能正常充放電",
+                        "僅能用於航空火箭推進系統"
+                    ],
+                    ans: 1,
+                    exp: "受限於鈉離子半徑較大與電位特性，目前能量密度仍低於傳統鋰電池，主要互補應用於定置型儲能與低速電動車。"
+                },
+                {
+                    q: "Q3.（對應 errata_3）依金管會規劃與官方勘誤表，實收資本額 50 億～100 億元之上市櫃公司（107 家），應於哪一年開始適用 IFRS S1/S2 永續揭露準則，並於哪一年完成報告？",
+                    opts: [
+                        "2026 年適用、2027 年報告",
+                        "2027 年適用、2028 年報告",
+                        "2028 年適用、2029 年報告",
+                        "2030 年適用、2031 年報告"
+                    ],
+                    ans: 1,
+                    exp: "第一階段（100 億以上）2026 適用/2027 申報；第二階段（50–100 億，107 家）2027 適用/2028 申報；第三階段（其餘）2028 適用/2029 申報。"
+                },
+                {
+                    q: "Q4.（對應 errata_4）官方勘誤表將自然碳匯（造林與森林經營）自願減量專案「展延型」之最長計入期上限更正為幾年？",
+                    opts: ["15 年", "30 年", "40 年（每次 20 年，可展延 2 次）", "60 年"],
+                    ans: 2,
+                    exp: "自然碳匯展延型由 60 年更正為最長 40 年（20 年×2 次）；固定型則為 30 年。"
+                },
+                {
+                    q: "Q5.（對應 errata_5）官方勘誤表補充縮寫 UNGC 之正確英文全名為？",
+                    opts: [
+                        "United Nations Green Carbon",
+                        "The United Nations Global Compact（聯合國全球盟約）",
+                        "Universal Net-Zero Gas Council",
+                        "United Nations Global Climate"
+                    ],
+                    ans: 1,
+                    exp: "UNGC 為 The United Nations Global Compact（聯合國全球盟約），屬自願性企業永續倡議框架，涵蓋人權、勞工、環境與反貪腐十大原則。"
+                }
+            ];
+
+            var quizList = document.getElementById("er-quiz-list");
+            var scoreEl = document.getElementById("er-quiz-score");
+            var resetBtn = document.getElementById("er-quiz-reset");
+            var answered = {};
+
+            function updateScore() {
+                var done = Object.keys(answered).length;
+                var ok = Object.keys(answered).filter(function (k) { return answered[k]; }).length;
+                scoreEl.textContent = "已答 " + done + " / " + QUIZ.length + " 題｜答對 " + ok + " 題";
+            }
+
+            function renderQuiz() {
+                answered = {};
+                quizList.innerHTML = "";
+                QUIZ.forEach(function (item, idx) {
+                    var card = document.createElement("div");
+                    card.className = "quiz-card";
+                    var qEl = document.createElement("div");
+                    qEl.className = "quiz-q";
+                    qEl.textContent = item.q;
+                    card.appendChild(qEl);
+
+                    var optsWrap = document.createElement("div");
+                    optsWrap.className = "quiz-opts";
+                    var expEl = document.createElement("div");
+                    expEl.className = "quiz-exp";
+                    expEl.innerHTML = "<strong>解析：</strong>" + item.exp;
+
+                    var buttons = [];
+                    item.opts.forEach(function (txt, oi) {
+                        var btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "quiz-opt";
+                        btn.textContent = String.fromCharCode(65 + oi) + ". " + txt;
+                        btn.addEventListener("click", function () {
+                            if (answered[idx] !== undefined) return;
+                            var right = oi === item.ans;
+                            answered[idx] = right;
+                            buttons.forEach(function (b, bi) {
+                                b.disabled = true;
+                                if (bi === item.ans) b.classList.add("correct");
+                                else if (bi === oi && !right) b.classList.add("wrong");
+                            });
+                            expEl.classList.add("show");
+                            updateScore();
+                        });
+                        buttons.push(btn);
+                        optsWrap.appendChild(btn);
+                    });
+                    card.appendChild(optsWrap);
+                    card.appendChild(expEl);
+                    quizList.appendChild(card);
+                });
+                updateScore();
+            }
+
+            resetBtn.addEventListener("click", renderQuiz);
+            renderQuiz();
+        })();
+    </script>
+</body>
+</html>

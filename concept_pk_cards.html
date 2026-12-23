@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>易混淆觀念 PK 對照卡（18 組）｜iPAS 淨零碳規劃管理師</title>
+    <meta name="description" content="iPAS 淨零碳規劃管理師考前必刷：18 組高頻易混淆觀念並排 PK 對照卡（碳中和 vs 淨零、ISO 14064-1 vs 14067、位置別 vs 市場別、碳稅 vs 碳費 vs ETS、確證 vs 查證、合理 vs 有限保證等），支援分類篩選與搜尋、3 張響應式 SVG 圖解及 10 題 PK 隨堂測驗。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/concept_pk_cards.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/concept_pk_cards.html">
+    <meta property="og:title" content="易混淆觀念 PK 對照卡（18 組）｜iPAS 淨零碳規劃管理師">
+    <meta property="og:description" content="18 組 iPAS 淨零碳高頻易混淆觀念並排 PK 卡，含差異一句話、考場陷阱、3 張 SVG 圖解與 10 題即時測驗。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"易混淆觀念 PK 對照卡（18 組）","url":"https://echomanrido.github.io/ipas-net_zero/concept_pk_cards.html","description":"18 組 iPAS 淨零碳規劃管理師高頻易混淆觀念並排 PK 對照卡，含分類篩選、搜尋、3 張響應式 SVG 圖解及 10 題即時 PK 測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <style>
+        .page-main {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 1.25rem 1rem 2.5rem;
+            box-sizing: border-box;
+        }
+        .pk-hero {
+            background: linear-gradient(135deg, #312e81 0%, #0f172a 100%);
+            border: 1.5px solid rgba(129, 140, 248, 0.55);
+            border-radius: 18px;
+            padding: 1.65rem 1.5rem;
+            color: #f8fafc;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 12px 32px rgba(49, 46, 129, 0.28);
+        }
+        .pk-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.7rem; }
+        .pk-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.24rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(129, 140, 248, 0.24);
+            border: 1px solid #818cf8;
+            color: #e0e7ff;
+        }
+        .pk-badge.green { background: rgba(16, 185, 129, 0.22); border-color: #34d399; color: #a7f3d0; }
+        .pk-badge.amber { background: rgba(245, 158, 11, 0.22); border-color: #fbbf24; color: #fde68a; }
+        .pk-hero h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 800; margin: 0 0 0.5rem; line-height: 1.35; }
+        .pk-hero p { margin: 0; color: #e2e8f0; font-size: 0.94rem; line-height: 1.65; }
+
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.3rem 1.25rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .section-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.65rem;
+            margin-bottom: 1rem;
+        }
+        .section-head h3 { margin: 0; font-size: 1.15rem; font-weight: 800; color: var(--text-primary); }
+        .sec-tag {
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 0.2rem 0.65rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+
+        /* Filter toolbar */
+        .filter-bar {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            margin-bottom: 1.25rem;
+        }
+        .search-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+            align-items: center;
+        }
+        .pk-search {
+            flex: 1 1 260px;
+            min-height: 44px;
+            padding: 0.55rem 0.9rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        .pk-count {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+        }
+        .cat-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+        .cat-pill {
+            min-height: 40px;
+            padding: 0.35rem 0.85rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .cat-pill.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        /* PK Card */
+        .pk-list {
+            display: grid;
+            gap: 1.15rem;
+        }
+        .pk-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        .pk-card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            padding: 0.8rem 1.1rem;
+            background: var(--primary-light);
+            border-bottom: 1px solid var(--border-color);
+        }
+        .pk-card-title {
+            font-size: 1.02rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin: 0;
+        }
+        .pk-cat-badge {
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 0.18rem 0.6rem;
+            border-radius: 999px;
+            background: var(--bg-card);
+            color: var(--primary);
+            border: 1px solid var(--primary);
+        }
+        .pk-cols {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 0;
+        }
+        .pk-side {
+            padding: 0.95rem 1.1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .pk-side:first-child {
+            border-right: 1px solid var(--border-color);
+        }
+        .pk-side-name {
+            font-size: 0.95rem;
+            font-weight: 800;
+            margin: 0 0 0.45rem;
+            color: #0284c7;
+        }
+        .pk-side:nth-child(2) .pk-side-name {
+            color: #059669;
+        }
+        .pk-side:nth-child(3) .pk-side-name {
+            color: #d97706;
+        }
+        .pk-side ul {
+            margin: 0;
+            padding-left: 1.15rem;
+            font-size: 0.89rem;
+            line-height: 1.6;
+            color: var(--text-primary);
+        }
+        .pk-foot {
+            padding: 0.75rem 1.1rem;
+            background: var(--bg-main);
+            display: grid;
+            gap: 0.35rem;
+            font-size: 0.88rem;
+            line-height: 1.55;
+        }
+        .pk-oneliner { color: var(--text-primary); }
+        .pk-trap { color: #b45309; font-weight: 600; }
+        [data-theme="dark"] .pk-trap { color: #fbbf24; }
+        [data-theme="dark"] .pk-side-name { color: #38bdf8; }
+        [data-theme="dark"] .pk-side:nth-child(2) .pk-side-name { color: #34d399; }
+        [data-theme="dark"] .pk-side:nth-child(3) .pk-side-name { color: #fbbf24; }
+
+        .svg-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0.6rem 0; }
+        .svg-wrap svg { display: block; width: 100%; max-width: 900px; height: auto; margin: 0 auto; }
+
+        .iso-table { width: 100%; border-collapse: collapse; font-size: 0.89rem; line-height: 1.55; }
+        .iso-table th, .iso-table td { border: 1px solid var(--border-color); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
+        .iso-table th { background: var(--primary-light); color: var(--primary); font-weight: 800; white-space: nowrap; }
+
+        /* Quiz */
+        .quiz-item {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .quiz-q { font-weight: 800; font-size: 0.95rem; margin: 0 0 0.7rem; line-height: 1.55; color: var(--text-primary); }
+        .quiz-opts { display: grid; gap: 0.5rem; }
+        .quiz-opt {
+            text-align: left;
+            width: 100%;
+            min-height: 44px;
+            padding: 0.6rem 0.9rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            line-height: 1.45;
+            cursor: pointer;
+        }
+        .quiz-opt:hover:not(:disabled) { border-color: var(--primary); }
+        .quiz-opt.correct { border-color: #059669; background: rgba(16, 185, 129, 0.16); font-weight: 700; }
+        .quiz-opt.wrong { border-color: #dc2626; background: rgba(239, 68, 68, 0.14); }
+        .quiz-exp {
+            margin-top: 0.65rem;
+            padding: 0.65rem 0.85rem;
+            border-radius: var(--radius-sm);
+            background: var(--primary-light);
+            color: var(--text-primary);
+            font-size: 0.88rem;
+            line-height: 1.55;
+            display: none;
+        }
+        .quiz-exp.show { display: block; }
+        .quiz-score-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-md);
+            background: var(--primary-light);
+            border: 1px solid var(--primary);
+        }
+        .reset-btn {
+            min-height: 44px;
+            padding: 0.5rem 1.1rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--primary);
+            background: var(--primary);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        .nav-footer-links {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 0.5rem 0.95rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-decoration: none;
+        }
+        .site-footer-meta {
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            padding: 1rem 0 0.5rem;
+            font-variant-numeric: tabular-nums;
+        }
+        @media (max-width: 640px) {
+            .pk-hero { padding: 1.25rem 1.1rem; }
+            .section-card { padding: 1.05rem 0.9rem; }
+            .pk-side:first-child { border-right: none; }
+            .cat-pill { min-height: 44px; }
+            .header-actions .btn-primary { min-height: 44px; padding: 0.4rem 0.75rem; font-size: 0.82rem; }
+            header .theme-toggle { min-width: 44px; min-height: 44px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">PK</div>
+                <div class="logo-text">
+                    <h1>易混淆觀念 PK 對照卡</h1>
+                    <p>18 組高頻雙胞胎考點 × 3 張圖解 × 10 題即時 PK</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回主頁</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換深色／淺色主題" aria-label="切換主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="pk-hero">
+                <div class="pk-badges">
+                    <span class="pk-badge">⚔️ 18 組並排 PK 對照</span>
+                    <span class="pk-badge green">3 張核心觀念 SVG 圖解</span>
+                    <span class="pk-badge amber">10 題即時 PK 測驗</span>
+                </div>
+                <h2>考前秒辨雙胞胎觀念：差異一句話 × 考場陷阱提醒</h2>
+                <p>
+                    iPAS 淨零碳規劃管理師最愛考「看起來很像、其實完全不同」的配對題！本頁精選 <strong>18 組歷屆最高頻易混淆觀念</strong>，支援分類篩選與關鍵字搜尋，搭配 <strong>3 張對照圖解</strong>與 <strong>10 題即時 PK 測驗</strong>，幫您在考場一眼抓出正確選項。
+                </p>
+            </section>
+
+            <!-- 3 SVG Visuals -->
+            <section class="section-card" id="visuals">
+                <div class="section-head">
+                    <h3>🗺️ 三張一眼秒懂 PK 圖解</h3>
+                    <span class="sec-tag">視覺速記</span>
+                </div>
+
+                <h4 style="margin:0.4rem 0 0.45rem;font-size:0.98rem;color:var(--primary);">圖 1：查證保證等級光譜（有限保證 vs. 合理保證）</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="有限保證與合理保證光譜比較圖">
+                        <rect x="4" y="4" width="872" height="197" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="30" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">保證等級（Assurance Level）強度與查證深度光譜</text>
+
+                        <!-- Gradient bar -->
+                        <defs>
+                            <linearGradient id="assure-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#f59e0b"/>
+                                <stop offset="50%" stop-color="#0284c7"/>
+                                <stop offset="100%" stop-color="#059669"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="60" y="60" width="760" height="22" rx="11" fill="url(#assure-grad)"/>
+                        <text x="70" y="52" fill="#b45309" font-size="10.5" font-weight="800">← 確信程度較低</text>
+                        <text x="810" y="52" text-anchor="end" fill="#047857" font-size="10.5" font-weight="800">確信程度較高（非 100% 絕對保證）→</text>
+
+                        <!-- Left box: Limited -->
+                        <rect x="60" y="96" width="355" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+                        <text x="237" y="118" text-anchor="middle" fill="#92400e" font-size="12.5" font-weight="800">有限保證（Limited Assurance）</text>
+                        <text x="76" y="138" fill="#451a03" font-size="10.5">• 抽樣程序較少，以訪談與分析性程序為主</text>
+                        <text x="76" y="156" fill="#451a03" font-size="10.5">• <strong>消極結論：</strong>「未發現」重大不實陳述</text>
+                        <text x="76" y="174" fill="#b45309" font-size="10" font-weight="700">常見：永續報告書、部分 Scope 3 盤查</text>
+
+                        <!-- Right box: Reasonable -->
+                        <rect x="465" y="96" width="355" height="90" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="1.8"/>
+                        <text x="642" y="118" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">合理保證（Reasonable Assurance）</text>
+                        <text x="481" y="138" fill="#0f172a" font-size="10.5">• 深入現場查驗、交叉比對單據與大量抽樣</text>
+                        <text x="481" y="156" fill="#0f172a" font-size="10.5">• <strong>積極結論：</strong>「確實」在各重大層面正確編製</text>
+                        <text x="481" y="174" fill="#047857" font-size="10" font-weight="700">常見：環境部碳費列管廠、產品碳標籤（前75%）</text>
+                    </svg>
+                </div>
+
+                <h4 style="margin:1.25rem 0 0.45rem;font-size:0.98rem;color:var(--primary);">圖 2：搖籃到大門（B2B）vs. 搖籃到墳墓（B2C）邊界對照</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="搖籃到大門與搖籃到墳墓邊界比較圖">
+                        <rect x="4" y="4" width="872" height="192" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="29" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">產品碳足跡系統邊界：B2B 部分 CFP vs. B2C 完整 CFP</text>
+
+                        <!-- 5 stages -->
+                        <rect x="30" y="50" width="152" height="64" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+                        <text x="106" y="77" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="800">1. 原料取得</text>
+                        <text x="106" y="97" text-anchor="middle" fill="#7f1d1d" font-size="10">開採/加工/進廠運輸</text>
+
+                        <rect x="196" y="50" width="152" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+                        <text x="272" y="77" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="800">2. 製造階段</text>
+                        <text x="272" y="97" text-anchor="middle" fill="#1e3a8a" font-size="10">廠內製程/電力/燃料</text>
+
+                        <rect x="362" y="50" width="152" height="64" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+                        <text x="438" y="77" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">3. 配送銷售</text>
+                        <text x="438" y="97" text-anchor="middle" fill="#78350f" font-size="10">物流/倉儲/零售</text>
+
+                        <rect x="528" y="50" width="152" height="64" rx="8" fill="#dcfce7" stroke="#059669" stroke-width="1.6"/>
+                        <text x="604" y="77" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">4. 使用階段</text>
+                        <text x="604" y="97" text-anchor="middle" fill="#047857" font-size="10">消費者耗電/保養</text>
+
+                        <rect x="694" y="50" width="156" height="64" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+                        <text x="772" y="77" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="800">5. 廢棄回收</text>
+                        <text x="772" y="97" text-anchor="middle" fill="#5b21b6" font-size="10">清運/焚化/回收</text>
+
+                        <!-- B2B brace -->
+                        <rect x="30" y="128" width="318" height="30" rx="6" fill="#0284c7"/>
+                        <text x="189" y="148" text-anchor="middle" fill="#ffffff" font-size="11.2" font-weight="800">B2B 搖籃到大門（Cradle-to-Gate｜部分 CFP）</text>
+
+                        <!-- B2C brace -->
+                        <rect x="30" y="162" width="820" height="24" rx="6" fill="#059669"/>
+                        <text x="440" y="178" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">B2C 搖籃到墳墓（Cradle-to-Grave｜完整 5 階段產品碳足跡 CFP）</text>
+                    </svg>
+                </div>
+
+                <h4 style="margin:1.25rem 0 0.45rem;font-size:0.98rem;color:var(--primary);">圖 3：重大性視角雙圖（單一財務重大性 vs. 雙重重大性）</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="單一重大性與雙重重大性比較圖">
+                        <rect x="4" y="4" width="872" height="197" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="29" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">ESG 揭露重大性 PK：GRI（衝擊）vs. IFRS S1/S2（財務）vs. ESRS（雙重）</text>
+
+                        <!-- GRI -->
+                        <rect x="28" y="48" width="256" height="136" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="1.8"/>
+                        <text x="156" y="72" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">GRI 準則｜衝擊重大性</text>
+                        <text x="156" y="96" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">Inside-Out（由內而外）</text>
+                        <text x="156" y="120" text-anchor="middle" fill="#047857" font-size="10.2">企業活動對「經濟、環境、人權」</text>
+                        <text x="156" y="138" text-anchor="middle" fill="#047857" font-size="10.2">造成哪些外部正負面衝擊？</text>
+                        <text x="156" y="166" text-anchor="middle" fill="#065f46" font-size="10" font-weight="800">對象：多元利害關係人</text>
+
+                        <!-- IFRS -->
+                        <rect x="312" y="48" width="256" height="136" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+                        <text x="440" y="72" text-anchor="middle" fill="#1d4ed8" font-size="12.5" font-weight="800">IFRS S1/S2｜財務重大性</text>
+                        <text x="440" y="96" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">Outside-In（由外而內）</text>
+                        <text x="440" y="120" text-anchor="middle" fill="#1e40af" font-size="10.2">氣候/永續風險與機會如何影響</text>
+                        <text x="440" y="138" text-anchor="middle" fill="#1e40af" font-size="10.2">企業「現金流、財務狀況與價值」？</text>
+                        <text x="440" y="166" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="800">對象：投資人與債權人</text>
+
+                        <!-- ESRS -->
+                        <rect x="596" y="48" width="256" height="136" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+                        <text x="724" y="72" text-anchor="middle" fill="#6d28d9" font-size="12.5" font-weight="800">歐盟 ESRS｜雙重重大性</text>
+                        <text x="724" y="96" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">Inside-Out ＋ Outside-In</text>
+                        <text x="724" y="120" text-anchor="middle" fill="#5b21b6" font-size="10.2">同時評估「對外部衝擊」與</text>
+                        <text x="724" y="138" text-anchor="middle" fill="#5b21b6" font-size="10.2">「對自身財務影響」兩大維度</text>
+                        <text x="724" y="166" text-anchor="middle" fill="#6d28d9" font-size="10" font-weight="800">對象：投資人＋社會大眾</text>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- 18 PK Cards -->
+            <section class="section-card" id="cards">
+                <div class="section-head">
+                    <h3>⚔️ 18 組高頻易混淆觀念 PK 卡</h3>
+                    <span class="sec-tag" id="pk-count-badge">顯示 18 / 18 組</span>
+                </div>
+
+                <div class="filter-bar">
+                    <div class="search-row">
+                        <input type="search" id="pk-search" class="pk-search" placeholder="🔍 搜尋關鍵字（例如：碳費、位置別、AR6、CPPA、保證…）">
+                        <span class="pk-count" id="pk-count-text">共 18 組</span>
+                    </div>
+                    <div class="cat-pills" id="cat-pills">
+                        <button type="button" class="cat-pill active" data-cat="all">全部 (18)</button>
+                        <button type="button" class="cat-pill" data-cat="inventory">標準與盤查</button>
+                        <button type="button" class="cat-pill" data-cat="pricing">碳定價與市場</button>
+                        <button type="button" class="cat-pill" data-cat="target">減量與目標</button>
+                        <button type="button" class="cat-pill" data-cat="esg">揭露與能源</button>
+                        <button type="button" class="cat-pill" data-cat="audit">查證與保證</button>
+                    </div>
+                </div>
+
+                <div class="pk-list" id="pk-list"></div>
+            </section>
+
+            <!-- 10-question PK quiz -->
+            <section class="section-card" id="quiz">
+                <div class="section-head">
+                    <h3>🎯 隨堂 PK 測驗（10 題｜哪一個描述正確？）</h3>
+                    <span class="sec-tag">秒辨練習</span>
+                </div>
+                <div id="quiz-container"></div>
+                <div class="quiz-score-bar">
+                    <div id="quiz-score" style="font-weight:800;font-size:0.95rem;">目前作答進度：0 / 10 題（答對 0 題）</div>
+                    <button type="button" class="reset-btn" id="quiz-reset">🔄 重新測驗</button>
+                </div>
+            </section>
+
+            <nav class="nav-footer-links" aria-label="相關學習頁面">
+                <a class="nav-pill" href="quick_numbers.html">🔢 易混淆數字一頁通</a>
+                <a class="nav-pill" href="glossary_flashcards.html">🗂️ 專有名詞閃卡</a>
+                <a class="nav-pill" href="iso_14068_1.html">🌱 ISO 14068-1 碳中和</a>
+                <a class="nav-pill" href="scope3_guide.html">🔗 範疇三 15 類指南</a>
+            </nav>
+
+            <div class="site-footer-meta" id="page-last-updated">🕒 最後更新：2026-12-23 23:55（台灣時間）</div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const getPreferredTheme = () => localStorage.getItem("theme") || "light";
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (theme === "dark") {
+                    sun.classList.remove("hidden");
+                    moon.classList.add("hidden");
+                } else {
+                    sun.classList.add("hidden");
+                    moon.classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const cur = document.documentElement.getAttribute("data-theme");
+                setTheme(cur === "dark" ? "light" : "dark");
+            });
+
+            const lastUpdEl = document.getElementById("page-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            const pkCards = [
+                {
+                    id: 1, cat: "target", catLabel: "減量與目標",
+                    title: "01. 碳中和（Carbon Neutrality） vs. 淨零排放（Net Zero）",
+                    sides: [
+                        { name: "碳中和（ISO 14068-1）", pts: ["涵蓋範圍：可針對組織、產品或單一活動", "氣體範圍：常以 CO₂e 為主，可從特定邊界做起", "抵換額度：殘餘排放可用<strong>減量或移除</strong>碳權抵換"] },
+                        { name: "淨零排放（Net Zero / SBTi）", pts: ["涵蓋範圍：必須涵蓋全價值鏈（範疇 1/2/3）", "氣體範圍：所有京都議定書等主要溫室氣體", "抵換額度：深度減量約 90%+，<strong>僅限永久性碳移除</strong>額度"] }
+                    ],
+                    one: "碳中和重在「當期平衡（可用減量額度）」；淨零重在「深度減量＋永久性移除」。",
+                    trap: "⚠️ 考場陷阱：把「碳中和」等同「零排放（Zero Emission）」，或說淨零可以只靠買再生能源減量碳權達成，都是錯的！"
+                },
+                {
+                    id: 2, cat: "inventory", catLabel: "標準與盤查",
+                    title: "02. ISO 14064-1（組織盤查） vs. ISO 14067（產品碳足跡）",
+                    sides: [
+                        { name: "ISO 14064-1:2018", pts: ["對象：<strong>組織 / 廠區</strong>年度總排放", "邊界：營運控制權 / 財務控制權 / 股權比例法", "分類：類別 1～6（對應範疇 1/2/3）", "單位：tCO₂e / 年"] },
+                        { name: "ISO 14067:2018", pts: ["對象：<strong>單一產品或服務</strong>全生命週期", "邊界：搖籃到大門（部分）或搖籃到墳墓（完整）", "規則：優先適用 CFP-PCR 產品類別規則", "鐵律：<strong>禁止用碳權扣減 CFP</strong>"] }
+                    ],
+                    one: "14064-1 算「公司一年排多少」；14067 算「一件產品一輩子排多少」。",
+                    trap: "⚠️ 考場陷阱：把廠區年度盤查數字直接除以產量就說符合 ISO 14067，漏了上下游生命週期階段與 PCR 規範！"
+                },
+                {
+                    id: 3, cat: "inventory", catLabel: "標準與盤查",
+                    title: "03. 範疇二：位置別（Location-based） vs. 市場別（Market-based）",
+                    sides: [
+                        { name: "位置別（Location-based）", pts: ["採用當地<strong>電網平均排放係數</strong>（如台灣經濟部公告係數）", "反映所在地整體電網的能源結構", "<strong>即使買了綠電/T-REC，位置別係數也不會變 0</strong>"] },
+                        { name: "市場別（Market-based）", pts: ["採用企業與電力供應商之<strong>合約工具係數</strong>", "可認列綠電直轉供（CPPA）、再生能源憑證（T-REC）", "符合條件之綠電部位可計為 <strong>0 kgCO₂e/kWh</strong>"] }
+                    ],
+                    one: "位置別看「電網平均」；市場別看「買什麼電（合約/憑證）」。",
+                    trap: "⚠️ 考場陷阱：GHG Protocol 要求企業同時揭露「雙重報告（Dual Reporting）」，不得買了 T-REC 就隱匿位置別結果。"
+                },
+                {
+                    id: 4, cat: "pricing", catLabel: "碳定價與市場",
+                    title: "04. 碳稅（Carbon Tax） vs. 碳費（Carbon Fee） vs. 碳交易（ETS）",
+                    sides: [
+                        { name: "碳稅（Carbon Tax）", pts: ["性質：一般稅收，繳入國庫統籌運用", "價格確定、減量結果由市場決定", "主管：通常為財政部"] },
+                        { name: "碳費（Carbon Fee）", pts: ["性質：<strong>特別公課（專款專用）</strong>，入溫室氣體管理基金", "價格固定（如台灣一般 300 / 優惠 100 或 50 元/噸）", "主管：台灣為環境部"] },
+                        { name: "碳交易（ETS 總量管制）", pts: ["性質：<strong>總量上限明確</strong>，配額可自由買賣", "減量確定、價格由市場供需決定", "範例：歐盟 EU ETS"] }
+                    ],
+                    one: "碳稅/碳費「定價不定額」；ETS 總量管制交易「定額不定價」。",
+                    trap: "⚠️ 考場陷阱：台灣徵收的是「碳費（專款專用）」，不是財政部的碳稅，也不是總量管制 ETS！"
+                },
+                {
+                    id: 5, cat: "audit", catLabel: "查證與保證",
+                    title: "05. 確證（Validation） vs. 查證（Verification）",
+                    sides: [
+                        { name: "確證（Validation）", pts: ["時機：<strong>事前 / 未來</strong>（專案執行前）", "對象：減量專案計畫書（PDD）、基準線假設合理性", "目的：評估未來是否「有潛力」達成預期減量"] },
+                        { name: "查證（Verification）", pts: ["時機：<strong>事後 / 過去</strong>（排放或減量已發生後）", "對象：盤查報告書、監測報告與原始單據", "目的：確認歷史數據是否真實無重大錯誤"] }
+                    ],
+                    one: "確證看「未來的計畫」；查證看「過去的成績」。",
+                    trap: "⚠️ 考場陷阱：組織年度溫室氣體盤查報告書做的是「查證（Verification）」，不是「確證」。"
+                },
+                {
+                    id: 6, cat: "target", catLabel: "減量與目標",
+                    title: "06. 絕對減量目標（Absolute） vs. 強度減量目標（Intensity）",
+                    sides: [
+                        { name: "絕對減量目標", pts: ["直接限制<strong>總排放量</strong>（例：2030 年較 2020 年減排 42%）", "與氣候科學（1.5°C 碳預算）直接掛鉤", "即使公司營收成長，總排仍必須往下掉"] },
+                        { name: "強度減量目標", pts: ["限制<strong>單位產出/營收排放</strong>（例：每百萬元營收排碳降 30%）", "適合高成長產業衡量效率改善", "缺點：若產量暴增，<strong>總排仍可能上升</strong>"] }
+                    ],
+                    one: "絕對目標看「總排噸數」；強度目標看「每單位效率」。",
+                    trap: "⚠️ 考場陷阱：SBTi 通常要求近程與淨零目標須帶來實質絕對減量，強度改善不代表地球總碳排有下降。"
+                },
+                {
+                    id: 7, cat: "inventory", catLabel: "標準與盤查",
+                    title: "07. 控制權法（營運/財務） vs. 股權比例法（Equity Share）",
+                    sides: [
+                        { name: "控制權法（Control Approach）", pts: ["<strong>營運控制權：</strong>有權導入與執行營運政策者認列 100%（無則 0%）", "<strong>財務控制權：</strong>有權導引財務與營運政策者認列 100%", "台灣環境部盤查最常採用「營運控制權法」"] },
+                        { name: "股權比例法（Equity Share）", pts: ["依企業在子公司或合資企業的<strong>持股比例</strong>認列排放", "例：持股 40% 就認列 40% 排放", "能與合併財務報表持股邏輯呼應"] }
+                    ],
+                    one: "控制權法是「0% 或 100%」；股權比例法是「持幾 % 算幾 %」。",
+                    trap: "⚠️ 考場陷阱：選用組織邊界方法後必須全公司一致套用，不可某廠用控制權法、另一合資廠用股權比例法。"
+                },
+                {
+                    id: 8, cat: "pricing", catLabel: "碳定價與市場",
+                    title: "08. 自願性碳市場（VCM） vs. 強制性碳市場（Compliance）",
+                    sides: [
+                        { name: "自願性碳市場（VCM）", pts: ["對象：企業出於 ESG、供應鏈或碳中和<strong>自願購買</strong>", "工具：VCS、Gold Standard、台灣自願減量額度", "彈性高，但更需防範品質參差與漂綠風險"] },
+                        { name: "強制性碳市場（Compliance）", pts: ["對象：政府立法強制納管之高排碳產業", "工具：核配排放配額（Allowance）如 EU ETS", "具法律強制力與罰則，價格通常較高且穩定"] }
+                    ],
+                    one: "強制市場是「政府逼你買配額」；自願市場是「企業自己買碳權」。",
+                    trap: "⚠️ 考場陷阱：強制市場配額（Allowance）不能與自願市場減量額度（Credit）混為一談，兩者能否互通須視各國法規。"
+                },
+                {
+                    id: 9, cat: "audit", catLabel: "查證與保證",
+                    title: "09. 合理保證（Reasonable Assurance） vs. 有限保證（Limited Assurance）",
+                    sides: [
+                        { name: "合理保證（高確信）", pts: ["查證程序深入、實質測試與現場抽樣多", "<strong>積極表述：</strong>「已確實依標準編製，無重大不實陳述」", "台灣環境部規定合理保證須驗證前 75%（碳足跡）/指定門檻"] },
+                        { name: "有限保證（中度確信）", pts: ["抽樣範圍較小，以訪談與分析性程序為主", "<strong>消極表述：</strong>「未發現」有任何重大不實陳述", "常見於企業初期 ESG 報告或範圍三揭露"] }
+                    ],
+                    one: "合理保證說「有確實做到」；有限保證說「沒發現問題」。",
+                    trap: "⚠️ 考場陷阱：即使是「合理保證」，也不是 100% 絕對保證（Absolute Assurance），因查證仍採抽樣而非普查。"
+                },
+                {
+                    id: 10, cat: "pricing", catLabel: "碳定價與市場",
+                    title: "10. 內部碳定價：影子價格（Shadow Price） vs. 內部碳費（Internal Fee）",
+                    sides: [
+                        { name: "影子價格（Shadow Price）", pts: ["<strong>虛擬價格</strong>，不涉及實際金流收付", "用途：評估未來投資案（如蓋新廠、買設備）的潛在碳成本風險", "例：內部試算每噸 1,500 元來比較低碳與傳統方案 IRR"] },
+                        { name: "內部碳費（Internal Carbon Fee）", pts: ["<strong>真實金流</strong>，向公司各部門依排碳量實際收費", "用途：匯集至內部低碳轉型基金，資助節能與綠電專案", "能立即促動各部門改善日常營運排碳"] }
+                    ],
+                    one: "影子價格是「算給投資看的假想價」；內部碳費是「向部門收真的錢」。",
+                    trap: "⚠️ 考場陷阱：企業導入內部碳定價後，不代表可拿內部繳交的費用去扣抵政府法規的碳費！"
+                },
+                {
+                    id: 11, cat: "inventory", catLabel: "標準與盤查",
+                    title: "11. IPCC AR4 vs. AR5 vs. AR6（GWP 100 年比較）",
+                    sides: [
+                        { name: "AR4（2007）/ AR5（2013）", pts: ["CH₄ 甲烷 GWP：AR4 = <strong>25</strong> ｜ AR5 = <strong>28</strong>", "N₂O 氧化亞氮 GWP：AR4 = <strong>298</strong> ｜ AR5 = <strong>265</strong>", "台灣環境部盤查登錄長年沿用 <strong>AR4 / AR5</strong>（須依公告版）"] },
+                        { name: "AR6（2021 最新版）", pts: ["CH₄ 甲烷 GWP：化石源 <strong>29.8</strong> / 非化石源 <strong>27.2</strong>", "N₂O 氧化亞氮 GWP：<strong>273</strong>", "SF₆ 六氟化硫 GWP：<strong>24,300</strong>（AR5 為 23,500）"] }
+                    ],
+                    one: "CH₄ 隨版本一路上升（25 → 28 → 29.8）；N₂O 則為 298 → 265 → 273。",
+                    trap: "⚠️ 考場陷阱：同一份報告書內不得混用不同版本的 GWP（例如冷媒用 AR5、燃料用 AR4）！"
+                },
+                {
+                    id: 12, cat: "inventory", catLabel: "標準與盤查",
+                    title: "12. 搖籃到大門（Cradle-to-Gate） vs. 搖籃到墳墓（Cradle-to-Grave）",
+                    sides: [
+                        { name: "搖籃到大門（B2B）", pts: ["範圍：僅含「原料取得 ＋ 製造階段」", "稱呼：<strong>部分產品碳足跡（Partial CFP）</strong>", "用途：提供下游客戶作為原料排放係數使用"] },
+                        { name: "搖籃到墳墓（B2C）", pts: ["範圍：完整 5 階段（含配送、使用、廢棄回收）", "稱呼：<strong>完整產品碳足跡（CFP）</strong>", "用途：申請台灣碳足跡標籤與對消費者揭露"] }
+                    ],
+                    one: "到大門算「做出來（B2B）」；到墳墓算「用到丟掉（B2C）」。",
+                    trap: "⚠️ 考場陷阱：B2B 產品報告若只算到工廠大門，必須標註為「部分碳足跡」，不得省略而自稱完整 CFP。"
+                },
+                {
+                    id: 13, cat: "inventory", catLabel: "標準與盤查",
+                    title: "13. 直接排放（Scope 1） vs. 間接排放（Scope 2 / 3）",
+                    sides: [
+                        { name: "直接排放（Scope 1 / 類別 1）", pts: ["來自組織<strong>擁有或控制</strong>之排放源", "含：固定燃燒（鍋爐）、移動燃燒（公務車）、製程、逸散（冷媒/化糞池）"] },
+                        { name: "間接排放（Scope 2 &amp; 3 / 類別 2–6）", pts: ["<strong>Scope 2（類別 2）：</strong>外購電力、蒸氣、冷熱能源", "<strong>Scope 3（類別 3–6）：</strong>運輸、原料、差旅、通勤、廢棄物、產品使用"] }
+                    ],
+                    one: "自己燒/漏的是「直接（Scope 1）」；買電與上下游是「間接（Scope 2/3）」。",
+                    trap: "⚠️ 考場陷阱：公司自有公務車燒汽油屬 Scope 1；員工開私家車通勤屬 Scope 3（類別 3）；電動車充電用外購電屬 Scope 2！"
+                },
+                {
+                    id: 14, cat: "target", catLabel: "減量與目標",
+                    title: "14. SBTi（科學基礎減量目標） vs. RE100（100% 再生能源）",
+                    sides: [
+                        { name: "SBTi（科學基礎減量目標）", pts: ["聚焦：對齊巴黎協定 <strong>1.5°C 溫控路徑</strong>的全價值鏈減碳", "範圍：涵蓋範疇 1、2 及重大範疇 3", "須提交目標並經 SBTi 獨立審核通過"] },
+                        { name: "RE100（百分百再生能源）", pts: ["聚焦：企業承諾於 2050 年前 <strong>100% 使用再生電力</strong>", "範圍：僅針對企業用電（範疇二電力）", "手段：自建綠電、CPPA 購電、T-REC 憑證"] }
+                    ],
+                    one: "SBTi 管「全部碳排減量路徑」；RE100 只管「用電全部換綠電」。",
+                    trap: "⚠️ 考場陷阱：就算企業達成 RE100（用電 100% 綠電），若鍋爐燒天然氣與供應鏈仍大量排碳，仍不等於達成淨零或 SBTi！"
+                },
+                {
+                    id: 15, cat: "esg", catLabel: "揭露與能源",
+                    title: "15. GRI（衝擊重大性） vs. IFRS S1/S2（財務重大性）",
+                    sides: [
+                        { name: "GRI 永續報告書準則", pts: ["視角：<strong>由內而外（Inside-Out）</strong>", "核心：企業對經濟、環境、人權造成哪些衝擊", "讀者：廣泛利害關係人（社區、NGO、員工、政府）"] },
+                        { name: "IFRS S1 / S2（ISSB）", pts: ["視角：<strong>由外而內（Outside-In）</strong>", "核心：永續與氣候風險如何影響公司財務價值", "讀者：投資人、股東與債權人（與財報連結）"] }
+                    ],
+                    one: "GRI 看「我對世界有什麼影響」；IFRS 看「氣候風險對我財報有什麼影響」。",
+                    trap: "⚠️ 考場陷阱：台灣金管會接軌藍圖已要求上市櫃公司分階段於「年報專章」導入 IFRS S1/S2，不得只交 GRI 永續報告書。"
+                },
+                {
+                    id: 16, cat: "esg", catLabel: "揭露與能源",
+                    title: "16. 綠電直轉供（CPPA） vs. 再生能源憑證（T-REC）",
+                    sides: [
+                        { name: "CPPA（企業購電協議）", pts: ["為長期<strong>電力採購合約</strong>（常見 10–20 年）", "包含「電能（度電）」＋「環境效益（通常含憑證）」", "可鎖定長期用電成本並直/轉供綠電至廠區"] },
+                        { name: "T-REC（台灣再生能源憑證）", pts: ["由標準檢驗局核發，<strong>每 1,000 kWh 核發 1 張</strong>", "是綠電的「身分證」，可獨立進行憑證交易（電證分離）", "僅能用於宣告綠電/市場別範疇二歸零"] }
+                    ],
+                    one: "CPPA 是「長期買綠電合約」；T-REC 是「證明發了 1,000 度綠電的憑證」。",
+                    trap: "⚠️ 考場陷阱：T-REC 不等於「減量額度（碳權）」，不能拿去扣抵範疇一排放或當作台灣碳費法定扣抵額度！"
+                },
+                {
+                    id: 17, cat: "target", catLabel: "減量與目標",
+                    title: "17. ISO 14068-1:2023 vs. PAS 2060:2014（加碼）",
+                    sides: [
+                        { name: "PAS 2060:2014（舊制）", pts: ["英國 BSI 公開可用規範，非正式 ISO 標準", "<strong>已於 2025/11/30 全面退場</strong>", "抵換與減量優先序規範相對寬鬆"] },
+                        { name: "ISO 14068-1:2023（現行）", pts: ["全球首部正式 ISO 碳中和國際標準", "強制「<strong>先減量 → 再移除 → 最後才抵換</strong>」階層", "禁止誇大聲明為零排放，須公開碳中和報告"] }
+                    ],
+                    one: "PAS 2060 是「已退場的英國舊規範」；ISO 14068-1 是「現行正式 ISO 標準」。",
+                    trap: "⚠️ 考場陷阱：題目問現行國際碳中和標準時，應選 ISO 14068-1:2023，而非 ISO 14067 或 PAS 2060。"
+                },
+                {
+                    id: 18, cat: "esg", catLabel: "揭露與能源",
+                    title: "18. EnB（能源基線） vs. EnPI（能源績效指標）（加碼）",
+                    sides: [
+                        { name: "EnB（Energy Baseline）", pts: ["用來比較能源績效的<strong>量化參考基準</strong>", "通常取完整 12 個月歷史數據或迴歸方程式", "僅在<strong>靜態因子重大改變</strong>（如擴廠）時修訂"] },
+                        { name: "EnPI（Energy Performance Indicator）", pts: ["用來衡量能源績效的<strong>指標數值</strong>", "例：kWh/件、EUI (kWh/m²·年)、kW/RT", "會隨節能改善與營運表現<strong>定期量測追蹤</strong>"] }
+                    ],
+                    one: "EnB 是「比較用的起跑線（基準）」；EnPI 是「量出來的成績（指標）」。",
+                    trap: "⚠️ 考場陷阱：氣溫或產量波動屬「相關變數」，應用於正規化計算，不可隨意重訂 EnB 來美化節能成績！"
+                }
+            ];
+
+            const listEl = document.getElementById("pk-list");
+            const searchEl = document.getElementById("pk-search");
+            const badgeEl = document.getElementById("pk-count-badge");
+            const countTextEl = document.getElementById("pk-count-text");
+            const pills = document.querySelectorAll(".cat-pill");
+            let activeCat = "all";
+
+            const renderCards = () => {
+                const kw = (searchEl.value || "").trim().toLowerCase();
+                const filtered = pkCards.filter(c => {
+                    const matchCat = activeCat === "all" || c.cat === activeCat;
+                    if (!matchCat) return false;
+                    if (!kw) return true;
+                    const blob = [c.title, c.catLabel, c.one, c.trap, ...c.sides.map(s => s.name + " " + s.pts.join(" "))].join(" ").toLowerCase();
+                    return blob.includes(kw);
+                });
+
+                badgeEl.textContent = `顯示 ${filtered.length} / ${pkCards.length} 組`;
+                countTextEl.textContent = `共 ${filtered.length} 組`;
+
+                if (!filtered.length) {
+                    listEl.innerHTML = `<div style="text-align:center;padding:2rem;color:var(--text-muted);font-weight:700;">找不到符合「${kw}」的 PK 卡片，請試試其他關鍵字。</div>`;
+                    return;
+                }
+
+                listEl.innerHTML = filtered.map(c => `
+                    <article class="pk-card">
+                        <div class="pk-card-head">
+                            <h4 class="pk-card-title">${c.title}</h4>
+                            <span class="pk-cat-badge">${c.catLabel}</span>
+                        </div>
+                        <div class="pk-cols" style="${c.sides.length === 3 ? 'grid-template-columns:repeat(auto-fit,minmax(220px,1fr));' : ''}">
+                            ${c.sides.map(s => `
+                                <div class="pk-side">
+                                    <div class="pk-side-name">🔹 ${s.name}</div>
+                                    <ul>${s.pts.map(p => `<li>${p}</li>`).join("")}</ul>
+                                </div>
+                            `).join("")}
+                        </div>
+                        <div class="pk-foot">
+                            <div class="pk-oneliner"><strong>💡 差異一句話：</strong>${c.one}</div>
+                            <div class="pk-trap">${c.trap}</div>
+                        </div>
+                    </article>
+                `).join("");
+            };
+
+            pills.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    pills.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    activeCat = btn.dataset.cat;
+                    renderCards();
+                });
+            });
+            searchEl.addEventListener("input", renderCards);
+            renderCards();
+
+            // 10-question PK quiz
+            const questions = [
+                { q: "1. 【碳中和 vs. 淨零】下列哪一個描述正確？", opts: ["A. 淨零排放允許無限量購買再生能源減量碳權抵換", "B. 碳中和要求深度減量後僅能用永久性碳移除", "C. 淨零排放要求深度減量（約 90%+）且殘餘僅限永久性碳移除額度平衡", "D. 碳中和與物理上「零排放」完全同義"], ans: 2, exp: "短期碳中和可用減量或移除額度；淨零則須深度減量約 90%+ 並僅限永久性碳移除。" },
+                { q: "2. 【位置別 vs. 市場別】企業購買 T-REC 再生能源憑證後，下列何者正確？", opts: ["A. 位置別與市場別排碳係數皆可直接歸零", "B. 僅「市場別」對應綠電部位可計為 0，位置別仍採電網平均係數", "C. 只能抵扣範疇一鍋爐燃燒排放", "D. 購買憑證後不必再揭露位置別排放量"], ans: 1, exp: "GHG Protocol 規定須雙重報告：位置別反映電網平均不變，市場別才認列合約/憑證。" },
+                { q: "3. 【碳費 vs. 碳稅 vs. ETS】台灣現行《氣候變遷因應法》採行之制度特性為何？", opts: ["A. 由財政部徵收一般碳稅，直接入國庫統籌", "B. 由環境部徵收「碳費」，專款專用納入溫室氣體管理基金", "C. 強制性總量管制 ETS，由政府拍賣固定配額", "D. 價格由市場自由浮動決定，無費率上限"], ans: 1, exp: "台灣採「碳費」制度，由環境部主管、專款專用，屬於「定價不定額」的碳定價工具。" },
+                { q: "4. 【確證 vs. 查證】針對「尚未執行的減量專案計畫書（PDD）」與基準線合理性之事前評估稱為？", opts: ["A. 查證（Verification）", "B. 確證（Validation）", "C. 內部稽核", "D. 管理審查"], ans: 1, exp: "確證（Validation）針對未來/事前專案設計；查證（Verification）針對已發生/事後的歷史數據。" },
+                { q: "5. 【合理保證 vs. 有限保證】查證報告結論寫「未發現有任何重大不實陳述」，這屬於哪一種保證等級？", opts: ["A. 合理保證（積極表述）", "B. 有限保證（消極表述）", "C. 100% 絕對保證", "D. 無法出具意見"], ans: 1, exp: "有限保證採消極結論「未發現重大錯誤」；合理保證採積極結論「確實正確編製」。" },
+                { q: "6. 【控制權法 vs. 股權比例法】甲公司持股乙公司 40%，但對乙公司擁有完全的「營運控制權」，依營運控制權法甲公司應認列乙公司幾 % 排放？", opts: ["A. 0%", "B. 40%", "C. 60%", "D. 100%"], ans: 3, exp: "控制權法原則是「有控制權算 100%，無則 0%」；股權比例法才是按 40% 認列。" },
+                { q: "7. 【影子價格 vs. 內部碳費】企業為了評估新設工廠投資案未來潛在的碳成本風險，採用的「虛擬計算價格」稱為什麼？", opts: ["A. 影子價格（Shadow Price）", "B. 內部碳費（Internal Carbon Fee）", "C. 優惠費率 A", "D. 歐盟 CBAM 憑證價"], ans: 0, exp: "影子價格是沒有實際金流的虛擬價格，用於資本支出與投資決策評估；內部碳費才會實際收費。" },
+                { q: "8. 【GRI vs. IFRS S1/S2】下列何者採用「由外而內（Outside-In）的財務重大性」視角，主要服務投資人？", opts: ["A. GRI 永續報告書準則", "B. IFRS S1 / S2（ISSB）", "C. ISO 14067", "D. PAS 2060"], ans: 1, exp: "IFRS S1/S2 關注永續風險如何影響企業財務價值（Outside-In）；GRI 則聚焦企業對外部環境社會的衝擊（Inside-Out）。" },
+                { q: "9. 【CPPA vs. T-REC】關於台灣再生能源憑證（T-REC），下列敘述何者正確？", opts: ["A. 每發 100 kWh 綠電即可核發 1 張", "B. 每發 1,000 kWh 綠電核發 1 張，但不可當作法規減量額度（碳權）扣抵碳費", "C. 可直接扣抵企業範疇一燃料燃燒排放", "D. 必須與 CPPA 綁定永遠不能電證分離"], ans: 1, exp: "T-REC 每 1,000 度（1 MWh）核發 1 張，證明再生電力來源，不等於減量額度（碳權）。" },
+                { q: "10. 【EnB vs. EnPI】下列何者屬於「用來比較能源績效的起跑線（量化參考基準）」？", opts: ["A. EnB（能源基線）", "B. EnPI（能源績效指標）", "C. SEU（重大能源使用）", "D. PCR（產品類別規則）"], ans: 0, exp: "EnB（能源基線）是量化參考基準；EnPI 是追蹤量測的能源績效指標。" }
+            ];
+
+            const state = questions.map(() => null);
+            const container = document.getElementById("quiz-container");
+            const scoreEl = document.getElementById("quiz-score");
+
+            const updateScore = () => {
+                const answered = state.filter(v => v !== null).length;
+                const correct = state.filter((v, i) => v === questions[i].ans).length;
+                scoreEl.textContent = `目前作答進度：${answered} / ${questions.length} 題（答對 ${correct} 題）`;
+            };
+
+            const renderQuiz = () => {
+                container.innerHTML = "";
+                questions.forEach((item, qi) => {
+                    const card = document.createElement("div");
+                    card.className = "quiz-item";
+                    const qEl = document.createElement("p");
+                    qEl.className = "quiz-q";
+                    qEl.textContent = item.q;
+                    card.appendChild(qEl);
+
+                    const optsWrap = document.createElement("div");
+                    optsWrap.className = "quiz-opts";
+                    const expEl = document.createElement("div");
+                    expEl.className = "quiz-exp";
+                    expEl.textContent = "💡 解析：" + item.exp;
+
+                    item.opts.forEach((optText, oi) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "quiz-opt";
+                        btn.textContent = optText;
+                        btn.addEventListener("click", () => {
+                            if (state[qi] !== null) return;
+                            state[qi] = oi;
+                            const allBtns = optsWrap.querySelectorAll("button");
+                            allBtns.forEach((b, idx) => {
+                                b.disabled = true;
+                                if (idx === item.ans) b.classList.add("correct");
+                                else if (idx === oi) b.classList.add("wrong");
+                            });
+                            expEl.classList.add("show");
+                            updateScore();
+                        });
+                        optsWrap.appendChild(btn);
+                    });
+
+                    card.appendChild(optsWrap);
+                    card.appendChild(expEl);
+                    container.appendChild(card);
+                });
+                updateScore();
+            };
+
+            document.getElementById("quiz-reset").addEventListener("click", () => {
+                for (let i = 0; i < state.length; i++) state[i] = null;
+                renderQuiz();
+            });
+
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>
