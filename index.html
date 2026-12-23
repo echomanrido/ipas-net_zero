@@ -1108,11 +1108,14 @@
             </section>
         </main>
 
-        <footer style="padding: 1.5rem 0 2.25rem; display: flex; justify-content: center; width: 100%;">
+        <footer style="padding: 1.5rem 0 2.25rem; display: flex; flex-direction: column; align-items: center; gap: 0.65rem; width: 100%;">
             <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 9999px; padding: 0.7rem 1.75rem; box-shadow: var(--shadow-sm); display: inline-flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; justify-content: center; font-size: 0.95rem; font-weight: 600; color: var(--text-secondary);">
                 <span title="不重複訪客數">👥 總訪客數：<strong id="site-visitor-count" style="color: #2563eb; font-weight: 800; font-variant-numeric: tabular-nums;">--</strong> 人</span>
                 <span style="color: var(--border-color); user-select: none;">|</span>
                 <span title="全站總瀏覽次數">👀 總瀏覽次數：<strong id="site-view-count" style="color: #9333ea; font-weight: 800; font-variant-numeric: tabular-nums;">--</strong> 次</span>
+            </div>
+            <div id="site-last-updated" style="font-size: 0.82rem; color: var(--text-muted); font-variant-numeric: tabular-nums;">
+                🕒 最後更新：2026-12-23 15:22（台灣時間）
             </div>
         </footer>
     </div>
