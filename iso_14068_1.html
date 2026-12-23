@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISO 14068-1:2023 碳中和實施標準專頁｜PAS 2060 差異、階層與測驗</title>
+    <meta name="description" content="iPAS 淨零碳規劃管理師必讀：ISO 14068-1:2023 碳中和實施標準完整解析，含取代 PAS 2060 核心差異對比表、碳中和階層與減量優先序 SVG 流程圖、合格碳權抵換條件、管理計畫與聲明要求、高頻考點及 5 題隨堂測驗。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/iso_14068_1.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/iso_14068_1.html">
+    <meta property="og:title" content="ISO 14068-1:2023 碳中和實施標準專頁｜PAS 2060 差異、階層與測驗">
+    <meta property="og:description" content="ISO 14068-1:2023 取代 PAS 2060 核心差異、碳中和階層減量優先序圖解、合格碳權抵換條件與 5 題 iPAS 隨堂測驗。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ISO 14068-1:2023 碳中和實施標準專頁","url":"https://echomanrido.github.io/ipas-net_zero/iso_14068_1.html","description":"ISO 14068-1:2023 碳中和實施標準完整解析，含取代 PAS 2060 差異比較、碳中和階層 SVG 流程圖、合格碳權條件、管理計畫與聲明要求及 5 題隨堂測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <style>
+        .page-main {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 1.25rem 1rem 2.5rem;
+            box-sizing: border-box;
+        }
+        .iso-hero {
+            background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+            border: 1.5px solid rgba(52, 211, 153, 0.55);
+            border-radius: 18px;
+            padding: 1.65rem 1.5rem;
+            color: #f8fafc;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 12px 32px rgba(6, 78, 59, 0.28);
+        }
+        .iso-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .iso-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(16, 185, 129, 0.22);
+            border: 1px solid #34d399;
+            color: #a7f3d0;
+        }
+        .iso-badge.amber {
+            background: rgba(245, 158, 11, 0.22);
+            border-color: #fbbf24;
+            color: #fde68a;
+        }
+        .iso-badge.sky {
+            background: rgba(14, 165, 233, 0.22);
+            border-color: #38bdf8;
+            color: #bae6fd;
+        }
+        .iso-hero h2 {
+            font-size: clamp(1.3rem, 3vw, 1.7rem);
+            font-weight: 800;
+            margin: 0 0 0.55rem;
+            line-height: 1.35;
+        }
+        .iso-hero p {
+            margin: 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.65;
+        }
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+        .kpi-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .kpi-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+        }
+        .kpi-value {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 0.2rem 0;
+        }
+        .kpi-note {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.45;
+        }
+        .toc-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.15rem;
+            margin-bottom: 1.5rem;
+        }
+        .toc-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.65rem;
+        }
+        .toc-link {
+            display: inline-flex;
+            align-items: center;
+            min-height: 40px;
+            padding: 0.35rem 0.75rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+            font-size: 0.84rem;
+            font-weight: 700;
+            text-decoration: none;
+            border: 1px solid transparent;
+        }
+        .toc-link:hover {
+            border-color: var(--primary);
+        }
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.35rem 1.3rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .section-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.65rem;
+            margin-bottom: 1rem;
+        }
+        .section-head h3 {
+            margin: 0;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--text-primary);
+        }
+        .sec-tag {
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 0.2rem 0.65rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+        .iso-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+        .iso-table th, .iso-table td {
+            border: 1px solid var(--border-color);
+            padding: 0.65rem 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .iso-table th {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 800;
+            white-space: nowrap;
+        }
+        .svg-wrap {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 0.5rem 0;
+        }
+        .svg-wrap svg {
+            display: block;
+            width: 100%;
+            max-width: 900px;
+            height: auto;
+            margin: 0 auto;
+        }
+        .callout {
+            background: var(--bg-main);
+            border-left: 4px solid var(--primary);
+            border-radius: var(--radius-sm);
+            padding: 0.85rem 1rem;
+            margin: 0.85rem 0;
+            font-size: 0.92rem;
+            line-height: 1.65;
+            color: var(--text-primary);
+        }
+        .callout.warn {
+            background: var(--accent-light);
+            border-left-color: var(--accent);
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+            margin-top: 0.75rem;
+        }
+        .mini-card {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem;
+        }
+        .mini-card h4 {
+            margin: 0 0 0.45rem;
+            font-size: 0.98rem;
+            color: var(--primary);
+        }
+        .mini-card ul {
+            margin: 0;
+            padding-left: 1.2rem;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        /* Quiz */
+        .quiz-item {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .quiz-q {
+            font-weight: 800;
+            font-size: 0.96rem;
+            margin: 0 0 0.7rem;
+            line-height: 1.55;
+            color: var(--text-primary);
+        }
+        .quiz-opts {
+            display: grid;
+            gap: 0.5rem;
+        }
+        .quiz-opt {
+            text-align: left;
+            width: 100%;
+            min-height: 44px;
+            padding: 0.6rem 0.9rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            line-height: 1.45;
+            cursor: pointer;
+            transition: border-color 0.15s, background 0.15s;
+        }
+        .quiz-opt:hover:not(:disabled) {
+            border-color: var(--primary);
+        }
+        .quiz-opt.correct {
+            border-color: #059669;
+            background: rgba(16, 185, 129, 0.16);
+            font-weight: 700;
+        }
+        .quiz-opt.wrong {
+            border-color: #dc2626;
+            background: rgba(239, 68, 68, 0.14);
+        }
+        .quiz-exp {
+            margin-top: 0.65rem;
+            padding: 0.65rem 0.85rem;
+            border-radius: var(--radius-sm);
+            background: var(--primary-light);
+            color: var(--text-primary);
+            font-size: 0.88rem;
+            line-height: 1.55;
+            display: none;
+        }
+        .quiz-exp.show {
+            display: block;
+        }
+        .quiz-score-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-md);
+            background: var(--primary-light);
+            border: 1px solid var(--primary);
+        }
+        .reset-btn {
+            min-height: 44px;
+            padding: 0.5rem 1.1rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--primary);
+            background: var(--primary);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        .nav-footer-links {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 0.5rem 0.95rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-decoration: none;
+        }
+        .site-footer-meta {
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            padding: 1rem 0 0.5rem;
+            font-variant-numeric: tabular-nums;
+        }
+        @media (max-width: 640px) {
+            .iso-hero { padding: 1.25rem 1.1rem; }
+            .section-card { padding: 1.1rem 0.95rem; }
+            .header-actions .btn-primary { min-height: 44px; padding: 0.4rem 0.75rem; font-size: 0.82rem; }
+            header .theme-toggle { min-width: 44px; min-height: 44px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">ISO</div>
+                <div class="logo-text">
+                    <h1>ISO 14068-1:2023 碳中和實施標準</h1>
+                    <p>取代 PAS 2060 × 碳中和階層 × 合格碳權抵換</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回主頁</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換深色／淺色主題" aria-label="切換主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="iso-hero">
+                <div class="iso-badges">
+                    <span class="iso-badge">🌱 ISO 14068-1:2023（2023/11 發布）</span>
+                    <span class="iso-badge amber">取代 BSI PAS 2060:2014</span>
+                    <span class="iso-badge sky">iPAS 初級 &amp; 中級高頻考點</span>
+                </div>
+                <h2>氣候變遷管理：邁向淨零之「碳中和」國際標準完整解析</h2>
+                <p>
+                    <strong>ISO 14068-1:2023</strong> 為全球首部針對「碳中和（Carbon Neutrality）」制定的 ISO 國際標準，正式取代英國標準協會（BSI）之 <strong>PAS 2060:2014</strong>（PAS 2060 已於 2025 年 11 月 30 日全面退場）。核心精神在於防範企業僅靠購買廉價碳權進行「漂綠（Greenwashing）」，強制建立<strong>「先減量 → 再移除 → 最後才抵換殘餘排放」</strong>的碳中和階層（Carbon Neutrality Hierarchy）。
+                </p>
+            </section>
+
+            <section class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-label">適用標的（Subject）</div>
+                    <div class="kpi-value">組織 / 產品 / 活動</div>
+                    <div class="kpi-note">需明確界定標的與系統邊界，不得挑選性排除重大排放源</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">碳中和階層核心</div>
+                    <div class="kpi-value">減量優先於抵換</div>
+                    <div class="kpi-note">必須先量化並執行自身價值鏈實質減量，剩餘才用合格碳權</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">PAS 2060 退場時間</div>
+                    <div class="kpi-value">2025 / 11 / 30</div>
+                    <div class="kpi-note">國際已全面轉軌至 ISO 14068-1:2023 進行碳中和聲明</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">與淨零（Net Zero）差異</div>
+                    <div class="kpi-value">抵換額度類型</div>
+                    <div class="kpi-note">短期碳中和允許減量/移除額度；淨零最終僅限永久性移除</div>
+                </div>
+            </section>
+
+            <nav class="toc-box" aria-label="章節導覽">
+                <strong>🧭 章節快速導覽</strong>
+                <div class="toc-links">
+                    <a class="toc-link" href="#diff">1. 取代 PAS 2060 差異表</a>
+                    <a class="toc-link" href="#hierarchy">2. 碳中和階層流程圖</a>
+                    <a class="toc-link" href="#credits">3. 合格碳權抵換條件</a>
+                    <a class="toc-link" href="#cmp">4. 管理計畫與聲明要求</a>
+                    <a class="toc-link" href="#keypoints">5. iPAS 高頻考點</a>
+                    <a class="toc-link" href="#quiz">6. 5 題隨堂測驗</a>
+                </div>
+            </nav>
+
+            <!-- 1. PAS 2060 vs ISO 14068-1 -->
+            <section class="section-card" id="diff">
+                <div class="section-head">
+                    <h3>1. ISO 14068-1:2023 vs. PAS 2060:2014 核心差異對比表</h3>
+                    <span class="sec-tag">考試必考比較</span>
+                </div>
+                <div class="table-scroll">
+                    <table class="iso-table">
+                        <thead>
+                            <tr>
+                                <th>比較面向</th>
+                                <th>PAS 2060:2014（舊制，已退場）</th>
+                                <th>ISO 14068-1:2023（現行國際標準）</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>制定機構與效力</strong></td>
+                                <td>英國標準協會（BSI）公開可用規範（PAS），非正式 ISO 國際標準。</td>
+                                <td>國際標準化組織（ISO）正式國際標準，與 ISO 14064-1 / 14067 / 14064-3 無縫接軌。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>標準架構定位</strong></td>
+                                <td>獨立單一規範，強調「達成碳中和」之承諾與抵換程序。</td>
+                                <td>定位為<strong>「碳中和係邁向淨零（Net Zero）的過渡路徑」</strong>，對齊科學基礎與巴黎協定 1.5°C。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>碳中和階層要求</strong></td>
+                                <td>雖鼓勵減量，但未強制嚴格區分「減量」與「移除」之優先順序，實務上易出現直接買碳權抵換。</td>
+                                <td>明確規定<strong>三層階層</strong>：① 價值鏈內 GHG 減量 → ② 價值鏈內 GHG 移除 → ③ 殘餘排放以高品質合格碳權抵換。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>減量與移除分列</strong></td>
+                                <td>通常合併計算淨排放量。</td>
+                                <td><strong>強制分別量化並揭露</strong>「排放量」、「移除量」與「抵換量」，禁止未透明化前直接相抵。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>聲明類型與用語</strong></td>
+                                <td>區分「承諾達成碳中和」與「已達成碳中和」；產品可自由在包裝宣稱碳中和。</td>
+                                <td>嚴格限制聲明措辭，<strong>不得誤導消費者為「零排放」或「完全無碳排」</strong>；須區分「走向碳中和（on a pathway to）」與「已達成碳中和（achieved）」。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>碳權額度要求</strong></td>
+                                <td>要求來自可信賴機制（如 CDM、VCS、Gold Standard），註銷期限較寬鬆。</td>
+                                <td>強化額度品質條件（外加性、保守性、永久性、避免雙重計算、獨立註冊登錄與<strong>及時註銷 Retirement</strong>），並要求對碳權風險（非永久性/撤銷）建立處理機制。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>未經查證之宣稱</strong></td>
+                                <td>允許自我聲明（Self-declaration）或第三方查證。</td>
+                                <td>強烈建議由獨立第三方依 ISO 14064-3 進行查證；所有聲明均須附公開可取得之碳中和報告（Carbon Neutrality Report）。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="callout warn">
+                    <strong>⚠️ 常見考題陷阱：</strong>PAS 2060 並不是 ISO 標準，而是英國 BSI 訂定的規範；<strong>ISO 14068-1:2023</strong> 才是 ISO 14060 家族中正式負責「碳中和」的國際標準。此外，產品碳足跡標準 <strong>ISO 14067</strong> 禁止在 CFP 數值中扣除碳權，若企業想宣稱「產品碳中和」，必須另外依循 <strong>ISO 14068-1</strong>。
+                </div>
+            </section>
+
+            <!-- 2. SVG Hierarchy -->
+            <section class="section-card" id="hierarchy">
+                <div class="section-head">
+                    <h3>2. 碳中和階層與減量優先序 SVG 流程圖</h3>
+                    <span class="sec-tag">減量 → 移除 → 抵換</span>
+                </div>
+                <p style="font-size:0.92rem;color:var(--text-secondary);margin-top:0;">
+                    ISO 14068-1:2023 核心要求企業必須依序執行下列步驟，<strong>不得跳過自身減量直接購買碳權</strong>：
+                </p>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ISO 14068-1 碳中和階層與實施流程圖">
+                        <defs>
+                            <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+                            </marker>
+                        </defs>
+                        <rect x="4" y="4" width="872" height="332" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+                        <!-- Top title -->
+                        <text x="440" y="34" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="800">ISO 14068-1:2023 碳中和實施流程與優先順序階層</text>
+
+                        <!-- Step 1 -->
+                        <rect x="24" y="60" width="150" height="84" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                        <text x="99" y="84" text-anchor="middle" fill="#0369a1" font-size="12" font-weight="800">STEP 1｜界定與量化</text>
+                        <text x="99" y="106" text-anchor="middle" fill="#0f172a" font-size="11">組織依 ISO 14064-1</text>
+                        <text x="99" y="124" text-anchor="middle" fill="#0f172a" font-size="11">產品依 ISO 14067</text>
+
+                        <line x1="174" y1="102" x2="196" y2="102" stroke="#475569" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+                        <!-- Step 2 -->
+                        <rect x="200" y="60" width="150" height="84" rx="10" fill="#f0fdf4" stroke="#059669" stroke-width="2"/>
+                        <text x="275" y="84" text-anchor="middle" fill="#047857" font-size="12" font-weight="800">STEP 2｜管理計畫</text>
+                        <text x="275" y="106" text-anchor="middle" fill="#0f172a" font-size="11">建立 CMP 短中長期目標</text>
+                        <text x="275" y="124" text-anchor="middle" fill="#0f172a" font-size="11">與減量/移除執行時程</text>
+
+                        <line x1="350" y1="102" x2="372" y2="102" stroke="#475569" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+                        <!-- Step 3 (Hierarchy Core) -->
+                        <rect x="376" y="54" width="290" height="198" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2.2" stroke-dasharray="6 3"/>
+                        <text x="521" y="76" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">STEP 3｜碳中和階層（不可跳階）</text>
+
+                        <rect x="394" y="88" width="254" height="44" rx="8" fill="#059669"/>
+                        <text x="521" y="108" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">① 第一優先：價值鏈 GHG 減量</text>
+                        <text x="521" y="124" text-anchor="middle" fill="#d1fae5" font-size="10">節能減碳、製程改造、再生能源、供應鏈減排</text>
+
+                        <rect x="394" y="140" width="254" height="44" rx="8" fill="#0284c7"/>
+                        <text x="521" y="160" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">② 第二優先：價值鏈 GHG 移除</text>
+                        <text x="521" y="176" text-anchor="middle" fill="#e0f2fe" font-size="10">自有造林/土壤碳匯、DACCS、CCUS 移除強化</text>
+
+                        <rect x="394" y="192" width="254" height="46" rx="8" fill="#d97706"/>
+                        <text x="521" y="212" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">③ 最後手段：抵換殘餘排放</text>
+                        <text x="521" y="228" text-anchor="middle" fill="#fef3c7" font-size="10">購買高品質合格碳權並確實註銷（Retire）</text>
+
+                        <line x1="666" y1="102" x2="688" y2="102" stroke="#475569" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+                        <!-- Step 4 -->
+                        <rect x="692" y="60" width="164" height="84" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+                        <text x="774" y="84" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="800">STEP 4｜查證與聲明</text>
+                        <text x="774" y="106" text-anchor="middle" fill="#0f172a" font-size="11">依 ISO 14064-3 查證</text>
+                        <text x="774" y="124" text-anchor="middle" fill="#0f172a" font-size="11">發布公開碳中和報告</text>
+
+                        <!-- Bottom Path to Net Zero -->
+                        <rect x="24" y="268" width="832" height="50" rx="10" fill="#0f172a"/>
+                        <text x="440" y="290" text-anchor="middle" fill="#34d399" font-size="12.5" font-weight="800">🎯 終極導向：2050 淨零排放（Net Zero）＝ 深度減量（約 90%+）＋ 永久性碳移除（僅限 Removal Credits）</text>
+                        <text x="440" y="308" text-anchor="middle" fill="#cbd5e1" font-size="10.5">提醒：ISO 14068-1 規定每一階段仍應持續更新碳中和報告並檢討下期減量幅度（持續改善原則）</text>
+
+                        <!-- Side note box -->
+                        <rect x="24" y="168" width="326" height="82" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+                        <text x="40" y="191" fill="#92400e" font-size="11.5" font-weight="800">💡 不可混淆：碳足跡 vs. 碳中和</text>
+                        <text x="40" y="211" fill="#451a03" font-size="10.5">• 產品碳足跡（ISO 14067）：禁止使用碳權扣抵！</text>
+                        <text x="40" y="229" fill="#451a03" font-size="10.5">• 碳中和（ISO 14068-1）：殘餘排放始得以碳權抵換，</text>
+                        <text x="40" y="244" fill="#451a03" font-size="10.5">　且須公開「原始排放量」與「抵換數量」。</text>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- 3. Eligible Carbon Credits -->
+            <section class="section-card" id="credits">
+                <div class="section-head">
+                    <h3>3. 合格碳權（Carbon Credits）抵換條件</h3>
+                    <span class="sec-tag">防飄綠核心門檻</span>
+                </div>
+                <p style="font-size:0.92rem;color:var(--text-secondary);margin-top:0;">
+                    依據 ISO 14068-1:2023 第 11 章，用於抵換殘餘排放（Residual Emissions）之碳權額度必須符合多項嚴格品質準則：
+                </p>
+                <div class="grid-2">
+                    <div class="mini-card">
+                        <h4>✅ 碳權專案品質五大鐵律</h4>
+                        <ul>
+                            <li><strong>外加性（Additionality）：</strong>若無碳權收益，該減量專案就不會發生（非法規強制義務）。</li>
+                            <li><strong>永久性（Permanence）：</strong>減量或移除成果必須長期維持，避免碳儲存逆轉（如森林大火）。</li>
+                            <li><strong>保守性（Conservativeness）：</strong>參數與假設避免高估減量效益。</li>
+                            <li><strong>避免重複計算（No Double Counting）：</strong>同一公噸減量不得被賣方與買方同時宣告（注意 NDC 國家對應調整）。</li>
+                            <li><strong>第三方獨立確證與查證：</strong>須經認可查證機構依 ISO 14064-2 / 14064-3 審核通過。</li>
+                        </ul>
+                    </div>
+                    <div class="mini-card">
+                        <h4>🔐 註冊、註銷與額度揭露要求</h4>
+                        <ul>
+                            <li><strong>公開登錄與唯一序號：</strong>必須存於受認可且公開透明之登錄系統（如環境部溫室氣體減量額度交易平台、VCS、Gold Standard）。</li>
+                            <li><strong>確實註銷（Retirement）：</strong>額度須於聲明前或規定期間內完成「註銷」，不可重複轉賣。</li>
+                            <li><strong>資訊完全透明：</strong>報告須揭露碳權專案名稱、所在國家、方法學、核發年份（Vintage）、序號及註銷證明。</li>
+                            <li><strong>無重大負面衝擊：</strong>專案應避免對環境與社區造成重大傷害（Do No Significant Harm, DNSH）。</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Management Plan & Claims -->
+            <section class="section-card" id="cmp">
+                <div class="section-head">
+                    <h3>4. 碳中和管理計畫（CMP）與聲明要求</h3>
+                    <span class="sec-tag">第 9 章 &amp; 第 12 章</span>
+                </div>
+                <div class="table-scroll">
+                    <table class="iso-table">
+                        <thead>
+                            <tr>
+                                <th>核心文件／要件</th>
+                                <th>必須包含內容</th>
+                                <th>常見違規／缺失</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>碳中和管理計畫<br>(CMP)</strong></td>
+                                <td>
+                                    • 承諾達成碳中和及長期淨零之願景<br>
+                                    • 基準年、標的邊界與短中長期減量目標<br>
+                                    • 具體減量與移除行動方案、責任單位、預算與時程<br>
+                                    • 定期檢視與持續改善機制
+                                </td>
+                                <td>僅寫「購買碳權抵換 100% 排放」，缺乏具體自身減量措施與量化年度目標。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>碳中和報告<br>(Carbon Neutrality Report)</strong></td>
+                                <td>
+                                    • 原始 GHG 排放量、移除量、抵換量分項揭露<br>
+                                    • 排除項目之正當理由說明<br>
+                                    • 碳權註銷明細表與專案資訊<br>
+                                    • 聲明期間（通常為 12 個月）及第三方查證聲明書
+                                </td>
+                                <td>只公開一張「碳中和證書」，未提供大眾可查閱的完整報告或碳權序號。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>對外聲明用語<br>(Claims)</strong></td>
+                                <td>
+                                    • 明確標示適用標的（例如「○○工廠 2025 年營運」而非籠統稱「本公司」）<br>
+                                    • 區分<strong>「走向碳中和」</strong>與<strong>「已達成碳中和」</strong><br>
+                                    • 若有使用碳權抵換，必須一併說明而非暗示「零排放」
+                                </td>
+                                <td>使用「零碳排」、「對氣候無影響（Climate Safe）」等易誤導消費者的絕對字眼。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 5. iPAS High-Frequency Key Points -->
+            <section class="section-card" id="keypoints">
+                <div class="section-head">
+                    <h3>5. iPAS 淨零碳規劃管理師高頻考點速記</h3>
+                    <span class="sec-tag">考前衝刺</span>
+                </div>
+                <div class="grid-2">
+                    <div class="mini-card">
+                        <h4>🎯 標準家族快速辨識</h4>
+                        <ul>
+                            <li><strong>ISO 14064-1：</strong>組織層級溫室氣體盤查與量化</li>
+                            <li><strong>ISO 14064-2：</strong>專案層級減量／移除量化（碳權來源）</li>
+                            <li><strong>ISO 14064-3：</strong>確證與查證指引規範</li>
+                            <li><strong>ISO 14067：</strong>產品碳足跡（禁止碳權扣抵）</li>
+                            <li><strong>ISO 14068-1：</strong>碳中和實施標準（取代 PAS 2060）</li>
+                        </ul>
+                    </div>
+                    <div class="mini-card">
+                        <h4>⚡ 台灣碳費與碳中和關係</h4>
+                        <ul>
+                            <li>購買碳權達成「碳中和」不等於免繳台灣「碳費」。</li>
+                            <li>台灣碳費條例另有限定「扣抵比例上限」（國內自願減量上限 10%、國外經認可額度限非高碳洩漏事業上限 5%）。</li>
+                            <li>「碳權註銷」用於碳中和聲明後，不可再拿去重複抵減其他義務或出售。</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Interactive Quiz -->
+            <section class="section-card" id="quiz">
+                <div class="section-head">
+                    <h3>6. 隨堂測驗（5 題｜即時解析）</h3>
+                    <span class="sec-tag">自我檢核</span>
+                </div>
+                <div id="quiz-container"></div>
+                <div class="quiz-score-bar">
+                    <div id="quiz-score" style="font-weight:800;font-size:0.95rem;">目前作答進度：0 / 5 題（答對 0 題）</div>
+                    <button type="button" class="reset-btn" id="quiz-reset">🔄 重新測驗</button>
+                </div>
+            </section>
+
+            <nav class="nav-footer-links" aria-label="相關學習頁面">
+                <a class="nav-pill" href="iso_14064_1.html">📘 ISO 14064-1 盤查標準</a>
+                <a class="nav-pill" href="iso_14064_2.html">🌿 ISO 14064-2 減量專案</a>
+                <a class="nav-pill" href="iso_50001.html">⚡ ISO 50001 能源管理</a>
+                <a class="nav-pill" href="iso_14067.html">📗 ISO 14067 產品碳足跡</a>
+            </nav>
+
+            <div class="site-footer-meta" id="page-last-updated">🕒 最後更新：2026-12-23 23:50（台灣時間）</div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const getPreferredTheme = () => localStorage.getItem("theme") || "light";
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (theme === "dark") {
+                    sun.classList.remove("hidden");
+                    moon.classList.add("hidden");
+                } else {
+                    sun.classList.add("hidden");
+                    moon.classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const cur = document.documentElement.getAttribute("data-theme");
+                setTheme(cur === "dark" ? "light" : "dark");
+            });
+
+            const lastUpdEl = document.getElementById("page-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            const questions = [
+                {
+                    q: "1. 下列何者是 ISO 14068-1:2023 正式取代的既有碳中和規範？",
+                    opts: [
+                        "A. ISO 14064-2:2019",
+                        "B. BSI PAS 2060:2014",
+                        "C. GHG Protocol Scope 3 Standard",
+                        "D. ISO 50001:2018"
+                    ],
+                    ans: 1,
+                    exp: "ISO 14068-1:2023 於 2023 年 11 月發布，是全球首部正式 ISO 碳中和標準，用以取代英國 BSI 訂定之 PAS 2060:2014。"
+                },
+                {
+                    q: "2. 依據 ISO 14068-1:2023 的「碳中和階層（Carbon Neutrality Hierarchy）」，下列執行順序何者正確？",
+                    opts: [
+                        "A. 先購買碳權抵換 → 再進行價值鏈減量 → 最後進行碳移除",
+                        "B. 價值鏈碳移除 → 購買碳權抵換 → 價值鏈減量",
+                        "C. 價值鏈 GHG 減量 → 價值鏈 GHG 移除 → 以高品質合格碳權抵換殘餘排放",
+                        "D. 可自由選擇成本最低之單一方式，無優先順序限制"
+                    ],
+                    ans: 2,
+                    exp: "ISO 14068-1 核心精神為防範漂綠，要求嚴格遵守「① 減量 → ② 移除 → ③ 殘餘排放始得以合格碳權抵換」的優先序。"
+                },
+                {
+                    q: "3. 企業若已完成單一產品之碳足跡計算（ISO 14067）並購買等量碳權註銷，下列敘述何者正確？",
+                    opts: [
+                        "A. 可將產品碳足跡（CFP）報告書中的數值直接改寫為 0 kgCO₂e",
+                        "B. 產品碳足跡數值仍不得扣除碳權，但可另依 ISO 14068-1 揭露碳中和聲明",
+                        "C. 不必揭露原始排放量與碳權序號",
+                        "D. 購買之碳權完成抵換後，可再轉售給供應鏈下游客戶重複抵減"
+                    ],
+                    ans: 1,
+                    exp: "ISO 14067 §6.3.4.1 明確禁止以碳權扣減產品 CFP；碳中和須依 ISO 14068-1 獨立揭露原始排放、移除與抵換量，且碳權須確實註銷。"
+                },
+                {
+                    q: "4. 關於 ISO 14068-1:2023 對「合格碳權（Carbon Credits）」的要求，下列何者為非？",
+                    opts: [
+                        "A. 必須具備外加性與永久性",
+                        "B. 必須避免重複計算（Double Counting）",
+                        "C. 必須經公開登錄系統並完成註銷（Retirement）",
+                        "D. 只要賣方自行開立收據即可，不須經第三方查證"
+                    ],
+                    ans: 3,
+                    exp: "合格碳權必須來自具公信力機制，並經獨立第三方依標準進行確證與查證，不可僅憑賣方自行開立收據。"
+                },
+                {
+                    q: "5. 關於 ISO 14068-1:2023 的「碳中和聲明」原則，下列何種宣稱最符合標準精神？",
+                    opts: [
+                        "A. 本公司全體產品已達成永久零碳排（Zero Emission）",
+                        "B. 本廠 2025 年營運排放經優先減量並以註銷之合格碳權抵換殘餘排放，達成年度碳中和",
+                        "C. 只在官網放上『本企業最環保』標語，不提供碳中和報告",
+                        "D. 僅憑未來 2030 年的承諾，就宣稱目前已達成碳中和"
+                    ],
+                    ans: 1,
+                    exp: "碳中和聲明必須明確界定標的與期間，區分「走向」與「已達成」，並公開碳中和報告與抵換資訊，避免誤導為零排放。"
+                }
+            ];
+
+            const state = questions.map(() => null);
+            const container = document.getElementById("quiz-container");
+            const scoreEl = document.getElementById("quiz-score");
+
+            const updateScore = () => {
+                const answered = state.filter(v => v !== null).length;
+                const correct = state.filter((v, i) => v === questions[i].ans).length;
+                scoreEl.textContent = `目前作答進度：${answered} / ${questions.length} 題（答對 ${correct} 題）`;
+            };
+
+            const renderQuiz = () => {
+                container.innerHTML = "";
+                questions.forEach((item, qi) => {
+                    const card = document.createElement("div");
+                    card.className = "quiz-item";
+                    const qEl = document.createElement("p");
+                    qEl.className = "quiz-q";
+                    qEl.textContent = item.q;
+                    card.appendChild(qEl);
+
+                    const optsWrap = document.createElement("div");
+                    optsWrap.className = "quiz-opts";
+                    const expEl = document.createElement("div");
+                    expEl.className = "quiz-exp";
+                    expEl.textContent = "💡 解析：" + item.exp;
+
+                    item.opts.forEach((optText, oi) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "quiz-opt";
+                        btn.textContent = optText;
+                        btn.addEventListener("click", () => {
+                            if (state[qi] !== null) return;
+                            state[qi] = oi;
+                            const allBtns = optsWrap.querySelectorAll("button");
+                            allBtns.forEach((b, idx) => {
+                                b.disabled = true;
+                                if (idx === item.ans) b.classList.add("correct");
+                                else if (idx === oi) b.classList.add("wrong");
+                            });
+                            expEl.classList.add("show");
+                            updateScore();
+                        });
+                        optsWrap.appendChild(btn);
+                    });
+
+                    card.appendChild(optsWrap);
+                    card.appendChild(expEl);
+                    container.appendChild(card);
+                });
+                updateScore();
+            };
+
+            document.getElementById("quiz-reset").addEventListener("click", () => {
+                for (let i = 0; i < state.length; i++) state[i] = null;
+                renderQuiz();
+            });
+
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>

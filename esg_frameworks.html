@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESG 永續揭露框架一表通 | IFRS S1/S2、TCFD、TNFD、GRI、SASB、SBTi、RE100</title>
+    <meta name="description" content="一表搞懂 IFRS S1/S2、TCFD、TNFD、GRI、SASB、SBTi、RE100 七大國際永續揭露與減碳倡議差異、重大性原則、適用對象與台灣金管會 IFRS 永續揭露藍圖三階段時程，內建互動篩選器與 5 題隨堂測驗。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/esg_frameworks.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/esg_frameworks.html">
+    <meta property="og:title" content="ESG 永續揭露框架一表通 | iPAS 淨零碳規劃管理師">
+    <meta property="og:description" content="IFRS S1/S2、TCFD、TNFD、GRI、SASB、SBTi、RE100 總對照表、金管會三階段接軌藍圖、互動篩選器與 5 題測驗。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ESG 永續揭露框架一表通","url":"https://echomanrido.github.io/ipas-net_zero/esg_frameworks.html","description":"完整比較 IFRS S1/S2、TCFD、TNFD、GRI、SASB、SBTi、RE100 核心差異與台灣金管會 IFRS 永續揭露藍圖三階段接軌時程。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <style>
+        .page-main { max-width: 1200px; margin: 0 auto; padding: 1.5rem; display: block; }
+        .policy-hero {
+            background: linear-gradient(135deg, #4c1d95 0%, #0f172a 100%);
+            border: 1.5px solid rgba(196, 181, 253, 0.5);
+            border-radius: 20px; padding: 1.75rem 2rem; color: #f8fafc; margin-bottom: 1.75rem;
+            box-shadow: 0 12px 30px rgba(76, 29, 149, 0.25);
+        }
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
+        .hero-badge {
+            font-size: 0.78rem; font-weight: 700; padding: 0.25rem 0.7rem; border-radius: 999px;
+            background: rgba(167, 139, 250, 0.22); border: 1px solid #c4b5fd; color: #ede9fe;
+        }
+        .hero-badge.emerald { background: rgba(16, 185, 129, 0.22); border-color: #34d399; color: #a7f3d0; }
+        .policy-hero h2 { font-size: 1.65rem; font-weight: 800; margin: 0 0 0.5rem 0; line-height: 1.35; }
+        .policy-hero p { margin: 0; color: #e9d5ff; font-size: 0.95rem; line-height: 1.65; }
+        .section-card {
+            background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg);
+            padding: 1.5rem; margin-bottom: 1.75rem; box-shadow: var(--shadow-sm);
+        }
+        .section-card h3 { margin: 0 0 0.75rem 0; font-size: 1.2rem; color: var(--primary); }
+        .controls-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+        .tab-group { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .tab-btn {
+            padding: 0.5rem 0.95rem; min-height: 44px; border-radius: 999px;
+            border: 1px solid var(--border-color); background: var(--bg-main); color: var(--text-primary);
+            font-weight: 700; font-size: 0.88rem; cursor: pointer;
+        }
+        .tab-btn.active { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+        .search-input {
+            flex: 1 1 220px; max-width: 340px; min-height: 44px; padding: 0.55rem 0.85rem; font-size: 1rem;
+            border: 1px solid var(--border-color); border-radius: var(--radius-sm);
+            background: var(--bg-main); color: var(--text-primary);
+        }
+        .data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        .data-table th, .data-table td {
+            border: 1px solid var(--border-color); padding: 0.7rem 0.8rem;
+            text-align: left; vertical-align: top; line-height: 1.55;
+        }
+        .data-table thead th { background: var(--bg-main); font-weight: 800; white-space: nowrap; }
+        .phase-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
+        .phase-card {
+            background: var(--bg-main); border-radius: var(--radius-sm); padding: 1.15rem 1.25rem;
+            border-top: 4px solid #7c3aed;
+        }
+        .phase-card.p2 { border-top-color: #0284c7; }
+        .phase-card.p3 { border-top-color: #059669; }
+        .phase-year { font-size: 0.8rem; font-weight: 800; color: #7c3aed; margin-bottom: 0.25rem; }
+        .phase-card.p2 .phase-year { color: #0284c7; }
+        .phase-card.p3 .phase-year { color: #059669; }
+        .phase-title { font-size: 1.05rem; font-weight: 800; margin-bottom: 0.45rem; color: var(--text-primary); }
+        .phase-desc { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+        .pill { display: inline-block; padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 0.75rem; font-weight: 800; background: rgba(124,58,237,0.14); color: #6d28d9; white-space: nowrap; }
+        [data-theme="dark"] .pill { background: rgba(167,139,250,0.2); color: #ddd6fe; }
+        .quiz-item { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 1.1rem 1.2rem; margin-bottom: 1rem; }
+        .quiz-q { font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.55; }
+        .quiz-opts { display: grid; gap: 0.5rem; }
+        .quiz-opt-btn {
+            text-align: left; padding: 0.65rem 0.9rem; min-height: 44px; border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); font-size: 0.92rem; cursor: pointer;
+        }
+        .quiz-opt-btn:hover:not(:disabled) { border-color: var(--primary); }
+        .quiz-opt-btn.correct { background: rgba(16,185,129,0.18); border-color: #059669; font-weight: 700; }
+        .quiz-opt-btn.wrong { background: rgba(239,68,68,0.16); border-color: #dc2626; }
+        .quiz-exp {
+            margin-top: 0.7rem; padding: 0.65rem 0.85rem; border-radius: var(--radius-sm);
+            background: var(--bg-card); border-left: 3px solid var(--primary);
+            font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; display: none;
+        }
+        .quiz-exp.show { display: block; }
+        .quiz-score-bar {
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+            gap: 0.75rem; margin-top: 1rem; padding: 0.85rem 1.1rem;
+            background: var(--bg-main); border-radius: var(--radius-sm); font-weight: 700;
+        }
+        .site-footer { text-align: center; padding: 1.5rem 1rem 2.25rem; font-size: 0.85rem; color: var(--text-muted); }
+        @media (max-width: 640px) {
+            .page-main { padding: 1rem; }
+            .policy-hero { padding: 1.35rem 1.25rem; }
+            .policy-hero h2 { font-size: 1.35rem; }
+            .section-card { padding: 1.15rem; }
+            .search-input { max-width: 100%; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">ESG</div>
+                <div class="logo-text">
+                    <h1>📊 ESG 永續揭露框架一表通</h1>
+                    <p>IFRS S1/S2、TCFD、TNFD、GRI、SASB、SBTi、RE100 總對照</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回考古題系統</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換主題" aria-label="切換深淺色主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="policy-hero">
+                <div class="hero-badges">
+                    <span class="hero-badge">ISSB × IFRS S1/S2</span>
+                    <span class="hero-badge emerald">金管會三階段接軌藍圖</span>
+                    <span class="hero-badge">7 大框架＋互動篩選</span>
+                </div>
+                <h2>ESG 永續揭露框架與國際淨零倡議一表通</h2>
+                <p>考試最常混淆「誰給投資人看？誰給利害關係人看？」「誰已經整合進 IFRS S2？」。本頁將 <strong>IFRS S1/S2、TCFD、TNFD、GRI、SASB、SBTi、RE100</strong> 濃縮成一張可搜尋篩選的比較表，並完整整理<strong>金管會我國接軌 IFRS 永續揭露準則藍圖</strong>。</p>
+            </section>
+
+            <!-- Interactive Filterable Comparison Table -->
+            <section class="section-card">
+                <h3>🔍 七大國際永續揭露框架與倡議總對照表</h3>
+                <div class="controls-bar">
+                    <div class="tab-group" role="tablist">
+                        <button class="tab-btn active" data-cat="all">全部框架</button>
+                        <button class="tab-btn" data-cat="investor">財務重大性（投資人）</button>
+                        <button class="tab-btn" data-cat="impact">衝擊重大性（利害關係人）</button>
+                        <button class="tab-btn" data-cat="target">減碳／綠電目標倡議</button>
+                    </div>
+                    <input type="search" id="fw-search" class="search-input" placeholder="🔍 搜尋（例：LEAP、自然、1.5℃、年報）">
+                </div>
+                <div id="fw-count" style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;"></div>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>框架／倡議</th>
+                                <th>發布機構</th>
+                                <th>重大性與核心對象</th>
+                                <th>核心架構／特色</th>
+                                <th>考點提醒與現況</th>
+                            </tr>
+                        </thead>
+                        <tbody id="fw-tbody"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- FSC Roadmap -->
+            <section class="section-card">
+                <h3>🇹🇼 金管會「我國接軌 IFRS 永續揭露準則藍圖」三階段時程</h3>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">所有上市櫃公司將於年報「永續相關財務資訊專章」揭露 IFRS S1（一般規定）與 S2（氣候相關揭露）：</p>
+                <div class="phase-grid">
+                    <div class="phase-card">
+                        <div class="phase-year">第一階段｜2026 會計年度起適用</div>
+                        <div class="phase-title">實收資本額 ≥ 100 億元上市櫃公司</div>
+                        <div class="phase-desc">
+                            • <strong>2026 年度</strong>起編製 IFRS 永續資訊，於 <strong>2027 年</strong>年報揭露。<br>
+                            • 約 125 家大型上市櫃企業先行接軌。
+                        </div>
+                    </div>
+                    <div class="phase-card p2">
+                        <div class="phase-year">第二階段｜2027 會計年度起適用</div>
+                        <div class="phase-title">實收資本額 50～100 億元上市櫃公司</div>
+                        <div class="phase-desc">
+                            • <strong>2027 年度</strong>起編製，於 <strong>2028 年</strong>年報揭露。<br>
+                            • 逐步涵蓋中型製造業與金融供應鏈。
+                        </div>
+                    </div>
+                    <div class="phase-card p3">
+                        <div class="phase-year">第三階段｜2028 會計年度起適用</div>
+                        <div class="phase-title">其餘上市櫃公司（＜ 50 億元）</div>
+                        <div class="phase-desc">
+                            • <strong>2028 年度</strong>起編製，於 <strong>2029 年</strong>年報揭露。<br>
+                            • 實現台灣全體上市櫃公司 100% 接軌 IFRS S1/S2。
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quiz -->
+            <section class="section-card">
+                <h3>📝 隨堂測驗：5 題 ESG 永續揭露框架高頻考題</h3>
+                <div id="quiz-container"></div>
+                <div class="quiz-score-bar">
+                    <span id="quiz-score">目前已作答 0 / 5 題｜答對 0 題</span>
+                    <button class="btn btn-primary" id="quiz-reset" style="min-height: 44px;">🔄 重新測驗</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div id="site-last-updated">🕒 最後更新：2026-12-23 23:50（台灣時間）</div>
+            <div style="margin-top: 0.35rem;">相關學習：<a href="scope3_guide.html" style="color: var(--primary);">範疇三 15 類</a> ｜ <a href="taiwan_carbon_fee.html" style="color: var(--primary);">台灣碳費制度</a> ｜ <a href="eu_cbam_guide.html" style="color: var(--primary);">歐盟 CBAM</a></div>
+        </footer>
+    </div>
+
+    <script>
+        (function() {
+            const getTheme = () => localStorage.getItem("theme") || "light";
+            const applyTheme = (t) => {
+                document.documentElement.setAttribute("data-theme", t);
+                localStorage.setItem("theme", t);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (sun && moon) {
+                    sun.classList.toggle("hidden", t !== "dark");
+                    moon.classList.toggle("hidden", t === "dark");
+                }
+            };
+            applyTheme(getTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+            });
+
+            const frameworks = [
+                { name: "IFRS S1 / S2", cat: "investor", org: "ISSB（國際永續準則理事會）", focus: "財務重大性（投資人、債權人）", core: "S1 一般永續風險與機會；S2 氣候相關揭露（承襲 TCFD 四大支柱：治理、策略、風險管理、指標與目標）", note: "台灣金管會 2026～2028 年分三階段要求上市櫃公司於年報專章揭露。" },
+                { name: "TCFD", cat: "investor", org: "FSB（金融穩定委員會，任務已完成）", focus: "財務重大性（金融與投資機構）", core: "四大核心要素：治理、策略、風險管理、指標與目標；區分轉型風險與實體風險（急性/慢性）", note: "2024 年起已由 ISSB（IFRS S2）正式接手監督，考題常問「四大支柱」與風險分類。" },
+                { name: "TNFD", cat: "investor", org: "自然相關財務揭露工作小組", focus: "自然與生物多樣性風險（投資人）", core: "沿用 TCFD 四大支柱，並推出 LEAP 方法學（Locate 定位、Evaluate 評估、Assess 評鑑、Prepare 準備）", note: "LEAP 四步驟英文縮寫與順序為高頻選擇題！" },
+                { name: "GRI 準則", cat: "impact", org: "GRI（全球報告倡議組織）", focus: "衝擊重大性（多元利害關係人）", core: "涵蓋經濟、環境、社會（E/S/G）全面對外影響，強調「人與環境」受企業營運之衝擊", note: "台灣永續報告書最廣泛採用之基準；與 IFRS 的「投資人財務視角」不同。" },
+                { name: "SASB 準則", cat: "investor", org: "IFRS 基金會（原 VRF）", focus: "財務重大性（投資人）", core: "細分 11 大產業、77 個細項行業之關鍵永續會計指標，強調同業可比較性", note: "已納入 IFRS S1 作為辨識永續風險與指標的重要參考來源。" },
+                { name: "SBTi", cat: "target", org: "CDP、UNGC、WRI、WWF 共同發起", focus: "科學基礎減量目標（控制升溫 1.5°C）", core: "要求設定符合巴黎協定 1.5°C 路徑之近期目標（5–10 年）與淨零目標（2050 前減碳 ≥ 90%）", note: "不可僅靠買碳權抵換，必須先實質減量達標（殘餘排放 ≤ 10% 才中和）。" },
+                { name: "RE100", cat: "target", org: "氣候組織（The Climate Group）與 CDP", focus: "100% 再生電力使用承諾", core: "企業承諾在 2050 年前（或更早）達成全球營運 100% 使用再生電力", note: "僅涵蓋「電力（範疇二）」，不含燃料燃燒（範疇一）；取得 T-REC 憑證或簽署 CPPA 皆可認列。" }
+            ];
+
+            let currentCat = "all";
+            let currentKw = "";
+            const tbody = document.getElementById("fw-tbody");
+            const countEl = document.getElementById("fw-count");
+            const searchEl = document.getElementById("fw-search");
+
+            function render() {
+                const kw = currentKw.trim().toLowerCase();
+                const list = frameworks.filter(f => {
+                    const matchCat = currentCat === "all" || f.cat === currentCat;
+                    const hay = `${f.name} ${f.org} ${f.focus} ${f.core} ${f.note}`.toLowerCase();
+                    return matchCat && (!kw || hay.includes(kw));
+                });
+                countEl.textContent = `顯示 ${list.length} / ${frameworks.length} 個框架`;
+                if (!list.length) {
+                    tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:1.5rem;">找不到符合「${kw}」的框架。</td></tr>`;
+                    return;
+                }
+                tbody.innerHTML = list.map(f => `
+                    <tr>
+                        <td><strong>${f.name}</strong></td>
+                        <td>${f.org}</td>
+                        <td><span class="pill">${f.focus}</span></td>
+                        <td>${f.core}</td>
+                        <td>${f.note}</td>
+                    </tr>
+                `).join("");
+            }
+
+            document.querySelectorAll(".tab-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    currentCat = btn.dataset.cat;
+                    render();
+                });
+            });
+            searchEl.addEventListener("input", () => {
+                currentKw = searchEl.value;
+                render();
+            });
+            render();
+
+            const quizData = [
+                {
+                    q: "1. 哪一個永續揭露標準最強調「衝擊重大性（Impact Materiality）」，主要服務對象為員工、社區、客戶等多元利害關係人？",
+                    opts: ["GRI 準則", "IFRS S1 / S2", "SASB 準則", "TCFD"],
+                    ans: 0,
+                    exp: "GRI 聚焦於企業活動對經濟、環境與人權造成的對外衝擊（多元利害關係人）；IFRS S1/S2、SASB 與 TCFD 則以投資人財務重大性為核心。"
+                },
+                {
+                    q: "2. TNFD（自然相關財務揭露）用來協助企業評估自然風險與機會的「LEAP」方法學，依序代表什麼？",
+                    opts: ["Learn、Engage、Apply、Publish", "Locate（定位）、Evaluate（評估）、Assess（評鑑）、Prepare（準備）", "Lead、Execute、Audit、Plan", "Link、Estimate、Adjust、Protect"],
+                    ans: 1,
+                    exp: "LEAP 四步驟為：Locate（定位自然介面）、Evaluate（評估依賴與衝擊）、Assess（評鑑風險與機會）、Prepare（準備因應與揭露）。"
+                },
+                {
+                    q: "3. 依金管會「我國接軌 IFRS 永續揭露準則藍圖」，實收資本額達 100 億元以上的上市櫃公司須自哪一個會計年度開始適用？",
+                    opts: ["2025 會計年度", "2026 會計年度（2027 年年報揭露）", "2028 會計年度", "2030 會計年度"],
+                    ans: 1,
+                    exp: "金管會三階段：資本額 ≥ 100 億自 2026 年度起；50–100 億自 2027 年度起；其餘上市櫃公司自 2028 年度起。"
+                },
+                {
+                    q: "4. 關於 RE100 國際倡議，下列敘述何者正確？",
+                    opts: ["要求企業範疇一燃料燃燒立即歸零", "要求企業承諾達成 100% 使用再生電力（範疇二用電）", "由歐盟執委會強制立法徵稅", "僅限發電廠可以加入"],
+                    ans: 1,
+                    exp: "RE100 聚焦於企業營運 100% 使用再生電力（Scope 2），並不含鍋爐或車隊的直接化石燃料燃燒（Scope 1）。"
+                },
+                {
+                    q: "5. 企業若要通過 SBTi（科學基礎減量目標倡議）的 2050 淨零目標審查，必須達成何種條件？",
+                    opts: ["直接購買 100% 國外碳權即可宣告淨零", "長期必須實質減排至少 90% 以上，僅剩餘 ≤ 10% 殘餘排放以永久碳移除中和", "只要每年揭露 GRI 報告書即可", "減碳路徑只需符合 4°C 升溫情境"],
+                    ans: 1,
+                    exp: "SBTi 淨零標準要求企業在 2050 年前實質削減價值鏈排放達 90% 以上，剩餘不超過 10% 的殘餘排放才可使用碳移除中和。"
+                }
+            ];
+
+            const quizContainer = document.getElementById("quiz-container");
+            const quizScoreEl = document.getElementById("quiz-score");
+            let answered = {};
+
+            function renderQuiz() {
+                answered = {};
+                updateScore();
+                quizContainer.innerHTML = quizData.map((item, qi) => `
+                    <div class="quiz-item" data-qi="${qi}">
+                        <div class="quiz-q">${item.q}</div>
+                        <div class="quiz-opts">
+                            ${item.opts.map((opt, oi) => `<button class="quiz-opt-btn" data-qi="${qi}" data-oi="${oi}">${String.fromCharCode(65 + oi)}. ${opt}</button>`).join("")}
+                        </div>
+                        <div class="quiz-exp" id="exp-${qi}"><strong>💡 解析：</strong>${item.exp}</div>
+                    </div>
+                `).join("");
+                quizContainer.querySelectorAll(".quiz-opt-btn").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        const qi = parseInt(btn.dataset.qi, 10);
+                        const oi = parseInt(btn.dataset.oi, 10);
+                        if (answered[qi] !== undefined) return;
+                        answered[qi] = oi === quizData[qi].ans;
+                        const parent = btn.closest(".quiz-item");
+                        parent.querySelectorAll(".quiz-opt-btn").forEach((b, idx) => {
+                            b.disabled = true;
+                            if (idx === quizData[qi].ans) b.classList.add("correct");
+                            else if (idx === oi) b.classList.add("wrong");
+                        });
+                        document.getElementById(`exp-${qi}`).classList.add("show");
+                        updateScore();
+                    });
+                });
+            }
+
+            function updateScore() {
+                const keys = Object.keys(answered);
+                const correct = keys.filter(k => answered[k]).length;
+                quizScoreEl.textContent = `目前已作答 ${keys.length} / ${quizData.length} 題｜答對 ${correct} 題`;
+            }
+
+            document.getElementById("quiz-reset").addEventListener("click", renderQuiz);
+            renderQuiz();
+
+            const lastUpdEl = document.getElementById("site-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+        })();
+    </script>
+</body>
+</html>

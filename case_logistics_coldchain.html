@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>產業實例：運輸物流／冷鏈倉儲 Step-by-Step 完整碳盤查與碳強度實戰｜淨零碳規劃管理師</title>
+  <meta name="description" content="運輸物流與冷鏈倉儲完整碳盤查與碳排放強度教學：涵蓋車隊柴油移動源 Scope 1、冷凍庫與車載冷凍機冷媒 R-404A 逸散、倉儲用電 Scope 2、延噸公里 t-km 計算與運輸模式比較、互動式試算器、常見稽查缺失與 5 題隨堂練習。">
+  <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/case_logistics_coldchain.html">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#059669">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+  <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/case_logistics_coldchain.html">
+  <meta property="og:title" content="產業實例：運輸物流／冷鏈倉儲 Step-by-Step 完整碳盤查與碳強度實戰｜淨零碳規劃管理師">
+  <meta property="og:description" content="運輸物流與冷鏈倉儲完整碳盤查與碳排放強度教學：車隊柴油移動源、R-404A 冷媒逸散、倉儲用電、延噸公里 t-km 計算、互動試算器與 5 題隨堂練習。">
+  <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "產業實例：運輸物流／冷鏈倉儲 Step-by-Step 完整碳盤查與碳強度實戰｜淨零碳規劃管理師",
+    "url": "https://echomanrido.github.io/ipas-net_zero/case_logistics_coldchain.html",
+    "description": "運輸物流與冷鏈倉儲完整碳盤查與碳排放強度教學，涵蓋車隊柴油、冷媒逸散、倉儲用電、延噸公里 t-km 計算、互動試算器與 5 題隨堂練習。",
+    "inLanguage": "zh-Hant",
+    "educationalLevel": "iPAS 淨零碳規劃管理師",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "iPAS 淨零碳規劃管理師考古題學習系統",
+      "url": "https://echomanrido.github.io/ipas-net_zero/"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="case_study.css">
+  <style>
+    /* Scoped styles for quiz & mobile touch ergonomics */
+    .cs-calc-field input,
+    .cs-calc-field select {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .cs-quiz-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .cs-quiz-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .cs-quiz-q {
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      font-size: 0.96rem;
+    }
+    .cs-quiz-opts {
+      display: grid;
+      gap: 8px;
+    }
+    .cs-quiz-opt {
+      width: 100%;
+      text-align: left;
+      padding: 10px 13px;
+      min-height: 44px;
+      border-radius: 9px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .cs-quiz-opt:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .cs-quiz-opt.correct {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      color: var(--text-main);
+      font-weight: 800;
+    }
+    .cs-quiz-opt.wrong {
+      background: var(--accent-rose-bg);
+      border-color: var(--accent-rose);
+      color: var(--text-main);
+    }
+    .cs-quiz-exp {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--accent-blue-bg);
+      border-left: 4px solid var(--accent-blue);
+      font-size: 0.88rem;
+      color: var(--text-main);
+      display: none;
+    }
+    .cs-quiz-exp.show {
+      display: block;
+    }
+    .cs-quiz-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 9999px;
+      background: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+    .cs-btn-reset {
+      margin-top: 12px;
+      padding: 10px 16px;
+      min-height: 44px;
+      border-radius: 9px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .cs-btn-reset:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    @media (max-width: 720px) {
+      .cs-theme-btn,
+      .cs-nav-link {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .cs-quiz-opt,
+      .cs-btn-reset {
+        min-height: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">NZ</span><span>淨零實例演練</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
+        <a class="cs-nav-link" href="case_life_cafe.html">🧋 生活1:手搖飲店</a>
+        <a class="cs-nav-link" href="case_life_home.html">🏡 生活2:家庭碳帳本</a>
+        <a class="cs-nav-link" href="case_ind_steel.html">🏗️ 工業1:H型鋼廠</a>
+        <a class="cs-nav-link" href="case_ind_pcb.html">💻 工業2:PCB電子廠</a>
+        <a class="cs-nav-link" href="case_service_office.html">🏢 服務:商辦大樓</a>
+        <a class="cs-nav-link active" href="case_logistics_coldchain.html">🚚 物流:冷鏈倉儲</a>
+        <a class="cs-nav-link" href="case_mecha_s1.html">🤖 丙級1:第一站分揀</a>
+        <a class="cs-nav-link" href="case_mecha_s2.html">⚙️ 丙級2:第二站加工</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero industry">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🚚 運輸物流／冷鏈倉儲實例</span>
+        <span class="cs-hero-badge">Step 0～8 完整盤查</span>
+        <span class="cs-hero-badge">R-404A 高 GWP 冷媒</span>
+        <span class="cs-hero-badge">延噸公里 t-km 強度</span>
+        <span class="cs-hero-badge">5 題隨堂練習</span>
+      </div>
+      <h1>運輸物流／冷鏈倉儲「極鮮冷鏈物流」：車隊柴油、冷媒逸散與延噸公里碳強度實戰</h1>
+      <p>以擁有 20 輛低溫冷藏／冷凍柴油貨車、1 座低溫倉儲中心（冷凍庫 -18°C / 冷藏庫 4°C）、年總延噸公里 4,200,000 t-km 的冷鏈物流業者為案例，完整演練移動燃燒 Scope 1、固定與車載 R-404A 冷媒逸散、倉儲用電 Scope 2、延噸公里碳強度比較、互動式試算器、常見稽查缺失與 5 題隨堂練習。</p>
+    </section>
+
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">年度範疇 1 + 2 總排放</div>
+        <div class="cs-kpi-value">1,200.03 tCO₂e</div>
+        <div class="cs-kpi-note">車隊柴油 52.2%＋倉儲用電 35.0%</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">冷鏈冷媒 R-404A 合計</div>
+        <div class="cs-kpi-value">145.90 tCO₂e</div>
+        <div class="cs-kpi-note">僅 37 kg 逸散卻佔總排 12.2%！</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">全公司綜合碳強度</div>
+        <div class="cs-kpi-value">0.2857 kg/t-km</div>
+        <div class="cs-kpi-note">純車隊運輸強度 0.1604 kgCO₂e/t-km</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">實質性門檻（5% / 0.5%）</div>
+        <div class="cs-kpi-value">60.00 / 6.00</div>
+        <div class="cs-kpi-note">tCO₂e（依 Scope 1+2 基準計算）</div>
+      </div>
+    </section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 Step-by-Step 實作地圖（點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>實作檢核進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#step-0">Step 0｜車隊與冷鏈倉儲盤查背景</a>
+        <a class="cs-toc-link" href="#step-1">Step 1｜組織邊界（自有 vs 外包車隊）</a>
+        <a class="cs-toc-link" href="#step-2">Step 2｜排放源鑑別清冊（類別 1～3）</a>
+        <a class="cs-toc-link" href="#step-3">Step 3｜活動數據蒐集與里程單據檢核</a>
+        <a class="cs-toc-link" href="#step-4">Step 4｜係數挑選與 R-404A 高 GWP 警示</a>
+        <a class="cs-toc-link" href="#step-5">Step 5｜量化計算與延噸公里 (t-km) 強度</a>
+        <a class="cs-toc-link" href="#step-6">Step 6｜互動式車隊與 t-km 碳排試算器</a>
+        <a class="cs-toc-link" href="#step-7">Step 7｜常見稽查缺失與矯正措施</a>
+        <a class="cs-toc-link" href="#step-8">Step 8｜5 題隨堂練習（即時批改）</a>
+      </div>
+    </section>
+
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🗺️ 圖 1：冷鏈物流 Step 0～8 端到端完整盤查與碳強度流程圖</h2>
+      <div class="cs-svg-wrap">
+        <svg viewBox="0 0 920 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="冷鏈物流碳盤查流程圖">
+          <defs>
+            <marker id="arr_log" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 1 L10 5 L0 9 z" fill="#0284c7"/>
+            </marker>
+          </defs>
+          <rect x="18" y="18" width="160" height="78" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="98" y="42" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 0–1｜邊界</text>
+          <text x="98" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">自有車隊＋低溫倉</text>
+          <text x="98" y="81" text-anchor="middle" fill="#475569" font-size="10">排除委外回頭車另列</text>
+          <line x1="178" y1="57" x2="198" y2="57" stroke="#0284c7" stroke-width="2" marker-end="url(#arr_log)"/>
+
+          <rect x="200" y="18" width="160" height="78" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="280" y="42" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 2｜鑑別</text>
+          <text x="280" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">盤點移動/逸散/電力</text>
+          <text x="280" y="81" text-anchor="middle" fill="#475569" font-size="10">柴油/堆高機/R-404A</text>
+          <line x1="360" y1="57" x2="380" y2="57" stroke="#0284c7" stroke-width="2" marker-end="url(#arr_log)"/>
+
+          <rect x="382" y="18" width="160" height="78" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="462" y="42" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 3｜單據</text>
+          <text x="462" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">加油卡/冷媒/GPS</text>
+          <text x="462" y="81" text-anchor="middle" fill="#475569" font-size="10">載重噸數×里程紀錄</text>
+          <line x1="542" y1="57" x2="562" y2="57" stroke="#0284c7" stroke-width="2" marker-end="url(#arr_log)"/>
+
+          <rect x="564" y="18" width="160" height="78" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="644" y="42" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 4｜係數</text>
+          <text x="644" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">柴油 &amp; R-404A</text>
+          <text x="644" y="81" text-anchor="middle" fill="#475569" font-size="10">GWP 3,943 (AR5)</text>
+          <line x1="724" y1="57" x2="744" y2="57" stroke="#0284c7" stroke-width="2" marker-end="url(#arr_log)"/>
+
+          <rect x="746" y="18" width="156" height="78" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="824" y="42" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 5｜碳強度</text>
+          <text x="824" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">延噸公里 t-km</text>
+          <text x="824" y="81" text-anchor="middle" fill="#475569" font-size="10">0.2857 kgCO₂e/t-km</text>
+
+          <line x1="824" y1="96" x2="824" y2="124" stroke="#0284c7" stroke-width="2" marker-end="url(#arr_log)"/>
+
+          <rect x="644" y="126" width="258" height="76" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="773" y="150" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 6｜互動式試算器</text>
+          <text x="773" y="172" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">調整載重／里程／節油與電動車</text>
+          <text x="773" y="189" text-anchor="middle" fill="#475569" font-size="10">即時計算 t-km 碳強度與油資節省</text>
+          <line x1="644" y1="164" x2="612" y2="164" stroke="#0284c7" stroke-width="2" marker-end="url(#arr_log)"/>
+
+          <rect x="330" y="126" width="280" height="76" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="470" y="150" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 7｜稽查模擬與缺失矯正</text>
+          <text x="470" y="172" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">空車回程 / 冷凍機冷媒 / 柴油發票</text>
+          <text x="470" y="189" text-anchor="middle" fill="#475569" font-size="10">6 大物流高頻缺失矯正</text>
+          <line x1="330" y1="164" x2="298" y2="164" stroke="#0284c7" stroke-width="2" marker-end="url(#arr_log)"/>
+
+          <rect x="18" y="126" width="278" height="76" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="157" y="150" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 8｜5 題隨堂練習</text>
+          <text x="157" y="172" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">t-km／R-404A／移動源／邊界</text>
+          <text x="157" y="189" text-anchor="middle" fill="#475569" font-size="10">即時批改與觀念解析</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📊 圖 2：年度範疇 1 + 2 碳排結構（1,200.03 tCO₂e）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="冷鏈物流碳排結構長條圖">
+            <text x="14" y="28" fill="#334155" font-size="11.5" font-weight="700">車隊柴油移動源（240,000 L）</text>
+            <rect x="14" y="34" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="34" width="215" height="17" rx="4" fill="#d97706"/>
+            <text x="298" y="47" fill="#0f172a" font-size="11" font-weight="700">626.40 t (52.2%)</text>
+
+            <text x="14" y="70" fill="#334155" font-size="11.5" font-weight="700">冷鏈倉儲外購電力（850,000 kWh）</text>
+            <rect x="14" y="76" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="76" width="144" height="17" rx="4" fill="#0284c7"/>
+            <text x="298" y="89" fill="#0f172a" font-size="11" font-weight="700">419.90 t (35.0%)</text>
+
+            <text x="14" y="112" fill="#334155" font-size="11.5" font-weight="700">冷凍庫 R-404A 逸散（25 kg）</text>
+            <rect x="14" y="118" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="118" width="34" height="17" rx="4" fill="#e11d48"/>
+            <text x="298" y="131" fill="#0f172a" font-size="11" font-weight="700">98.58 t (8.2%)</text>
+
+            <text x="14" y="154" fill="#334155" font-size="11.5" font-weight="700">車載冷凍機 R-404A（12 kg）</text>
+            <rect x="14" y="160" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="160" width="16" height="17" rx="4" fill="#7c3aed"/>
+            <text x="298" y="173" fill="#0f172a" font-size="11" font-weight="700">47.32 t (3.9%)</text>
+
+            <text x="14" y="196" fill="#334155" font-size="11.5" font-weight="700">倉儲柴油堆高機（3,000 L）</text>
+            <rect x="14" y="202" width="275" height="14" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="202" width="4" height="14" rx="4" fill="#059669"/>
+            <text x="298" y="213" fill="#0f172a" font-size="11" font-weight="700">7.83 t (0.7%)</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🚛 圖 3：不同運輸模式碳排放強度比較（kgCO₂e/t-km）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="運輸模式碳強度比較圖">
+            <text x="14" y="28" fill="#334155" font-size="11.5" font-weight="700">空運貨機（參考值）</text>
+            <rect x="14" y="34" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="34" width="260" height="17" rx="4" fill="#e11d48"/>
+            <text x="298" y="47" fill="#0f172a" font-size="11" font-weight="700">0.60 kg/t-km</text>
+
+            <text x="14" y="70" fill="#334155" font-size="11.5" font-weight="700">本案：冷鏈綜合（含倉儲電力）</text>
+            <rect x="14" y="76" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="76" width="124" height="17" rx="4" fill="#d97706"/>
+            <text x="298" y="89" fill="#0f172a" font-size="11" font-weight="700">0.286 kg/t-km</text>
+
+            <text x="14" y="112" fill="#334155" font-size="11.5" font-weight="700">本案：純冷鏈車隊（柴油+車載冷媒）</text>
+            <rect x="14" y="118" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="118" width="70" height="17" rx="4" fill="#0284c7"/>
+            <text x="298" y="131" fill="#0f172a" font-size="11" font-weight="700">0.160 kg/t-km</text>
+
+            <text x="14" y="154" fill="#334155" font-size="11.5" font-weight="700">一般常溫卡車（參考值）</text>
+            <rect x="14" y="160" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="160" width="46" height="17" rx="4" fill="#64748b"/>
+            <text x="298" y="173" fill="#0f172a" font-size="11" font-weight="700">0.105 kg/t-km</text>
+
+            <text x="14" y="196" fill="#334155" font-size="11.5" font-weight="700">鐵路貨運 / 海運貨櫃（低碳參考）</text>
+            <rect x="14" y="202" width="275" height="14" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="202" width="11" height="14" rx="4" fill="#059669"/>
+            <text x="298" y="213" fill="#0f172a" font-size="11" font-weight="700">0.015–0.025</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🧊 圖 4：冷鏈倉儲＋配送車隊實體邊界與冷媒逸散點示意圖</h2>
+      <div class="cs-svg-wrap compact">
+        <svg viewBox="0 0 760 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="冷鏈物流實體邊界示意圖">
+          <rect x="16" y="16" width="470" height="178" rx="14" fill="none" stroke="#0284c7" stroke-width="2.4" stroke-dasharray="7,5"/>
+          <text x="251" y="38" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">營運控制權邊界內（Scope 1 + 2 必算）</text>
+
+          <rect x="34" y="52" width="210" height="122" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+          <text x="139" y="76" text-anchor="middle" fill="#075985" font-size="12" font-weight="800">低溫冷鏈倉儲中心</text>
+          <text x="139" y="98" text-anchor="middle" fill="#334155" font-size="10.5">• 冷凍庫 -18°C / 冷藏庫 4°C</text>
+          <text x="139" y="116" text-anchor="middle" fill="#334155" font-size="10.5">• 電力 850,000 kWh (Scope 2)</text>
+          <text x="139" y="134" text-anchor="middle" fill="#be123c" font-size="10.5" font-weight="700">• 逸散點：R-404A 25 kg</text>
+          <text x="139" y="152" text-anchor="middle" fill="#334155" font-size="10.5">• 柴油堆高機 3,000 L</text>
+
+          <rect x="260" y="52" width="208" height="122" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+          <text x="364" y="76" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">自有冷鏈車隊（20 輛）</text>
+          <text x="364" y="98" text-anchor="middle" fill="#334155" font-size="10.5">• 15 輛中小型＋5 輛幹線大貨車</text>
+          <text x="364" y="116" text-anchor="middle" fill="#334155" font-size="10.5">• 柴油 240,000 L (Scope 1 移動)</text>
+          <text x="364" y="134" text-anchor="middle" fill="#be123c" font-size="10.5" font-weight="700">• 逸散點：車載冷凍機 12 kg</text>
+          <text x="364" y="152" text-anchor="middle" fill="#334155" font-size="10.5">• 總運量 4,200,000 t-km</text>
+
+          <rect x="512" y="34" width="230" height="142" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4"/>
+          <text x="627" y="64" text-anchor="middle" fill="#334155" font-size="12" font-weight="800">另列 Scope 3（類別 3）</text>
+          <text x="627" y="92" text-anchor="middle" fill="#475569" font-size="10.5">委外貨運／旺季外包回頭車</text>
+          <text x="627" y="112" text-anchor="middle" fill="#475569" font-size="10.5">（本公司無車輛控制權）</text>
+          <text x="627" y="138" text-anchor="middle" fill="#64748b" font-size="10">不可混入自有車隊 Scope 1，</text>
+          <text x="627" y="154" text-anchor="middle" fill="#64748b" font-size="10">應依外包噸公里數另列揭露</text>
+        </svg>
+      </div>
+    </section>
+
+    <article class="cs-step-card" id="step-0">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 0</span>車隊與冷鏈倉儲盤查背景</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1</a>
+      </div>
+      <p>冷鏈物流是典型的「雙重排放熱點」產業：<strong>路上燒柴油（移動源）＋倉儲及車載製冷耗電且用高 GWP 冷媒（R-404A）</strong>。下表整理本案規模與跨部門資料責任：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>單位</th><th>掌握資料</th><th>對應盤查項目</th><th>資料頻率</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>車隊管理課</td><td>中油車隊卡月結單、GPS 里程、出車載重單</td><td>柴油使用量、延噸公里 t-km</td><td>每月</td></tr>
+            <tr><td>冷鏈倉儲部</td><td>台電電費單、堆高機加油紀錄</td><td>倉儲用電 Scope 2、堆高機 Scope 1</td><td>每月</td></tr>
+            <tr><td>冷凍設備維保課</td><td>冷凍庫與車載冷凍機冷媒填充工單</td><td>R-404A 逸散量（固定＋移動）</td><td>每次維修／年度彙整</td></tr>
+            <tr><td>稽核與ESG 小組</td><td>排放係數核對、查證抽樣與報告書簽核</td><td>GWP 一致性與碳強度指標揭露</td><td>每季／年度</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="cs-step-card u2" id="step-1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 1</span>組織邊界設定（自有車隊 vs 委外回頭車）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1</a>
+      </div>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>✅ 納入 Scope 1 + 2（營運控制權內）</h4>
+          自有 20 輛冷藏／冷凍柴油貨車（含車載獨立冷凍機燃油與冷媒）、低溫倉儲中心全廠用電、冷凍庫製冷機組冷媒、廠內自有柴油堆高機。
+        </div>
+        <div class="cs-box rose">
+          <h4>⛔ 排除或改列 Scope 3</h4>
+          旺季委外貨運業者、臨時叫用之回頭車（本公司無車輛與燃料控制權，應列於類別 3 上／下游運輸間接排放）；員工上下班通勤。
+        </div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u3" id="step-2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 2</span>排放源鑑別清冊（類別 1～3）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>編號</th><th>設備／活動</th><th>ISO 類別</th><th>範疇</th><th>溫室氣體</th><th>熱點等級</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>L1-01</td><td>20 輛低溫貨車超級柴油</td><td>類別 1（移動燃燒）</td><td>Scope 1</td><td>CO₂, CH₄, N₂O</td><td><span class="cs-status-pill fail">極高 (52.2%)</span></td></tr>
+            <tr><td>L1-02</td><td>低溫冷凍庫 R-404A 冷媒</td><td>類別 1（逸散排放）</td><td>Scope 1</td><td>HFCs</td><td><span class="cs-status-pill warn">高 (8.2%)</span></td></tr>
+            <tr><td>L1-03</td><td>車載冷凍機 R-404A 冷媒</td><td>類別 1（逸散排放）</td><td>Scope 1</td><td>HFCs</td><td><span class="cs-status-pill warn">中 (3.9%)</span></td></tr>
+            <tr><td>L1-04</td><td>倉儲柴油堆高機</td><td>類別 1（移動燃燒）</td><td>Scope 1</td><td>CO₂, CH₄, N₂O</td><td><span class="cs-status-pill pass">低 (0.7%)</span></td></tr>
+            <tr><td>L2-01</td><td>低溫倉儲外購電力</td><td>類別 2（能源間接）</td><td>Scope 2</td><td>CO₂e</td><td><span class="cs-status-pill fail">極高 (35.0%)</span></td></tr>
+            <tr><td>L3-01</td><td>委外貨運／回頭車配送</td><td>類別 3（運輸間接）</td><td>Scope 3</td><td>CO₂e</td><td>另列追蹤</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="cs-step-card u4" id="step-3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 3</span>活動數據蒐集與里程單據檢核</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>項目</th><th>年活動數據</th><th>單位</th><th>佐證單據</th><th>保存年限</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>車隊超級柴油</td><td>240,000</td><td>L</td><td>車隊加油卡月結明細（須對應車牌號碼）</td><td>6 年</td></tr>
+            <tr><td>冷凍庫 R-404A 補充</td><td>25.0</td><td>kg</td><td>冷凍工程廠商保養工單＋鋼瓶秤重簽收</td><td>6 年</td></tr>
+            <tr><td>車載冷凍機 R-404A</td><td>12.0</td><td>kg</td><td>保修廠工單（須註明冷媒型號與車號）</td><td>6 年</td></tr>
+            <tr><td>堆高機柴油</td><td>3,000</td><td>L</td><td>站內油桶採購發票＋領油登記簿</td><td>6 年</td></tr>
+            <tr><td>倉儲台電外購電力</td><td>850,000</td><td>kWh</td><td>12 期高壓需量電費單（含跨月拆算）</td><td>6 年</td></tr>
+            <tr><td>年總延噸公里</td><td>4,200,000</td><td>t-km</td><td>TMS 派車系統出貨噸數 × GPS 里程</td><td>6 年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="cs-checklist">
+        <label class="cs-check-item"><input type="checkbox" id="log_s3_0"><span>加油明細已逐筆對應自有車牌（排除外包司機代刷）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="log_s3_1"><span>冷凍庫與車載冷凍機冷媒補充量已分開列帳不重複計算</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="log_s3_2"><span>TMS 延噸公里已納入「空車回程」實際油耗與里程檢核</span></label>
+      </ul>
+    </article>
+
+    <article class="cs-step-card u5" id="step-4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 4</span>係數挑選與 R-404A 高 GWP 警示</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2</a>
+      </div>
+      <p><strong>為什麼冷鏈業者特別重視冷媒？</strong>因為低溫冷凍常用之 <code>R-404A</code> 屬於極高全球暖化潛勢（GWP）氣體，在 <strong>IPCC AR5 下 GWP 高達 3,943</strong>（AR4 為 3,922）！只要洩漏 <strong>1 kg R-404A</strong>，就相當於燃燒約 <strong>1,511 公升柴油</strong>的碳排放量！</p>
+      <div class="cs-formula-box">
+        <div class="eq">本案採用排放係數（統一 AR5 版本）：</div>
+        <div>• 超級柴油（移動燃燒參考）：<code>2.61 kgCO₂e/L</code><br>• 電力排碳係數（能源署公告）：<code>0.494 kgCO₂e/kWh</code><br>• R-404A（AR5 GWP）：<code>3,943</code> kgCO₂e/kg</div>
+      </div>
+    </article>
+
+    <article class="cs-step-card" id="step-5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 5</span>逐步量化計算總表與延噸公里 (t-km) 碳強度</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>範疇</th><th>排放源</th><th>活動數據</th><th>計算式（kgCO₂e ÷ 1,000）</th><th>排放量 (tCO₂e)</th><th>佔比</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Scope 1</td><td>低溫車隊柴油（移動）</td><td>240,000 L</td><td>240,000 × 2.61 ÷ 1,000</td><td>626.40</td><td>52.2%</td></tr>
+            <tr><td>Scope 1</td><td>冷凍庫 R-404A（逸散）</td><td>25.0 kg</td><td>25.0 × 3,943 ÷ 1,000</td><td>98.58</td><td>8.2%</td></tr>
+            <tr><td>Scope 1</td><td>車載冷凍機 R-404A</td><td>12.0 kg</td><td>12.0 × 3,943 ÷ 1,000</td><td>47.32</td><td>3.9%</td></tr>
+            <tr><td>Scope 1</td><td>柴油堆高機（移動）</td><td>3,000 L</td><td>3,000 × 2.61 ÷ 1,000</td><td>7.83</td><td>0.7%</td></tr>
+            <tr><td>Scope 2</td><td>倉儲台電外購電力</td><td>850,000 kWh</td><td>850,000 × 0.494 ÷ 1,000</td><td>419.90</td><td>35.0%</td></tr>
+            <tr class="total-row"><td>合計</td><td>年度 Scope 1 + 2 總排放</td><td>—</td><td>780.13 + 419.90</td><td>1,200.03 tCO₂e</td><td>100.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="cs-grid-2" style="margin-top:14px;">
+        <div class="cs-box blue">
+          <h4>📦 延噸公里（t-km）計算</h4>
+          <p style="margin:6px 0 0;"><code>延噸公里 ＝ 平均載貨重量 (公噸) × 總行駛里程 (km)</code><br>
+          ＝ <code>7.0 公噸 × 600,000 km ＝ 4,200,000 t-km/年</code><br>
+          <span style="color:var(--text-muted);font-size:0.86rem;">實務上以每趟次「貨重 × 該趟里程」加總最精準。</span></p>
+        </div>
+        <div class="cs-box green">
+          <h4>📏 碳排放強度（Carbon Intensity）</h4>
+          <p style="margin:6px 0 0;">
+            • <strong>全公司綜合強度</strong>：<code>1,200,030 kg ÷ 4,200,000 t-km ＝ 0.2857 kgCO₂e/t-km</code><br>
+            • <strong>純車隊運輸強度</strong>：<code>(626,400 + 47,320) ÷ 4,200,000 ＝ 0.1604 kgCO₂e/t-km</code><br>
+            <span style="color:var(--text-muted);font-size:0.86rem;">可提供客戶計算範疇 3「上游／下游運輸」碳排！</span>
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u2" id="step-6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 6</span>互動式車隊與延噸公里碳排試算器</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 單元五 減碳策略與 ROI</a>
+      </div>
+      <p>調整柴油用量、R-404A 補充量、倉儲用電、載重與里程，即時試算 <strong>總排放量、延噸公里、綜合碳排放強度與路線優化節油減碳效益</strong>（柴油單價假設 NT$ 29.5 / L）：</p>
+      <div class="cs-box green">
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="log-diesel">車隊年柴油量 (L/年)</label>
+            <input type="number" id="log-diesel" value="240000" min="0" step="5000">
+          </div>
+          <div class="cs-calc-field">
+            <label for="log-r404a">R-404A 總補充量 (kg/年)</label>
+            <input type="number" id="log-r404a" value="37" min="0" step="1">
+          </div>
+          <div class="cs-calc-field">
+            <label for="log-kwh">倉儲年用電量 (kWh/年)</label>
+            <input type="number" id="log-kwh" value="850000" min="0" step="10000">
+          </div>
+          <div class="cs-calc-field">
+            <label for="log-tons">平均載貨量 (公噸)</label>
+            <input type="number" id="log-tons" value="7" min="0.5" step="0.5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="log-km">年總行駛里程 (km/年)</label>
+            <input type="number" id="log-km" value="600000" min="1000" step="10000">
+          </div>
+          <div class="cs-calc-field">
+            <label for="log-save">路線優化/電動化節油率 (%)</label>
+            <input type="number" id="log-save" value="12" min="0" max="50" step="1">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="log-result">計算中...</div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u3" id="step-7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 7</span>常見稽查缺失與矯正措施</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3</a>
+      </div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head">
+          <span>🔍 查證員必看：冷鏈物流 3 大現場稽查重點</span>
+          <span class="cs-audit-tag">高風險區</span>
+        </div>
+        <ul class="cs-audit-list">
+          <li><strong>車隊卡 vs 里程邏輯檢核</strong>：查證員會計算「平均油耗 km/L」（本案約 2.5 km/L）；若異常偏高或偏低，須排查是否混入外包車或漏記油單。</li>
+          <li><strong>R-404A 維修工單完整性</strong>：冷媒逸散佔本案 12.2%，屬於重大排放源，必須逐筆保留鋼瓶秤重與維修完工紀錄。</li>
+          <li><strong>冷凍庫快速捲門與電力耗損</strong>：檢視高壓需量曲線與尖峰用電管理，作為年度減碳計畫佐證。</li>
+        </ul>
+      </div>
+      <div class="cs-mistake-grid">
+        <div class="cs-mistake-card"><strong>❌ 只記加油金額沒記公升數</strong><div class="fix">✅ 油價每週浮動，必須以發票或車隊卡載明之 <strong>公升數 (L)</strong> 計算。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 漏列「車載冷凍機」獨立冷媒與柴油</strong><div class="fix">✅ 大型冷鏈貨櫃常有獨立製冷副機，應與牽引車主引擎分開盤點。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 把委外回頭車混算入 Scope 1</strong><div class="fix">✅ 無營運控制權之外包車隊應歸入 Scope 3（類別 3）。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 算 t-km 時只計去程沒計空車油耗</strong><div class="fix">✅ 分母（t-km）僅計載貨延噸公里，分子則須含空車返程實際燃燒柴油。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 忽略低溫倉儲柴油堆高機</strong><div class="fix">✅ 廠內自有燃油堆高機屬 Scope 1 移動源，不可漏列。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 誤將 R-404A 填成 GWP 較低之 R-32</strong><div class="fix">✅ R-404A (AR5=3,943) 與 R-32 (AR5=677) 差異近 6 倍，須核對設備銘牌。</div></div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u4" id="step-8">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>隨堂練習（5 題，點擊選項即時批改）</h2>
+        <span class="cs-quiz-score" id="log-quiz-score">已答 0 / 5 題｜答對 0 題</span>
+      </div>
+      <div class="cs-quiz-list" id="log-quiz-list"></div>
+      <button type="button" class="cs-btn-reset" id="log-quiz-reset">🔄 重新作答</button>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="case_service_office.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一個實例：商辦大樓</a></span>
+      <span><a href="case_mecha_s1.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一個實例：丙級第一站分揀 →</a></span>
+    </footer>
+  </main>
+
+  <script src="case_study.js"></script>
+  <script>
+    window.initCaseCalc = function () {
+      var diesel = document.getElementById("log-diesel");
+      var r404a = document.getElementById("log-r404a");
+      var kwh = document.getElementById("log-kwh");
+      var tons = document.getElementById("log-tons");
+      var km = document.getElementById("log-km");
+      var save = document.getElementById("log-save");
+      var out = document.getElementById("log-result");
+
+      function updateCalc() {
+        var d = Math.max(0, +diesel.value || 0);
+        var r = Math.max(0, +r404a.value || 0);
+        var e = Math.max(0, +kwh.value || 0);
+        var t = Math.max(0.1, +tons.value || 0);
+        var dist = Math.max(1, +km.value || 0);
+        var sr = Math.min(50, Math.max(0, +save.value || 0)) / 100;
+
+        var forkT = 7.83;
+        var dieselT = (d * 2.61) / 1000;
+        var refrigT = (r * 3943) / 1000;
+        var elecT = (e * 0.494) / 1000;
+        var totalT = dieselT + refrigT + elecT + forkT;
+
+        var tkm = t * dist;
+        var intensity = (totalT * 1000) / tkm;
+        var savedL = d * sr;
+        var savedT = (savedL * 2.61) / 1000;
+        var savedMoney = Math.round(savedL * 29.5);
+        var newIntensity = ((totalT - savedT) * 1000) / tkm;
+
+        out.innerHTML =
+          "<span>📊 Scope 1+2：" + totalT.toFixed(2) + " tCO₂e/年</span>" +
+          "<span>📦 延噸公里：" + Math.round(tkm).toLocaleString("zh-TW") + " t-km</span>" +
+          "<span>📏 強度：" + intensity.toFixed(4) + " → " + newIntensity.toFixed(4) + " kg/t-km</span>" +
+          "<span style='color:var(--primary)'>🌱 節油減碳：" + savedT.toFixed(2) + " tCO₂e（省 NT$ " + savedMoney.toLocaleString("zh-TW") + "）</span>";
+      }
+
+      [diesel, r404a, kwh, tons, km, save].forEach(function (el) {
+        el.addEventListener("input", updateCalc);
+      });
+      updateCalc();
+
+      var questions = [
+        {
+          q: "Q1. 某冷鏈貨車隊平均載貨 7 公噸，年總行駛里程為 600,000 公里。請問該車隊之年總延噸公里（t-km）為多少？",
+          opts: [
+            "607,000 t-km",
+            "85,714 t-km",
+            "4,200,000 t-km",
+            "420,000 t-km"
+          ],
+          ans: 2,
+          exp: "延噸公里 ＝ 載貨重量 (公噸) × 行駛距離 (km) ＝ 7 × 600,000 ＝ 4,200,000 t-km。"
+        },
+        {
+          q: "Q2. 冷凍庫補充 25.0 kg 的 R-404A 冷媒，在 IPCC AR5（GWP = 3,943）下，該筆排放量為多少 tCO₂e？",
+          opts: [
+            "9.86 tCO₂e",
+            "47.32 tCO₂e",
+            "98.58 tCO₂e",
+            "145.90 tCO₂e"
+          ],
+          ans: 2,
+          exp: "25.0 kg × 3,943 ÷ 1,000 ＝ 98.575 ≈ 98.58 tCO₂e。僅 25 kg 洩漏就相當於燃燒約 37,768 公升柴油！"
+        },
+        {
+          q: "Q3. 旺季期間，極鮮冷鏈物流臨時委外第三方貨運公司協助配送（本公司無車輛與燃油控制權），該排放應如何歸類？",
+          opts: [
+            "Scope 1 移動燃燒",
+            "Scope 2 能源間接",
+            "Scope 3（類別 3 運輸間接排放）",
+            "完全不屬於任何類別"
+          ],
+          ans: 2,
+          exp: "依營運控制權法，無車輛控制權之委外貨運不屬於自有 Scope 1，應歸入 Scope 3（類別 3 上／下游運輸與配送）。"
+        },
+        {
+          q: "Q4. 若要將不同運輸方式的碳排放強度（kgCO₂e/t-km）由「最低（最減碳）」排到「最高（最排碳）」，下列順序何者正確？",
+          opts: [
+            "空運 ＜ 冷鏈卡車 ＜ 常溫卡車 ＜ 海運",
+            "海運／鐵路 ＜ 常溫卡車 ＜ 冷鏈卡車 ＜ 空運",
+            "常溫卡車 ＜ 海運 ＜ 冷鏈卡車 ＜ 鐵路",
+            "冷鏈卡車 ＜ 海運 ＜ 鐵路 ＜ 空運"
+          ],
+          ans: 1,
+          exp: "海運與鐵路單位載重耗能最低（約 0.015–0.025），其次為常溫卡車（~0.105）、冷鏈卡車（~0.16–0.28），空運最高（~0.50–0.80）。"
+        },
+        {
+          q: "Q5. 計算車隊年度碳排與延噸公里碳強度時，下列哪一項做法最容易造成「嚴重查證缺失」？",
+          opts: [
+            "以車隊加油卡載明之實際公升數 (L) 計算柴油排放",
+            "將自有柴油堆高機納入 Scope 1 移動源",
+            "用加油「金額」除以假設油價反推公升數，且遺漏車載冷凍機冷媒工單",
+            "將冷凍庫 R-404A 與車載冷凍機 R-404A 分別留存秤重工單"
+          ],
+          ans: 2,
+          exp: "油價隨時波動，用金額反推公升數誤差大且缺乏佐證；此外車載冷凍機使用高 GWP 冷媒，遺漏將造成低估排放的重大缺失。"
+        }
+      ];
+
+      var quizList = document.getElementById("log-quiz-list");
+      var scoreEl = document.getElementById("log-quiz-score");
+      var resetBtn = document.getElementById("log-quiz-reset");
+      var answered = {};
+
+      function updateScore() {
+        var totalDone = Object.keys(answered).length;
+        var correctCount = Object.keys(answered).filter(function (k) {
+          return answered[k];
+        }).length;
+        scoreEl.textContent = "已答 " + totalDone + " / " + questions.length + " 題｜答對 " + correctCount + " 題";
+      }
+
+      function renderQuiz() {
+        answered = {};
+        quizList.innerHTML = "";
+        questions.forEach(function (item, idx) {
+          var card = document.createElement("div");
+          card.className = "cs-quiz-card";
+          var qEl = document.createElement("div");
+          qEl.className = "cs-quiz-q";
+          qEl.textContent = item.q;
+          card.appendChild(qEl);
+
+          var optsWrap = document.createElement("div");
+          optsWrap.className = "cs-quiz-opts";
+          var expEl = document.createElement("div");
+          expEl.className = "cs-quiz-exp";
+          expEl.innerHTML = "<strong>解析：</strong>" + item.exp;
+
+          var buttons = [];
+          item.opts.forEach(function (optText, oi) {
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "cs-quiz-opt";
+            btn.textContent = String.fromCharCode(65 + oi) + ". " + optText;
+            btn.addEventListener("click", function () {
+              if (answered[idx] !== undefined) return;
+              var isRight = oi === item.ans;
+              answered[idx] = isRight;
+              buttons.forEach(function (b, bi) {
+                b.disabled = true;
+                if (bi === item.ans) b.classList.add("correct");
+                else if (bi === oi && !isRight) b.classList.add("wrong");
+              });
+              expEl.classList.add("show");
+              updateScore();
+            });
+            buttons.push(btn);
+            optsWrap.appendChild(btn);
+          });
+
+          card.appendChild(optsWrap);
+          card.appendChild(expEl);
+          quizList.appendChild(card);
+        });
+        updateScore();
+      }
+
+      resetBtn.addEventListener("click", renderQuiz);
+      renderQuiz();
+    };
+  </script>
+</body>
+</html>

@@ -451,7 +451,7 @@
                     </div>
                     <div>
                         <h1>全站學習架構互動心智圖</h1>
-                        <span>(Interactive Mindmap・6 大模組・45 節點)</span>
+                        <span>(Interactive Mindmap・6 大模組・58 節點)</span>
                     </div>
                 </div>
                 <div class="mm-controls">
@@ -481,7 +481,7 @@
                         <div></div>
                         <div class="mm-hub" id="mm-hub">
                             <div class="mm-hub-title">🌱 淨零碳規劃管理師</div>
-                            <div class="mm-hub-sub">全站學習系統 (6大模組・45節點)</div>
+                            <div class="mm-hub-sub">全站學習系統 (6大模組・58節點)</div>
                         </div>
                         <div></div>
                         <div class="mm-side right" id="mm-right"></div>
@@ -524,7 +524,7 @@
                 {
                     side: "left",
                     id: "guides",
-                    title: "官方指引與簡報",
+                    title: "官方指引與衝刺工具",
                     color: "#8b5cf6",
                     expanded: true,
                     items: [
@@ -535,7 +535,11 @@
                         { text: "中級一速記 (節能減碳)", href: "study_guide_notes.html?cat=mid1", c: "#c4b5fd" },
                         { text: "中級二速記 (碳管理)", href: "study_guide_notes.html?cat=mid2", c: "#c4b5fd" },
                         { text: "初級一速記 (基礎概論)", href: "study_guide_notes.html?cat=pri1", c: "#c4b5fd" },
-                        { text: "初級二速記 (盤查規範)", href: "study_guide_notes.html?cat=pri2", c: "#c4b5fd" }
+                        { text: "初級二速記 (盤查規範)", href: "study_guide_notes.html?cat=pri2", c: "#c4b5fd" },
+                        { text: "數字・門檻與 GWP 一頁通", href: "quick_numbers.html", c: "#ddd6fe" },
+                        { text: "專有名詞雙語互動閃卡", href: "glossary_flashcards.html", c: "#ddd6fe" },
+                        { text: "單位與熱值換算計算器", href: "unit_converter.html", c: "#ddd6fe" },
+                        { text: "考前 7/30 天讀書計畫表", href: "study_planner.html", c: "#ddd6fe" }
                     ]
                 },
                 {
@@ -546,7 +550,10 @@
                     expanded: true,
                     items: [
                         { text: "ISO 14064-1:2018 組織盤查", href: "iso_14064_1.html", c: "#f472b6" },
+                        { text: "ISO 14064-2:2019 減量專案", href: "iso_14064_2.html", c: "#f472b6" },
                         { text: "ISO 14067:2018 產品碳足跡", href: "iso_14067.html", c: "#f472b6" },
+                        { text: "ISO 14068-1:2023 碳中和", href: "iso_14068_1.html", c: "#f472b6" },
+                        { text: "ISO 50001:2018 能源管理", href: "iso_50001.html", c: "#f472b6" },
                         { text: "主導查證員養成指南", href: "iso_lead_verifier.html", c: "#f9a8d4" },
                         { text: "內部稽核 (內稽) 全攻略", href: "iso_internal_audit.html", c: "#f9a8d4" },
                         { text: "第三方查證 (外稽) 全攻略", href: "iso_external_audit.html", c: "#f9a8d4" }
@@ -555,20 +562,24 @@
                 {
                     side: "right",
                     id: "reports",
-                    title: "國內指引與報告書",
+                    title: "法規框架、指引與報告書",
                     color: "#10b981",
                     expanded: true,
                     items: [
-                        { text: "113年盤查指引 (製造業)", href: "guide_moenv_113_mfg.html", c: "#34d399" },
-                        { text: "2022盤查指引 (中小/服務)", href: "guide_epa_2022_sme.html", c: "#34d399" },
-                        { text: "溫室氣體盤查報告書實例", href: "report_ghg_sample.html", c: "#6ee7b7" },
-                        { text: "產品碳足跡報告書實例", href: "report_cfp_sample.html", c: "#6ee7b7" }
+                        { text: "範疇三 Scope 3 全解析", href: "scope3_guide.html", c: "#34d399" },
+                        { text: "台灣碳費與自主減量攻略", href: "taiwan_carbon_fee.html", c: "#34d399" },
+                        { text: "歐盟 CBAM 實務攻略", href: "eu_cbam_guide.html", c: "#34d399" },
+                        { text: "ESG 永續揭露框架一表通", href: "esg_frameworks.html", c: "#34d399" },
+                        { text: "113年盤查指引 (製造業)", href: "guide_moenv_113_mfg.html", c: "#6ee7b7" },
+                        { text: "2022盤查指引 (中小/服務)", href: "guide_epa_2022_sme.html", c: "#6ee7b7" },
+                        { text: "溫室氣體盤查報告書實例", href: "report_ghg_sample.html", c: "#a7f3d0" },
+                        { text: "產品碳足跡報告書實例", href: "report_cfp_sample.html", c: "#a7f3d0" }
                     ]
                 },
                 {
                     side: "right",
                     id: "cases",
-                    title: "實務案例 (6大案例)",
+                    title: "實務案例 (8大案例)",
                     color: "#f59e0b",
                     expanded: true,
                     items: [
@@ -576,6 +587,8 @@
                         { text: "生活2：四口之家碳帳本", href: "case_life_home.html", c: "#fbbf24" },
                         { text: "工業1：H型鋼廠 × CBAM", href: "case_ind_steel.html", c: "#fcd34d" },
                         { text: "工業2：PCB 電子廠綠電", href: "case_ind_pcb.html", c: "#fcd34d" },
+                        { text: "服務1：商辦大樓碳盤查", href: "case_service_office.html", c: "#fcd34d" },
+                        { text: "物流1：冷鏈倉儲碳強度", href: "case_logistics_coldchain.html", c: "#fcd34d" },
                         { text: "丙級1：第一站 (形狀分揀)", href: "case_mecha_s1.html", c: "#fde68a" },
                         { text: "丙級2：第二站 (加工裝配)", href: "case_mecha_s2.html", c: "#fde68a" }
                     ]

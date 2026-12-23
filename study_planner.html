@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>考前 7 天／30 天衝刺讀書計畫表 | 淨零碳規劃管理師</title>
+    <meta name="description" content="iPAS 淨零碳規劃管理師互動讀書計畫表，支援 7 天考前衝刺與 30 天完整備戰雙模式，含每日任務勾選、完成率進度條、考試倒數、localStorage 保存與直達站內學習頁面連結。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/study_planner.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/study_planner.html">
+    <meta property="og:title" content="考前 7 天／30 天衝刺讀書計畫表 | 淨零碳規劃管理師">
+    <meta property="og:description" content="可切換 7 天衝刺 / 30 天完整模式，每日任務勾選進度自動保存，直達站內講義、案例、公式與考古題系統。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "考前 7 天／30 天衝刺讀書計畫表 | 淨零碳規劃管理師",
+        "url": "https://echomanrido.github.io/ipas-net_zero/study_planner.html",
+        "description": "iPAS 淨零碳規劃管理師互動讀書計畫表，支援 7 天考前衝刺與 30 天完整備戰雙模式，含每日任務勾選、完成率進度條與直達站內學習頁面連結。",
+        "inLanguage": "zh-Hant",
+        "educationalLevel": "iPAS 淨零碳規劃管理師",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "iPAS 淨零碳規劃管理師考古題學習系統",
+            "url": "https://echomanrido.github.io/ipas-net_zero/"
+        }
+    }
+    </script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <script>
+        (function() {
+            const saved = localStorage.getItem("theme");
+            const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+            document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+        })();
+    </script>
+    <style>
+        .sp-main {
+            display: block;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem 3rem;
+            width: 100%;
+        }
+        .sp-hero {
+            background: linear-gradient(135deg, #064e3b 0%, #312e81 100%);
+            border: 1.5px solid rgba(52, 211, 153, 0.55);
+            border-radius: 20px;
+            padding: 1.75rem 2rem;
+            color: #f8fafc;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 14px 36px rgba(6, 78, 59, 0.25);
+        }
+        .sp-hero h2 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin: 0.45rem 0 0.45rem 0;
+        }
+        .sp-hero p {
+            margin: 0;
+            color: #e0e7ff;
+            font-size: 0.94rem;
+            line-height: 1.6;
+        }
+        .sp-mode-switch {
+            display: inline-flex;
+            gap: 0.4rem;
+            margin-top: 1.15rem;
+            background: rgba(15, 23, 42, 0.45);
+            padding: 0.35rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            flex-wrap: wrap;
+        }
+        .sp-mode-btn {
+            border: none;
+            background: transparent;
+            color: #cbd5e1;
+            padding: 0.6rem 1.15rem;
+            border-radius: 9px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .sp-mode-btn.active {
+            background: #10b981;
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+        }
+        .sp-dashboard {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.25rem 1.4rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .sp-dash-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .sp-prog-wrap {
+            flex: 1;
+            min-width: 240px;
+        }
+        .sp-prog-label {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 0.45rem;
+        }
+        .sp-prog-pct {
+            font-size: 1.35rem;
+            font-weight: 900;
+            color: var(--primary);
+        }
+        .sp-prog-bar {
+            width: 100%;
+            height: 12px;
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+        .sp-prog-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #059669, #3b82f6);
+            transition: width 0.35s ease;
+        }
+        .sp-dash-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding-top: 0.75rem;
+            border-top: 1px solid var(--border-color);
+        }
+        .sp-exam-date {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+        .sp-exam-date input[type="date"] {
+            padding: 0.45rem 0.65rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-size: 16px;
+        }
+        .sp-countdown-pill {
+            font-size: 0.84rem;
+            font-weight: 800;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            background: var(--accent-light);
+            color: var(--text-primary);
+            border: 1px solid var(--accent);
+        }
+        .sp-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            align-items: center;
+        }
+        .sp-filter-btn {
+            padding: 0.42rem 0.85rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-secondary);
+            font-size: 0.84rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .sp-filter-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #ffffff;
+        }
+        .sp-week-header {
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 1.5rem 0 0.75rem 0;
+            padding: 0.55rem 0.9rem;
+            background: var(--primary-light);
+            border-left: 4px solid var(--primary);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .sp-day-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            margin-bottom: 0.9rem;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+        }
+        .sp-day-card.all-done {
+            border-color: #10b981;
+        }
+        .sp-day-head {
+            padding: 0.9rem 1.15rem;
+            background: var(--bg-main);
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            cursor: pointer;
+            user-select: none;
+        }
+        .sp-day-title {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            flex-wrap: wrap;
+        }
+        .sp-day-badge {
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 0.22rem 0.65rem;
+            border-radius: 999px;
+            background: var(--primary);
+            color: #ffffff;
+        }
+        .sp-day-card.all-done .sp-day-badge {
+            background: #10b981;
+        }
+        .sp-day-focus {
+            font-size: 0.98rem;
+            font-weight: 800;
+            color: var(--text-primary);
+        }
+        .sp-day-meta {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            white-space: nowrap;
+        }
+        .sp-task-list {
+            display: flex;
+            flex-direction: column;
+        }
+        .sp-day-card.collapsed .sp-task-list {
+            display: none;
+        }
+        .sp-task-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.85rem;
+            padding: 0.85rem 1.15rem;
+            border-bottom: 1px solid var(--border-color);
+            transition: background 0.15s ease;
+        }
+        .sp-task-row:last-child {
+            border-bottom: none;
+        }
+        .sp-task-row.done {
+            background: rgba(16, 185, 129, 0.06);
+        }
+        .sp-task-label {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            flex: 1;
+            cursor: pointer;
+            min-height: 44px;
+            padding-top: 0.25rem;
+        }
+        .sp-task-label input[type="checkbox"] {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            margin-top: 0.1rem;
+            accent-color: #10b981;
+            cursor: pointer;
+        }
+        .sp-task-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        .sp-task-name {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.45;
+        }
+        .sp-task-row.done .sp-task-name {
+            text-decoration: line-through;
+            color: var(--text-muted);
+        }
+        .sp-task-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            align-items: center;
+        }
+        .sp-tag {
+            font-size: 0.73rem;
+            font-weight: 700;
+            padding: 0.12rem 0.5rem;
+            border-radius: 6px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+        .sp-dur {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+        .sp-go-link {
+            flex-shrink: 0;
+            text-decoration: none;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--primary);
+            border: 1.5px solid var(--primary);
+            background: transparent;
+            padding: 0.42rem 0.8rem;
+            border-radius: var(--radius-sm);
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+        .sp-go-link:hover {
+            background: var(--primary);
+            color: #ffffff;
+        }
+        .sp-footer {
+            text-align: center;
+            padding: 1.5rem 1rem 2rem;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 2rem;
+        }
+        .hidden { display: none !important; }
+        @media (max-width: 768px) {
+            .sp-main { padding: 1rem 0.85rem 2.5rem; }
+            .sp-hero { padding: 1.25rem 1.15rem; border-radius: 16px; }
+            .sp-hero h2 { font-size: 1.3rem; }
+            .sp-task-row {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.5rem;
+            }
+            .sp-go-link {
+                width: 100%;
+                text-align: center;
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .sp-mode-btn, .sp-filter-btn, .btn {
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">📅</div>
+                <div class="logo-text">
+                    <h1>考前衝刺讀書計畫表</h1>
+                    <p>7 天衝刺 · 30 天完整備戰</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回考古題系統</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" type="button" title="切換深淺色主題" aria-label="切換深淺色主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06-1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="sp-main">
+            <section class="sp-hero">
+                <span style="font-size:0.78rem; font-weight:700; padding:0.22rem 0.7rem; border-radius:999px; background:rgba(16,185,129,0.25); border:1px solid #34d399; color:#a7f3d0;">iPAS 淨零碳規劃管理師專屬排程</span>
+                <h2>考前 7 天／30 天衝刺讀書計畫表</h2>
+                <p>
+                    依考試權重編排每日學習順序，每項任務皆附<strong>直達站內真實教材頁面</strong>的連結。勾選進度自動保存在瀏覽器本機，隨時回來接續複習！
+                </p>
+                <div class="sp-mode-switch" role="tablist" aria-label="讀書計畫模式切換">
+                    <button type="button" class="sp-mode-btn active" id="mode-7">⚡ 7 天考前衝刺</button>
+                    <button type="button" class="sp-mode-btn" id="mode-30">📅 30 天完整備戰</button>
+                </div>
+            </section>
+
+            <section class="sp-dashboard" aria-label="進度總覽">
+                <div class="sp-dash-top">
+                    <div class="sp-prog-wrap">
+                        <div class="sp-prog-label">
+                            <span id="sp-prog-title">⚡ 7 天衝刺完成進度（0 / 0 項）</span>
+                            <span class="sp-prog-pct" id="sp-prog-pct">0%</span>
+                        </div>
+                        <div class="sp-prog-bar">
+                            <div class="sp-prog-fill" id="sp-prog-fill"></div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="sp-reset-btn">🔄 重置目前模式進度</button>
+                </div>
+                <div class="sp-dash-controls">
+                    <div class="sp-exam-date">
+                        <label for="sp-date-input">🎯 設定考試日期：</label>
+                        <input type="date" id="sp-date-input">
+                        <span class="sp-countdown-pill hidden" id="sp-countdown"></span>
+                    </div>
+                    <div class="sp-filters" role="group" aria-label="任務狀態篩選">
+                        <button type="button" class="sp-filter-btn active" data-filter="all">全部</button>
+                        <button type="button" class="sp-filter-btn" data-filter="todo">未完成</button>
+                        <button type="button" class="sp-filter-btn" data-filter="done">已完成</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sp-plan-container" aria-label="每日任務清單"></section>
+        </main>
+
+        <footer class="sp-footer">
+            <div>iPAS 淨零碳規劃管理師學習系統 ｜ 讀書計畫勾選紀錄與考試日期自動儲存於本機瀏覽器</div>
+            <div id="last-updated" style="margin-top: 0.35rem;">🕒 最後更新：2026-12-23 23:50（台灣時間）</div>
+        </footer>
+    </div>
+
+    <script>
+        (function() {
+            const getPreferredTheme = () => {
+                const saved = localStorage.getItem("theme");
+                if (saved) return saved;
+                return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            };
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (theme === "dark") {
+                    sun.classList.remove("hidden");
+                    moon.classList.add("hidden");
+                } else {
+                    sun.classList.add("hidden");
+                    moon.classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const cur = document.documentElement.getAttribute("data-theme");
+                setTheme(cur === "dark" ? "light" : "dark");
+            });
+
+            const KEY_MODE = "ipas_planner_mode_v1";
+            const KEY_DONE = "ipas_planner_done_v1";
+            const KEY_DATE = "ipas_planner_exam_date_v1";
+
+            const PLAN_7 = [
+                {
+                    week: "第 1–7 天：考前極速衝刺（每日約 2–3 小時）",
+                    day: "Day 1", focus: "建立全景架構與必背數字",
+                    tasks: [
+                        { id: "d7_1_1", text: "瀏覽全站知識心智圖，掌握考科 1 與考科 2 模組分布", tag: "架構", dur: "20 min", href: "site_mindmap.html", linkText: "開啟心智圖" },
+                        { id: "d7_1_2", text: "精讀易混淆數字與門檻（2.5 萬噸、碳費費率、10%/5% 扣抵、AR5 GWP）", tag: "法規", dur: "40 min", href: "quick_numbers.html", linkText: "數字一頁通" },
+                        { id: "d7_1_3", text: "快速翻閱考前高頻重點筆記，標記不熟悉章節", tag: "重點", dur: "45 min", href: "study_guide_notes.html", linkText: "考前筆記" },
+                        { id: "d7_1_4", text: "刷 30 題基礎法規與淨零趨勢考古題熱身", tag: "刷題", dur: "30 min", href: "index.html", linkText: "前往刷題" }
+                    ]
+                },
+                {
+                    week: "",
+                    day: "Day 2", focus: "ISO 14064-1 組織碳盤查全攻略",
+                    tasks: [
+                        { id: "d7_2_1", text: "熟記類別 1~6 定義、邊界設定（營運/股權控制）與五大原則", tag: "盤查", dur: "45 min", href: "iso_14064_1.html", linkText: "14064-1 詳解" },
+                        { id: "d7_2_2", text: "瀏覽完整盤查報告書範例，建立實務表格與清冊印象", tag: "實務", dur: "35 min", href: "report_ghg_sample.html", linkText: "盤查報告範例" },
+                        { id: "d7_2_3", text: "用閃卡背熟盤查與能源管理英文縮寫（GWP/EF/AD/EnB/EnPI/SEU）", tag: "名詞", dur: "25 min", href: "glossary_flashcards.html", linkText: "互動閃卡" },
+                        { id: "d7_2_4", text: "刷 40 題組織盤查相關歷屆考古題並檢討錯題", tag: "刷題", dur: "40 min", href: "index.html", linkText: "前往刷題" }
+                    ]
+                },
+                {
+                    week: "",
+                    day: "Day 3", focus: "ISO 14067 產品碳足跡與 LCA 生命週期",
+                    tasks: [
+                        { id: "d7_3_1", text: "掌握 LCA 四大階段、PCR 規則、截斷原則（1%/5%）與數據分配", tag: "碳足跡", dur: "45 min", href: "iso_14067.html", linkText: "14067 詳解" },
+                        { id: "d7_3_2", text: "閱讀產品碳足跡報告書範例，區分搖籃到大門 vs 搖籃到墳墓", tag: "實務", dur: "30 min", href: "report_cfp_sample.html", linkText: "CFP 報告範例" },
+                        { id: "d7_3_3", text: "翻卡練習 PCR/CFP/LCA/LCI/LCIA/EPD 與國際倡議縮寫", tag: "名詞", dur: "25 min", href: "glossary_flashcards.html", linkText: "互動閃卡" },
+                        { id: "d7_3_4", text: "練習 35 題產品碳足跡與供應鏈減碳題型", tag: "刷題", dur: "35 min", href: "index.html", linkText: "前往刷題" }
+                    ]
+                },
+                {
+                    week: "",
+                    day: "Day 4", focus: "計算公式、碳費試算與單位換算",
+                    tasks: [
+                        { id: "d7_4_1", text: "精讀 8 大計算模型並親自動手操作台灣碳費互動試算器", tag: "計算", dur: "50 min", href: "formula_notes.html", linkText: "公式速記頁" },
+                        { id: "d7_4_2", text: "熟悉 kWh/MJ/kcal/GJ 換算、GWP AR5/AR6 與 Nm³ 標準狀態考點", tag: "換算", dur: "35 min", href: "unit_converter.html", linkText: "單位換算器" },
+                        { id: "d7_4_3", text: "複習台灣歷年電力排放係數（108–113 年）與 ÷1,000 陷阱", tag: "數字", dur: "20 min", href: "quick_numbers.html", linkText: "電力係數表" },
+                        { id: "d7_4_4", text: "專攻歷屆計算題與題組練習，確保每一題公式都寫得出", tag: "刷題", dur: "40 min", href: "index.html", linkText: "前往刷題" }
+                    ]
+                },
+                {
+                    week: "",
+                    day: "Day 5", focus: "產業案例應用與內外部查驗實務",
+                    tasks: [
+                        { id: "d7_5_1", text: "研讀工業案例（PCB 與鋼鐵業），理解範疇三與製程排放痛點", tag: "案例", dur: "35 min", href: "case_ind_steel.html", linkText: "鋼鐵業案例" },
+                        { id: "d7_5_2", text: "研讀 PCB 電子業案例，掌握高耗電製程與綠電採購策略", tag: "案例", dur: "30 min", href: "case_ind_pcb.html", linkText: "PCB 案例" },
+                        { id: "d7_5_3", text: "整理內部稽核與外部第三方查驗差異（合理保證 vs 有限保證、5% 實質性）", tag: "查驗", dur: "40 min", href: "iso_external_audit.html", linkText: "外部查驗重點" },
+                        { id: "d7_5_4", text: "刷題檢視查驗與實務應用情境題", tag: "刷題", dur: "35 min", href: "index.html", linkText: "前往刷題" }
+                    ]
+                },
+                {
+                    week: "",
+                    day: "Day 6", focus: "全真模擬考與錯題集中爆破",
+                    tasks: [
+                        { id: "d7_6_1", text: "進行考科 1（淨零碳規劃管理基礎概論）全真限時模擬測驗", tag: "模考", dur: "50 min", href: "index.html", linkText: "開始模考" },
+                        { id: "d7_6_2", text: "進行考科 2（淨零碳盤查規範與程序概要）全真限時模擬測驗", tag: "模考", dur: "50 min", href: "index.html", linkText: "開始模考" },
+                        { id: "d7_6_3", text: "回查官方學習指引對應章節，把兩科所有錯題觀念徹底釐清", tag: "檢討", dur: "45 min", href: "full_guide_reader.html", linkText: "查閱指引" },
+                        { id: "d7_6_4", text: "檢視「只看未熟記」閃卡清單，清空剩餘弱點縮寫", tag: "名詞", dur: "25 min", href: "glossary_flashcards.html", linkText: "複習未熟記" }
+                    ]
+                },
+                {
+                    week: "",
+                    day: "Day 7", focus: "考前最終定錨與輕鬆保持手感",
+                    tasks: [
+                        { id: "d7_7_1", text: "最後一次掃描「數字雙胞胎速對表」與 GWP 比較表", tag: "衝刺", dur: "25 min", href: "quick_numbers.html", linkText: "數字一頁通" },
+                        { id: "d7_7_2", text: "快速複習 8 大公式與電力/碳費計算口訣（不硬背新冷門題）", tag: "衝刺", dur: "20 min", href: "formula_notes.html", linkText: "公式速記" },
+                        { id: "d7_7_3", text: "瀏覽「全站知識總覽」與考前筆記做最後整合記憶", tag: "總覽", dur: "25 min", href: "study_guide_notes.html", linkText: "考前筆記" },
+                        { id: "d7_7_4", text: "重刷個人錯題本 20 題維持答題節奏，提早休息迎接考試！", tag: "手感", dur: "20 min", href: "index.html", linkText: "錯題複習" }
+                    ]
+                }
+            ];
+
+            const PLAN_30 = [
+                // Week 1
+                { week: "第 1 週（Day 1–7）：基礎觀念、法規與淨零全景", day: "Day 1", focus: "認識考試架構與學習地圖", tasks: [
+                    { id: "d30_1_1", text: "瀏覽網站知識心智圖，了解初級/中級兩科命題範圍", tag: "架構", dur: "25 min", href: "site_mindmap.html", linkText: "知識心智圖" },
+                    { id: "d30_1_2", text: "試做 20 題考古題進行起跑測驗，了解目前程度", tag: "診斷", dur: "20 min", href: "index.html", linkText: "起跑測驗" }
+                ]},
+                { week: "", day: "Day 2", focus: "氣候變遷國際公約與趨勢", tasks: [
+                    { id: "d30_2_1", text: "閱讀官方學習指引：氣候變遷科學與國際公約（UNFCCC/巴黎協定/COP）", tag: "指引", dur: "45 min", href: "full_guide_reader.html", linkText: "指引閱讀器" },
+                    { id: "d30_2_2", text: "練習氣候變遷與國際倡議相關閃卡 10 張", tag: "名詞", dur: "15 min", href: "glossary_flashcards.html", linkText: "互動閃卡" }
+                ]},
+                { week: "", day: "Day 3", focus: "台灣《氣候變遷因應法》核心架構", tasks: [
+                    { id: "d30_3_1", text: "熟讀考前筆記中的國內法規、2050 淨零與十二項關鍵戰略", tag: "法規", dur: "45 min", href: "study_guide_notes.html", linkText: "考前筆記" },
+                    { id: "d30_3_2", text: "記憶法規門檻與 2030/2050 目標年份卡片", tag: "數字", dur: "20 min", href: "quick_numbers.html", linkText: "數字一頁通" }
+                ]},
+                { week: "", day: "Day 4", focus: "碳定價、碳費與歐盟 CBAM", tasks: [
+                    { id: "d30_4_1", text: "閱讀淨零課程簡報：碳定價機制（ETS/碳稅/碳費）與 CBAM", tag: "簡報", dur: "40 min", href: "netzero_courses_slides.html", linkText: "課程簡報" },
+                    { id: "d30_4_2", text: "複習碳費費率、扣抵上限（10%/5%）與 CBAM 實施時程", tag: "法規", dur: "20 min", href: "quick_numbers.html", linkText: "數字一頁通" }
+                ]},
+                { week: "", day: "Day 5", focus: "永續揭露架構（TCFD/TNFD/GRI/IFRS）", tasks: [
+                    { id: "d30_5_1", text: "透過閃卡掌握 SBTi/RE100/TCFD/TNFD/GRI/SASB/IFRS S1/S2", tag: "名詞", dur: "30 min", href: "glossary_flashcards.html", linkText: "互動閃卡" },
+                    { id: "d30_5_2", text: "研讀考前筆記之永續金融與企業揭露章節", tag: "重點", dur: "30 min", href: "study_guide_notes.html", linkText: "考前筆記" }
+                ]},
+                { week: "", day: "Day 6", focus: "能源轉型、綠電憑證與節能", tasks: [
+                    { id: "d30_6_1", text: "研讀指引：能源管理系統（ISO 50001）、ESCO、CPPA 與 T-REC", tag: "能源", dur: "40 min", href: "full_guide_reader.html", linkText: "指引閱讀器" },
+                    { id: "d30_6_2", text: "複習 800 kW 與 5,000 kW 用電大戶條款差異", tag: "法規", dur: "15 min", href: "quick_numbers.html", linkText: "數字一頁通" }
+                ]},
+                { week: "", day: "Day 7", focus: "第 1 週小測驗與複盤", tasks: [
+                    { id: "d30_7_1", text: "完成 40 題考科 1（基礎概論）單元練習並檢討錯題", tag: "刷題", dur: "40 min", href: "index.html", linkText: "前往刷題" },
+                    { id: "d30_7_2", text: "整理本週不熟名詞，標記於閃卡清單", tag: "複習", dur: "20 min", href: "glossary_flashcards.html", linkText: "互動閃卡" }
+                ]},
+
+                // Week 2
+                { week: "第 2 週（Day 8–14）：碳盤查標準與量化計算實戰", day: "Day 8", focus: "ISO 14064-1 邊界與五大原則", tasks: [
+                    { id: "d30_8_1", text: "精讀 ISO 14064-1 專頁前半部（組織邊界、報告邊界、五大原則）", tag: "盤查", dur: "45 min", href: "iso_14064_1.html", linkText: "14064-1 專頁" },
+                    { id: "d30_8_2", text: "練習 20 題組織盤查邊界與原則相關題目", tag: "刷題", dur: "20 min", href: "index.html", linkText: "前往刷題" }
+                ]},
+                { week: "", day: "Day 9", focus: "六大排放類別與重大性評估", tasks: [
+                    { id: "d30_9_1", text: "精讀 ISO 14064-1 專頁後半部（類別 1~6 與間接排放重大性準則）", tag: "盤查", dur: "45 min", href: "iso_14064_1.html", linkText: "14064-1 專頁" },
+                    { id: "d30_9_2", text: "對照學習類別 1~6 範例：閱讀中小企業盤查指引", tag: "指引", dur: "30 min", href: "guide_epa_2022_sme.html", linkText: "中小企業指引" }
+                ]},
+                { week: "", day: "Day 10", focus: "排放量化公式與 GWP 換算", tasks: [
+                    { id: "d30_10_1", text: "學習基本量化公式（AD × EF × GWP）與小數點後 3 位規定", tag: "計算", dur: "35 min", href: "formula_notes.html", linkText: "公式速記頁" },
+                    { id: "d30_10_2", text: "使用 GWP 換算器比較 CH₄、N₂O、R-410A、SF₆ 在 AR5/AR6 差異", tag: "工具", dur: "25 min", href: "unit_converter.html", linkText: "單位換算器" }
+                ]},
+                { week: "", day: "Day 11", focus: "能量熱值單位與 Nm³ 標準狀態", tasks: [
+                    { id: "d30_11_1", text: "熟練 kWh ↔ MJ ↔ kcal ↔ GJ ↔ toe 換算與 Nm³ 概念", tag: "換算", dur: "35 min", href: "unit_converter.html", linkText: "單位換算器" },
+                    { id: "d30_11_2", text: "記憶台灣歷年電力排放係數（108–113 年）", tag: "數字", dur: "20 min", href: "quick_numbers.html", linkText: "電力係數表" }
+                ]},
+                { week: "", day: "Day 12", focus: "碳費徵收、優惠費率與額度扣抵計算", tasks: [
+                    { id: "d30_12_1", text: "操作台灣碳費互動試算器，練習一般/高碳洩漏與 10%/5% 扣抵情境", tag: "計算", dur: "40 min", href: "formula_notes.html", linkText: "碳費試算器" },
+                    { id: "d30_12_2", text: "做 20 題碳費與盤查量化計算考古題", tag: "刷題", dur: "25 min", href: "index.html", linkText: "前往刷題" }
+                ]},
+                { week: "", day: "Day 13", focus: "製造業實務盤查指引與清冊閱讀", tasks: [
+                    { id: "d30_13_1", text: "閱讀環境部 113 年製造業溫室氣體盤查指引重點", tag: "指引", dur: "45 min", href: "guide_moenv_113_mfg.html", linkText: "製造業指引" },
+                    { id: "d30_13_2", text: "瀏覽完整組織盤查報告書範本，理解數據佐證架構", tag: "範本", dur: "30 min", href: "report_ghg_sample.html", linkText: "盤查報告範例" }
+                ]},
+                { week: "", day: "Day 14", focus: "第 2 週盤查與計算總檢核", tasks: [
+                    { id: "d30_14_1", text: "完成 45 題考科 2 盤查規範練習並檢討計算錯誤", tag: "刷題", dur: "45 min", href: "index.html", linkText: "前往刷題" },
+                    { id: "d30_14_2", text: "檢查所有 GWP 與單位換算口訣是否已熟記", tag: "複習", dur: "20 min", href: "quick_numbers.html", linkText: "數字一頁通" }
+                ]},
+
+                // Week 3
+                { week: "第 3 週（Day 15–21）：產品碳足跡、案例與查驗實務", day: "Day 15", focus: "ISO 14067 與 LCA 四大階段", tasks: [
+                    { id: "d30_15_1", text: "精讀 ISO 14067 專頁，掌握功能單位、系統邊界與生命週期階段", tag: "碳足跡", dur: "45 min", href: "iso_14067.html", linkText: "14067 專頁" },
+                    { id: "d30_15_2", text: "翻卡複習 PCR、CFP、LCA、LCI、LCIA、EPD 定義", tag: "名詞", dur: "15 min", href: "glossary_flashcards.html", linkText: "互動閃卡" }
+                ]},
+                { week: "", day: "Day 16", focus: "數據分配、截斷原則與碳足跡報告", tasks: [
+                    { id: "d30_16_1", text: "閱讀產品碳足跡報告書範例，理解數據來源與不確定性說明", tag: "範本", dur: "40 min", href: "report_cfp_sample.html", linkText: "CFP 報告範例" },
+                    { id: "d30_16_2", text: "刷 25 題產品碳足跡與 PCR 相關題型", tag: "刷題", dur: "25 min", href: "index.html", linkText: "前往刷題" }
+                ]},
+                { week: "", day: "Day 17", focus: "生活端案例演練（家庭／咖啡廳）", tasks: [
+                    { id: "d30_17_1", text: "閱讀咖啡廳碳盤查案例，練習服務業排放源盤點邏輯", tag: "案例", dur: "30 min", href: "case_life_cafe.html", linkText: "咖啡廳案例" },
+                    { id: "d30_17_2", text: "閱讀家庭日常碳排案例，鞏固電力與交通活動數據計算", tag: "案例", dur: "25 min", href: "case_life_home.html", linkText: "家庭案例" }
+                ]},
+                { week: "", day: "Day 18", focus: "工業端案例演練（PCB／鋼鐵）", tasks: [
+                    { id: "d30_18_1", text: "研讀鋼鐵業低碳轉型案例（高爐 vs 電爐、CCUS 與 CBAM 衝擊）", tag: "案例", dur: "35 min", href: "case_ind_steel.html", linkText: "鋼鐵業案例" },
+                    { id: "d30_18_2", text: "研讀 PCB 產業案例（用電熱點、製程排放與綠電採購）", tag: "案例", dur: "35 min", href: "case_ind_pcb.html", linkText: "PCB 案例" }
+                ]},
+                { week: "", day: "Day 19", focus: "內部稽核與數據品質管理", tasks: [
+                    { id: "d30_19_1", text: "閱讀內部查驗（稽核）指引專頁，掌握常見不符合事項類型", tag: "查驗", dur: "40 min", href: "iso_internal_audit.html", linkText: "內部稽核專頁" },
+                    { id: "d30_19_2", text: "整理盤查清冊文件留存年限與數據佐證優先順序", tag: "重點", dur: "20 min", href: "study_guide_notes.html", linkText: "考前筆記" }
+                ]},
+                { week: "", day: "Day 20", focus: "外部第三方查驗與合理保證", tasks: [
+                    { id: "d30_20_1", text: "閱讀外部查驗專頁，區分確證 vs 查證、合理保證 vs 有限保證", tag: "查驗", dur: "40 min", href: "iso_external_audit.html", linkText: "外部查驗專頁" },
+                    { id: "d30_20_2", text: "刷 30 題查驗規範與保證等級相關考題", tag: "刷題", dur: "30 min", href: "index.html", linkText: "前往刷題" }
+                ]},
+                { week: "", day: "Day 21", focus: "第 3 週減碳技術與總複習", tasks: [
+                    { id: "d30_21_1", text: "翻卡掌握 CCUS、BECCS、DAC、NbS、MACC、ISO 14068-1", tag: "技術", dur: "25 min", href: "glossary_flashcards.html", linkText: "互動閃卡" },
+                    { id: "d30_21_2", text: "檢視目前兩科刷題正確率，列出弱點單元清單", tag: "檢討", dur: "30 min", href: "index.html", linkText: "檢視進度" }
+                ]},
+
+                // Week 4
+                { week: "第 4 週（Day 22–30）：全真模擬考與錯題爆破衝刺", day: "Day 22", focus: "考科 1 全真模擬考（第 1 回）", tasks: [
+                    { id: "d30_22_1", text: "限時完成考科 1 完整模擬測驗", tag: "模考", dur: "60 min", href: "index.html", linkText: "開始模考" },
+                    { id: "d30_22_2", text: "逐題檢討錯題並回查對應官方指引段落", tag: "檢討", dur: "35 min", href: "full_guide_reader.html", linkText: "指引閱讀器" }
+                ]},
+                { week: "", day: "Day 23", focus: "考科 2 全真模擬考（第 1 回）", tasks: [
+                    { id: "d30_23_1", text: "限時完成考科 2 完整模擬測驗", tag: "模考", dur: "60 min", href: "index.html", linkText: "開始模考" },
+                    { id: "d30_23_2", text: "重點複習錯誤的計算題與 ISO 條文觀念", tag: "檢討", dur: "35 min", href: "formula_notes.html", linkText: "公式速記頁" }
+                ]},
+                { week: "", day: "Day 24", focus: "弱點主題深度補強（計算／法規）", tasks: [
+                    { id: "d30_24_1", text: "重做易錯單位換算與 GWP 計算練習", tag: "補強", dur: "30 min", href: "unit_converter.html", linkText: "單位換算器" },
+                    { id: "d30_24_2", text: "複習「易混淆數字雙胞胎」對照表", tag: "補強", dur: "25 min", href: "quick_numbers.html", linkText: "數字一頁通" }
+                ]},
+                { week: "", day: "Day 25", focus: "弱點主題深度補強（名詞／標準）", tasks: [
+                    { id: "d30_25_1", text: "開啟閃卡「只看未熟記」，集中消除剩餘陌生縮寫", tag: "名詞", dur: "30 min", href: "glossary_flashcards.html", linkText: "互動閃卡" },
+                    { id: "d30_25_2", text: "快速複習 ISO 14064-1 與 14067 比較重點", tag: "標準", dur: "30 min", href: "iso_14064_1.html", linkText: "14064-1 專頁" }
+                ]},
+                { week: "", day: "Day 26", focus: "全真模擬考（第 2 回 — 考科 1+2）", tasks: [
+                    { id: "d30_26_1", text: "模擬正式考場節奏完成兩科混合練習", tag: "模考", dur: "80 min", href: "index.html", linkText: "開始模考" },
+                    { id: "d30_26_2", text: "將第二次仍答錯的頑固題目加入重點複習清單", tag: "檢討", dur: "30 min", href: "study_guide_notes.html", linkText: "考前筆記" }
+                ]},
+                { week: "", day: "Day 27", focus: "錯題本大掃除", tasks: [
+                    { id: "d30_27_1", text: "清空系統中所有累積錯題，每題務必理解為何正解對、錯項錯", tag: "錯題", dur: "60 min", href: "index.html", linkText: "錯題複習" }
+                ]},
+                { week: "", day: "Day 28", focus: "實務案例與情境題快篩", tasks: [
+                    { id: "d30_28_1", text: "快速瀏覽課程簡報中的關鍵圖表與產業案例結論", tag: "實務", dur: "40 min", href: "netzero_courses_slides.html", linkText: "課程簡報" },
+                    { id: "d30_28_2", text: "對照心智圖檢查是否有任何遺漏章節", tag: "總覽", dur: "20 min", href: "site_mindmap.html", linkText: "知識心智圖" }
+                ]},
+                { week: "", day: "Day 29", focus: "考前一日重點速掃", tasks: [
+                    { id: "d30_29_1", text: "精讀數字一頁通（門檻、年份、GWP、電力係數）", tag: "衝刺", dur: "30 min", href: "quick_numbers.html", linkText: "數字一頁通" },
+                    { id: "d30_29_2", text: "精讀公式速記頁（8 大模型與碳費計算路徑）", tag: "衝刺", dur: "25 min", href: "formula_notes.html", linkText: "公式速記頁" }
+                ]},
+                { week: "", day: "Day 30", focus: "調整作息、自信應考 🎉", tasks: [
+                    { id: "d30_30_1", text: "輕鬆刷 20 題熟悉感高的考古題建立信心", tag: "手感", dur: "20 min", href: "index.html", linkText: "維持手感" },
+                    { id: "d30_30_2", text: "確認准考證、計算機規定與考場交通，提早休息金榜題名！", tag: "準備", dur: "15 min", href: "study_guide_notes.html", linkText: "最後瀏覽" }
+                ]}
+            ];
+
+            let currentMode = localStorage.getItem(KEY_MODE) === "30" ? "30" : "7";
+            let currentFilter = "all";
+            let doneSet = new Set();
+            try {
+                const raw = localStorage.getItem(KEY_DONE);
+                if (raw) {
+                    const arr = JSON.parse(raw);
+                    if (Array.isArray(arr)) doneSet = new Set(arr);
+                }
+            } catch (e) {}
+
+            const saveDone = () => {
+                try { localStorage.setItem(KEY_DONE, JSON.stringify(Array.from(doneSet))); } catch (e) {}
+            };
+
+            const mode7Btn = document.getElementById("mode-7");
+            const mode30Btn = document.getElementById("mode-30");
+            const progTitle = document.getElementById("sp-prog-title");
+            const progPct = document.getElementById("sp-prog-pct");
+            const progFill = document.getElementById("sp-prog-fill");
+            const planContainer = document.getElementById("sp-plan-container");
+            const resetBtn = document.getElementById("sp-reset-btn");
+            const dateInput = document.getElementById("sp-date-input");
+            const countdownEl = document.getElementById("sp-countdown");
+            const filterBtns = Array.from(document.querySelectorAll(".sp-filter-btn"));
+
+            function getActivePlan() {
+                return currentMode === "30" ? PLAN_30 : PLAN_7;
+            }
+
+            function updateCountdown() {
+                const val = dateInput.value;
+                if (!val) {
+                    countdownEl.classList.add("hidden");
+                    return;
+                }
+                const today = new Date();
+                today.setHours(0, 0, 0, 0);
+                const target = new Date(val + "T00:00:00");
+                const diffDays = Math.ceil((target - today) / (1000 * 60 * 60 * 24));
+                countdownEl.classList.remove("hidden");
+                if (diffDays > 0) countdownEl.textContent = `⏳ 距離考試還有 ${diffDays} 天`;
+                else if (diffDays === 0) countdownEl.textContent = "🔥 就是今天，加油！";
+                else countdownEl.textContent = `已過考試日 ${Math.abs(diffDays)} 天`;
+            }
+
+            const savedDate = localStorage.getItem(KEY_DATE);
+            if (savedDate) {
+                dateInput.value = savedDate;
+                updateCountdown();
+            }
+            dateInput.addEventListener("change", () => {
+                localStorage.setItem(KEY_DATE, dateInput.value);
+                updateCountdown();
+            });
+
+            function updateProgress() {
+                const plan = getActivePlan();
+                let total = 0;
+                let done = 0;
+                plan.forEach(d => d.tasks.forEach(t => {
+                    total++;
+                    if (doneSet.has(t.id)) done++;
+                }));
+                const pct = total ? Math.round((done / total) * 100) : 0;
+                const label = currentMode === "30" ? "📅 30 天完整備戰" : "⚡ 7 天考前衝刺";
+                progTitle.textContent = `${label}進度（${done} / ${total} 項）`;
+                progPct.textContent = `${pct}%`;
+                progFill.style.width = `${pct}%`;
+            }
+
+            function render() {
+                mode7Btn.classList.toggle("active", currentMode === "7");
+                mode30Btn.classList.toggle("active", currentMode === "30");
+                const plan = getActivePlan();
+                updateProgress();
+
+                const htmlParts = [];
+                plan.forEach(dayObj => {
+                    if (dayObj.week) {
+                        htmlParts.push(`<div class="sp-week-header"><span>${dayObj.week}</span></div>`);
+                    }
+                    const visibleTasks = dayObj.tasks.filter(t => {
+                        const isDone = doneSet.has(t.id);
+                        if (currentFilter === "todo" && isDone) return false;
+                        if (currentFilter === "done" && !isDone) return false;
+                        return true;
+                    });
+                    if (visibleTasks.length === 0) return;
+
+                    const dayDoneCount = dayObj.tasks.filter(t => doneSet.has(t.id)).length;
+                    const dayAllDone = dayDoneCount === dayObj.tasks.length;
+
+                    const tasksHtml = visibleTasks.map(t => {
+                        const checked = doneSet.has(t.id);
+                        return `
+                            <div class="sp-task-row ${checked ? "done" : ""}" data-row-id="${t.id}">
+                                <label class="sp-task-label">
+                                    <input type="checkbox" data-task-id="${t.id}" ${checked ? "checked" : ""}>
+                                    <span class="sp-task-text">
+                                        <span class="sp-task-name">${t.text}</span>
+                                        <span class="sp-task-tags">
+                                            <span class="sp-tag">${t.tag}</span>
+                                            <span class="sp-dur">⏱️ 約 ${t.dur}</span>
+                                        </span>
+                                    </span>
+                                </label>
+                                <a href="${t.href}" class="sp-go-link">${t.linkText} →</a>
+                            </div>
+                        `;
+                    }).join("");
+
+                    htmlParts.push(`
+                        <article class="sp-day-card ${dayAllDone ? "all-done" : ""}" data-day="${dayObj.day}">
+                            <div class="sp-day-head" role="button" tabindex="0" aria-label="展開或收合 ${dayObj.day}">
+                                <div class="sp-day-title">
+                                    <span class="sp-day-badge">${dayObj.day}</span>
+                                    <span class="sp-day-focus">${dayObj.focus}</span>
+                                </div>
+                                <span class="sp-day-meta">${dayAllDone ? "✅ " : ""}${dayDoneCount} / ${dayObj.tasks.length}</span>
+                            </div>
+                            <div class="sp-task-list">${tasksHtml}</div>
+                        </article>
+                    `);
+                });
+
+                if (htmlParts.length === 0 || htmlParts.every(h => h.startsWith('<div class="sp-week-header">'))) {
+                    planContainer.innerHTML = `<div style="text-align:center; padding:2.5rem 1rem; background:var(--bg-card); border:1px dashed var(--border-color); border-radius:var(--radius-md); color:var(--text-secondary);">目前篩選狀態下沒有可顯示的任務項目！</div>`;
+                    return;
+                }
+
+                planContainer.innerHTML = htmlParts.join("");
+
+                planContainer.querySelectorAll("input[data-task-id]").forEach(chk => {
+                    chk.addEventListener("change", () => {
+                        const id = chk.dataset.taskId;
+                        if (chk.checked) doneSet.add(id);
+                        else doneSet.delete(id);
+                        saveDone();
+                        render();
+                    });
+                });
+
+                planContainer.querySelectorAll(".sp-day-head").forEach(head => {
+                    head.addEventListener("click", () => {
+                        const card = head.closest(".sp-day-card");
+                        if (card) card.classList.toggle("collapsed");
+                    });
+                });
+            }
+
+            mode7Btn.addEventListener("click", () => {
+                currentMode = "7";
+                localStorage.setItem(KEY_MODE, "7");
+                render();
+            });
+            mode30Btn.addEventListener("click", () => {
+                currentMode = "30";
+                localStorage.setItem(KEY_MODE, "30");
+                render();
+            });
+            filterBtns.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    filterBtns.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    currentFilter = btn.dataset.filter;
+                    render();
+                });
+            });
+            resetBtn.addEventListener("click", () => {
+                const label = currentMode === "30" ? "30 天完整備戰" : "7 天考前衝刺";
+                if (!confirm(`確定要重置「${label}」的所有勾選進度嗎？`)) return;
+                getActivePlan().forEach(d => d.tasks.forEach(t => doneSet.delete(t.id)));
+                saveDone();
+                render();
+            });
+
+            const lastUpdEl = document.getElementById("last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            render();
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISO 14064-2:2019 減量專案與自願減量碳權專頁｜原則、算例與方法學</title>
+    <meta name="description" content="iPAS 淨零碳規劃管理師必讀：ISO 14064-2:2019 減量專案與台灣環境部溫室氣體自願減量碳權完整解析，含外加性/保守性/永久性/防止碳洩漏核心原則、基準線與專案排放量公式與互動試算、自願減量申請流程 SVG 及 5 題隨堂測驗。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/iso_14064_2.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/iso_14064_2.html">
+    <meta property="og:title" content="ISO 14064-2:2019 減量專案與自願減量碳權專頁｜原則、算例與方法學">
+    <meta property="og:description" content="ISO 14064-2:2019 核心原則、ER=BE-PE-LE 減量額度公式與互動試算、環境部自願減量專案方法學及 5 題隨堂測驗。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ISO 14064-2:2019 減量專案與自願減量碳權專頁","url":"https://echomanrido.github.io/ipas-net_zero/iso_14064_2.html","description":"ISO 14064-2:2019 減量專案與環境部自願減量專案完整解析，含四大核心原則、基準線情境與專案排放量計算公式/互動算例、台灣方法學及 5 題隨堂測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <style>
+        .page-main {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 1.25rem 1rem 2.5rem;
+            box-sizing: border-box;
+        }
+        .iso-hero {
+            background: linear-gradient(135deg, #134e4a 0%, #0f172a 100%);
+            border: 1.5px solid rgba(45, 212, 191, 0.55);
+            border-radius: 18px;
+            padding: 1.65rem 1.5rem;
+            color: #f8fafc;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 12px 32px rgba(19, 78, 74, 0.3);
+        }
+        .iso-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
+        .iso-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(20, 184, 166, 0.25);
+            border: 1px solid #2dd4bf;
+            color: #ccfbf1;
+        }
+        .iso-badge.amber { background: rgba(245, 158, 11, 0.22); border-color: #fbbf24; color: #fde68a; }
+        .iso-badge.sky { background: rgba(14, 165, 233, 0.22); border-color: #38bdf8; color: #bae6fd; }
+        .iso-hero h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 800; margin: 0 0 0.55rem; line-height: 1.35; }
+        .iso-hero p { margin: 0; color: #e2e8f0; font-size: 0.95rem; line-height: 1.65; }
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+        .kpi-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .kpi-label { font-size: 0.8rem; font-weight: 700; color: var(--text-secondary); }
+        .kpi-value { font-size: 1.25rem; font-weight: 800; color: var(--primary); margin: 0.2rem 0; }
+        .kpi-note { font-size: 0.8rem; color: var(--text-muted); line-height: 1.45; }
+        .toc-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.15rem;
+            margin-bottom: 1.5rem;
+        }
+        .toc-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.65rem; }
+        .toc-link {
+            display: inline-flex;
+            align-items: center;
+            min-height: 40px;
+            padding: 0.35rem 0.75rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+            font-size: 0.84rem;
+            font-weight: 700;
+            text-decoration: none;
+            border: 1px solid transparent;
+        }
+        .toc-link:hover { border-color: var(--primary); }
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.35rem 1.3rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .section-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.65rem;
+            margin-bottom: 1rem;
+        }
+        .section-head h3 { margin: 0; font-size: 1.15rem; font-weight: 800; color: var(--text-primary); }
+        .sec-tag {
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 0.2rem 0.65rem;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+        .iso-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+        .iso-table th, .iso-table td {
+            border: 1px solid var(--border-color);
+            padding: 0.65rem 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .iso-table th {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 800;
+            white-space: nowrap;
+        }
+        .svg-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0.5rem 0; }
+        .svg-wrap svg { display: block; width: 100%; max-width: 900px; height: auto; margin: 0 auto; }
+        .formula-banner {
+            background: var(--bg-main);
+            border: 1.5px solid var(--primary);
+            border-radius: var(--radius-md);
+            padding: 0.95rem 1.2rem;
+            text-align: center;
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 0.85rem 0 1rem;
+        }
+        .callout {
+            background: var(--bg-main);
+            border-left: 4px solid var(--primary);
+            border-radius: var(--radius-sm);
+            padding: 0.85rem 1rem;
+            margin: 0.85rem 0;
+            font-size: 0.92rem;
+            line-height: 1.65;
+            color: var(--text-primary);
+        }
+        .callout.warn { background: var(--accent-light); border-left-color: var(--accent); }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+            margin-top: 0.75rem;
+        }
+        .mini-card {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem;
+        }
+        .mini-card h4 { margin: 0 0 0.45rem; font-size: 0.98rem; color: var(--primary); }
+        .mini-card p, .mini-card ul { margin: 0; font-size: 0.9rem; line-height: 1.6; }
+        .mini-card ul { padding-left: 1.2rem; }
+        /* Calculator */
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 0.9rem;
+            margin: 1rem 0 1.15rem;
+        }
+        .calc-field label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 0.35rem;
+        }
+        .calc-field input, .calc-field select {
+            width: 100%;
+            min-height: 44px;
+            padding: 0.55rem 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        .calc-result {
+            background: var(--primary-light);
+            border: 1.5px solid var(--primary);
+            border-radius: var(--radius-md);
+            padding: 1.1rem 1.2rem;
+            line-height: 1.75;
+            font-size: 0.94rem;
+        }
+        /* Quiz */
+        .quiz-item {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .quiz-q { font-weight: 800; font-size: 0.96rem; margin: 0 0 0.7rem; line-height: 1.55; color: var(--text-primary); }
+        .quiz-opts { display: grid; gap: 0.5rem; }
+        .quiz-opt {
+            text-align: left;
+            width: 100%;
+            min-height: 44px;
+            padding: 0.6rem 0.9rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            line-height: 1.45;
+            cursor: pointer;
+        }
+        .quiz-opt:hover:not(:disabled) { border-color: var(--primary); }
+        .quiz-opt.correct { border-color: #059669; background: rgba(16, 185, 129, 0.16); font-weight: 700; }
+        .quiz-opt.wrong { border-color: #dc2626; background: rgba(239, 68, 68, 0.14); }
+        .quiz-exp {
+            margin-top: 0.65rem;
+            padding: 0.65rem 0.85rem;
+            border-radius: var(--radius-sm);
+            background: var(--primary-light);
+            color: var(--text-primary);
+            font-size: 0.88rem;
+            line-height: 1.55;
+            display: none;
+        }
+        .quiz-exp.show { display: block; }
+        .quiz-score-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-md);
+            background: var(--primary-light);
+            border: 1px solid var(--primary);
+        }
+        .reset-btn {
+            min-height: 44px;
+            padding: 0.5rem 1.1rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--primary);
+            background: var(--primary);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        .nav-footer-links {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 0.5rem 0.95rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-decoration: none;
+        }
+        .site-footer-meta {
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            padding: 1rem 0 0.5rem;
+            font-variant-numeric: tabular-nums;
+        }
+        @media (max-width: 640px) {
+            .iso-hero { padding: 1.25rem 1.1rem; }
+            .section-card { padding: 1.1rem 0.95rem; }
+            .header-actions .btn-primary { min-height: 44px; padding: 0.4rem 0.75rem; font-size: 0.82rem; }
+            header .theme-toggle { min-width: 44px; min-height: 44px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">PR</div>
+                <div class="logo-text">
+                    <h1>ISO 14064-2:2019 減量專案與碳權</h1>
+                    <p>外加性 × 基準線算例 × 環境部自願減量方法學</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回主頁</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換深色／淺色主題" aria-label="切換主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="iso-hero">
+                <div class="iso-badges">
+                    <span class="iso-badge">🌿 ISO 14064-2:2019（專案層級量化）</span>
+                    <span class="iso-badge sky">環境部《溫室氣體自願減量專案管理辦法》</span>
+                    <span class="iso-badge amber">碳權（減量額度）誕生核心</span>
+                </div>
+                <h2>減量專案（GHG Projects）量化與自願減量碳權申請全解析</h2>
+                <p>
+                    如果說 ISO 14064-1 是幫企業「照鏡子（盤點排多少碳）」，那麼 <strong>ISO 14064-2:2019</strong> 就是教企業「拿證明（科學量化一個具體減碳專案多減了多少碳）」。符合規範並經查證核發的成果，就是可交易、可註銷或用於台灣碳費扣抵的<strong>「溫室氣體減量額度（俗稱碳權）」</strong>。
+                </p>
+            </section>
+
+            <section class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-label">核心量化公式</div>
+                    <div class="kpi-value">ER = BE − PE − LE</div>
+                    <div class="kpi-note">減量額度＝基準線排放－專案排放－碳洩漏</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">四大品質紅線</div>
+                    <div class="kpi-value">外加 / 保守 / 永久 / 防洩</div>
+                    <div class="kpi-note">決定減量額度是否真實可信的關鍵原則</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">台灣審查軌制</div>
+                    <div class="kpi-value">第一型 / 第二型</div>
+                    <div class="kpi-note">依方法學與減量規模分流（小型免事前確證）</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">碳費扣抵誘因</div>
+                    <div class="kpi-value">國內自願減量 1 : 1.2</div>
+                    <div class="kpi-note">符合條件之國內額度扣抵碳費具 1.2 倍優惠（上限 10%）</div>
+                </div>
+            </section>
+
+            <nav class="toc-box" aria-label="章節導覽">
+                <strong>🧭 章節快速導覽</strong>
+                <div class="toc-links">
+                    <a class="toc-link" href="#principles">1. 四大核心原則</a>
+                    <a class="toc-link" href="#baseline">2. 基準線公式與圖解</a>
+                    <a class="toc-link" href="#calc">3. 減量額度互動算例</a>
+                    <a class="toc-link" href="#moenv">4. 環境部自願減量方法學</a>
+                    <a class="toc-link" href="#compare">5. ISO 14064 系列對照</a>
+                    <a class="toc-link" href="#quiz">6. 5 題隨堂測驗</a>
+                </div>
+            </nav>
+
+            <!-- 1. Principles -->
+            <section class="section-card" id="principles">
+                <div class="section-head">
+                    <h3>1. ISO 14064-2 四大核心原則（含標準六大原則）</h3>
+                    <span class="sec-tag">高頻必考觀念</span>
+                </div>
+                <div class="grid-2">
+                    <div class="mini-card">
+                        <h4>⭐ 外加性（Additionality）</h4>
+                        <p>專案所產生的減量效益必須是<strong>「在沒有專案誘因（如碳權收益）情況下就不會發生」</strong>的額外減量。常見檢定包括：法規外加性（非法律強制義務）、財務外加性、障礙分析與普遍性測試。</p>
+                    </div>
+                    <div class="mini-card">
+                        <h4>🛡️ 保守性（Conservativeness）</h4>
+                        <p>在面臨數據不確定性、參數估算或方法假設選擇時，必須採用<strong>「寧可低估減量、絕不高估減量」</strong>的保守值，避免虛增碳權核發量。</p>
+                    </div>
+                    <div class="mini-card">
+                        <h4>⏳ 永久性（Permanence）</h4>
+                        <p>減量或碳移除成果須能長期維持（特別針對<strong>造林、土壤碳匯、CCUS 封存</strong>）。若發生火災、病蟲害或洩漏導致碳重新回到大氣，稱「非永久性逆轉」，須提撥風險緩衝池（Buffer）。</p>
+                    </div>
+                    <div class="mini-card">
+                        <h4>🚧 防止碳洩漏（Carbon Leakage）</h4>
+                        <p>確保專案邊界內減碳後，<strong>不會導致邊界外排放量上升</strong>（例如關閉廠內高排碳設施卻轉包給更高碳排的外部工廠，或森林保護導致當地人改到鄰近森林砍伐）。若有發生須從減量額度中扣除 <code>LE</code>。</p>
+                    </div>
+                </div>
+                <div class="callout">
+                    <strong>📌 補充 ISO 14064-2 條文六大基本原則：</strong>除了上述碳權品質四大要件，標準亦承襲溫室氣體量化基本原則：<strong>相關性（Relevance）、完整性（Completeness）、一致性（Consistency）、準確性（Accuracy）、透明度（Transparency）、保守性（Conservativeness）</strong>。
+                </div>
+            </section>
+
+            <!-- 2. Baseline SVG & Formula -->
+            <section class="section-card" id="baseline">
+                <div class="section-head">
+                    <h3>2. 基準線情境 vs. 專案情境（公式與圖解）</h3>
+                    <span class="sec-tag">減量額度計算</span>
+                </div>
+                <div class="formula-banner">
+                    減量額度（ER）＝ 基準線排放量（BE）－ 專案排放量（PE）－ 洩漏排放量（LE）
+                </div>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="基準線情境與專案排放量差額示意圖">
+                        <rect x="4" y="4" width="872" height="302" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="34" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="800">基準線情境（BE）vs. 專案實際排放（PE）與減量額度（ER）圖解</text>
+
+                        <!-- Axes -->
+                        <line x1="80" y1="252" x2="820" y2="252" stroke="#334155" stroke-width="2"/>
+                        <line x1="80" y1="62" x2="80" y2="252" stroke="#334155" stroke-width="2"/>
+                        <text x="72" y="70" text-anchor="end" fill="#334155" font-size="11" font-weight="700">GHG</text>
+                        <text x="72" y="86" text-anchor="end" fill="#334155" font-size="10">排放量</text>
+                        <text x="820" y="274" text-anchor="end" fill="#334155" font-size="11" font-weight="700">時間（計入期）→</text>
+
+                        <!-- Historical line -->
+                        <line x1="100" y1="120" x2="290" y2="112" stroke="#475569" stroke-width="3"/>
+                        <text x="195" y="102" text-anchor="middle" fill="#475569" font-size="11" font-weight="700">歷史排放趨勢</text>
+
+                        <!-- Project start divider -->
+                        <line x1="290" y1="66" x2="290" y2="252" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="6 4"/>
+                        <text x="290" y="274" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="800">專案啟動日</text>
+
+                        <!-- Area ER between BE and PE -->
+                        <polygon points="290,112 770,104 770,198 290,180" fill="#a7f3d0" opacity="0.72"/>
+                        <text x="530" y="148" text-anchor="middle" fill="#065f46" font-size="14" font-weight="800">可核發減量額度（ER）</text>
+                        <text x="530" y="168" text-anchor="middle" fill="#047857" font-size="11" font-weight="700">＝ BE − PE − LE（若有洩漏須再扣除）</text>
+
+                        <!-- Baseline Line -->
+                        <line x1="290" y1="112" x2="770" y2="104" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+                        <text x="776" y="102" fill="#dc2626" font-size="11.5" font-weight="800">BE</text>
+                        <text x="530" y="92" text-anchor="middle" fill="#b91c1c" font-size="11.5" font-weight="800">基準線情境（若無本專案，原本預期排放）</text>
+
+                        <!-- Project Line -->
+                        <line x1="290" y1="180" x2="770" y2="198" stroke="#059669" stroke-width="3"/>
+                        <text x="776" y="202" fill="#059669" font-size="11.5" font-weight="800">PE</text>
+                        <text x="530" y="220" text-anchor="middle" fill="#047857" font-size="11.5" font-weight="800">專案實際排放量（實測監測值）</text>
+
+                        <!-- Leakage band -->
+                        <rect x="290" y="228" width="480" height="18" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+                        <text x="530" y="241" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="700">洩漏排放（LE）：專案邊界外增加的排放（若 &gt; 0 須從 ER 扣除）</text>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- 3. Interactive Calculator -->
+            <section class="section-card" id="calc">
+                <div class="section-head">
+                    <h3>3. 減量專案碳權試算（互動算例）</h3>
+                    <span class="sec-tag">BE − PE − LE</span>
+                </div>
+                <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0;">
+                    選擇常見自願減量專案類型或自訂數值，即時計算年減量額度（tCO₂e/年）與 10 年計入期總額度：
+                </p>
+                <div class="calc-grid">
+                    <div class="calc-field">
+                        <label for="p-preset">快速套用範例</label>
+                        <select id="p-preset">
+                            <option value="boiler">重油鍋爐改天然氣鍋爐</option>
+                            <option value="solar">工廠屋頂太陽能光電</option>
+                            <option value="chiller">冰水主機汰換高效率變頻</option>
+                        </select>
+                    </div>
+                    <div class="calc-field">
+                        <label for="p-be">基準線排放量 BE (tCO₂e/年)</label>
+                        <input id="p-be" type="number" min="0" step="10" value="3200">
+                    </div>
+                    <div class="calc-field">
+                        <label for="p-pe">專案排放量 PE (tCO₂e/年)</label>
+                        <input id="p-pe" type="number" min="0" step="10" value="2350">
+                    </div>
+                    <div class="calc-field">
+                        <label for="p-le">洩漏排放量 LE (tCO₂e/年)</label>
+                        <input id="p-le" type="number" min="0" step="5" value="20">
+                    </div>
+                    <div class="calc-field">
+                        <label for="p-yrs">計入期年限 (年)</label>
+                        <input id="p-yrs" type="number" min="1" max="30" step="1" value="10">
+                    </div>
+                </div>
+                <div class="calc-result" id="p-out"></div>
+            </section>
+
+            <!-- 4. MOENV Voluntary Reduction -->
+            <section class="section-card" id="moenv">
+                <div class="section-head">
+                    <h3>4. 環境部《溫室氣體自願減量專案管理辦法》與台灣方法學</h3>
+                    <span class="sec-tag">法規實務</span>
+                </div>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="台灣環境部自願減量專案申請流程圖">
+                        <rect x="4" y="4" width="872" height="112" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <rect x="20" y="26" width="124" height="68" rx="9" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+                        <text x="82" y="54" text-anchor="middle" fill="#0369a1" font-size="11.5" font-weight="800">1. 選用方法學</text>
+                        <text x="82" y="74" text-anchor="middle" fill="#0f172a" font-size="10">公告方法學或新申請</text>
+
+                        <rect x="162" y="26" width="124" height="68" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+                        <text x="224" y="54" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="800">2. 專案註冊</text>
+                        <text x="224" y="74" text-anchor="middle" fill="#0f172a" font-size="10">送環境部審查通過</text>
+
+                        <rect x="304" y="26" width="124" height="68" rx="9" fill="#dcfce7" stroke="#059669" stroke-width="1.8"/>
+                        <text x="366" y="54" text-anchor="middle" fill="#047857" font-size="11.5" font-weight="800">3. 執行與監測</text>
+                        <text x="366" y="74" text-anchor="middle" fill="#0f172a" font-size="10">蒐集實測活動數據</text>
+
+                        <rect x="446" y="26" width="124" height="68" rx="9" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+                        <text x="508" y="54" text-anchor="middle" fill="#b45309" font-size="11.5" font-weight="800">4. 第三方查證</text>
+                        <text x="508" y="74" text-anchor="middle" fill="#0f172a" font-size="10">ISO 14064-3 查驗</text>
+
+                        <rect x="588" y="26" width="124" height="68" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+                        <text x="650" y="54" text-anchor="middle" fill="#6d28d9" font-size="11.5" font-weight="800">5. 額度核發</text>
+                        <text x="650" y="74" text-anchor="middle" fill="#0f172a" font-size="10">核發減量額度(tCO₂e)</text>
+
+                        <rect x="730" y="26" width="130" height="68" rx="9" fill="#0f172a" stroke="#059669" stroke-width="1.8"/>
+                        <text x="795" y="54" text-anchor="middle" fill="#34d399" font-size="11.5" font-weight="800">6. 交易／扣抵</text>
+                        <text x="795" y="74" text-anchor="middle" fill="#e2e8f0" font-size="10">碳權平台/碳費扣抵</text>
+                    </svg>
+                </div>
+                <div class="table-scroll">
+                    <table class="iso-table">
+                        <thead>
+                            <tr>
+                                <th>台灣自願減量類別</th>
+                                <th>代表性方法學／專案類型</th>
+                                <th>審查與外加性重點</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>能源效率提升</strong></td>
+                                <td>高效率照明、馬達、冰水主機、空壓機、鍋爐熱回收</td>
+                                <td>常見納入「第一型（簡易型）」正面表列，降低中小企業事前確證成本。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>燃料轉換</strong></td>
+                                <td>燃煤／重油鍋爐改用天然氣或生質燃料</td>
+                                <td>須計算基準線燃料與專案燃料之淨熱值與排放係數差異。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>再生能源</strong></td>
+                                <td>太陽光電、離岸/陸域風電、沼氣發電</td>
+                                <td>需避免與「再生能源憑證（T-REC）」環境效益發生重複計算！</td>
+                            </tr>
+                            <tr>
+                                <td><strong>製程含氟氣體／冷媒</strong></td>
+                                <td>半導體製程破壞去除設備、低碳冷媒替代</td>
+                                <td>高 GWP 氣體減量效益大，須嚴格查證設備操作率與破壞效率。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>自然碳匯（移除）</strong></td>
+                                <td>造林與植林、竹林經營、土壤有機碳、紅樹林/海草藍碳</td>
+                                <td>具「非永久性逆轉風險」，須特別強化監測與風險緩衝池管理。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 5. ISO 14064 series comparison -->
+            <section class="section-card" id="compare">
+                <div class="section-head">
+                    <h3>5. ISO 14064-1 / -2 / -3 三部曲速記對照</h3>
+                    <span class="sec-tag">考試常考配對</span>
+                </div>
+                <div class="table-scroll">
+                    <table class="iso-table">
+                        <thead>
+                            <tr>
+                                <th>標準編號</th>
+                                <th>適用層級</th>
+                                <th>核心任務</th>
+                                <th>典型產出</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>ISO 14064-1:2018</strong></td>
+                                <td>組織層級（Organization）</td>
+                                <td>量化與報告企業年度 GHG 排放與移除（類別 1～6）</td>
+                                <td>溫室氣體盤查報告書與清冊</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ISO 14064-2:2019</strong></td>
+                                <td>專案層級（Project）</td>
+                                <td>量化、監測與報告特定減量專案之淨減量效益</td>
+                                <td>減量專案計畫書（PDD）、減量額度（碳權）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ISO 14064-3:2019</strong></td>
+                                <td>查證層級（Verification）</td>
+                                <td>規範第三方對 GHG 聲明進行「確證（事前）」與「查證（事後）」</td>
+                                <td>獨立確證／查證聲明書</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 6. Quiz -->
+            <section class="section-card" id="quiz">
+                <div class="section-head">
+                    <h3>6. 隨堂測驗（5 題｜即時解析）</h3>
+                    <span class="sec-tag">自我檢核</span>
+                </div>
+                <div id="quiz-container"></div>
+                <div class="quiz-score-bar">
+                    <div id="quiz-score" style="font-weight:800;font-size:0.95rem;">目前作答進度：0 / 5 題（答對 0 題）</div>
+                    <button type="button" class="reset-btn" id="quiz-reset">🔄 重新測驗</button>
+                </div>
+            </section>
+
+            <nav class="nav-footer-links" aria-label="相關學習頁面">
+                <a class="nav-pill" href="iso_14068_1.html">🌱 ISO 14068-1 碳中和</a>
+                <a class="nav-pill" href="iso_50001.html">⚡ ISO 50001 能源管理</a>
+                <a class="nav-pill" href="iso_14064_1.html">📘 ISO 14064-1 盤查標準</a>
+                <a class="nav-pill" href="iso_external_audit.html">🏢 外稽與查證重點</a>
+            </nav>
+
+            <div class="site-footer-meta" id="page-last-updated">🕒 最後更新：2026-12-23 23:50（台灣時間）</div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const getPreferredTheme = () => localStorage.getItem("theme") || "light";
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (theme === "dark") {
+                    sun.classList.remove("hidden");
+                    moon.classList.add("hidden");
+                } else {
+                    sun.classList.add("hidden");
+                    moon.classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const cur = document.documentElement.getAttribute("data-theme");
+                setTheme(cur === "dark" ? "light" : "dark");
+            });
+
+            const lastUpdEl = document.getElementById("page-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            // Calculator
+            const elPreset = document.getElementById("p-preset");
+            const elBe = document.getElementById("p-be");
+            const elPe = document.getElementById("p-pe");
+            const elLe = document.getElementById("p-le");
+            const elYrs = document.getElementById("p-yrs");
+            const elOut = document.getElementById("p-out");
+
+            const presets = {
+                boiler: { be: 3200, pe: 2350, le: 20, yrs: 10 },
+                solar: { be: 988, pe: 0, le: 0, yrs: 10 },
+                chiller: { be: 620, pe: 410, le: 10, yrs: 7 }
+            };
+
+            const runCalc = () => {
+                const be = Math.max(0, parseFloat(elBe.value) || 0);
+                const pe = Math.max(0, parseFloat(elPe.value) || 0);
+                const le = Math.max(0, parseFloat(elLe.value) || 0);
+                const yrs = Math.max(1, parseInt(elYrs.value, 10) || 1);
+                const er = be - pe - le;
+                const total = er * yrs;
+                const status = er >= 0
+                    ? `<span style="color:#059669;font-weight:800;">✅ 有效減量專案</span>`
+                    : `<span style="color:#dc2626;font-weight:800;">⚠️ 無淨減量效益（排放反增）</span>`;
+
+                elOut.innerHTML = `
+                    <div><strong>① 年度淨減量額度（ER）：</strong>${be.toLocaleString("zh-TW")} − ${pe.toLocaleString("zh-TW")} − ${le.toLocaleString("zh-TW")} = <strong>${er.toLocaleString("zh-TW")} tCO₂e / 年</strong> ${status}</div>
+                    <div><strong>② 計入期（${yrs} 年）預估總額度：</strong><strong>${total.toLocaleString("zh-TW")} tCO₂e</strong></div>
+                    <div style="font-size:0.86rem;color:var(--text-secondary);margin-top:0.3rem;">※ 若取得環境部國內自願減量額度並於碳費扣抵情境下符合條件（假設折算率 1:1.2），單年額度理論對應扣抵上限前為 <strong>${Math.max(0, er * 1.2).toLocaleString("zh-TW")} tCO₂e</strong>（實際仍受收費排放量 10% 上限限制）。</div>
+                `;
+            };
+
+            elPreset.addEventListener("change", () => {
+                const p = presets[elPreset.value];
+                if (p) {
+                    elBe.value = p.be;
+                    elPe.value = p.pe;
+                    elLe.value = p.le;
+                    elYrs.value = p.yrs;
+                    runCalc();
+                }
+            });
+            [elBe, elPe, elLe, elYrs].forEach(el => el.addEventListener("input", runCalc));
+            runCalc();
+
+            // Quiz
+            const questions = [
+                {
+                    q: "1. 減量專案產生的減量額度，必須是「在沒有碳權收益等誘因下就不會發生的額外減量」，這是指下列哪一項原則？",
+                    opts: ["A. 外加性（Additionality）", "B. 永久性（Permanence）", "C. 完整性（Completeness）", "D. 透明度（Transparency）"],
+                    ans: 0,
+                    exp: "外加性（Additionality）確保減量並非本來就會執行或法律已強制要求的行為。"
+                },
+                {
+                    q: "2. 某工廠實施減量專案，基準線排放量為 4,500 tCO₂e/年、專案實際排放量為 3,200 tCO₂e/年、邊界外洩漏排放量為 150 tCO₂e/年，請問年度淨減量額度為多少？",
+                    opts: ["A. 1,300 tCO₂e/年", "B. 1,450 tCO₂e/年", "C. 1,150 tCO₂e/年", "D. 4,500 tCO₂e/年"],
+                    ans: 2,
+                    exp: "ER = BE − PE − LE = 4,500 − 3,200 − 150 = 1,150 tCO₂e/年。"
+                },
+                {
+                    q: "3. 在 ISO 14064-2 中，若造林碳匯專案面臨未來森林火災導致碳重新釋放回大氣的風險，這是屬於哪一項議題？",
+                    opts: ["A. 雙重計算", "B. 非永久性（逆轉風險）", "C. 財務外加性不足", "D. 盤查邊界過大"],
+                    ans: 1,
+                    exp: "碳匯/封存類專案最需防範非永久性（Non-permanence）逆轉風險，實務上常透過風險緩衝池（Buffer Pool）管理。"
+                },
+                {
+                    q: "4. 工廠為了降低自身邊界排放量而關閉高耗能鍋爐，改將製程外包給排放強度更高的鄰近工廠生產，此現象稱為？",
+                    opts: ["A. 保守性評估", "B. 系統擴張", "C. 碳洩漏（Carbon Leakage）", "D. 基準線修訂"],
+                    ans: 2,
+                    exp: "專案邊界內減量卻造成邊界外排放增加的現象稱為碳洩漏（Carbon Leakage），須納入 LE 予以扣除。"
+                },
+                {
+                    q: "5. 關於 ISO 14064 三部曲的應用層級配對，下列何者正確？",
+                    opts: [
+                        "A. 14064-1 專案層級／14064-2 組織層級／14064-3 產品層級",
+                        "B. 14064-1 組織層級／14064-2 專案層級／14064-3 確證與查證指引",
+                        "C. 14064-1 碳中和／14064-2 能源管理／14064-3 產品碳足跡",
+                        "D. 三者皆完全相同，僅出版年份不同"
+                    ],
+                    ans: 1,
+                    exp: "ISO 14064-1 為組織盤查、14064-2 為減量專案、14064-3 為確證與查證指引。"
+                }
+            ];
+
+            const state = questions.map(() => null);
+            const container = document.getElementById("quiz-container");
+            const scoreEl = document.getElementById("quiz-score");
+
+            const updateScore = () => {
+                const answered = state.filter(v => v !== null).length;
+                const correct = state.filter((v, i) => v === questions[i].ans).length;
+                scoreEl.textContent = `目前作答進度：${answered} / ${questions.length} 題（答對 ${correct} 題）`;
+            };
+
+            const renderQuiz = () => {
+                container.innerHTML = "";
+                questions.forEach((item, qi) => {
+                    const card = document.createElement("div");
+                    card.className = "quiz-item";
+                    const qEl = document.createElement("p");
+                    qEl.className = "quiz-q";
+                    qEl.textContent = item.q;
+                    card.appendChild(qEl);
+
+                    const optsWrap = document.createElement("div");
+                    optsWrap.className = "quiz-opts";
+                    const expEl = document.createElement("div");
+                    expEl.className = "quiz-exp";
+                    expEl.textContent = "💡 解析：" + item.exp;
+
+                    item.opts.forEach((optText, oi) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "quiz-opt";
+                        btn.textContent = optText;
+                        btn.addEventListener("click", () => {
+                            if (state[qi] !== null) return;
+                            state[qi] = oi;
+                            const allBtns = optsWrap.querySelectorAll("button");
+                            allBtns.forEach((b, idx) => {
+                                b.disabled = true;
+                                if (idx === item.ans) b.classList.add("correct");
+                                else if (idx === oi) b.classList.add("wrong");
+                            });
+                            expEl.classList.add("show");
+                            updateScore();
+                        });
+                        optsWrap.appendChild(btn);
+                    });
+
+                    card.appendChild(optsWrap);
+                    card.appendChild(expEl);
+                    container.appendChild(card);
+                });
+                updateScore();
+            };
+
+            document.getElementById("quiz-reset").addEventListener("click", () => {
+                for (let i = 0; i < state.length; i++) state[i] = null;
+                renderQuiz();
+            });
+
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>

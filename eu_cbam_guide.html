@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>歐盟 CBAM 過渡期與正式期實務攻略 | iPAS 淨零碳規劃管理師</title>
+    <meta name="description" content="深入解析歐盟碳邊境調整機制（CBAM）：六大納管產業清單與 CN Code 概念、直接與間接排放範圍對照、預設值與實測值差異、申報時程時間軸 SVG、CBAM 憑證與碳價扣抵互動試算與 5 題隨堂測驗。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/eu_cbam_guide.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/eu_cbam_guide.html">
+    <meta property="og:title" content="歐盟 CBAM 過渡期與正式期實務攻略 | iPAS 淨零碳規劃管理師">
+    <meta property="og:description" content="六大納管產業清單、CN Code、直接/間接排放範圍、時程時間軸 SVG、憑證與碳價扣抵試算器與 5 題測驗。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"歐盟 CBAM 過渡期與正式期實務攻略","url":"https://echomanrido.github.io/ipas-net_zero/eu_cbam_guide.html","description":"完整整理歐盟 CBAM 六大納管產業、直接與間接排放範圍、預設值與實測值、過渡期至正式期時間軸及憑證碳價扣抵計算。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <style>
+        .page-main { max-width: 1200px; margin: 0 auto; padding: 1.5rem; display: block; }
+        .policy-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+            border: 1.5px solid rgba(96, 165, 250, 0.5);
+            border-radius: 20px; padding: 1.75rem 2rem; color: #f8fafc; margin-bottom: 1.75rem;
+            box-shadow: 0 12px 30px rgba(30, 58, 138, 0.25);
+        }
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
+        .hero-badge {
+            font-size: 0.78rem; font-weight: 700; padding: 0.25rem 0.7rem; border-radius: 999px;
+            background: rgba(59, 130, 246, 0.22); border: 1px solid #60a5fa; color: #bfdbfe;
+        }
+        .hero-badge.amber { background: rgba(245, 158, 11, 0.22); border-color: #fbbf24; color: #fde68a; }
+        .policy-hero h2 { font-size: 1.65rem; font-weight: 800; margin: 0 0 0.5rem 0; line-height: 1.35; }
+        .policy-hero p { margin: 0; color: #dbeafe; font-size: 0.95rem; line-height: 1.65; }
+        .section-card {
+            background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg);
+            padding: 1.5rem; margin-bottom: 1.75rem; box-shadow: var(--shadow-sm);
+        }
+        .section-card h3 { margin: 0 0 0.75rem 0; font-size: 1.2rem; color: var(--primary); }
+        .data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        .data-table th, .data-table td {
+            border: 1px solid var(--border-color); padding: 0.7rem 0.8rem;
+            text-align: left; vertical-align: top; line-height: 1.55;
+        }
+        .data-table thead th { background: var(--bg-main); font-weight: 800; white-space: nowrap; }
+        .calc-panel {
+            background: var(--bg-card); border: 1.5px solid #2563eb; border-radius: var(--radius-lg);
+            padding: 1.5rem; margin-bottom: 1.75rem; box-shadow: var(--shadow-md);
+        }
+        .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 1rem 0 1.25rem; }
+        .calc-field label { display: block; font-size: 0.86rem; font-weight: 700; color: var(--text-secondary); margin-bottom: 0.35rem; }
+        .calc-field input, .calc-field select {
+            width: 100%; min-height: 44px; padding: 0.55rem 0.75rem; font-size: 1rem;
+            border: 1px solid var(--border-color); border-radius: var(--radius-sm);
+            background: var(--bg-main); color: var(--text-primary);
+        }
+        .calc-result {
+            background: var(--bg-main); border-left: 4px solid #2563eb; border-radius: var(--radius-sm);
+            padding: 1rem 1.15rem; line-height: 1.75; font-size: 0.95rem;
+        }
+        .calc-total { margin-top: 0.55rem; font-size: 1.12rem; font-weight: 800; color: #2563eb; }
+        [data-theme="dark"] .calc-total { color: #60a5fa; }
+        .badge-direct { display: inline-block; padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 0.76rem; font-weight: 800; background: rgba(16,185,129,0.16); color: #047857; }
+        .badge-both { display: inline-block; padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 0.76rem; font-weight: 800; background: rgba(217,119,6,0.16); color: #b45309; }
+        [data-theme="dark"] .badge-direct { color: #6ee7b7; }
+        [data-theme="dark"] .badge-both { color: #fcd34d; }
+        .quiz-item { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 1.1rem 1.2rem; margin-bottom: 1rem; }
+        .quiz-q { font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.55; }
+        .quiz-opts { display: grid; gap: 0.5rem; }
+        .quiz-opt-btn {
+            text-align: left; padding: 0.65rem 0.9rem; min-height: 44px; border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); font-size: 0.92rem; cursor: pointer;
+        }
+        .quiz-opt-btn:hover:not(:disabled) { border-color: var(--primary); }
+        .quiz-opt-btn.correct { background: rgba(16,185,129,0.18); border-color: #059669; font-weight: 700; }
+        .quiz-opt-btn.wrong { background: rgba(239,68,68,0.16); border-color: #dc2626; }
+        .quiz-exp {
+            margin-top: 0.7rem; padding: 0.65rem 0.85rem; border-radius: var(--radius-sm);
+            background: var(--bg-card); border-left: 3px solid var(--primary);
+            font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; display: none;
+        }
+        .quiz-exp.show { display: block; }
+        .quiz-score-bar {
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+            gap: 0.75rem; margin-top: 1rem; padding: 0.85rem 1.1rem;
+            background: var(--bg-main); border-radius: var(--radius-sm); font-weight: 700;
+        }
+        .site-footer { text-align: center; padding: 1.5rem 1rem 2.25rem; font-size: 0.85rem; color: var(--text-muted); }
+        @media (max-width: 640px) {
+            .page-main { padding: 1rem; }
+            .policy-hero { padding: 1.35rem 1.25rem; }
+            .policy-hero h2 { font-size: 1.35rem; }
+            .section-card, .calc-panel { padding: 1.15rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">EU</div>
+                <div class="logo-text">
+                    <h1>🇪🇺 歐盟 CBAM 過渡期與正式期攻略</h1>
+                    <p>六大納管產業、CN Code、憑證價格與碳價扣抵計算</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回考古題系統</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換主題" aria-label="切換深淺色主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="policy-hero">
+                <div class="hero-badges">
+                    <span class="hero-badge">Carbon Border Adjustment Mechanism</span>
+                    <span class="hero-badge amber">2023/10 過渡期 → 2026/01 正式期</span>
+                    <span class="hero-badge">對齊 EU ETS 免費配額退場</span>
+                </div>
+                <h2>歐盟碳邊境調整機制（CBAM）過渡期與正式期實務攻略</h2>
+                <p>CBAM 的核心目的是防止「<strong>碳洩漏（Carbon Leakage）</strong>」，確保進口至歐盟的高碳排產品與歐盟境內製造商承擔相同的碳成本。台灣出口歐盟的<strong>扣件（螺絲螺帽）、鋼鐵、鋁製品</strong>業者，必須熟悉 CN Code 判別、內含排放量（Embedded Emissions）計算與憑證扣抵規則。</p>
+            </section>
+
+            <!-- SVG Timeline -->
+            <section class="section-card">
+                <h3>📅 CBAM 過渡期至正式期關鍵時程時間軸</h3>
+                <div class="svg-scroll-wrap">
+                    <svg viewBox="0 0 920 210" style="width: 100%; max-width: 920px; height: auto; display: block; margin: 0 auto;" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="60" y1="95" x2="860" y2="95" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+
+                        <!-- Node 1 -->
+                        <circle cx="100" cy="95" r="14" fill="#059669" stroke="#fff" stroke-width="3"/>
+                        <rect x="20" y="18" width="160" height="58" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+                        <text x="100" y="42" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">2023 年 10 月</text>
+                        <text x="100" y="61" text-anchor="middle" fill="#047857" font-size="11">過渡期啟動（只申報）</text>
+                        <text x="100" y="132" text-anchor="middle" fill="#475569" font-size="10.5">季報製度、免買憑證</text>
+                        <text x="100" y="149" text-anchor="middle" fill="#475569" font-size="10.5">2024/07 前可用預設值</text>
+
+                        <!-- Node 2 -->
+                        <circle cx="315" cy="95" r="14" fill="#d97706" stroke="#fff" stroke-width="3"/>
+                        <rect x="225" y="18" width="180" height="58" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+                        <text x="315" y="42" text-anchor="middle" fill="#78350f" font-size="12" font-weight="800">2024 年 Q3 起</text>
+                        <text x="315" y="61" text-anchor="middle" fill="#92400e" font-size="11">須改採歐盟認可「實測值」</text>
+                        <text x="315" y="132" text-anchor="middle" fill="#475569" font-size="10.5">預設值僅限複雜產品</text>
+                        <text x="315" y="149" text-anchor="middle" fill="#475569" font-size="10.5">總排放 20% 以內上限</text>
+
+                        <!-- Node 3 -->
+                        <circle cx="555" cy="95" r="14" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+                        <rect x="460" y="18" width="190" height="58" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+                        <text x="555" y="42" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="800">2026 年 1 月</text>
+                        <text x="555" y="61" text-anchor="middle" fill="#1d4ed8" font-size="11">正式期上路（須買憑證）</text>
+                        <text x="555" y="132" text-anchor="middle" fill="#475569" font-size="10.5">須經第三方查證排放量</text>
+                        <text x="555" y="149" text-anchor="middle" fill="#475569" font-size="10.5">EU ETS 免費配額開始退場</text>
+
+                        <!-- Node 4 -->
+                        <circle cx="805" cy="95" r="14" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
+                        <rect x="710" y="18" width="190" height="58" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+                        <text x="805" y="42" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">2034 年</text>
+                        <text x="805" y="61" text-anchor="middle" fill="#5b21b6" font-size="11">免費配額完全歸零</text>
+                        <text x="805" y="132" text-anchor="middle" fill="#475569" font-size="10.5">CBAM 納管產品承擔</text>
+                        <text x="805" y="149" text-anchor="middle" fill="#475569" font-size="10.5">100% 碳邊境調整成本</text>
+                        <rect x="130" y="172" width="660" height="28" rx="6" fill="rgba(37,99,235,0.08)" stroke="#93c5fd"/>
+                        <text x="460" y="191" text-anchor="middle" fill="#1e40af" font-size="11" font-weight="700">EU ETS 免費配額退場比例（2026: 2.5% → 2027: 5% → 2028: 10% → 2030: 48.5% → 2034: 100% 由 CBAM 補足）</text>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- 6 Covered Sectors -->
+            <section class="section-card">
+                <h3>🏭 六大納管產業清單、CN Code 概念與排放計算範圍</h3>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0 0 0.75rem;">
+                    <strong>CN Code（Combined Nomenclature，歐盟綜合關稅命名法）</strong>為 8 碼貨品稅則號列。台灣出口商判斷是否受 CBAM 納管，<strong>不是看產業別，而是直接核對報關單的 CN Code</strong> 是否落在法規附件清單中！
+                </p>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>納管產業</th>
+                                <th>代表性貨品 / CN Code 舉例</th>
+                                <th>過渡期／正式期計算範圍</th>
+                                <th>涵蓋溫室氣體</th>
+                                <th>對台灣出口影響</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1. 鋼鐵（Iron & Steel）</strong></td>
+                                <td>鋼胚、鋼板、線材、螺絲螺帽扣件（72 章、73 章部分）</td>
+                                <td><span class="badge-direct">僅直接排放</span></td>
+                                <td>CO₂</td>
+                                <td><strong>影響最大！</strong>扣件與鋼材為台灣輸歐主力。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>2. 鋁（Aluminium）</strong></td>
+                                <td>未鍛軋鋁、鋁棒、鋁擠型、鋁製品（76 章部分）</td>
+                                <td><span class="badge-direct">僅直接排放</span></td>
+                                <td>CO₂、PFCs</td>
+                                <td>高度影響（鋁製品與汽車零組件）。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>3. 水泥（Cement）</strong></td>
+                                <td>水泥熟料、波特蘭水泥（2523 等）</td>
+                                <td><span class="badge-both">直接＋間接（電力）</span></td>
+                                <td>CO₂</td>
+                                <td>台灣出口歐盟比例較低，間接影響為主。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>4. 肥料（Fertilizers）</strong></td>
+                                <td>氨、硝酸、尿素、氮肥（2808、2814、3102 等）</td>
+                                <td><span class="badge-both">直接＋間接（電力）</span></td>
+                                <td>CO₂、N₂O</td>
+                                <td>間接影響較低。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>5. 電力（Electricity）</strong></td>
+                                <td>輸電網進口電力（2716）</td>
+                                <td><span class="badge-both">直接排放（發電碳排）</span></td>
+                                <td>CO₂</td>
+                                <td>台灣無跨境輸電網至歐盟。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>6. 氫氣（Hydrogen）</strong></td>
+                                <td>純氫氣（2804 10 00）</td>
+                                <td><span class="badge-direct">僅直接排放</span></td>
+                                <td>CO₂</td>
+                                <td>目前影響極低，但屬未來重點能源。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin: 0.75rem 0 0; font-size: 0.87rem; color: var(--text-secondary);">
+                    ⚠️ <strong>高頻考點：</strong>只有<strong>水泥、肥料</strong>在正式期除了直接排放外，也須納入製程外購電力產生的「間接排放」（鋼鐵、鋁、氫氣目前僅計直接排放）。
+                </p>
+            </section>
+
+            <!-- Default vs Actual -->
+            <section class="section-card">
+                <h3>⚖️ 預設值（Default Values）vs. 實測值（Actual Values）差異</h3>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>比較項目</th>
+                                <th>歐盟官方預設值（Default）</th>
+                                <th>工廠實測值（Actual）</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>數值高低</strong></td>
+                                <td>較高（取各國/全球高碳排百分位，具懲罰性）</td>
+                                <td>反映真實製程能耗與前驅物碳含量，通常較有利</td>
+                            </tr>
+                            <tr>
+                                <td><strong>資料來源</strong></td>
+                                <td>歐盟執委會公布之各國/全球係數</td>
+                                <td>製造商依 EU 監測方法學彙整原料與燃料數據</td>
+                            </tr>
+                            <tr>
+                                <td><strong>正式期查證要求</strong></td>
+                                <td>不需逐廠查證，但正式期仍受嚴格限制與較高懲罰係數</td>
+                                <td><strong>必須經歐盟認可之查證機構（Accredited Verifier）查證</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Interactive CBAM Calculator -->
+            <section class="calc-panel">
+                <h3 style="margin: 0 0 0.35rem; color: #2563eb;">🧮 互動式 CBAM 憑證與碳價扣抵試算器</h3>
+                <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">公式：<code>應繳憑證數 ＝ (總內含排放量 － 歐盟同類免費配額)</code>；<code>應繳金額 ＝ 應繳憑證數 × (EU ETS 週均價 － 原產國已實付碳價)</code></p>
+                <div class="calc-grid">
+                    <div class="calc-field">
+                        <label for="cbam-qty">出口歐盟數量（公噸）</label>
+                        <input type="number" id="cbam-qty" value="1000" min="0" step="100">
+                    </div>
+                    <div class="calc-field">
+                        <label for="cbam-ee">單位產品內含排放（tCO₂e／噸）</label>
+                        <input type="number" id="cbam-ee" value="2.0" min="0" step="0.1">
+                    </div>
+                    <div class="calc-field">
+                        <label for="cbam-free">EU ETS 免費配額（tCO₂e／噸）</label>
+                        <input type="number" id="cbam-free" value="1.2" min="0" step="0.1">
+                    </div>
+                    <div class="calc-field">
+                        <label for="cbam-ets">EU ETS 碳價（歐元／噸）</label>
+                        <input type="number" id="cbam-ets" value="75" min="0" step="1">
+                    </div>
+                    <div class="calc-field">
+                        <label for="cbam-paid">原產國已實付碳價（歐元／噸）</label>
+                        <input type="number" id="cbam-paid" value="9" min="0" step="1">
+                    </div>
+                </div>
+                <div class="calc-result" id="cbam-output"></div>
+            </section>
+
+            <!-- Quiz -->
+            <section class="section-card">
+                <h3>📝 隨堂測驗：5 題歐盟 CBAM 高頻考題</h3>
+                <div id="quiz-container"></div>
+                <div class="quiz-score-bar">
+                    <span id="quiz-score">目前已作答 0 / 5 題｜答對 0 題</span>
+                    <button class="btn btn-primary" id="quiz-reset" style="min-height: 44px;">🔄 重新測驗</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div id="site-last-updated">🕒 最後更新：2026-12-23 23:50（台灣時間）</div>
+            <div style="margin-top: 0.35rem;">相關學習：<a href="taiwan_carbon_fee.html" style="color: var(--primary);">台灣碳費制度</a> ｜ <a href="scope3_guide.html" style="color: var(--primary);">範疇三 15 類</a> ｜ <a href="esg_frameworks.html" style="color: var(--primary);">ESG 揭露框架</a></div>
+        </footer>
+    </div>
+
+    <script>
+        (function() {
+            const getTheme = () => localStorage.getItem("theme") || "light";
+            const applyTheme = (t) => {
+                document.documentElement.setAttribute("data-theme", t);
+                localStorage.setItem("theme", t);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (sun && moon) {
+                    sun.classList.toggle("hidden", t !== "dark");
+                    moon.classList.toggle("hidden", t === "dark");
+                }
+            };
+            applyTheme(getTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+            });
+
+            const ids = ["cbam-qty", "cbam-ee", "cbam-free", "cbam-ets", "cbam-paid"];
+            const els = ids.map(id => document.getElementById(id));
+            const outEl = document.getElementById("cbam-output");
+
+            function calc() {
+                const qty = Math.max(0, parseFloat(els[0].value) || 0);
+                const ee = Math.max(0, parseFloat(els[1].value) || 0);
+                const free = Math.max(0, parseFloat(els[2].value) || 0);
+                const etsPrice = Math.max(0, parseFloat(els[3].value) || 0);
+                const paidPrice = Math.max(0, parseFloat(els[4].value) || 0);
+
+                const totalEE = qty * ee;
+                const totalFree = qty * free;
+                const certs = Math.max(0, totalEE - totalFree);
+                const priceDiff = Math.max(0, etsPrice - paidPrice);
+                const costEur = certs * priceDiff;
+
+                outEl.innerHTML = `
+                    <div><strong>① 產品總內含排放量：</strong>${qty.toLocaleString()} × ${ee} ＝ <strong>${totalEE.toLocaleString(undefined, { maximumFractionDigits: 1 })} tCO₂e</strong></div>
+                    <div><strong>② 扣除歐盟免費配額：</strong>${totalEE.toLocaleString(undefined, { maximumFractionDigits: 1 })} － ${totalFree.toLocaleString(undefined, { maximumFractionDigits: 1 })} ＝ <strong>${certs.toLocaleString(undefined, { maximumFractionDigits: 1 })} 張 CBAM 憑證</strong></div>
+                    <div><strong>③ 淨每噸補繳差額：</strong>€${etsPrice} － €${paidPrice} ＝ <strong>€${priceDiff.toLocaleString()} / 噸</strong>（1 張憑證＝1 tCO₂e）</div>
+                    <div class="calc-total">💶 預估應繳 CBAM 憑證費用：€ ${costEur.toLocaleString(undefined, { maximumFractionDigits: 0 })} 歐元</div>
+                `;
+            }
+
+            els.forEach(el => el.addEventListener("input", calc));
+            calc();
+
+            const quizData = [
+                {
+                    q: "1. 下列哪一項產品「不在」歐盟 CBAM 第一階段六大納管產業清單中？",
+                    opts: ["鋼鐵與扣件", "鋁製品", "紡織與成衣", "肥料與水泥"],
+                    ans: 2,
+                    exp: "CBAM 第一階段納管六大產業為：水泥、電力、肥料、鋼鐵、鋁、氫氣，紡織與成衣不在首批清單中。"
+                },
+                {
+                    q: "2. 台灣出口商要確認自家產品是否屬於歐盟 CBAM 納管範圍，最準確的依據為何？",
+                    opts: ["公司資本額是否超過 100 億元", "產品出口報關的 CN Code（歐盟綜合關稅命名法 8 碼）", "是否為高碳洩漏風險事業", "員工總人數"],
+                    ans: 1,
+                    exp: "CBAM 是以貨品稅則號列（CN Code）認定納管對象，而非以企業資本額或產業登記認定。"
+                },
+                {
+                    q: "3. 依歐盟 CBAM 規定，進口商購買並繳交 1 張 CBAM 憑證代表多少溫室氣體排放量？",
+                    opts: ["0.1 公噸 CO₂e", "1 公噸 CO₂e", "10 公噸 CO₂e", "1,000 公噸 CO₂e"],
+                    ans: 1,
+                    exp: "與 EU ETS 碳配額一致，1 張 CBAM 憑證對應 1 公噸 CO₂e，價格連動前一週 EU ETS 拍賣平均收盤價。"
+                },
+                {
+                    q: "4. 若台灣出口商已在台灣依規定繳交碳費，在歐盟 CBAM 正式期可享有何種處理？",
+                    opts: ["免除所有申報義務", "得檢附證明自 CBAM 應繳憑證費用中「扣抵」原產國已實付之碳價", "可直接抵減兩倍的歐盟碳價", "無法扣抵，必須全額重複繳納"],
+                    ans: 1,
+                    exp: "CBAM 設計避免雙重課徵，出口商若在原產國已實際支付碳價（不含退稅或無償補貼），可依法檢附證明扣抵。"
+                },
+                {
+                    q: "5. 關於 EU ETS 免費配額退場與 CBAM 正式實施時程，下列何者正確？",
+                    opts: ["2024 年已開始強制購買 CBAM 憑證", "2026 年進入正式期開始繳交憑證，至 2034 年 EU ETS 免費配額完全退場", "2030 年即完全廢除 CBAM", "過渡期僅須年報，不須季報"],
+                    ans: 1,
+                    exp: "CBAM 過渡期為 2023/10–2025/12（季報免買憑證）；2026 年進入正式期並隨 EU ETS 免費配額逐年退場，2034 年達到 100% 退場。"
+                }
+            ];
+
+            const quizContainer = document.getElementById("quiz-container");
+            const quizScoreEl = document.getElementById("quiz-score");
+            let answered = {};
+
+            function renderQuiz() {
+                answered = {};
+                updateScore();
+                quizContainer.innerHTML = quizData.map((item, qi) => `
+                    <div class="quiz-item" data-qi="${qi}">
+                        <div class="quiz-q">${item.q}</div>
+                        <div class="quiz-opts">
+                            ${item.opts.map((opt, oi) => `<button class="quiz-opt-btn" data-qi="${qi}" data-oi="${oi}">${String.fromCharCode(65 + oi)}. ${opt}</button>`).join("")}
+                        </div>
+                        <div class="quiz-exp" id="exp-${qi}"><strong>💡 解析：</strong>${item.exp}</div>
+                    </div>
+                `).join("");
+                quizContainer.querySelectorAll(".quiz-opt-btn").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        const qi = parseInt(btn.dataset.qi, 10);
+                        const oi = parseInt(btn.dataset.oi, 10);
+                        if (answered[qi] !== undefined) return;
+                        answered[qi] = oi === quizData[qi].ans;
+                        const parent = btn.closest(".quiz-item");
+                        parent.querySelectorAll(".quiz-opt-btn").forEach((b, idx) => {
+                            b.disabled = true;
+                            if (idx === quizData[qi].ans) b.classList.add("correct");
+                            else if (idx === oi) b.classList.add("wrong");
+                        });
+                        document.getElementById(`exp-${qi}`).classList.add("show");
+                        updateScore();
+                    });
+                });
+            }
+
+            function updateScore() {
+                const keys = Object.keys(answered);
+                const correct = keys.filter(k => answered[k]).length;
+                quizScoreEl.textContent = `目前已作答 ${keys.length} / ${quizData.length} 題｜答對 ${correct} 題`;
+            }
+
+            document.getElementById("quiz-reset").addEventListener("click", renderQuiz);
+            renderQuiz();
+
+            const lastUpdEl = document.getElementById("site-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+        })();
+    </script>
+</body>
+</html>

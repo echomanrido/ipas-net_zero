@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台灣碳費制度與自主減量計畫完全攻略 | iPAS 淨零碳規劃管理師</title>
+    <meta name="description" content="完整解析台灣《氣候變遷因應法》碳費制度：2.5 萬公噸年排放門檻與免徵額計算規則、一般費率與優惠費率 A/B 比較、高碳洩漏風險調整係數、國內外減量額度扣抵上限、互動式碳費試算器與 5 題隨堂測驗。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/taiwan_carbon_fee.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/taiwan_carbon_fee.html">
+    <meta property="og:title" content="台灣碳費制度與自主減量計畫完全攻略 | iPAS 淨零碳規劃管理師">
+    <meta property="og:description" content="2.5 萬噸免徵額、一般費率 vs 優惠費率 A/B、高碳洩漏調整係數、減量額度扣抵上限，內建互動式碳費試算器與 5 題測驗。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"台灣碳費制度與自主減量計畫完全攻略","url":"https://echomanrido.github.io/ipas-net_zero/taiwan_carbon_fee.html","description":"完整解析台灣碳費門檻、免徵額、一般/優惠費率 A/B、高碳洩漏風險調整係數、減量額度扣抵上限與互動試算器。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <style>
+        .page-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem;
+            display: block;
+        }
+        .policy-hero {
+            background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+            border: 1.5px solid rgba(52, 211, 153, 0.5);
+            border-radius: 20px;
+            padding: 1.75rem 2rem;
+            color: #f8fafc;
+            margin-bottom: 1.75rem;
+            box-shadow: 0 12px 30px rgba(6, 78, 59, 0.25);
+        }
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
+        .hero-badge {
+            font-size: 0.78rem; font-weight: 700; padding: 0.25rem 0.7rem; border-radius: 999px;
+            background: rgba(16, 185, 129, 0.22); border: 1px solid #34d399; color: #a7f3d0;
+        }
+        .hero-badge.amber { background: rgba(245, 158, 11, 0.22); border-color: #fbbf24; color: #fde68a; }
+        .policy-hero h2 { font-size: 1.65rem; font-weight: 800; margin: 0 0 0.5rem 0; line-height: 1.35; }
+        .policy-hero p { margin: 0; color: #d1fae5; font-size: 0.95rem; line-height: 1.65; }
+        .kpi-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.75rem;
+        }
+        .kpi-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.1rem 1.25rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .kpi-label { font-size: 0.82rem; font-weight: 700; color: var(--text-muted); }
+        .kpi-val { font-size: 1.55rem; font-weight: 800; color: var(--primary); margin: 0.25rem 0; }
+        .kpi-note { font-size: 0.8rem; color: var(--text-secondary); }
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.75rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .section-card h3 { margin: 0 0 0.75rem 0; font-size: 1.2rem; color: var(--primary); }
+        .data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        .data-table th, .data-table td {
+            border: 1px solid var(--border-color);
+            padding: 0.7rem 0.8rem;
+            text-align: left;
+            vertical-align: top;
+            line-height: 1.55;
+        }
+        .data-table thead th { background: var(--bg-main); font-weight: 800; white-space: nowrap; }
+        .calc-panel {
+            background: var(--bg-card);
+            border: 1.5px solid var(--primary);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.75rem;
+            box-shadow: var(--shadow-md);
+        }
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0 1.25rem;
+        }
+        .calc-field label {
+            display: block;
+            font-size: 0.86rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 0.35rem;
+        }
+        .calc-field input, .calc-field select {
+            width: 100%;
+            min-height: 44px;
+            padding: 0.55rem 0.75rem;
+            font-size: 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            background: var(--bg-main);
+            color: var(--text-primary);
+        }
+        .calc-result {
+            background: var(--bg-main);
+            border-left: 4px solid var(--primary);
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.15rem;
+            line-height: 1.75;
+            font-size: 0.95rem;
+        }
+        .calc-total {
+            margin-top: 0.55rem;
+            font-size: 1.12rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        .quiz-item {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 1.1rem 1.2rem;
+            margin-bottom: 1rem;
+        }
+        .quiz-q { font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.55; }
+        .quiz-opts { display: grid; gap: 0.5rem; }
+        .quiz-opt-btn {
+            text-align: left; padding: 0.65rem 0.9rem; min-height: 44px;
+            border-radius: var(--radius-sm); border: 1px solid var(--border-color);
+            background: var(--bg-card); color: var(--text-primary); font-size: 0.92rem; cursor: pointer;
+        }
+        .quiz-opt-btn:hover:not(:disabled) { border-color: var(--primary); }
+        .quiz-opt-btn.correct { background: rgba(16, 185, 129, 0.18); border-color: #059669; font-weight: 700; }
+        .quiz-opt-btn.wrong { background: rgba(239, 68, 68, 0.16); border-color: #dc2626; }
+        .quiz-exp {
+            margin-top: 0.7rem; padding: 0.65rem 0.85rem; border-radius: var(--radius-sm);
+            background: var(--bg-card); border-left: 3px solid var(--primary);
+            font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; display: none;
+        }
+        .quiz-exp.show { display: block; }
+        .quiz-score-bar {
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+            gap: 0.75rem; margin-top: 1rem; padding: 0.85rem 1.1rem;
+            background: var(--bg-main); border-radius: var(--radius-sm); font-weight: 700;
+        }
+        .site-footer { text-align: center; padding: 1.5rem 1rem 2.25rem; font-size: 0.85rem; color: var(--text-muted); }
+        @media (max-width: 640px) {
+            .page-main { padding: 1rem; }
+            .policy-hero { padding: 1.35rem 1.25rem; }
+            .policy-hero h2 { font-size: 1.35rem; }
+            .section-card, .calc-panel { padding: 1.15rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">NT$</div>
+                <div class="logo-text">
+                    <h1>💰 台灣碳費制度與自主減量計畫攻略</h1>
+                    <p>氣候變遷因應法｜費率 A/B、免徵額、高碳洩漏係數與試算器</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回考古題系統</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" title="切換主題" aria-label="切換深淺色主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06 1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="policy-hero">
+                <div class="hero-badges">
+                    <span class="hero-badge">氣候變遷因應法第 28～30 條</span>
+                    <span class="hero-badge amber">2025 年計算、2026 年開徵繳費</span>
+                    <span class="hero-badge">含互動式碳費試算器</span>
+                </div>
+                <h2>台灣碳費制度與自主減量計畫完全攻略</h2>
+                <p>台灣以「<strong>先大後小、先盤查後收費</strong>」原則推動碳定價，針對年排放量達 <strong>2.5 萬公噸 CO₂e</strong> 以上之電力、燃氣供應業及製造業徵收碳費。企業若提出經環境部核定之<strong>自主減量計畫</strong>，即可大幅降低每公噸費率！</p>
+            </section>
+
+            <section class="kpi-row">
+                <div class="kpi-box">
+                    <div class="kpi-label">碳費起徵門檻（Cat.1+2）</div>
+                    <div class="kpi-val">2.5 萬噸</div>
+                    <div class="kpi-note">電力、燃氣供應業與製造業</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-label">一般費率</div>
+                    <div class="kpi-val">NT$ 300 / 噸</div>
+                    <div class="kpi-note">未提自主減量計畫者適用</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-label">優惠費率 B / A</div>
+                    <div class="kpi-val">100 / 50 元</div>
+                    <div class="kpi-note">B：技術標竿｜A：SBTi 行業削減率</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-label">減量額度扣抵上限</div>
+                    <div class="kpi-val">10% / 5%</div>
+                    <div class="kpi-note">國內額度 10%｜國外額度 5%（限非高洩漏）</div>
+                </div>
+            </section>
+
+            <!-- Calculation Rules -->
+            <section class="section-card">
+                <h3>📐 碳費收費排放量計算雙軌制（必考公式）</h3>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>事業類型</th>
+                                <th>收費排放量計算公式</th>
+                                <th>是否享 2.5 萬噸免徵額？</th>
+                                <th>國外減量額度扣抵資格</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>非高碳洩漏風險事業</strong></td>
+                                <td><code>(年排放量 － 25,000 公噸)</code></td>
+                                <td>✅ <strong>享有</strong>（扣除 25,000 tCO₂e 免徵額）</td>
+                                <td>✅ 可用（上限 <strong>5%</strong>，比例 1:1）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>高碳洩漏風險事業</strong><br><span style="font-size:0.8rem;color:var(--text-muted);">（鋼鐵、水泥、石化等核定名單且提自主減量計畫）</span></td>
+                                <td><code>年排放量 × 排放量調整係數</code><br><span style="font-size:0.8rem;color:var(--text-muted);">第一期 <strong>0.2</strong>｜第二期 <strong>0.4</strong>｜第三期 <strong>0.6</strong></span></td>
+                                <td>❌ <strong>不適用</strong>（改以調整係數計算）</td>
+                                <td>❌ <strong>不得使用</strong>國外減量額度</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin: 0.75rem 0 0; font-size: 0.88rem; color: var(--text-secondary);">
+                    💡 <strong>電力業特例提醒：</strong>電力業之碳費計算範圍會扣除供電力消費之排放量（即以自用電力及發電燃燒排放為主，避免下游用電大戶重複課徵），且一般費率 300 元為起徵費率，環境部將分期檢討調升。
+                </p>
+            </section>
+
+            <!-- Fee Rate Comparison -->
+            <section class="section-card">
+                <h3>⚖️ 一般費率 vs. 優惠費率 B vs. 優惠費率 A 全方位比較表</h3>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>比較項目</th>
+                                <th>一般費率</th>
+                                <th>優惠費率 B</th>
+                                <th>優惠費率 A</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>徵收費率</strong></td>
+                                <td><strong>300 元 / tCO₂e</strong></td>
+                                <td><strong>100 元 / tCO₂e</strong></td>
+                                <td><strong>50 元 / tCO₂e</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>自主減量計畫</strong></td>
+                                <td>未提出或未通過審查</td>
+                                <td>須提出並經核定，達 <strong>2030 技術標竿</strong>指定目標</td>
+                                <td>須提出並經核定，達 <strong>行業別指定削減率</strong>（接軌 SBTi 路徑）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>2030 減量門檻概念</strong></td>
+                                <td>無強制減量目標</td>
+                                <td>依製程技術標竿（轉換高效率設備、低碳燃料）</td>
+                                <td>更嚴格之絕對減量率（例：較 2021 年削減約 42% 等行業標準）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>適用效益</strong></td>
+                                <td>繳費負擔最高</td>
+                                <td>較一般費率節省 <strong>66.7%</strong></td>
+                                <td>較一般費率節省 <strong>83.3%</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Credit Offset Table -->
+            <section class="section-card">
+                <h3>🎫 國內外減量額度（碳權）扣抵比例與上限</h3>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>減量額度類型</th>
+                                <th>扣抵比率（額度 : 收費排放量）</th>
+                                <th>最高扣抵上限</th>
+                                <th>備註與限制條件</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>國內自願減量專案額度</strong></td>
+                                <td><strong>1 : 1.2</strong>（買 1 萬噸可抵 1.2 萬噸）</td>
+                                <td>收費排放量之 <strong>10%</strong></td>
+                                <td>全體碳費徵收對象皆適用；具鼓勵國內減量之加成誘因。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>國內先期減量專案額度</strong></td>
+                                <td><strong>1 : 0.3</strong>（買 1 萬噸僅抵 0.3 萬噸）</td>
+                                <td>收費排放量之 <strong>10%</strong></td>
+                                <td><strong>僅限 2025～2026 年過渡期</strong>使用。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>經環境部認可之國外減量額度</strong></td>
+                                <td><strong>1 : 1</strong></td>
+                                <td>收費排放量之 <strong>5%</strong></td>
+                                <td><strong>僅限「非高碳洩漏風險事業」</strong>；高碳洩漏風險事業不得使用。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Interactive Carbon Fee Calculator -->
+            <section class="calc-panel">
+                <h3 style="margin: 0 0 0.35rem; color: var(--primary);">🧮 互動式台灣碳費試算器</h3>
+                <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">輸入企業年排放量、事業類型、費率方案與擬使用額度上限，立即計算應繳碳費總額。</p>
+                <div class="calc-grid">
+                    <div class="calc-field">
+                        <label for="cf-total">年溫室氣體排放量（tCO₂e）</label>
+                        <input type="number" id="cf-total" value="100000" min="0" step="1000">
+                    </div>
+                    <div class="calc-field">
+                        <label for="cf-type">事業類型 / 調整係數期別</label>
+                        <select id="cf-type">
+                            <option value="non">非高碳洩漏風險（扣 25,000 噸免徵額）</option>
+                            <option value="leak1">高碳洩漏風險－第一期（調整係數 0.2）</option>
+                            <option value="leak2">高碳洩漏風險－第二期（調整係數 0.4）</option>
+                            <option value="leak3">高碳洩漏風險－第三期（調整係數 0.6）</option>
+                        </select>
+                    </div>
+                    <div class="calc-field">
+                        <label for="cf-rate">適用費率方案</label>
+                        <select id="cf-rate">
+                            <option value="300">一般費率（300 元／噸）</option>
+                            <option value="100" selected>優惠費率 B（100 元／噸）</option>
+                            <option value="50">優惠費率 A（50 元／噸）</option>
+                        </select>
+                    </div>
+                    <div class="calc-field">
+                        <label for="cf-credit">減量額度扣抵方式</label>
+                        <select id="cf-credit">
+                            <option value="none">不使用減量額度（0%）</option>
+                            <option value="dom10">國內減量額度用滿上限（10%）</option>
+                            <option value="for5">僅使用國外減量額度上限（5%，限非高洩漏）</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="calc-result" id="cf-output"></div>
+            </section>
+
+            <!-- Quiz -->
+            <section class="section-card">
+                <h3>📝 隨堂測驗：5 題台灣碳費制度高頻考題</h3>
+                <div id="quiz-container"></div>
+                <div class="quiz-score-bar">
+                    <span id="quiz-score">目前已作答 0 / 5 題｜答對 0 題</span>
+                    <button class="btn btn-primary" id="quiz-reset" style="min-height: 44px;">🔄 重新測驗</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div id="site-last-updated">🕒 最後更新：2026-12-23 23:50（台灣時間）</div>
+            <div style="margin-top: 0.35rem;">相關學習：<a href="formula_notes.html" style="color: var(--primary);">計算公式速記</a> ｜ <a href="scope3_guide.html" style="color: var(--primary);">範疇三 15 類</a> ｜ <a href="eu_cbam_guide.html" style="color: var(--primary);">歐盟 CBAM</a></div>
+        </footer>
+    </div>
+
+    <script>
+        (function() {
+            const getTheme = () => localStorage.getItem("theme") || "light";
+            const applyTheme = (t) => {
+                document.documentElement.setAttribute("data-theme", t);
+                localStorage.setItem("theme", t);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (sun && moon) {
+                    sun.classList.toggle("hidden", t !== "dark");
+                    moon.classList.toggle("hidden", t === "dark");
+                }
+            };
+            applyTheme(getTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+            });
+
+            const elTotal = document.getElementById("cf-total");
+            const elType = document.getElementById("cf-type");
+            const elRate = document.getElementById("cf-rate");
+            const elCredit = document.getElementById("cf-credit");
+            const elOut = document.getElementById("cf-output");
+
+            function calc() {
+                const total = Math.max(0, parseFloat(elTotal.value) || 0);
+                const t = elType.value;
+                const rate = parseFloat(elRate.value) || 300;
+                const creditMode = elCredit.value;
+
+                let chargeable = 0;
+                let baseDesc = "";
+                if (total < 25000 && total > 0) {
+                    chargeable = 0;
+                    baseDesc = `未達 25,000 公噸起徵門檻（免繳碳費）`;
+                } else if (t === "non") {
+                    chargeable = Math.max(0, total - 25000);
+                    baseDesc = `${total.toLocaleString()} － 25,000（免徵額）＝ <strong>${chargeable.toLocaleString()} tCO₂e</strong>`;
+                } else {
+                    const kMap = { leak1: 0.2, leak2: 0.4, leak3: 0.6 };
+                    const k = kMap[t] || 0.2;
+                    chargeable = total * k;
+                    baseDesc = `${total.toLocaleString()} × ${k}（高碳洩漏調整係數）＝ <strong>${chargeable.toLocaleString()} tCO₂e</strong>`;
+                }
+
+                let deductible = 0;
+                let creditDesc = "未使用減量額度（0 tCO₂e）";
+                if (creditMode === "dom10") {
+                    deductible = chargeable * 0.1;
+                    creditDesc = `國內減量額度扣抵 10% ＝ <strong>${deductible.toLocaleString()} tCO₂e</strong>（若用自願減量 1:1.2，實際僅需購買 ${Math.ceil(deductible / 1.2).toLocaleString()} 噸額度）`;
+                } else if (creditMode === "for5") {
+                    if (t !== "non") {
+                        deductible = 0;
+                        creditDesc = `<span style="color:#dc2626;font-weight:700;">⚠️ 高碳洩漏風險事業依法不得使用國外減量額度扣抵（計 0 tCO₂e）</span>`;
+                    } else {
+                        deductible = chargeable * 0.05;
+                        creditDesc = `國外減量額度扣抵 5%（1:1）＝ <strong>${deductible.toLocaleString()} tCO₂e</strong>`;
+                    }
+                }
+
+                const netEmission = Math.max(0, chargeable - deductible);
+                const fee = Math.round(netEmission * rate);
+                const wan = (fee / 10000).toLocaleString(undefined, { maximumFractionDigits: 2 });
+
+                elOut.innerHTML = `
+                    <div><strong>① 收費排放量：</strong>${baseDesc}</div>
+                    <div><strong>② 減量額度扣抵：</strong>${creditDesc}</div>
+                    <div><strong>③ 淨應繳費排放量：</strong>${chargeable.toLocaleString()} － ${deductible.toLocaleString()} ＝ <strong>${netEmission.toLocaleString()} tCO₂e</strong></div>
+                    <div class="calc-total">💰 預估應繳碳費：新臺幣 ${fee.toLocaleString()} 元（約 ${wan} 萬元）</div>
+                `;
+            }
+
+            [elTotal, elType, elRate, elCredit].forEach(el => el.addEventListener("input", calc));
+            calc();
+
+            const quizData = [
+                {
+                    q: "1. 某非高碳洩漏風險工廠年排放量為 85,000 公噸 CO₂e，未提出自主減量計畫（適用一般費率 300 元／噸），且不使用任何減量額度。請問其應繳碳費為何？",
+                    opts: ["1,800 萬元", "2,550 萬元", "600 萬元", "1,200 萬元"],
+                    ans: 0,
+                    exp: "非高碳洩漏風險事業享有 25,000 公噸免徵額，故收費排放量＝85,000 － 25,000＝60,000 噸；60,000 × 300 元＝1,800 萬元。"
+                },
+                {
+                    q: "2. 某經核定之「高碳洩漏風險事業」年排放量 100,000 公噸 CO₂e，處於第一期（調整係數 0.2）並適用優惠費率 B（100 元／噸）。不使用額度下應繳多少碳費？",
+                    opts: ["750 萬元", "200 萬元", "150 萬元", "1,000 萬元"],
+                    ans: 1,
+                    exp: "高碳洩漏風險事業不適用 2.5 萬噸免徵額，改乘調整係數：100,000 × 0.2 ＝ 20,000 噸；20,000 × 100 元＝200 萬元。"
+                },
+                {
+                    q: "3. 台灣碳費制度中，若企業想申請最高優惠費率 A（50 元／噸），必須達成下列何種目標？",
+                    opts: ["僅需完成年度碳盤查查證", "自主減量計畫採較嚴格之行業別指定削減率（接軌國際 SBTi 路徑）", "購買國外碳權達 10%", "將外購電力全部改為綠電憑證"],
+                    ans: 1,
+                    exp: "優惠費率 B（100 元）對應「技術標竿指定目標」；優惠費率 A（50 元）對應更嚴格之「行業別指定削減率」。"
+                },
+                {
+                    q: "4. 關於「經環境部認可之國外減量額度」用來扣抵台灣碳費，下列敘述何者正確？",
+                    opts: ["所有徵收對象皆可用至 10%", "扣抵比率為 1 : 1.2", "僅限非高碳洩漏風險事業使用，上限為收費排放量之 5%", "可取代自主減量計畫直接適用優惠費率 A"],
+                    ans: 2,
+                    exp: "國外減量額度扣抵上限為 5%（1:1），且僅限「非高碳洩漏風險事業」使用。"
+                },
+                {
+                    q: "5. 某企業使用「國內自願減量專案額度」扣抵碳費，若需實際扣抵 1,200 公噸 CO₂e 之收費排放量，依法只需註銷多少額度？",
+                    opts: ["1,000 公噸", "1,200 公噸", "1,440 公噸", "4,000 公噸"],
+                    ans: 0,
+                    exp: "國內自願減量專案額度享 1 : 1.2 優惠扣抵比率，故註銷 1,000 公噸即可扣抵 1,200 公噸收費排放量。"
+                }
+            ];
+
+            const quizContainer = document.getElementById("quiz-container");
+            const quizScoreEl = document.getElementById("quiz-score");
+            let answered = {};
+
+            function renderQuiz() {
+                answered = {};
+                updateScore();
+                quizContainer.innerHTML = quizData.map((item, qi) => `
+                    <div class="quiz-item" data-qi="${qi}">
+                        <div class="quiz-q">${item.q}</div>
+                        <div class="quiz-opts">
+                            ${item.opts.map((opt, oi) => `<button class="quiz-opt-btn" data-qi="${qi}" data-oi="${oi}">${String.fromCharCode(65 + oi)}. ${opt}</button>`).join("")}
+                        </div>
+                        <div class="quiz-exp" id="exp-${qi}"><strong>💡 解析：</strong>${item.exp}</div>
+                    </div>
+                `).join("");
+                quizContainer.querySelectorAll(".quiz-opt-btn").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        const qi = parseInt(btn.dataset.qi, 10);
+                        const oi = parseInt(btn.dataset.oi, 10);
+                        if (answered[qi] !== undefined) return;
+                        answered[qi] = oi === quizData[qi].ans;
+                        const parent = btn.closest(".quiz-item");
+                        parent.querySelectorAll(".quiz-opt-btn").forEach((b, idx) => {
+                            b.disabled = true;
+                            if (idx === quizData[qi].ans) b.classList.add("correct");
+                            else if (idx === oi) b.classList.add("wrong");
+                        });
+                        document.getElementById(`exp-${qi}`).classList.add("show");
+                        updateScore();
+                    });
+                });
+            }
+
+            function updateScore() {
+                const keys = Object.keys(answered);
+                const correct = keys.filter(k => answered[k]).length;
+                quizScoreEl.textContent = `目前已作答 ${keys.length} / ${quizData.length} 題｜答對 ${correct} 題`;
+            }
+
+            document.getElementById("quiz-reset").addEventListener("click", renderQuiz);
+            renderQuiz();
+
+            const lastUpdEl = document.getElementById("site-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+        })();
+    </script>
+</body>
+</html>

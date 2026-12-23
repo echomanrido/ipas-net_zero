@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>單位與熱值換算速查表＋互動計算器 | 淨零碳規劃管理師</title>
+    <meta name="description" content="iPAS 淨零碳規劃管理師互動換算工具：kWh / MJ / kcal / GJ / toe 能量熱值換算、公噸與公斤 CO₂e 及 GWP AR4/AR5/AR6 換算、電力與燃料碳排即時計算器，以及 Nm³ 標準狀態速查。">
+    <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/unit_converter.html">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/unit_converter.html">
+    <meta property="og:title" content="單位與熱值換算速查表＋互動計算器 | 淨零碳規劃管理師">
+    <meta property="og:description" content="支援 kWh ↔ MJ ↔ kcal ↔ GJ 能量換算、公噸/公斤 CO₂e 與 GWP AR5/AR6 換算、電力碳排即時計算器與 Nm³ 標準狀態概念速查。">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "單位與熱值換算速查表＋互動計算器 | 淨零碳規劃管理師",
+        "url": "https://echomanrido.github.io/ipas-net_zero/unit_converter.html",
+        "description": "支援 kWh ↔ MJ ↔ kcal ↔ GJ 能量換算、公噸/公斤 CO₂e 與 GWP AR5/AR6 換算、電力碳排即時計算器與 Nm³ 標準狀態概念速查。",
+        "inLanguage": "zh-Hant",
+        "educationalLevel": "iPAS 淨零碳規劃管理師",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "iPAS 淨零碳規劃管理師考古題學習系統",
+            "url": "https://echomanrido.github.io/ipas-net_zero/"
+        }
+    }
+    </script>
+    <link rel="stylesheet" href="styles.css?v=20261223m1">
+    <script>
+        (function() {
+            const saved = localStorage.getItem("theme");
+            const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+            document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+        })();
+    </script>
+    <style>
+        .uc-main {
+            display: block;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem 3rem;
+            width: 100%;
+        }
+        .uc-hero {
+            background: linear-gradient(135deg, #064e3b 0%, #1e3a8a 100%);
+            border: 1.5px solid rgba(52, 211, 153, 0.55);
+            border-radius: 20px;
+            padding: 1.75rem 2rem;
+            color: #f8fafc;
+            margin-bottom: 1.75rem;
+            box-shadow: 0 14px 36px rgba(6, 78, 59, 0.28);
+        }
+        .uc-hero-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.65rem;
+        }
+        .uc-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.22rem 0.7rem;
+            border-radius: 999px;
+            border: 1px solid rgba(52, 211, 153, 0.6);
+            background: rgba(16, 185, 129, 0.22);
+            color: #a7f3d0;
+        }
+        .uc-hero h2 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin: 0 0 0.45rem 0;
+        }
+        .uc-hero p {
+            margin: 0;
+            color: #dbeafe;
+            font-size: 0.94rem;
+            line-height: 1.65;
+        }
+        .uc-jump {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        .uc-jump a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.45rem 0.85rem;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+        .uc-jump a:hover {
+            background: rgba(16, 185, 129, 0.4);
+        }
+        .uc-card {
+            background: var(--bg-card);
+            border: 1.5px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.75rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .uc-card.highlight {
+            border-color: var(--primary);
+        }
+        .uc-card h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 0 0 0.45rem 0;
+        }
+        .uc-card-sub {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin: 0 0 1.1rem 0;
+            line-height: 1.6;
+        }
+        .uc-form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .uc-field label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 0.35rem;
+        }
+        .uc-field input, .uc-field select {
+            width: 100%;
+            padding: 0.65rem 0.85rem;
+            border-radius: var(--radius-sm);
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        .uc-field input:focus, .uc-field select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        .uc-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1rem;
+        }
+        .uc-preset-btn {
+            padding: 0.4rem 0.78rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-main);
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .uc-preset-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        .uc-results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+            gap: 0.75rem;
+        }
+        .uc-res-tile {
+            background: var(--primary-light);
+            border: 1px solid rgba(5, 150, 105, 0.35);
+            border-radius: var(--radius-sm);
+            padding: 0.85rem 0.95rem;
+        }
+        .uc-res-unit {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+        }
+        .uc-res-val {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--primary);
+            font-variant-numeric: tabular-nums;
+            word-break: break-all;
+            margin-top: 0.2rem;
+        }
+        .uc-output-box {
+            background: var(--primary-light);
+            border: 1.5px solid var(--primary);
+            border-radius: var(--radius-md);
+            padding: 1.15rem 1.3rem;
+            line-height: 1.75;
+            font-size: 0.95rem;
+        }
+        .uc-compare-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            margin-top: 0.85rem;
+        }
+        .uc-compare-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 0.7rem 0.85rem;
+            text-align: center;
+        }
+        .uc-compare-item.active {
+            border: 2px solid var(--primary);
+        }
+        .uc-two-col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.25rem;
+        }
+        .ref-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        .ref-table th, .ref-table td {
+            border: 1px solid var(--border-color);
+            padding: 0.65rem 0.85rem;
+            text-align: left;
+        }
+        .ref-table th {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .ref-table tbody tr:nth-child(even) {
+            background: var(--bg-main);
+        }
+        .num-cell {
+            font-variant-numeric: tabular-nums;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .pitfall-callout {
+            margin-top: 1rem;
+            background: var(--accent-light);
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius-sm);
+            padding: 0.85rem 1rem;
+            font-size: 0.88rem;
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+        .formula-pill {
+            display: inline-block;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.88rem;
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            font-weight: 700;
+        }
+        .uc-footer {
+            text-align: center;
+            padding: 1.5rem 1rem 2rem;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 1rem;
+        }
+        .hidden { display: none !important; }
+        @media (max-width: 768px) {
+            .uc-main { padding: 1rem 0.85rem 2.5rem; }
+            .uc-hero { padding: 1.25rem 1.15rem; border-radius: 16px; }
+            .uc-hero h2 { font-size: 1.3rem; }
+            .uc-card { padding: 1.15rem 1rem; }
+            .uc-compare-row { grid-template-columns: 1fr; }
+            .uc-field input, .uc-field select { font-size: 16px; min-height: 44px; }
+            .uc-preset-btn, .uc-jump a, .btn {
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit;">
+                <div class="logo-icon">⚖️</div>
+                <div class="logo-text">
+                    <h1>單位與熱值換算計算器</h1>
+                    <p>能量熱值 · GWP · 電力與燃料碳排</p>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-primary" style="text-decoration: none;">⬅️ 返回考古題系統</a>
+                <button class="btn btn-icon theme-toggle" id="theme-toggle" type="button" title="切換深淺色主題" aria-label="切換深淺色主題">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M9.75 12h4.5M9.75 3.75h4.5m-4.5 16.5h4.5M2.25 12h19.5M3.75 9.75v4.5m16.5-4.5v4.5m-15-7.5l1.06-1.06m13.78 13.78l-1.06-1.06m-13.78 0l1.06 1.06m13.78-13.78l-1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="uc-main">
+            <section class="uc-hero">
+                <div class="uc-hero-badges">
+                    <span class="uc-badge">即時互動計算</span>
+                    <span class="uc-badge">AR4 / AR5 / AR6 同步對照</span>
+                </div>
+                <h2>單位與熱值換算速查表＋互動計算器</h2>
+                <p>
+                    把考場最容易計算失誤的單位換算全部集中在這一頁：<strong>kWh ↔ MJ ↔ kcal ↔ GJ ↔ toe</strong> 能量熱值即時換算、<strong>kg / t CO₂e 與 GWP</strong> 換算、<strong>電力與燃料碳排計算器</strong>，以及必考的 <strong>Nm³ 與標準狀態</strong>觀念速查！
+                </p>
+                <div class="uc-jump">
+                    <a href="#energy-calc">⚡ 能量熱值換算</a>
+                    <a href="#gwp-calc">🌡️ GWP 質量換算</a>
+                    <a href="#elec-calc">🔌 電力與燃料碳排計算</a>
+                    <a href="#nm3-sec">🧪 Nm³ 標準狀態速查</a>
+                </div>
+            </section>
+
+            <!-- Tool 1: Energy Converter -->
+            <section class="uc-card highlight" id="energy-calc">
+                <h3>⚡ 能量與熱值即時換算器（kWh ↔ MJ ↔ kcal ↔ GJ）</h3>
+                <p class="uc-card-sub">輸入任意數值並選擇單位，系統立即同步換算所有淨零考科常用能量與熱值單位。</p>
+                <div class="uc-form-grid">
+                    <div class="uc-field">
+                        <label for="en-val">輸入數值</label>
+                        <input type="number" id="en-val" value="1" step="any" min="0" inputmode="decimal">
+                    </div>
+                    <div class="uc-field">
+                        <label for="en-unit">選擇輸入單位</label>
+                        <select id="en-unit">
+                            <option value="kWh" selected>kWh（度電／千瓦時）</option>
+                            <option value="MWh">MWh（千度電／百萬瓦時）</option>
+                            <option value="MJ">MJ（百萬焦耳）</option>
+                            <option value="GJ">GJ（十億焦耳）</option>
+                            <option value="kcal">kcal（大卡／千卡）</option>
+                            <option value="Mcal">Mcal（百萬卡）</option>
+                            <option value="BTU">BTU（英熱單位）</option>
+                            <option value="toe">toe（公噸油當量）</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="uc-presets" aria-label="常用預設值">
+                    <button type="button" class="uc-preset-btn" data-val="1" data-unit="kWh">1 kWh</button>
+                    <button type="button" class="uc-preset-btn" data-val="1" data-unit="MWh">1 MWh（1,000 度）</button>
+                    <button type="button" class="uc-preset-btn" data-val="1" data-unit="GJ">1 GJ</button>
+                    <button type="button" class="uc-preset-btn" data-val="1000" data-unit="kcal">1,000 kcal</button>
+                    <button type="button" class="uc-preset-btn" data-val="1" data-unit="toe">1 toe</button>
+                </div>
+                <div class="uc-results-grid" id="en-results"></div>
+                <div class="pitfall-callout">
+                    <strong>💡 考場秒算口訣：</strong>
+                    <span class="formula-pill">1 kWh = 3.6 MJ ≈ 860 kcal</span> ｜
+                    <span class="formula-pill">1 kcal = 4.1868 kJ</span> ｜
+                    <span class="formula-pill">1 GJ = 1,000 MJ ≈ 277.8 kWh</span>
+                </div>
+            </section>
+
+            <!-- Tool 2: GWP Converter -->
+            <section class="uc-card highlight" id="gwp-calc">
+                <h3>🌡️ 公噸 / 公斤 CO₂e 與 GWP（AR4 / AR5 / AR6）換算計算器</h3>
+                <p class="uc-card-sub">
+                    輸入冷媒逸散量或其他溫室氣體質量，自動換算為 <strong>kg CO₂e</strong> 與 <strong>tCO₂e</strong>，並同步比較 IPCC 三個版本差異。
+                </p>
+                <div class="uc-form-grid">
+                    <div class="uc-field">
+                        <label for="gwp-mass">排放／逸散質量</label>
+                        <input type="number" id="gwp-mass" value="10" step="any" min="0" inputmode="decimal">
+                    </div>
+                    <div class="uc-field">
+                        <label for="gwp-mass-unit">質量單位</label>
+                        <select id="gwp-mass-unit">
+                            <option value="kg" selected>公斤 (kg)</option>
+                            <option value="t">公噸 (t)</option>
+                            <option value="g">公克 (g)</option>
+                        </select>
+                    </div>
+                    <div class="uc-field">
+                        <label for="gwp-gas">溫室氣體 / 冷媒種類</label>
+                        <select id="gwp-gas">
+                            <option value="CO2">CO₂（二氧化碳）</option>
+                            <option value="CH4_fossil">CH₄（甲烷，化石源）</option>
+                            <option value="CH4_bio">CH₄（甲烷，非化石／生物源）</option>
+                            <option value="N2O">N₂O（氧化亞氮）</option>
+                            <option value="HFC134a" selected>HFC-134a（車用／冰箱冷媒）</option>
+                            <option value="HFC32">HFC-32（R-32 冷媒）</option>
+                            <option value="HFC125">HFC-125</option>
+                            <option value="R410A">R-410A（50% HFC-32 + 50% HFC-125）</option>
+                            <option value="SF6">SF₆（六氟化硫）</option>
+                            <option value="NF3">NF₃（三氟化氮）</option>
+                            <option value="CF4">CF₄（四氟化碳）</option>
+                        </select>
+                    </div>
+                    <div class="uc-field">
+                        <label for="gwp-ver">IPCC 報告版本</label>
+                        <select id="gwp-ver">
+                            <option value="AR5" selected>AR5（2013 ★台灣環境部採用）</option>
+                            <option value="AR6">AR6（2021 國際最新報告）</option>
+                            <option value="AR4">AR4（2007 舊版參考）</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="uc-output-box" id="gwp-output"></div>
+                <div class="uc-compare-row" id="gwp-compare"></div>
+            </section>
+
+            <!-- Tool 3: Electricity & Fuel Carbon Calculator -->
+            <section class="uc-card" id="elec-calc">
+                <h3>🔌 電力與常見燃料碳排即時計算器</h3>
+                <p class="uc-card-sub">快速驗算考古題中的用電間接排放（類別 2）與常見燃料燃燒排放（類別 1）。</p>
+                <div class="uc-two-col">
+                    <!-- Electricity -->
+                    <div style="border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.15rem; background: var(--bg-main);">
+                        <h4 style="margin: 0 0 0.75rem 0; font-size: 1.05rem; color: var(--primary);">⚡ 外購電力碳排計算</h4>
+                        <div class="uc-form-grid" style="grid-template-columns: 1fr 1fr;">
+                            <div class="uc-field">
+                                <label for="el-kwh">用電量</label>
+                                <input type="number" id="el-kwh" value="10000" step="any" min="0" inputmode="decimal">
+                            </div>
+                            <div class="uc-field">
+                                <label for="el-unit">單位</label>
+                                <select id="el-unit">
+                                    <option value="kWh" selected>度 (kWh)</option>
+                                    <option value="MWh">千度 (MWh)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="uc-field" style="margin-bottom: 0.85rem;">
+                            <label for="el-ef-preset">電力排碳係數 (kg CO₂e/kWh)</label>
+                            <select id="el-ef-preset">
+                                <option value="0.474" selected>113 年公告：0.474</option>
+                                <option value="0.494">112 年公告：0.494</option>
+                                <option value="0.495">111 年公告：0.495</option>
+                                <option value="0.509">110 / 108 年公告：0.509</option>
+                                <option value="0.502">109 年公告：0.502</option>
+                                <option value="custom">自訂係數</option>
+                            </select>
+                        </div>
+                        <div class="uc-field hidden" id="el-custom-wrap" style="margin-bottom: 0.85rem;">
+                            <label for="el-custom-ef">輸入自訂電力排放係數</label>
+                            <input type="number" id="el-custom-ef" value="0.474" step="0.001" min="0" inputmode="decimal">
+                        </div>
+                        <div class="uc-output-box" id="el-output"></div>
+                    </div>
+
+                    <!-- Fuel -->
+                    <div style="border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.15rem; background: var(--bg-main);">
+                        <h4 style="margin: 0 0 0.75rem 0; font-size: 1.05rem; color: var(--primary);">⛽ 常見燃料碳排速算（參考值）</h4>
+                        <div class="uc-field" style="margin-bottom: 0.85rem;">
+                            <label for="fuel-type">選擇燃料種類</label>
+                            <select id="fuel-type">
+                                <option value="gasoline" selected>車用汽油（公升 L）</option>
+                                <option value="diesel">柴油（公升 L）</option>
+                                <option value="ng">天然氣 NG（立方公尺 m³）</option>
+                                <option value="lpg">液化石油氣 LPG（公斤 kg）</option>
+                                <option value="fueloil">燃料油／重油（公升 L）</option>
+                                <option value="coal">煙煤（公斤 kg）</option>
+                            </select>
+                        </div>
+                        <div class="uc-field" style="margin-bottom: 0.85rem;">
+                            <label for="fuel-qty" id="fuel-qty-label">使用量（公升 L）</label>
+                            <input type="number" id="fuel-qty" value="1000" step="any" min="0" inputmode="decimal">
+                        </div>
+                        <div class="uc-output-box" id="fuel-output"></div>
+                    </div>
+                </div>
+                <div class="pitfall-callout">
+                    <strong>⚠️ 提醒：</strong>燃料速算採用常見教學低位熱值與 IPCC 預設排放係數之近似參考值，協助理解數量級與單位換算；實際企業盤查申報與考場計算，請以<strong>環境部《溫室氣體排放係數管理表》</strong>公告數值或題目給定係數為準。
+                </div>
+            </section>
+
+            <!-- Reference Tables -->
+            <section class="uc-card">
+                <h3>📊 常用能量與燃料單位參考速查表</h3>
+                <p class="uc-card-sub">整理盤查與能源管理計算題最常遇到的熱值與單位換算關係。</p>
+                <div class="table-scroll">
+                    <table class="ref-table">
+                        <thead>
+                            <tr>
+                                <th>燃料／能源類型</th>
+                                <th>常見計量單位</th>
+                                <th>參考低位熱值 (approx.)</th>
+                                <th>參考 CO₂ 排放量級</th>
+                                <th>盤查類別提醒</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>電力 (Electricity)</strong></td>
+                                <td>度 (kWh)</td>
+                                <td class="num-cell">860 kcal/kWh (3.6 MJ/kWh)</td>
+                                <td class="num-cell">0.474 kg CO₂e/kWh (113年)</td>
+                                <td>類別 2 輸入能源間接排放</td>
+                            </tr>
+                            <tr>
+                                <td><strong>車用汽油 (Gasoline)</strong></td>
+                                <td>公升 (L) / 公秉 (kL)</td>
+                                <td class="num-cell">~7,800 kcal/L (~32.7 MJ/L)</td>
+                                <td class="num-cell">~2.26 kg CO₂/L</td>
+                                <td>類別 1 移動燃燒（注意 1 kL = 1,000 L）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>柴油 (Diesel)</strong></td>
+                                <td>公升 (L) / 公秉 (kL)</td>
+                                <td class="num-cell">~8,400 kcal/L (~35.2 MJ/L)</td>
+                                <td class="num-cell">~2.61 kg CO₂/L</td>
+                                <td>類別 1 固定／移動燃燒</td>
+                            </tr>
+                            <tr>
+                                <td><strong>天然氣 (NG)</strong></td>
+                                <td>立方公尺 (m³ / Nm³)</td>
+                                <td class="num-cell">~8,000~9,000 kcal/m³</td>
+                                <td class="num-cell">~1.88 kg CO₂/m³</td>
+                                <td>類別 1 固定燃燒（鍋爐、加熱爐）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>液化石油氣 (LPG)</strong></td>
+                                <td>公斤 (kg)</td>
+                                <td class="num-cell">~11,200 kcal/kg (~46.9 MJ/kg)</td>
+                                <td class="num-cell">~2.99 kg CO₂/kg</td>
+                                <td>類別 1（堆高機、廚房、鍋爐；注意氣體單位為公斤）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>燃料油／重油 (Fuel Oil)</strong></td>
+                                <td>公升 (L) / 公秉 (kL)</td>
+                                <td class="num-cell">~9,600 kcal/L (~40.2 MJ/L)</td>
+                                <td class="num-cell">~3.11 kg CO₂/L</td>
+                                <td>類別 1 固定燃燒（大型鍋爐）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>煙煤 (Bituminous Coal)</strong></td>
+                                <td>公噸 (t) / 公斤 (kg)</td>
+                                <td class="num-cell">~5,800~6,200 kcal/kg</td>
+                                <td class="num-cell">~2.42 kg CO₂/kg</td>
+                                <td>類別 1 固定燃燒（發電廠、工業鍋爐）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Nm3 and Standard State -->
+            <section class="uc-card" id="nm3-sec">
+                <h3>🧪 Nm³ 與「標準狀態（Standard State）」概念速查</h3>
+                <p class="uc-card-sub">
+                    氣體體積會隨溫度與壓力熱脹冷縮！在天然氣計量、煙道排氣檢測與盤查計算時，必須先了解 <strong>m³</strong> 與 <strong>Nm³</strong> 的差異。
+                </p>
+                <div class="table-scroll">
+                    <table class="ref-table">
+                        <thead>
+                            <tr>
+                                <th>狀態名詞</th>
+                                <th>溫度條件</th>
+                                <th>壓力條件</th>
+                                <th>1 莫耳理想氣體體積</th>
+                                <th>常見應用與考點</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Nm³（標準立方公尺）</strong></td>
+                                <td class="num-cell">0 °C (273.15 K)</td>
+                                <td class="num-cell">1 atm (101.325 kPa)</td>
+                                <td class="num-cell">22.4 L/mol</td>
+                                <td>法規煙道排氣檢測、工業氣體計量標準（Normal m³）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>STP（化學傳統標準）</strong></td>
+                                <td class="num-cell">0 °C (273.15 K)</td>
+                                <td class="num-cell">1 atm 或 1 bar</td>
+                                <td class="num-cell">22.4 L/mol (1 atm)</td>
+                                <td>IUPAC 新版 1 bar 時為 22.71 L/mol，題目通常會註明</td>
+                            </tr>
+                            <tr>
+                                <td><strong>NTP / 常溫常壓</strong></td>
+                                <td class="num-cell">20 °C 或 25 °C</td>
+                                <td class="num-cell">1 atm</td>
+                                <td class="num-cell">24.0 L/mol (20°C)<br>24.5 L/mol (25°C)</td>
+                                <td>一般室溫環境參考，體積比 Nm³ 略大（約多 7%~9%）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sm³（工業標準立方公尺）</strong></td>
+                                <td class="num-cell">15 °C (288.15 K)</td>
+                                <td class="num-cell">1 atm</td>
+                                <td class="num-cell">23.6 L/mol</td>
+                                <td>部分國際天然氣貿易合約計價基準（Standard m³）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="pitfall-callout">
+                    <strong>⚠️ 氣體體積換算公式（理想氣體定律）：</strong>
+                    <span class="formula-pill">P₁V₁ / T₁ = P₂V₂ / T₂</span>
+                    （溫度 <strong>T</strong> 必須使用<strong>絕對溫度 Kelvin = °C + 273.15</strong>！千萬不可直接用攝氏溫度相除）。
+                    此外，<strong>1 公秉 (kL) = 1 立方公尺 (m³) = 1,000 公升 (L)</strong>；計算氣體排放時，若帳單單位是 m³ 但排放係數單位是 Nm³，應確認表頭溫壓條件是否需修正。
+                </div>
+            </section>
+        </main>
+
+        <footer class="uc-footer">
+            <div>iPAS 淨零碳規劃管理師學習系統 ｜ 本計算器結果僅供學習與驗算參考，正式盤查請依環境部公告係數辦理</div>
+            <div id="last-updated" style="margin-top: 0.35rem;">🕒 最後更新：2026-12-23 23:50（台灣時間）</div>
+        </footer>
+    </div>
+
+    <script>
+        (function() {
+            const getPreferredTheme = () => {
+                const saved = localStorage.getItem("theme");
+                if (saved) return saved;
+                return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            };
+            const setTheme = (theme) => {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                const sun = document.getElementById("sun-icon");
+                const moon = document.getElementById("moon-icon");
+                if (theme === "dark") {
+                    sun.classList.remove("hidden");
+                    moon.classList.add("hidden");
+                } else {
+                    sun.classList.add("hidden");
+                    moon.classList.remove("hidden");
+                }
+            };
+            setTheme(getPreferredTheme());
+            document.getElementById("theme-toggle").addEventListener("click", () => {
+                const cur = document.documentElement.getAttribute("data-theme");
+                setTheme(cur === "dark" ? "light" : "dark");
+            });
+
+            function fmtNum(n) {
+                if (!Number.isFinite(n)) return "0";
+                if (n === 0) return "0";
+                const abs = Math.abs(n);
+                if (abs >= 1e9 || abs < 1e-4) return n.toExponential(4);
+                if (abs >= 1000) return n.toLocaleString("en-US", { maximumFractionDigits: 2 });
+                if (abs >= 1) return n.toLocaleString("en-US", { maximumFractionDigits: 4 });
+                return n.toLocaleString("en-US", { maximumFractionDigits: 6 });
+            }
+
+            // 1. Energy Converter (base unit: MJ)
+            const EN_FACTORS = {
+                kWh: { toMJ: 3.6, label: "度電 (kWh)" },
+                MWh: { toMJ: 3600, label: "千度電 (MWh)" },
+                MJ: { toMJ: 1, label: "百萬焦耳 (MJ)" },
+                GJ: { toMJ: 1000, label: "十億焦耳 (GJ)" },
+                kcal: { toMJ: 0.0041868, label: "大卡 (kcal)" },
+                Mcal: { toMJ: 4.1868, label: "百萬卡 (Mcal)" },
+                BTU: { toMJ: 0.001055056, label: "英熱單位 (BTU)" },
+                toe: { toMJ: 41868, label: "公噸油當量 (toe)" }
+            };
+            const enVal = document.getElementById("en-val");
+            const enUnit = document.getElementById("en-unit");
+            const enRes = document.getElementById("en-results");
+
+            function updateEnergy() {
+                const val = Math.max(0, parseFloat(enVal.value) || 0);
+                const unit = enUnit.value;
+                const baseMJ = val * EN_FACTORS[unit].toMJ;
+                enRes.innerHTML = Object.entries(EN_FACTORS).map(([key, info]) => {
+                    const out = baseMJ / info.toMJ;
+                    return `
+                        <div class="uc-res-tile" style="${key === unit ? "border:2px solid var(--primary);" : ""}">
+                            <div class="uc-res-unit">${info.label}</div>
+                            <div class="uc-res-val">${fmtNum(out)}</div>
+                        </div>
+                    `;
+                }).join("");
+            }
+            enVal.addEventListener("input", updateEnergy);
+            enUnit.addEventListener("change", updateEnergy);
+            document.querySelectorAll(".uc-preset-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    enVal.value = btn.dataset.val;
+                    enUnit.value = btn.dataset.unit;
+                    updateEnergy();
+                });
+            });
+
+            // 2. GWP Converter
+            const GWP_DATA = {
+                CO2: { name: "CO₂", AR4: 1, AR5: 1, AR6: 1 },
+                CH4_fossil: { name: "CH₄ (化石源)", AR4: 25, AR5: 28, AR6: 29.8 },
+                CH4_bio: { name: "CH₄ (非化石源)", AR4: 25, AR5: 28, AR6: 27.0 },
+                N2O: { name: "N₂O", AR4: 298, AR5: 265, AR6: 273 },
+                HFC134a: { name: "HFC-134a", AR4: 1430, AR5: 1300, AR6: 1530 },
+                HFC32: { name: "HFC-32", AR4: 675, AR5: 677, AR6: 771 },
+                HFC125: { name: "HFC-125", AR4: 3500, AR5: 3170, AR6: 3740 },
+                R410A: { name: "R-410A", AR4: 2088, AR5: 1924, AR6: 2256 },
+                SF6: { name: "SF₆", AR4: 22800, AR5: 23500, AR6: 24300 },
+                NF3: { name: "NF₃", AR4: 17200, AR5: 16100, AR6: 17400 },
+                CF4: { name: "CF₄", AR4: 7390, AR5: 6630, AR6: 7380 }
+            };
+            const gwpMass = document.getElementById("gwp-mass");
+            const gwpMassUnit = document.getElementById("gwp-mass-unit");
+            const gwpGas = document.getElementById("gwp-gas");
+            const gwpVer = document.getElementById("gwp-ver");
+            const gwpOut = document.getElementById("gwp-output");
+            const gwpCmp = document.getElementById("gwp-compare");
+
+            function updateGWP() {
+                const raw = Math.max(0, parseFloat(gwpMass.value) || 0);
+                const u = gwpMassUnit.value;
+                const kg = u === "t" ? raw * 1000 : (u === "g" ? raw / 1000 : raw);
+                const gas = GWP_DATA[gwpGas.value];
+                const ver = gwpVer.value;
+                const gwp = gas[ver];
+                const kgCO2e = kg * gwp;
+                const tCO2e = kgCO2e / 1000;
+
+                gwpOut.innerHTML = `
+                    <div><strong>計算公式：</strong>${fmtNum(kg)} kg ${gas.name} × ${gwp.toLocaleString()} (${ver}) = <strong>${fmtNum(kgCO2e)} kg CO₂e</strong></div>
+                    <div style="margin-top:0.3rem; font-size:1.12rem; color:var(--primary);">
+                        <strong>換算公噸（tCO₂e）：</strong><strong>${tCO2e.toLocaleString("en-US", { minimumFractionDigits: 3, maximumFractionDigits: 3 })} tCO₂e</strong>
+                        <span style="font-size:0.84rem; color:var(--text-secondary);">（依規定四捨五入至小數點後第 3 位；精確值 ${fmtNum(tCO2e)}）</span>
+                    </div>
+                `;
+                gwpCmp.innerHTML = ["AR4", "AR5", "AR6"].map(v => {
+                    const tv = (kg * gas[v]) / 1000;
+                    return `
+                        <div class="uc-compare-item ${v === ver ? "active" : ""}">
+                            <div style="font-size:0.78rem; font-weight:700; color:var(--text-secondary);">${v} (GWP=${gas[v].toLocaleString()})</div>
+                            <div style="font-size:1.08rem; font-weight:800; color:var(--primary); margin-top:0.2rem;">${fmtNum(tv)} tCO₂e</div>
+                        </div>
+                    `;
+                }).join("");
+            }
+            [gwpMass, gwpMassUnit, gwpGas, gwpVer].forEach(el => el.addEventListener("input", updateGWP));
+
+            // 3. Electricity Calculator
+            const elKwh = document.getElementById("el-kwh");
+            const elUnit = document.getElementById("el-unit");
+            const elPreset = document.getElementById("el-ef-preset");
+            const elCustomWrap = document.getElementById("el-custom-wrap");
+            const elCustomEf = document.getElementById("el-custom-ef");
+            const elOut = document.getElementById("el-output");
+
+            function updateElec() {
+                const val = Math.max(0, parseFloat(elKwh.value) || 0);
+                const kwh = elUnit.value === "MWh" ? val * 1000 : val;
+                let ef = 0.474;
+                if (elPreset.value === "custom") {
+                    elCustomWrap.classList.remove("hidden");
+                    ef = Math.max(0, parseFloat(elCustomEf.value) || 0);
+                } else {
+                    elCustomWrap.classList.add("hidden");
+                    ef = parseFloat(elPreset.value);
+                }
+                const kg = kwh * ef;
+                const ton = kg / 1000;
+                const gj = (kwh * 3.6) / 1000;
+                elOut.innerHTML = `
+                    <div><strong>總用電量：</strong>${kwh.toLocaleString()} kWh（約 ${fmtNum(gj)} GJ）</div>
+                    <div><strong>公斤排放：</strong>${fmtNum(kg)} kg CO₂e</div>
+                    <div style="margin-top:0.3rem; font-size:1.08rem; color:var(--primary);">
+                        <strong>公噸排放：</strong><strong>${ton.toLocaleString("en-US", { minimumFractionDigits: 3, maximumFractionDigits: 3 })} tCO₂e</strong>
+                    </div>
+                `;
+            }
+            [elKwh, elUnit, elPreset, elCustomEf].forEach(el => el.addEventListener("input", updateElec));
+
+            // 4. Fuel Calculator
+            const FUELS = {
+                gasoline: { label: "使用量（公升 L）", unit: "L", lhvMJ: 32.66, efKg: 2.263 },
+                diesel: { label: "使用量（公升 L）", unit: "L", lhvMJ: 35.17, efKg: 2.606 },
+                ng: { label: "使用量（立方公尺 m³）", unit: "m³", lhvMJ: 33.49, efKg: 1.879 },
+                lpg: { label: "使用量（公斤 kg）", unit: "kg", lhvMJ: 46.89, efKg: 2.989 },
+                fueloil: { label: "使用量（公升 L）", unit: "L", lhvMJ: 40.19, efKg: 3.111 },
+                coal: { label: "使用量（公斤 kg）", unit: "kg", lhvMJ: 25.12, efKg: 2.423 }
+            };
+            const fuelType = document.getElementById("fuel-type");
+            const fuelQty = document.getElementById("fuel-qty");
+            const fuelQtyLabel = document.getElementById("fuel-qty-label");
+            const fuelOut = document.getElementById("fuel-output");
+
+            function updateFuel() {
+                const f = FUELS[fuelType.value];
+                fuelQtyLabel.textContent = f.label;
+                const qty = Math.max(0, parseFloat(fuelQty.value) || 0);
+                const mj = qty * f.lhvMJ;
+                const gj = mj / 1000;
+                const kg = qty * f.efKg;
+                const ton = kg / 1000;
+                fuelOut.innerHTML = `
+                    <div><strong>估算總熱值：</strong>${fmtNum(mj)} MJ（${fmtNum(gj)} GJ）</div>
+                    <div><strong>參考排放係數：</strong>~${f.efKg} kg CO₂/${f.unit}</div>
+                    <div style="margin-top:0.3rem; font-size:1.08rem; color:var(--primary);">
+                        <strong>約當排放量：</strong><strong>${ton.toLocaleString("en-US", { minimumFractionDigits: 3, maximumFractionDigits: 3 })} tCO₂</strong>（${fmtNum(kg)} kg）
+                    </div>
+                `;
+            }
+            fuelType.addEventListener("change", updateFuel);
+            fuelQty.addEventListener("input", updateFuel);
+
+            const lastUpdEl = document.getElementById("last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            updateEnergy();
+            updateGWP();
+            updateElec();
+            updateFuel();
+        })();
+    </script>
+</body>
+</html>

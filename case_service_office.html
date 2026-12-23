@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>產業實例：服務業／商辦大樓 Step-by-Step 完整碳盤查與減碳實戰｜淨零碳規劃管理師</title>
+  <meta name="description" content="服務業與商辦大樓完整碳盤查與減碳實戰教學：涵蓋組織邊界設定、外購電力 Scope 2、冰水主機與分離式冷氣冷媒逸散 Scope 1、公務車燃油、員工通勤 Scope 3、EUI 指標計算、互動式節能減碳試算器、常見稽查缺失與 5 題隨堂練習。">
+  <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/case_service_office.html">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#059669">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+  <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/case_service_office.html">
+  <meta property="og:title" content="產業實例：服務業／商辦大樓 Step-by-Step 完整碳盤查與減碳實戰｜淨零碳規劃管理師">
+  <meta property="og:description" content="服務業與商辦大樓完整碳盤查與減碳實戰教學：涵蓋組織邊界設定、外購電力 Scope 2、冷媒逸散 Scope 1、公務車燃油、員工通勤 Scope 3、EUI 計算、互動式試算器與 5 題隨堂練習。">
+  <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "產業實例：服務業／商辦大樓 Step-by-Step 完整碳盤查與減碳實戰｜淨零碳規劃管理師",
+    "url": "https://echomanrido.github.io/ipas-net_zero/case_service_office.html",
+    "description": "服務業與商辦大樓完整碳盤查與減碳實戰教學，涵蓋組織邊界設定、外購電力、冷媒逸散、公務車、員工通勤 Scope 3、EUI 計算、互動式試算器與隨堂練習。",
+    "inLanguage": "zh-Hant",
+    "educationalLevel": "iPAS 淨零碳規劃管理師",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "iPAS 淨零碳規劃管理師考古題學習系統",
+      "url": "https://echomanrido.github.io/ipas-net_zero/"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="case_study.css">
+  <style>
+    /* Scoped styles for quiz & mobile touch ergonomics */
+    .cs-calc-field input,
+    .cs-calc-field select {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .cs-quiz-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .cs-quiz-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .cs-quiz-q {
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      font-size: 0.96rem;
+    }
+    .cs-quiz-opts {
+      display: grid;
+      gap: 8px;
+    }
+    .cs-quiz-opt {
+      width: 100%;
+      text-align: left;
+      padding: 10px 13px;
+      min-height: 44px;
+      border-radius: 9px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .cs-quiz-opt:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .cs-quiz-opt.correct {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      color: var(--text-main);
+      font-weight: 800;
+    }
+    .cs-quiz-opt.wrong {
+      background: var(--accent-rose-bg);
+      border-color: var(--accent-rose);
+      color: var(--text-main);
+    }
+    .cs-quiz-exp {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--accent-blue-bg);
+      border-left: 4px solid var(--accent-blue);
+      font-size: 0.88rem;
+      color: var(--text-main);
+      display: none;
+    }
+    .cs-quiz-exp.show {
+      display: block;
+    }
+    .cs-quiz-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 9999px;
+      background: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+    .cs-btn-reset {
+      margin-top: 12px;
+      padding: 10px 16px;
+      min-height: 44px;
+      border-radius: 9px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .cs-btn-reset:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    @media (max-width: 720px) {
+      .cs-theme-btn,
+      .cs-nav-link {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .cs-quiz-opt,
+      .cs-btn-reset {
+        min-height: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">NZ</span><span>淨零實例演練</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="netzero_courses_slides.html">🎓 互動簡報</a>
+        <a class="cs-nav-link" href="case_life_cafe.html">🧋 生活1:手搖飲店</a>
+        <a class="cs-nav-link" href="case_life_home.html">🏡 生活2:家庭碳帳本</a>
+        <a class="cs-nav-link" href="case_ind_steel.html">🏗️ 工業1:H型鋼廠</a>
+        <a class="cs-nav-link" href="case_ind_pcb.html">💻 工業2:PCB電子廠</a>
+        <a class="cs-nav-link active" href="case_service_office.html">🏢 服務:商辦大樓</a>
+        <a class="cs-nav-link" href="case_logistics_coldchain.html">🚚 物流:冷鏈倉儲</a>
+        <a class="cs-nav-link" href="case_mecha_s1.html">🤖 丙級1:第一站分揀</a>
+        <a class="cs-nav-link" href="case_mecha_s2.html">⚙️ 丙級2:第二站加工</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero life">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🏢 服務業／商辦實例</span>
+        <span class="cs-hero-badge">Step 0～8 完整盤查</span>
+        <span class="cs-hero-badge">EUI 節能指標</span>
+        <span class="cs-hero-badge">Scope 3 員工通勤</span>
+        <span class="cs-hero-badge">5 題隨堂練習</span>
+      </div>
+      <h1>服務業／商辦大樓「綠盾智匯 A 棟」：從邊界設定、EUI 診斷到減碳 ROI 完整實戰</h1>
+      <p>以總樓地板面積 8,000 m²（地上 10 層、地下 2 層）、320 位員工、1–6 樓自用並將 7–10 樓獨立分錶出租的商辦大樓為案例，手把手完成 ISO 14064-1 盤查：組織邊界與租賃判定、外購電力 Scope 2、冰水主機與分離式冷氣冷媒逸散 Scope 1、公務車燃油、員工通勤 Scope 3、EUI 計算、互動式節能減碳試算器、常見稽查缺失與 5 題隨堂練習。</p>
+    </section>
+
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">年度範疇 1 + 2 總排放</div>
+        <div class="cs-kpi-value">504.16 tCO₂e</div>
+        <div class="cs-kpi-note">外購電力佔 94.1%，為絕對熱點</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">能源使用密度（EUI）</div>
+        <div class="cs-kpi-value">120.0 kWh/m²·yr</div>
+        <div class="cs-kpi-note">優於一般商辦均值 150，朝 100 邁進</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">員工通勤（類別 3 另列）</div>
+        <div class="cs-kpi-value">126.00 tCO₂e</div>
+        <div class="cs-kpi-note">320 人×250 天問卷法估算，不混入 Scope 1+2</div>
+      </div>
+      <div class="cs-kpi-card">
+        <div class="cs-kpi-label">實質性門檻（5% / 0.5%）</div>
+        <div class="cs-kpi-value">25.21 / 2.52</div>
+        <div class="cs-kpi-note">tCO₂e（依 Scope 1+2 基準計算）</div>
+      </div>
+    </section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 Step-by-Step 實作地圖（點擊快速跳轉）</h2>
+      <div class="cs-progress-wrap">
+        <span>實作檢核進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#step-0">Step 0｜專案背景與盤查分工</a>
+        <a class="cs-toc-link" href="#step-1">Step 1｜組織邊界與租賃樓層判定</a>
+        <a class="cs-toc-link" href="#step-2">Step 2｜排放源鑑別清冊（類別 1～3）</a>
+        <a class="cs-toc-link" href="#step-3">Step 3｜活動數據與佐證單據檢核</a>
+        <a class="cs-toc-link" href="#step-4">Step 4｜排放係數與 GWP 版本（AR4 vs AR5）</a>
+        <a class="cs-toc-link" href="#step-5">Step 5｜逐步量化計算與 EUI 指標</a>
+        <a class="cs-toc-link" href="#step-6">Step 6｜互動式商辦碳排與節能試算器</a>
+        <a class="cs-toc-link" href="#step-7">Step 7｜常見稽查缺失與矯正措施</a>
+        <a class="cs-toc-link" href="#step-8">Step 8｜5 題隨堂練習（即時批改）</a>
+      </div>
+    </section>
+
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🗺️ 圖 1：商辦大樓 Step 0～8 端到端完整盤查與減碳流程圖</h2>
+      <div class="cs-svg-wrap">
+        <svg viewBox="0 0 920 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="商辦大樓碳盤查流程圖">
+          <defs>
+            <marker id="arr_off" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 1 L10 5 L0 9 z" fill="#059669"/>
+            </marker>
+          </defs>
+          <rect x="18" y="18" width="160" height="78" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="98" y="42" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 0–1｜邊界</text>
+          <text x="98" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">營運控制權法設定</text>
+          <text x="98" y="81" text-anchor="middle" fill="#475569" font-size="10">區分自用/公設/分錶租戶</text>
+          <line x1="178" y1="57" x2="198" y2="57" stroke="#059669" stroke-width="2" marker-end="url(#arr_off)"/>
+
+          <rect x="200" y="18" width="160" height="78" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="280" y="42" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 2｜鑑別</text>
+          <text x="280" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">盤點 Scope 1/2/3</text>
+          <text x="280" y="81" text-anchor="middle" fill="#475569" font-size="10">冷媒/公務車/電力/通勤</text>
+          <line x1="360" y1="57" x2="380" y2="57" stroke="#059669" stroke-width="2" marker-end="url(#arr_off)"/>
+
+          <rect x="382" y="18" width="160" height="78" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="462" y="42" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="800">Step 3｜單據</text>
+          <text x="462" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">活動數據蒐集</text>
+          <text x="462" y="81" text-anchor="middle" fill="#475569" font-size="10">電費/維修單/油單/問卷</text>
+          <line x1="542" y1="57" x2="562" y2="57" stroke="#059669" stroke-width="2" marker-end="url(#arr_off)"/>
+
+          <rect x="564" y="18" width="160" height="78" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="644" y="42" text-anchor="middle" fill="#d97706" font-size="12" font-weight="800">Step 4｜係數</text>
+          <text x="644" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">AR5 GWP &amp; 電力</text>
+          <text x="644" y="81" text-anchor="middle" fill="#475569" font-size="10">R-134a / R-410A 核對</text>
+          <line x1="724" y1="57" x2="744" y2="57" stroke="#059669" stroke-width="2" marker-end="url(#arr_off)"/>
+
+          <rect x="746" y="18" width="156" height="78" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="824" y="42" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 5｜量化</text>
+          <text x="824" y="64" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">手算總量與 EUI</text>
+          <text x="824" y="81" text-anchor="middle" fill="#475569" font-size="10">504.16 t / 120 kWh/m²</text>
+
+          <line x1="824" y1="96" x2="824" y2="124" stroke="#059669" stroke-width="2" marker-end="url(#arr_off)"/>
+
+          <rect x="644" y="126" width="258" height="76" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="773" y="150" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">Step 6｜減碳與 ROI 試算</text>
+          <text x="773" y="172" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">變頻冰水主機＋LED感應＋26°C控溫</text>
+          <text x="773" y="189" text-anchor="middle" fill="#475569" font-size="10">互動式試算年減碳與電費節省</text>
+          <line x1="644" y1="164" x2="612" y2="164" stroke="#059669" stroke-width="2" marker-end="url(#arr_off)"/>
+
+          <rect x="330" y="126" width="280" height="76" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="470" y="150" text-anchor="middle" fill="#e11d48" font-size="12" font-weight="800">Step 7｜稽查模擬與缺失矯正</text>
+          <text x="470" y="172" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">跨月電費 / 冰水冷媒 / 租戶分錶</text>
+          <text x="470" y="189" text-anchor="middle" fill="#475569" font-size="10">6 大高頻查證缺失一次避雷</text>
+          <line x1="330" y1="164" x2="298" y2="164" stroke="#059669" stroke-width="2" marker-end="url(#arr_off)"/>
+
+          <rect x="18" y="126" width="278" height="76" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="157" y="150" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="800">Step 8｜5 題隨堂練習</text>
+          <text x="157" y="172" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">組織邊界／EUI／冷媒／Scope 3</text>
+          <text x="157" y="189" text-anchor="middle" fill="#475569" font-size="10">即時批改與觀念解析</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📊 圖 2：年度範疇 1 + 2 碳排結構（504.16 tCO₂e）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="商辦大樓碳排結構長條圖">
+            <text x="14" y="28" fill="#334155" font-size="11.5" font-weight="700">外購電力 Scope 2（960,000 kWh）</text>
+            <rect x="14" y="34" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="34" width="259" height="17" rx="4" fill="#0284c7"/>
+            <text x="298" y="47" fill="#0f172a" font-size="11" font-weight="700">474.24 t (94.1%)</text>
+
+            <text x="14" y="70" fill="#334155" font-size="11.5" font-weight="700">公務車隊汽油（Scope 1 移動）</text>
+            <rect x="14" y="76" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="76" width="12" height="17" rx="4" fill="#d97706"/>
+            <text x="298" y="89" fill="#0f172a" font-size="11" font-weight="700">10.62 t (2.1%)</text>
+
+            <text x="14" y="112" fill="#334155" font-size="11.5" font-weight="700">冰水主機 R-134a（Scope 1 逸散）</text>
+            <rect x="14" y="118" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="118" width="11" height="17" rx="4" fill="#7c3aed"/>
+            <text x="298" y="131" fill="#0f172a" font-size="11" font-weight="700">10.40 t (2.1%)</text>
+
+            <text x="14" y="154" fill="#334155" font-size="11.5" font-weight="700">分離式冷氣 R-410A（Scope 1 逸散）</text>
+            <rect x="14" y="160" width="275" height="17" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="160" width="7" height="17" rx="4" fill="#e11d48"/>
+            <text x="298" y="173" fill="#0f172a" font-size="11" font-weight="700">5.77 t (1.1%)</text>
+
+            <text x="14" y="196" fill="#334155" font-size="11.5" font-weight="700">緊急發電機柴油（Scope 1 固定）</text>
+            <rect x="14" y="202" width="275" height="14" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="202" width="4" height="14" rx="4" fill="#059669"/>
+            <text x="298" y="213" fill="#0f172a" font-size="11" font-weight="700">3.13 t (0.6%)</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">⚡ 圖 3：商辦大樓 EUI 標竿比較（kWh/m²·yr）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="商辦大樓 EUI 標竿比較圖">
+            <text x="14" y="34" fill="#334155" font-size="11.5" font-weight="700">老舊商辦平均水準</text>
+            <rect x="14" y="42" width="275" height="20" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="42" width="250" height="20" rx="4" fill="#94a3b8"/>
+            <text x="298" y="57" fill="#0f172a" font-size="11.5" font-weight="700">180 kWh/m²·yr</text>
+
+            <text x="14" y="84" fill="#334155" font-size="11.5" font-weight="700">台灣一般商辦參考基準</text>
+            <rect x="14" y="92" width="275" height="20" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="92" width="208" height="20" rx="4" fill="#d97706"/>
+            <text x="298" y="107" fill="#0f172a" font-size="11.5" font-weight="700">150 kWh/m²·yr</text>
+
+            <text x="14" y="134" fill="#334155" font-size="11.5" font-weight="700">本案 2024 基準年（改善前）</text>
+            <rect x="14" y="142" width="275" height="20" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="142" width="167" height="20" rx="4" fill="#0284c7"/>
+            <text x="298" y="157" fill="#0f172a" font-size="11.5" font-weight="700">120 kWh/m²·yr</text>
+
+            <text x="14" y="184" fill="#334155" font-size="11.5" font-weight="700">減碳目標（空調＋照明節電 20%）</text>
+            <rect x="14" y="192" width="275" height="20" rx="4" fill="#e2e8f0"/>
+            <rect x="14" y="192" width="133" height="20" rx="4" fill="#059669"/>
+            <text x="298" y="207" fill="#0f172a" font-size="11.5" font-weight="700">96 kWh/m²·yr</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🏢 圖 4：商辦大樓組織邊界與範疇劃分示意圖（營運控制權法）</h2>
+      <div class="cs-svg-wrap compact">
+        <svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="商辦大樓組織邊界示意圖">
+          <rect x="18" y="16" width="440" height="188" rx="14" fill="none" stroke="#059669" stroke-width="2.4" stroke-dasharray="7,5"/>
+          <text x="238" y="38" text-anchor="middle" fill="#059669" font-size="12" font-weight="800">營運控制權邊界內（Scope 1 + 2 必算）</text>
+
+          <rect x="38" y="52" width="192" height="62" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+          <text x="134" y="77" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">1–6 樓自用辦公＋機房</text>
+          <text x="134" y="97" text-anchor="middle" fill="#334155" font-size="10.5">照明、插座、分離式冷氣 R-410A</text>
+
+          <rect x="248" y="52" width="192" height="62" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+          <text x="344" y="77" text-anchor="middle" fill="#075985" font-size="12" font-weight="800">大樓公設核心設備</text>
+          <text x="344" y="97" text-anchor="middle" fill="#334155" font-size="10.5">冰水主機 R-134a、電梯、停車場</text>
+
+          <rect x="38" y="128" width="192" height="58" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+          <text x="134" y="152" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">地下室緊急發電機</text>
+          <text x="134" y="172" text-anchor="middle" fill="#334155" font-size="10.5">柴油 1,200 L（Scope 1 固定）</text>
+
+          <rect x="248" y="128" width="192" height="58" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+          <text x="344" y="152" text-anchor="middle" fill="#5b21b6" font-size="12" font-weight="800">自有公務車隊（3 輛）</text>
+          <text x="344" y="172" text-anchor="middle" fill="#334155" font-size="10.5">95 汽油 4,500 L（Scope 1 移動）</text>
+
+          <rect x="488" y="24" width="252" height="80" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4"/>
+          <text x="614" y="48" text-anchor="middle" fill="#334155" font-size="12" font-weight="800">排除於 Scope 2（獨立分錶）</text>
+          <text x="614" y="70" text-anchor="middle" fill="#475569" font-size="10.5">7–10 樓出租予外部企業</text>
+          <text x="614" y="88" text-anchor="middle" fill="#64748b" font-size="10">另評估於類別 5 下游租賃資產</text>
+
+          <rect x="488" y="120" width="252" height="80" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2" stroke-dasharray="5,4"/>
+          <text x="614" y="144" text-anchor="middle" fill="#be123c" font-size="12" font-weight="800">另列 Scope 3（類別 3）</text>
+          <text x="614" y="166" text-anchor="middle" fill="#475569" font-size="10.5">320 位員工上下班通勤（126.00 t）</text>
+          <text x="614" y="184" text-anchor="middle" fill="#64748b" font-size="10">不可混入 Scope 1 公務車燃油</text>
+        </svg>
+      </div>
+    </section>
+
+    <article class="cs-step-card" id="step-0">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 0</span>專案背景與盤查小組分工</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1</a>
+      </div>
+      <p>服務業商辦大樓看似「沒有煙囪」，但空調冰水主機、機房冷氣與公務車隊都是高價值盤查標的。建立跨部門小組能確保單據完整：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>角色</th><th>部門／人員</th><th>主要任務</th><th>交付文件</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>盤查主責人</td><td>總務處處長</td><td>核定組織邊界、基準年與減碳預算</td><td>管理審查簽核紀錄</td></tr>
+            <tr><td>能源與設備組</td><td>機電工程師</td><td>彙整台電總錶／分錶、冷媒維修保養工單、發電機試運轉紀錄</td><td>電度拆算表與設備清冊</td></tr>
+            <tr><td>行政與採購組</td><td>總務專員</td><td>整理公務車加油單、人資員工通勤問卷與發票影本</td><td>活動數據彙總表</td></tr>
+            <tr><td>內部查證員</td><td>稽核室／外部顧問</td><td>獨立抽查單據、比對係數與 GWP 版本</td><td>內部查證缺失矯正表</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="cs-checklist">
+        <label class="cs-check-item"><input type="checkbox" id="off_s0_0"><span>已取得 1–6 樓與公設台電帳單，並確認 7–10 樓分錶清單</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="off_s0_1"><span>已向空調維保廠商調閱全年度冷媒填充工單與銘牌照片</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="off_s0_2"><span>已排定 320 位員工通勤問卷發放與回收率目標（≥ 85%）</span></label>
+      </ul>
+    </article>
+
+    <article class="cs-step-card u2" id="step-1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 1</span>組織邊界設定與租賃樓層判定</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1</a>
+      </div>
+      <p>本案採用 <strong>營運控制權法（Operational Control）</strong>。當同一棟商辦同時包含自用空間與外部租戶時，必須清楚切割「誰掌握空調／電錶控制權」：</p>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>✅ 納入 Scope 1 + 2</h4>
+          1–6 樓自用辦公區、大樓公共照明與電梯、地下停車場、中央冰水主機（由本公司物業統一運維）、緊急發電機、3 輛自有公務車。
+        </div>
+        <div class="cs-box rose">
+          <h4>⛔ 排除或改列 Scope 3</h4>
+          7–10 樓獨立台電分錶出租空間（租戶自行負擔電費且控制開關，排除於 Scope 2，另評估類別 5 下游租賃資產）；員工私人汽機車通勤（改列類別 3）。
+        </div>
+      </div>
+      <div class="cs-tip-box">
+        ⚠️ <strong>高頻考點</strong>：若 7–10 樓「沒有獨立電錶」、只有一顆大樓總電錶，且租金採「含水電固定價」由房東統一控管空調，則依營運控制權法，整棟總電錶用電通常須納入房東之 Scope 2（或採用明確分攤公式並揭露於報告）。
+      </div>
+    </article>
+
+    <article class="cs-step-card u3" id="step-2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 2</span>排放源鑑別清冊（ISO 14064-1 類別 1～3）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=2">📘 單元一 GHG Day 1</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>編號</th><th>設備／活動</th><th>ISO 類別</th><th>範疇</th><th>溫室氣體</th><th>處置判定</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>S1-01</td><td>地下室緊急發電機（例行試車）</td><td>類別 1（固定燃燒）</td><td>Scope 1</td><td>CO₂, CH₄, N₂O</td><td>必算</td></tr>
+            <tr><td>S1-02</td><td>公務小客車 3 輛（95 無鉛汽油）</td><td>類別 1（移動燃燒）</td><td>Scope 1</td><td>CO₂, CH₄, N₂O</td><td>必算</td></tr>
+            <tr><td>S1-03</td><td>中央空調離心式冰水主機（R-134a）</td><td>類別 1（逸散排放）</td><td>Scope 1</td><td>HFCs</td><td>必算（高 GWP）</td></tr>
+            <tr><td>S1-04</td><td>資訊機房／會議室分離式冷氣（R-410A）</td><td>類別 1（逸散排放）</td><td>Scope 1</td><td>HFCs</td><td>必算（高 GWP）</td></tr>
+            <tr><td>S1-05</td><td>機房 CO₂ 滅火器</td><td>類別 1（逸散排放）</td><td>Scope 1</td><td>CO₂</td><td>年度 0 擊發，留紀錄</td></tr>
+            <tr><td>S2-01</td><td>台電外購電力（自用＋公設）</td><td>類別 2（能源間接）</td><td>Scope 2</td><td>CO₂e</td><td>必算（最大熱點）</td></tr>
+            <tr><td>S3-01</td><td>320 位員工上下班通勤</td><td>類別 3（運輸間接）</td><td>Scope 3</td><td>CO₂e</td><td>重大間接，另列揭露</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="cs-step-card u4" id="step-3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 3</span>活動數據蒐集表與佐證單據檢核</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>排放源</th><th>年活動數據</th><th>單位</th><th>核心佐證單據</th><th>查核重點</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>台電外購電力</td><td>960,000</td><td>kWh</td><td>12 期台電電子繳費單＋分錶抄表紀錄</td><td>須扣除 7–10 樓獨立分錶並做跨月天數拆算</td></tr>
+            <tr><td>緊急發電機柴油</td><td>1,200</td><td>L</td><td>中油加油發票＋油槽液位盤點表</td><td>試運轉測試紀錄與採購量核對</td></tr>
+            <tr><td>公務車 95 汽油</td><td>4,500</td><td>L</td><td>車隊加油卡月結明細（含公升數）</td><td>不可只記金額，須扣除員工私車報帳</td></tr>
+            <tr><td>冰水主機 R-134a</td><td>8.0</td><td>kg</td><td>空調廠商保養／充填工單＋鋼瓶秤重紀錄</td><td>確認機種冷媒編號，避免誤填 R-22 或 R-410A</td></tr>
+            <tr><td>分離式冷氣 R-410A</td><td>3.0</td><td>kg</td><td>冷凍空調維修發票與完工簽認單</td><td>含機房精密空調備機盤點</td></tr>
+            <tr><td>員工通勤距離</td><td>1,580,000</td><td>人公里</td><td>HR 問卷統計表（依運具分組）</td><td>註明回收率與未填寫者推估方法</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="cs-checklist">
+        <label class="cs-check-item"><input type="checkbox" id="off_s3_0"><span>台電帳單已確認為實際 <code>kWh</code> 度數並完成 12 月～1 月跨年拆算</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="off_s3_1"><span>公務車加油明細已排除私車補貼（私車應歸屬類別 3 商務差旅）</span></label>
+        <label class="cs-check-item"><input type="checkbox" id="off_s3_2"><span>冷媒充填工單已附現場秤重照片與廠商簽章</span></label>
+      </ul>
+    </article>
+
+    <article class="cs-step-card u5" id="step-4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 4</span>排放係數挑選與 GWP 版本差異（AR4 vs AR5）</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2</a>
+      </div>
+      <p>本案主計算統一採用 <strong>IPCC AR5（環境部 113 年後規範版本）</strong> 與經濟部能源署公告電力排碳係數 <code>0.494 kgCO₂e/kWh</code>。以下示範同一筆冷媒補充量在 AR4 與 AR5 下的計算差異：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>冷媒種類</th><th>年補充量</th><th>AR4 GWP</th><th>AR4 排放量 (tCO₂e)</th><th>AR5 GWP（本案採用）</th><th>AR5 排放量 (tCO₂e)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>冰水主機 R-134a</td><td>8.0 kg</td><td>1,430</td><td>11.44</td><td><strong>1,300</strong></td><td><strong>10.40</strong></td></tr>
+            <tr><td>分離式冷氣 R-410A</td><td>3.0 kg</td><td>2,088</td><td>6.26</td><td><strong>1,924</strong></td><td><strong>5.77</strong></td></tr>
+            <tr class="total-row"><td>小計</td><td>11.0 kg</td><td>—</td><td>17.70 tCO₂e</td><td>—</td><td>16.17 tCO₂e</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-formula-box">
+        <div class="eq">其他關鍵係數來源：</div>
+        <div>• 超級柴油（固定燃燒參考）：<code>2.61 kgCO₂e/L</code><br>• 95 無鉛汽油（移動燃燒參考）：<code>2.36 kgCO₂e/L</code><br>• 員工通勤推估（捷運/公車 <code>0.04</code>、機車 <code>0.09</code>、自小客車 <code>0.17 kgCO₂e/人公里</code>）</div>
+      </div>
+    </article>
+
+    <article class="cs-step-card" id="step-5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 5</span>逐步量化計算總表與 EUI 指標</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=3">📘 單元二 GHG Day 2</a>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>範疇／類別</th><th>排放源</th><th>活動數據</th><th>計算式（kgCO₂e ÷ 1,000）</th><th>排放量 (tCO₂e)</th><th>佔比</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Scope 1</td><td>緊急發電機柴油</td><td>1,200 L</td><td>1,200 × 2.61 ÷ 1,000</td><td>3.13</td><td>0.6%</td></tr>
+            <tr><td>Scope 1</td><td>公務車隊 95 汽油</td><td>4,500 L</td><td>4,500 × 2.36 ÷ 1,000</td><td>10.62</td><td>2.1%</td></tr>
+            <tr><td>Scope 1</td><td>冰水主機 R-134a</td><td>8.0 kg</td><td>8.0 × 1,300 ÷ 1,000</td><td>10.40</td><td>2.1%</td></tr>
+            <tr><td>Scope 1</td><td>分離式冷氣 R-410A</td><td>3.0 kg</td><td>3.0 × 1,924 ÷ 1,000</td><td>5.77</td><td>1.1%</td></tr>
+            <tr><td>Scope 2</td><td>台電外購電力</td><td>960,000 kWh</td><td>960,000 × 0.494 ÷ 1,000</td><td>474.24</td><td>94.1%</td></tr>
+            <tr class="total-row"><td>合計</td><td>年度 Scope 1 + 2 總排放</td><td>—</td><td>29.92 + 474.24</td><td>504.16 tCO₂e</td><td>100.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="cs-grid-2" style="margin-top:14px;">
+        <div class="cs-box blue">
+          <h4>📐 EUI（能源使用密度）計算</h4>
+          <p style="margin:6px 0 0;"><code>EUI ＝ 年總用電量 (kWh) ÷ 總樓地板面積 (m²)</code><br>
+          ＝ <code>960,000 ÷ 8,000 ＝ 120.0 kWh/(m²·yr)</code><br>
+          <span style="color:var(--text-muted);font-size:0.86rem;">指標意義：面積不同的商辦大樓可直接透過 EUI 公平比較耗能效率；一般商辦約 140–160 kWh/m²·yr。</span></p>
+        </div>
+        <div class="cs-box purple">
+          <h4>🚇 Scope 3 員工通勤計算（另列揭露）</h4>
+          <p style="margin:6px 0 0;">
+            • 捷運／公車：180 人×20 km×250 天×0.04 ÷ 1,000 ＝ <strong>36.00 t</strong><br>
+            • 機車：80 人×16 km×250 天×0.09 ÷ 1,000 ＝ <strong>28.80 t</strong><br>
+            • 自小客車：60 人×24 km×250 天×0.17 ÷ 1,000 ＝ <strong>61.20 t</strong><br>
+            • <strong>通勤合計＝ 126.00 tCO₂e/年</strong>（自小客車僅佔 18.8% 人數，卻貢獻 48.6% 碳排！）
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u2" id="step-6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 6</span>互動式商辦碳排與節能減碳試算器</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=6">📘 單元五 減碳策略與 ROI</a>
+      </div>
+      <p>調整大樓樓地板面積、年總用電量、冷媒補充量與兩項核心節電措施，即時觀察 <strong>EUI 變化、Scope 1+2 總排放、年減碳量與預估省下電費</strong>（電費單價假設 NT$ 4.0 / kWh）：</p>
+      <div class="cs-box green">
+        <div class="cs-calc-grid">
+          <div class="cs-calc-field">
+            <label for="off-area">總樓地板面積 (m²)</label>
+            <input type="number" id="off-area" value="8000" min="100" step="500">
+          </div>
+          <div class="cs-calc-field">
+            <label for="off-kwh">年外購用電量 (kWh/年)</label>
+            <input type="number" id="off-kwh" value="960000" min="1000" step="10000">
+          </div>
+          <div class="cs-calc-field">
+            <label for="off-r134a">冰水主機 R-134a 補充 (kg)</label>
+            <input type="number" id="off-r134a" value="8" min="0" step="0.5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="off-r410a">分離式 R-410A 補充 (kg)</label>
+            <input type="number" id="off-r410a" value="3" min="0" step="0.5">
+          </div>
+          <div class="cs-calc-field">
+            <label for="off-ac-save">空調變頻/調溫節電率 (%)</label>
+            <input type="number" id="off-ac-save" value="12" min="0" max="40" step="1">
+          </div>
+          <div class="cs-calc-field">
+            <label for="off-led-save">LED＋感應照明節電率 (%)</label>
+            <input type="number" id="off-led-save" value="8" min="0" max="30" step="1">
+          </div>
+        </div>
+        <div class="cs-calc-result" id="off-result">計算中...</div>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>階段</th><th>商辦核心減碳措施</th><th>年節電／減量估算</th><th>年減碳量</th><th>投資回收期參考</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="cs-roadmap-tag short">短期</span></td><td>空調定溫 26°C＋LED 全數汰換＋下班分區斷電</td><td>約 76,800 kWh (8%)</td><td>37.9 tCO₂e</td><td>約 1.0–1.5 年</td></tr>
+            <tr><td><span class="cs-roadmap-tag mid">中期</span></td><td>冰水主機與冷卻水泵加裝變頻器＋智慧能源管理 (EMS)</td><td>約 115,200 kWh (12%)</td><td>56.9 tCO₂e</td><td>約 2.5–3.5 年</td></tr>
+            <tr><td><span class="cs-roadmap-tag long">長期</span></td><td>公務車汰換電動車＋頂樓太陽能光電＋員工通勤補助</td><td>油電雙降＋綠電自發</td><td>~28.0 tCO₂e</td><td>約 4–6 年</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="cs-step-card u3" id="step-7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 7</span>常見稽查缺失與矯正措施</h2>
+        <a class="cs-ch-tag" href="netzero_courses_slides.html?ch=4">📘 單元三 GHG Day 3</a>
+      </div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head">
+          <span>🔍 查證員必看：商辦大樓 3 大現場稽查重點</span>
+          <span class="cs-audit-tag">高風險區</span>
+        </div>
+        <ul class="cs-audit-list">
+          <li><strong>獨立電錶與公設分攤</strong>：租戶分錶與房東總錶之差額必須逐期核對，避免漏計公設空調與電梯用電。</li>
+          <li><strong>冷媒種類核對銘牌</strong>：查證員會隨機抽查冰水主機與機房冷氣銘牌，確認工單填寫的冷媒（R-134a / R-410A / R-32）與實際一致。</li>
+          <li><strong>公務車 vs 私車報帳</strong>：須交叉比對財務部門核銷科目，僅自有或營運控制租賃車計入 Scope 1。</li>
+        </ul>
+      </div>
+      <div class="cs-mistake-grid">
+        <div class="cs-mistake-card"><strong>❌ 把獨立分錶租戶用電混入總表</strong><div class="fix">✅ 依營運控制權法排除獨立分錶租戶，並保留租賃合約佐證。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 漏列冰水主機年度冷媒逸散</strong><div class="fix">✅ 即使當年無重大維修，也須留存年度保壓檢測或廠商保養紀錄。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 跨月電費單直接算在繳費月</strong><div class="fix">✅ 應依帳單起迄日天數比例拆算，避免年度邊界錯誤。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 將員工通勤誤填入 Scope 1</strong><div class="fix">✅ 員工通勤屬類別 3（Scope 3），不可與公務車燃油混算。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 用電費「金額」反推度數</strong><div class="fix">✅ 夏月與非夏月電價不同，必須以台電帳單 <strong>kWh</strong> 為準。</div></div>
+        <div class="cs-mistake-card"><strong>❌ 同一報告混用 AR4 與 AR5 GWP</strong><div class="fix">✅ 全份清冊必須統一 GWP 版本並於報告書中明確揭露。</div></div>
+      </div>
+    </article>
+
+    <article class="cs-step-card u4" id="step-8">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>隨堂練習（5 題，點擊選項即時批改）</h2>
+        <span class="cs-quiz-score" id="off-quiz-score">已答 0 / 5 題｜答對 0 題</span>
+      </div>
+      <div class="cs-quiz-list" id="off-quiz-list"></div>
+      <button type="button" class="cs-btn-reset" id="off-quiz-reset">🔄 重新作答</button>
+    </article>
+
+    <footer class="cs-footer">
+      <span><a href="case_ind_pcb.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 上一個實例：PCB 電子廠</a></span>
+      <span><a href="case_logistics_coldchain.html" style="color:var(--primary);font-weight:700;text-decoration:none;">下一個實例：冷鏈物流倉儲 →</a></span>
+    </footer>
+  </main>
+
+  <script src="case_study.js"></script>
+  <script>
+    window.initCaseCalc = function () {
+      var area = document.getElementById("off-area");
+      var kwh = document.getElementById("off-kwh");
+      var r134a = document.getElementById("off-r134a");
+      var r410a = document.getElementById("off-r410a");
+      var acSave = document.getElementById("off-ac-save");
+      var ledSave = document.getElementById("off-led-save");
+      var out = document.getElementById("off-result");
+
+      function updateCalc() {
+        var a = Math.max(1, +area.value || 0);
+        var e = Math.max(0, +kwh.value || 0);
+        var m1 = Math.max(0, +r134a.value || 0);
+        var m2 = Math.max(0, +r410a.value || 0);
+        var sAc = Math.min(40, Math.max(0, +acSave.value || 0));
+        var sLed = Math.min(30, Math.max(0, +ledSave.value || 0));
+        var totalSaveRate = Math.min(60, sAc + sLed) / 100;
+
+        var scope1FixedMobile = 3.13 + 10.62;
+        var scope1Refrig = (m1 * 1300 + m2 * 1924) / 1000;
+        var scope2 = (e * 0.494) / 1000;
+        var baseTotal = scope1FixedMobile + scope1Refrig + scope2;
+
+        var savedKwh = e * totalSaveRate;
+        var savedT = (savedKwh * 0.494) / 1000;
+        var savedMoney = Math.round(savedKwh * 4.0);
+        var euiBase = e / a;
+        var euiNew = (e - savedKwh) / a;
+        var pctDrop = baseTotal > 0 ? (savedT / baseTotal) * 100 : 0;
+
+        out.innerHTML =
+          "<span>📊 基準總排放：" + baseTotal.toFixed(2) + " tCO₂e/年</span>" +
+          "<span>⚡ EUI：" + euiBase.toFixed(1) + " → " + euiNew.toFixed(1) + " kWh/m²·yr</span>" +
+          "<span style='color:var(--primary)'>🌱 年減碳：" + savedT.toFixed(2) + " tCO₂e (-" + pctDrop.toFixed(1) + "%)</span>" +
+          "<span>💰 預估省電費：NT$ " + savedMoney.toLocaleString("zh-TW") + "/年</span>";
+      }
+
+      [area, kwh, r134a, r410a, acSave, ledSave].forEach(function (el) {
+        el.addEventListener("input", updateCalc);
+      });
+      updateCalc();
+
+      // 5-question quiz
+      var questions = [
+        {
+          q: "Q1. 某商辦大樓 7–10 樓出租予外部企業，且各樓層設有獨立台電電錶、由租戶自行控制空調與繳費。依營運控制權法，這部分用電應如何處理？",
+          opts: [
+            "納入房東的 Scope 1 直接排放",
+            "納入房東的 Scope 2 外購電力",
+            "排除於房東 Scope 2，必要時另行評估於類別 5（下游租賃資產）",
+            "與員工通勤合併計算為類別 3"
+          ],
+          ans: 2,
+          exp: "獨立分錶且由租戶自行控制用電設備時，房東無營運控制權，應排除於房東的 Scope 2，避免重複計算；若有重大性可於類別 5（下游租賃資產）揭露。"
+        },
+        {
+          q: "Q2. 本案例商辦大樓總樓地板面積 8,000 m²，年外購用電量 960,000 kWh。請問其能源使用密度（EUI）為多少？",
+          opts: [
+            "96.0 kWh/(m²·yr)",
+            "120.0 kWh/(m²·yr)",
+            "150.0 kWh/(m²·yr)",
+            "474.2 kWh/(m²·yr)"
+          ],
+          ans: 1,
+          exp: "EUI ＝ 年總用電量 ÷ 總樓地板面積 ＝ 960,000 ÷ 8,000 ＝ 120.0 kWh/(m²·yr)。"
+        },
+        {
+          q: "Q3. 冰水主機補充 8.0 kg 的 R-134a 冷媒，若改用 IPCC AR5（GWP = 1,300）計算，該筆逸散排放量為多少 tCO₂e？",
+          opts: [
+            "1.04 tCO₂e",
+            "10.40 tCO₂e",
+            "11.44 tCO₂e",
+            "15.39 tCO₂e"
+          ],
+          ans: 1,
+          exp: "計算式：8.0 kg × 1,300 ÷ 1,000 ＝ 10.40 tCO₂e。（11.44 tCO₂e 是誤用 AR4 的 GWP 1,430 所致。）"
+        },
+        {
+          q: "Q4. 關於商辦大樓內「3 輛自有公務車」與「320 位員工上下班通勤」之範疇歸類，下列何者正確？",
+          opts: [
+            "兩者皆屬 Scope 1 移動燃燒",
+            "兩者皆屬 Scope 3 類別 3",
+            "公務車屬 Scope 1（移動燃燒）；員工通勤屬 Scope 3（類別 3）",
+            "公務車屬 Scope 2；員工通勤屬 Scope 1"
+          ],
+          ans: 2,
+          exp: "自有或營運控制租賃公務車的燃油燃燒屬 Scope 1（直接排放）；員工上下班通勤屬類別 3（運輸間接排放），不可混入 Scope 1。"
+        },
+        {
+          q: "Q5. 若商辦大樓年度 Scope 1+2 總排放為 504.16 tCO₂e，其 5% 實質性門檻與 0.5% 單一排除門檻分別約為？",
+          opts: [
+            "50.42 / 5.04 tCO₂e",
+            "25.21 / 2.52 tCO₂e",
+            "15.12 / 1.51 tCO₂e",
+            "2.52 / 0.25 tCO₂e"
+          ],
+          ans: 1,
+          exp: "504.16 × 5% ＝ 25.21 tCO₂e；504.16 × 0.5% ＝ 2.52 tCO₂e。"
+        }
+      ];
+
+      var quizList = document.getElementById("off-quiz-list");
+      var scoreEl = document.getElementById("off-quiz-score");
+      var resetBtn = document.getElementById("off-quiz-reset");
+      var answered = {};
+
+      function updateScore() {
+        var totalDone = Object.keys(answered).length;
+        var correctCount = Object.keys(answered).filter(function (k) {
+          return answered[k];
+        }).length;
+        scoreEl.textContent = "已答 " + totalDone + " / " + questions.length + " 題｜答對 " + correctCount + " 題";
+      }
+
+      function renderQuiz() {
+        answered = {};
+        quizList.innerHTML = "";
+        questions.forEach(function (item, idx) {
+          var card = document.createElement("div");
+          card.className = "cs-quiz-card";
+          var qEl = document.createElement("div");
+          qEl.className = "cs-quiz-q";
+          qEl.textContent = item.q;
+          card.appendChild(qEl);
+
+          var optsWrap = document.createElement("div");
+          optsWrap.className = "cs-quiz-opts";
+          var expEl = document.createElement("div");
+          expEl.className = "cs-quiz-exp";
+          expEl.innerHTML = "<strong>解析：</strong>" + item.exp;
+
+          var buttons = [];
+          item.opts.forEach(function (optText, oi) {
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "cs-quiz-opt";
+            btn.textContent = String.fromCharCode(65 + oi) + ". " + optText;
+            btn.addEventListener("click", function () {
+              if (answered[idx] !== undefined) return;
+              var isRight = oi === item.ans;
+              answered[idx] = isRight;
+              buttons.forEach(function (b, bi) {
+                b.disabled = true;
+                if (bi === item.ans) b.classList.add("correct");
+                else if (bi === oi && !isRight) b.classList.add("wrong");
+              });
+              expEl.classList.add("show");
+              updateScore();
+            });
+            buttons.push(btn);
+            optsWrap.appendChild(btn);
+          });
+
+          card.appendChild(optsWrap);
+          card.appendChild(expEl);
+          quizList.appendChild(card);
+        });
+        updateScore();
+      }
+
+      resetBtn.addEventListener("click", renderQuiz);
+      renderQuiz();
+    };
+  </script>
+</body>
+</html>
