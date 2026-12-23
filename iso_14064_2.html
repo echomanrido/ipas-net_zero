@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ISO 14064-2:2019 減量專案與自願減量碳權專頁｜原則、算例與方法學</title>
-    <meta name="description" content="iPAS 淨零碳規劃管理師必讀：ISO 14064-2:2019 減量專案與台灣環境部溫室氣體自願減量碳權完整解析，含外加性/保守性/永久性/防止碳洩漏核心原則、基準線與專案排放量公式與互動試算、自願減量申請流程 SVG 及 5 題隨堂測驗。">
+    <meta name="description" content="iPAS 淨零碳規劃管理師必讀：ISO 14064-2:2019 減量專案與台灣環境部溫室氣體自願減量碳權圖文詳解，含 5 張響應式 SVG 圖解（外加性決策樹、基準線排放面積圖、10 年累積額度圖、自願減量流程、MRV 生命週期）、2 大方法學實例、SSR 邊界表、常見陷阱及 10 題隨堂測驗。">
     <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/iso_14064_2.html">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="apple-touch-icon" href="./icon-192.png">
@@ -14,9 +14,9 @@
     <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
     <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/iso_14064_2.html">
     <meta property="og:title" content="ISO 14064-2:2019 減量專案與自願減量碳權專頁｜原則、算例與方法學">
-    <meta property="og:description" content="ISO 14064-2:2019 核心原則、ER=BE-PE-LE 減量額度公式與互動試算、環境部自願減量專案方法學及 5 題隨堂測驗。">
+    <meta property="og:description" content="ISO 14064-2:2019 5 張 SVG 圖解（外加性決策樹/基準線/MRV）、2 大方法學算例、SSR 邊界表與 10 題隨堂測驗。">
     <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ISO 14064-2:2019 減量專案與自願減量碳權專頁","url":"https://echomanrido.github.io/ipas-net_zero/iso_14064_2.html","description":"ISO 14064-2:2019 減量專案與環境部自願減量專案完整解析，含四大核心原則、基準線情境與專案排放量計算公式/互動算例、台灣方法學及 5 題隨堂測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ISO 14064-2:2019 減量專案與自願減量碳權專頁","url":"https://echomanrido.github.io/ipas-net_zero/iso_14064_2.html","description":"ISO 14064-2:2019 減量專案與環境部自願減量專案圖文詳解，含 5 張響應式 SVG 圖解、核心原則、ER=BE-PE-LE 互動算例、2 大方法學實例、SSR 邊界表及 10 題隨堂測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
     <link rel="stylesheet" href="styles.css?v=20261223m1">
     <style>
         .page-main {
@@ -362,12 +362,14 @@
             <nav class="toc-box" aria-label="章節導覽">
                 <strong>🧭 章節快速導覽</strong>
                 <div class="toc-links">
-                    <a class="toc-link" href="#principles">1. 四大核心原則</a>
-                    <a class="toc-link" href="#baseline">2. 基準線公式與圖解</a>
+                    <a class="toc-link" href="#principles">1. 核心原則與外加性決策樹</a>
+                    <a class="toc-link" href="#baseline">2. 基準線與累積額度圖</a>
                     <a class="toc-link" href="#calc">3. 減量額度互動算例</a>
-                    <a class="toc-link" href="#moenv">4. 環境部自願減量方法學</a>
-                    <a class="toc-link" href="#compare">5. ISO 14064 系列對照</a>
-                    <a class="toc-link" href="#quiz">6. 5 題隨堂測驗</a>
+                    <a class="toc-link" href="#moenv">4. 環境部自願減量與 MRV</a>
+                    <a class="toc-link" href="#examples">5. 兩大方法學實戰算例</a>
+                    <a class="toc-link" href="#ssr">6. 專案邊界與 SSR 表</a>
+                    <a class="toc-link" href="#compare">7. 三部曲對照與陷阱</a>
+                    <a class="toc-link" href="#quiz">8. 10 題隨堂測驗</a>
                 </div>
             </nav>
 
@@ -397,6 +399,60 @@
                 </div>
                 <div class="callout">
                     <strong>📌 補充 ISO 14064-2 條文六大基本原則：</strong>除了上述碳權品質四大要件，標準亦承襲溫室氣體量化基本原則：<strong>相關性（Relevance）、完整性（Completeness）、一致性（Consistency）、準確性（Accuracy）、透明度（Transparency）、保守性（Conservativeness）</strong>。
+                </div>
+
+                <h4 style="margin:1.35rem 0 0.5rem;font-size:1rem;color:var(--primary);">🌳 外加性（Additionality）三關檢定決策樹 SVG</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ISO 14064-2 外加性檢定決策樹圖">
+                        <defs>
+                            <marker id="arr-ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+                            </marker>
+                        </defs>
+                        <rect x="4" y="4" width="872" height="272" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="30" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">減量專案「外加性（Additionality）」四步驟審查決策樹</text>
+
+                        <!-- Step 1: Legal -->
+                        <rect x="24" y="68" width="168" height="82" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                        <text x="108" y="92" text-anchor="middle" fill="#0369a1" font-size="11.5" font-weight="800">關卡 1｜法規分析</text>
+                        <text x="108" y="112" text-anchor="middle" fill="#0f172a" font-size="10.2">是否為現行法令已強制</text>
+                        <text x="108" y="128" text-anchor="middle" fill="#0f172a" font-size="10.2">規定須執行的義務？</text>
+                        <line x1="192" y1="109" x2="226" y2="109" stroke="#059669" stroke-width="2" marker-end="url(#arr-ad)"/>
+                        <text x="209" y="102" text-anchor="middle" fill="#059669" font-size="10" font-weight="800">否</text>
+                        <line x1="108" y1="150" x2="108" y2="196" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-ad)"/>
+                        <text x="120" y="177" fill="#dc2626" font-size="10" font-weight="800">是</text>
+
+                        <!-- Step 2: Financial / Barrier -->
+                        <rect x="230" y="68" width="176" height="82" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                        <text x="318" y="92" text-anchor="middle" fill="#b45309" font-size="11.5" font-weight="800">關卡 2｜財務／障礙分析</text>
+                        <text x="318" y="112" text-anchor="middle" fill="#0f172a" font-size="10.2">若無碳權收益，是否缺乏</text>
+                        <text x="318" y="128" text-anchor="middle" fill="#0f172a" font-size="10.2">投資誘因或存技術障礙？</text>
+                        <line x1="406" y1="109" x2="442" y2="109" stroke="#059669" stroke-width="2" marker-end="url(#arr-ad)"/>
+                        <text x="424" y="102" text-anchor="middle" fill="#059669" font-size="10" font-weight="800">是</text>
+                        <line x1="318" y1="150" x2="318" y2="196" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-ad)"/>
+                        <text x="330" y="177" fill="#dc2626" font-size="10" font-weight="800">否</text>
+
+                        <!-- Step 3: Common Practice -->
+                        <rect x="446" y="68" width="176" height="82" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+                        <text x="534" y="92" text-anchor="middle" fill="#6d28d9" font-size="11.5" font-weight="800">關卡 3｜普遍性測試</text>
+                        <text x="534" y="112" text-anchor="middle" fill="#0f172a" font-size="10.2">該減量技術是否已成為</text>
+                        <text x="534" y="128" text-anchor="middle" fill="#0f172a" font-size="10.2">國內產業常態普遍實務？</text>
+                        <line x1="622" y1="109" x2="658" y2="109" stroke="#059669" stroke-width="2" marker-end="url(#arr-ad)"/>
+                        <text x="640" y="102" text-anchor="middle" fill="#059669" font-size="10" font-weight="800">否</text>
+                        <line x1="534" y1="150" x2="534" y2="196" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-ad)"/>
+                        <text x="546" y="177" fill="#dc2626" font-size="10" font-weight="800">是</text>
+
+                        <!-- Pass box -->
+                        <rect x="662" y="68" width="194" height="82" rx="10" fill="#059669" stroke="#047857" stroke-width="2"/>
+                        <text x="759" y="96" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">✅ 具備外加性</text>
+                        <text x="759" y="118" text-anchor="middle" fill="#d1fae5" font-size="10.2">可進一步申請註冊</text>
+                        <text x="759" y="135" text-anchor="middle" fill="#d1fae5" font-size="10.2">並進入查證與核發程序</text>
+
+                        <!-- Fail bar -->
+                        <rect x="24" y="200" width="598" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+                        <text x="323" y="222" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="800">❌ 不具外加性（退件／不核發減量額度）</text>
+                        <text x="323" y="238" text-anchor="middle" fill="#7f1d1d" font-size="9.8">例：法規強制加裝設備、無需碳權即高度賺錢之方案、市場早已普及之成熟技術</text>
+                    </svg>
                 </div>
             </section>
 
@@ -447,6 +503,43 @@
                         <!-- Leakage band -->
                         <rect x="290" y="228" width="480" height="18" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
                         <text x="530" y="241" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="700">洩漏排放（LE）：專案邊界外增加的排放（若 &gt; 0 須從 ER 扣除）</text>
+                    </svg>
+                </div>
+
+                <h4 style="margin:1.35rem 0 0.5rem;font-size:1rem;color:var(--primary);">📊 鍋爐燃油改天然氣專案：10 年計入期累積減量額度（tCO₂e）</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="10 年計入期減量額度累積長條圖">
+                        <rect x="4" y="4" width="872" height="242" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="28" text-anchor="middle" fill="#0f172a" font-size="14.5" font-weight="800">範例：年減量 830 tCO₂e（BE 3,200 − PE 2,350 − LE 20）× 10 年計入期 ＝ 8,300 tCO₂e</text>
+                        <line x1="70" y1="200" x2="820" y2="200" stroke="#334155" stroke-width="2"/>
+                        <line x1="70" y1="52" x2="70" y2="200" stroke="#334155" stroke-width="2"/>
+                        <text x="62" y="58" text-anchor="end" fill="#334155" font-size="10">9,000t</text>
+                        <text x="62" y="128" text-anchor="end" fill="#334155" font-size="10">4,500t</text>
+                        <text x="62" y="202" text-anchor="end" fill="#334155" font-size="10">0</text>
+                        <!-- 10 cumulative bars (max height 140px = 9000t; 830/9000 * 140 = 12.9px per year) -->
+                        <rect x="92" y="187" width="52" height="13" rx="3" fill="#10b981"/>
+                        <text x="118" y="218" text-anchor="middle" fill="#334155" font-size="10">第1年</text>
+                        <rect x="164" y="174" width="52" height="26" rx="3" fill="#10b981"/>
+                        <text x="190" y="218" text-anchor="middle" fill="#334155" font-size="10">第2年</text>
+                        <rect x="236" y="161" width="52" height="39" rx="3" fill="#059669"/>
+                        <text x="262" y="218" text-anchor="middle" fill="#334155" font-size="10">第3年</text>
+                        <rect x="308" y="148" width="52" height="52" rx="3" fill="#059669"/>
+                        <text x="334" y="218" text-anchor="middle" fill="#334155" font-size="10">第4年</text>
+                        <rect x="380" y="135" width="52" height="65" rx="3" fill="#047857"/>
+                        <text x="406" y="218" text-anchor="middle" fill="#334155" font-size="10">第5年</text>
+                        <text x="406" y="128" text-anchor="middle" fill="#047857" font-size="9.5" font-weight="800">4,150t</text>
+                        <rect x="452" y="122" width="52" height="78" rx="3" fill="#047857"/>
+                        <text x="478" y="218" text-anchor="middle" fill="#334155" font-size="10">第6年</text>
+                        <rect x="524" y="109" width="52" height="91" rx="3" fill="#0d9488"/>
+                        <text x="550" y="218" text-anchor="middle" fill="#334155" font-size="10">第7年</text>
+                        <rect x="596" y="96" width="52" height="104" rx="3" fill="#0d9488"/>
+                        <text x="622" y="218" text-anchor="middle" fill="#334155" font-size="10">第8年</text>
+                        <rect x="668" y="83" width="52" height="117" rx="3" fill="#0f766e"/>
+                        <text x="694" y="218" text-anchor="middle" fill="#334155" font-size="10">第9年</text>
+                        <rect x="740" y="71" width="52" height="129" rx="3" fill="#0f172a"/>
+                        <text x="766" y="218" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="800">第10年</text>
+                        <text x="766" y="63" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800">8,300t</text>
+                        <text x="440" y="236" text-anchor="middle" fill="#475569" font-size="9.8">※ 計入期（Crediting Period）期滿後，須依辦法規定重新檢視基準線或申請展延</text>
                     </svg>
                 </div>
             </section>
@@ -561,12 +654,130 @@
                         </tbody>
                     </table>
                 </div>
+
+                <h4 style="margin:1.35rem 0 0.5rem;font-size:1rem;color:var(--primary);">🔁 MRV 監測・報告・查證與碳權核發生命週期 SVG</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MRV 與減量額度核發生命週期圖">
+                        <defs>
+                            <marker id="arr-mrv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+                            </marker>
+                        </defs>
+                        <rect x="4" y="4" width="872" height="202" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="30" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">MRV（量測・報告・查證）與減量額度（碳權）核發與緩衝池機制</text>
+
+                        <rect x="24" y="54" width="146" height="82" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+                        <text x="97" y="78" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="800">M｜監測 Monitoring</text>
+                        <text x="97" y="99" text-anchor="middle" fill="#0f172a" font-size="10">儀表校正、燃料/電量</text>
+                        <text x="97" y="117" text-anchor="middle" fill="#0f172a" font-size="10">原始佐證逐月存檔</text>
+                        <line x1="170" y1="95" x2="192" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-mrv)"/>
+
+                        <rect x="196" y="54" width="146" height="82" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="1.8"/>
+                        <text x="269" y="78" text-anchor="middle" fill="#047857" font-size="12" font-weight="800">R｜報告 Reporting</text>
+                        <text x="269" y="99" text-anchor="middle" fill="#0f172a" font-size="10">產出監測報告書</text>
+                        <text x="269" y="117" text-anchor="middle" fill="#0f172a" font-size="10">計算 BE / PE / LE / ER</text>
+                        <line x1="342" y1="95" x2="364" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-mrv)"/>
+
+                        <rect x="368" y="54" width="150" height="82" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+                        <text x="443" y="78" text-anchor="middle" fill="#b45309" font-size="12" font-weight="800">V｜查證 Verification</text>
+                        <text x="443" y="99" text-anchor="middle" fill="#0f172a" font-size="10">認可第三方機構現場查</text>
+                        <text x="443" y="117" text-anchor="middle" fill="#0f172a" font-size="10">驗並核發查證聲明書</text>
+                        <line x1="518" y1="95" x2="540" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-mrv)"/>
+
+                        <rect x="544" y="54" width="150" height="82" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+                        <text x="619" y="78" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="800">核發 Issuance</text>
+                        <text x="619" y="99" text-anchor="middle" fill="#0f172a" font-size="10">登錄平台核發唯一序號</text>
+                        <text x="619" y="117" text-anchor="middle" fill="#0f172a" font-size="10">1 額度 = 1 tCO₂e</text>
+                        <line x1="694" y1="95" x2="716" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-mrv)"/>
+
+                        <rect x="720" y="54" width="136" height="82" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+                        <text x="788" y="78" text-anchor="middle" fill="#34d399" font-size="11.5" font-weight="800">交易 / 註銷</text>
+                        <text x="788" y="99" text-anchor="middle" fill="#ffffff" font-size="10">碳費扣抵（上限10%）</text>
+                        <text x="788" y="117" text-anchor="middle" fill="#e2e8f0" font-size="10">或碳中和永久註銷</text>
+
+                        <!-- Buffer Pool bar -->
+                        <rect x="24" y="152" width="832" height="36" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.4"/>
+                        <text x="440" y="175" text-anchor="middle" fill="#115e59" font-size="10.5" font-weight="700">🌲 碳匯專案特別提醒：自然碳匯（造林/土壤/藍碳）須提撥一定比例額度進入「風險緩衝池（Buffer Pool）」，因應未來火災或病蟲害逆轉風險</text>
+                    </svg>
+                </div>
             </section>
 
-            <!-- 5. ISO 14064 series comparison -->
+            <!-- 5. Two Worked MOENV Methodology Examples -->
+            <section class="section-card" id="examples">
+                <div class="section-head">
+                    <h3>5. 兩大環境部方法學計算實例（太陽光電 &amp; 鍋爐燃料轉換）</h3>
+                    <span class="sec-tag">計算步驟拆解</span>
+                </div>
+                <div class="grid-2">
+                    <div class="mini-card">
+                        <h4>☀️ 實例一：工廠屋頂太陽光電（併網取代台電）</h4>
+                        <ul>
+                            <li><strong>系統規模：</strong>裝置容量 <code>1,500 kW</code>，年發電量實測 <code>2,000,000 kWh</code></li>
+                            <li><strong>排放係數假設：</strong>電力排碳係數 <code>0.494 kgCO₂e/kWh</code></li>
+                            <li><strong>BE（基準線排放）：</strong><code>2,000,000 × 0.494 ÷ 1,000 = 988 tCO₂e/年</code></li>
+                            <li><strong>PE（專案排放）：</strong>太陽光電發電端無燃燒排放 ＝ <code>0 tCO₂e/年</code></li>
+                            <li><strong>LE（洩漏排放）：</strong>無邊界外增加排放 ＝ <code>0 tCO₂e/年</code></li>
+                            <li><strong>年度淨減量額度 ER：</strong><code>988 − 0 − 0 =</code> <strong>988 tCO₂e/年</strong>（<strong>注意：</strong>不得同時重複核發 T-REC 再生能源憑證！）</li>
+                        </ul>
+                    </div>
+                    <div class="mini-card">
+                        <h4>🔥 實例二：重油鍋爐改天然氣鍋爐（燃料轉換）</h4>
+                        <ul>
+                            <li><strong>鍋爐熱負載需求：</strong>年供應蒸氣熱量 <code>40,000 GJ</code></li>
+                            <li><strong>BE（原燃重油）：</strong>排放強度約 <code>0.080 tCO₂e/GJ</code>（含燃燒效率）→ <code>40,000 × 0.080 = 3,200 tCO₂e/年</code></li>
+                            <li><strong>PE（改天然氣）：</strong>排放強度約 <code>0.05875 tCO₂e/GJ</code> → <code>40,000 × 0.05875 = 2,350 tCO₂e/年</code></li>
+                            <li><strong>LE（洩漏排放）：</strong>天然氣管線運輸微逸散估算保守計入 <code>20 tCO₂e/年</code></li>
+                            <li><strong>年度淨減量額度 ER：</strong><code>3,200 − 2,350 − 20 =</code> <strong>830 tCO₂e/年</strong></li>
+                            <li><strong>10 年計入期總額度：</strong><code>830 × 10 =</code> <strong>8,300 tCO₂e</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. SSR Project Boundary Table -->
+            <section class="section-card" id="ssr">
+                <div class="section-head">
+                    <h3>6. ISO 14064-2 專案邊界與 SSR（排放源/碳匯/碳庫）分類表</h3>
+                    <span class="sec-tag">§6.3 邊界鑑別</span>
+                </div>
+                <div class="table-scroll">
+                    <table class="iso-table">
+                        <thead>
+                            <tr>
+                                <th>SSR 關聯類型</th>
+                                <th>英文名稱</th>
+                                <th>定義說明</th>
+                                <th>常見專案舉例</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>受控（Controlled）</strong></td>
+                                <td>Controlled SSRs</td>
+                                <td>位於專案邊界內，由專案提議人<strong>直接運作與財務控制</strong>之設施或活動。</td>
+                                <td>廠內新設天然氣鍋爐、太陽光電逆變器、自有造林地林木碳庫</td>
+                            </tr>
+                            <tr>
+                                <td><strong>關聯（Related）</strong></td>
+                                <td>Related SSRs</td>
+                                <td>在能量或物質流上與專案直接相連之<strong>上下游供應鏈</strong>活動。</td>
+                                <td>上游燃料開採/輸送排放、外購台電電網發電排放、廢料清運</td>
+                            </tr>
+                            <tr>
+                                <td><strong>受影響（Affected）</strong></td>
+                                <td>Affected SSRs</td>
+                                <td>因專案實施造成市場供需或行為改變，導致<strong>邊界外間接增減</strong>之排放源（即碳洩漏來源）。</td>
+                                <td>關閉舊設備後轉單他廠、保護林地導致鄰近區域遭砍伐</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 7. ISO 14064 series comparison & Traps -->
             <section class="section-card" id="compare">
                 <div class="section-head">
-                    <h3>5. ISO 14064-1 / -2 / -3 三部曲速記對照</h3>
+                    <h3>7. ISO 14064 三部曲對照與常見考點陷阱</h3>
                     <span class="sec-tag">考試常考配對</span>
                 </div>
                 <div class="table-scroll">
@@ -601,17 +812,32 @@
                         </tbody>
                     </table>
                 </div>
+                <div class="grid-2" style="margin-top:1rem;">
+                    <div class="mini-card">
+                        <h4>🪤 陷阱一：把「確證」與「查證」搞混</h4>
+                        <ul>
+                            <li><strong>確證（Validation）：</strong>針對<strong>未來/事前</strong>減量專案設計（PDD）與基準線合理性進行評估。</li>
+                            <li><strong>查證（Verification）：</strong>針對<strong>已發生/事後</strong>監測數據與實際減量額度進行核實。</li>
+                        </ul>
+                    </div>
+                    <div class="mini-card">
+                        <h4>🪤 陷阱二：自願減量碳權與 T-REC 重複申請</h4>
+                        <ul>
+                            <li>同一座再生能源電廠的環境效益<strong>不可同時</strong>賣出 T-REC（再生能源憑證）又申請核發自願減量額度，否則構成雙重計算！</li>
+                        </ul>
+                    </div>
+                </div>
             </section>
 
-            <!-- 6. Quiz -->
+            <!-- 8. Quiz -->
             <section class="section-card" id="quiz">
                 <div class="section-head">
-                    <h3>6. 隨堂測驗（5 題｜即時解析）</h3>
+                    <h3>8. 隨堂測驗（10 題｜即時解析）</h3>
                     <span class="sec-tag">自我檢核</span>
                 </div>
                 <div id="quiz-container"></div>
                 <div class="quiz-score-bar">
-                    <div id="quiz-score" style="font-weight:800;font-size:0.95rem;">目前作答進度：0 / 5 題（答對 0 題）</div>
+                    <div id="quiz-score" style="font-weight:800;font-size:0.95rem;">目前作答進度：0 / 10 題（答對 0 題）</div>
                     <button type="button" class="reset-btn" id="quiz-reset">🔄 重新測驗</button>
                 </div>
             </section>
@@ -743,6 +969,61 @@
                     ],
                     ans: 1,
                     exp: "ISO 14064-1 為組織盤查、14064-2 為減量專案、14064-3 為確證與查證指引。"
+                },
+                {
+                    q: "6. 在外加性（Additionality）審查中，若某工廠為了符合環保局新修訂的強制性法規而加裝防制設備，請問是否具備外加性？",
+                    opts: [
+                        "A. 是，只要有減碳效果就一定有外加性",
+                        "B. 否，屬於法規強制義務，不具法規外加性",
+                        "C. 視該廠員工人數決定",
+                        "D. 只要自行宣稱即可通過"
+                    ],
+                    ans: 1,
+                    exp: "法規外加性規定：若屬於現行法令已強制要求執行的義務，即使有減碳也不具備外加性，無法核發碳權。"
+                },
+                {
+                    q: "7. 在減量專案生命週期中，「確證（Validation）」與「查證（Verification）」的主要差別為何？",
+                    opts: [
+                        "A. 確證是事前評估專案設計與基準線合理性；查證是事後核實實際監測與減量數據",
+                        "B. 確證由企業內部自己做；查證由政府做",
+                        "C. 兩者都是專案結束後 10 年才做",
+                        "D. 確證只看財務報表；查證只看員工出勤"
+                    ],
+                    ans: 0,
+                    exp: "確證（Validation）針對未來/事前計畫書（PDD）；查證（Verification）針對已發生/事後的監測報告與實際減量額度。"
+                },
+                {
+                    q: "8. ISO 14064-2 專案邊界中，將溫室氣體源、匯與碳庫（SSR）分為哪三大關聯類型？",
+                    opts: [
+                        "A. 範疇一、範疇二、範疇三",
+                        "B. 受控（Controlled）、關聯（Related）、受影響（Affected）",
+                        "C. 化石、生物、土地利用變化",
+                        "D. 高、中、低風險三類"
+                    ],
+                    ans: 1,
+                    exp: "ISO 14064-2 將 SSR 分為受控（Controlled）、關聯（Related）與受影響（Affected，對應碳洩漏評估）三類。"
+                },
+                {
+                    q: "9. 某企業建置一座太陽光電廠，年發電 2,000,000 kWh，若欲申請環境部「自願減量專案」核發減量額度，下列哪一項做法會構成雙重計算而違法？",
+                    opts: [
+                        "A. 每年定期校正電表並保留發電紀錄",
+                        "B. 同一批發電量的環境效益同時出售 T-REC（再生能源憑證）又申請核發自願減量額度",
+                        "C. 委託經認可之第三方查證機構查證",
+                        "D. 在環境部平台完成登錄並取得唯一序號"
+                    ],
+                    ans: 1,
+                    exp: "同一座電廠之同一批綠電環境效益不可重複申請 T-REC 與減量額度，否則屬於重複核發（Double Issuance）。"
+                },
+                {
+                    q: "10. 面對參數不確定性或有多種估算假設時，ISO 14064-2 的「保守性（Conservativeness）」原則要求專案提議人應如何選擇？",
+                    opts: [
+                        "A. 選擇讓基準線排放量最高、減量額度最多的數值",
+                        "B. 寧可低估減量效益、絕不高估減量額度",
+                        "C. 隨機取最大值與最小值相乘",
+                        "D. 直接忽略不確定性高的排放源"
+                    ],
+                    ans: 1,
+                    exp: "保守性原則要求在面臨不確定性時採取保守假設，確保減量額度不被高估或虛增。"
                 }
             ];
 

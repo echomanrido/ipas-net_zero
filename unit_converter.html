@@ -336,6 +336,68 @@
                 </div>
             </section>
 
+            <!-- Calculation Pipeline SVG -->
+            <section class="uc-card" id="pipeline-sec">
+                <h3>🧭 碳盤查量化完整計算流程圖（單位與 GWP 換算路徑）</h3>
+                <p class="uc-card-sub">考場計算題 90% 的失分都在「熱值／體積單位不一致」或「忘記 ÷ 1,000 換算為公噸」。照著這四步檢查就不出錯！</p>
+                <div style="width:100%; overflow-x:auto;">
+                    <svg viewBox="0 0 960 210" style="width:100%; max-width:960px; height:auto; display:block; margin:0 auto;" role="img" aria-label="活動數據乘以排放係數乘以 GWP 除以 1000 得到公噸 CO2e 流程圖">
+                        <defs>
+                            <marker id="ucArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                                <path d="M0 1 L10 5 L0 9 z" fill="#059669"/>
+                            </marker>
+                        </defs>
+                        <!-- Step 1 -->
+                        <rect x="16" y="34" width="190" height="135" rx="14" fill="rgba(2,132,199,0.10)" stroke="#0284c7" stroke-width="2"/>
+                        <rect x="16" y="34" width="190" height="32" rx="10" fill="#0284c7"/>
+                        <text x="111" y="55" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">① 活動數據 (AD)</text>
+                        <text x="111" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="var(--text-primary)">統一計量單位</text>
+                        <text x="111" y="110" text-anchor="middle" font-size="11" fill="var(--text-secondary)">電：kWh (1 MWh=1,000)</text>
+                        <text x="111" y="129" text-anchor="middle" font-size="11" fill="var(--text-secondary)">油：L (1 kL=1,000 L)</text>
+                        <text x="111" y="148" text-anchor="middle" font-size="11" fill="var(--text-secondary)">氣：m³ → Nm³ 校正</text>
+
+                        <!-- Multiply symbol -->
+                        <circle cx="229" cy="102" r="14" fill="#059669"/>
+                        <text x="229" y="107" text-anchor="middle" font-size="16" font-weight="900" fill="#ffffff">×</text>
+
+                        <!-- Step 2 -->
+                        <rect x="252" y="34" width="190" height="135" rx="14" fill="rgba(16,185,129,0.10)" stroke="#059669" stroke-width="2"/>
+                        <rect x="252" y="34" width="190" height="32" rx="10" fill="#059669"/>
+                        <text x="347" y="55" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">② 排放係數 (EF)</text>
+                        <text x="347" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="var(--text-primary)">查表對齊單位分母</text>
+                        <text x="347" y="110" text-anchor="middle" font-size="11" fill="var(--text-secondary)">電力：kg CO₂e/kWh</text>
+                        <text x="347" y="129" text-anchor="middle" font-size="11" fill="var(--text-secondary)">燃料：kg 氣體 / L (或 MJ)</text>
+                        <text x="347" y="148" text-anchor="middle" font-size="11" fill="var(--text-secondary)">必要時 × 低位熱值 (LHV)</text>
+
+                        <!-- Multiply symbol -->
+                        <circle cx="465" cy="102" r="14" fill="#059669"/>
+                        <text x="465" y="107" text-anchor="middle" font-size="16" font-weight="900" fill="#ffffff">×</text>
+
+                        <!-- Step 3 -->
+                        <rect x="488" y="34" width="185" height="135" rx="14" fill="rgba(217,119,6,0.10)" stroke="#d97706" stroke-width="2"/>
+                        <rect x="488" y="34" width="185" height="32" rx="10" fill="#d97706"/>
+                        <text x="580.5" y="55" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">③ GWP 換算當量</text>
+                        <text x="580.5" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="var(--text-primary)">台灣預設 AR5 (GWP₁₀₀)</text>
+                        <text x="580.5" y="110" text-anchor="middle" font-size="11" fill="var(--text-secondary)">CO₂=1 ｜ CH₄=28 ｜ N₂O=265</text>
+                        <text x="580.5" y="129" text-anchor="middle" font-size="11" fill="var(--text-secondary)">R-134a=1,300 ｜ SF₆=23,500</text>
+                        <text x="580.5" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#d97706">若 EF 含 CO₂e 勿重複乘！</text>
+
+                        <!-- Arrow -->
+                        <line x1="675" y1="102" x2="718" y2="102" stroke="#059669" stroke-width="3" marker-end="url(#ucArrow)"/>
+                        <text x="696" y="92" text-anchor="middle" font-size="11.5" font-weight="900" fill="#dc2626">÷ 1,000</text>
+
+                        <!-- Step 4 -->
+                        <rect x="724" y="34" width="220" height="135" rx="14" fill="rgba(124,58,237,0.12)" stroke="#7c3aed" stroke-width="2.5"/>
+                        <rect x="724" y="34" width="220" height="32" rx="10" fill="#7c3aed"/>
+                        <text x="834" y="55" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">④ 排放量結果 (tCO₂e)</text>
+                        <text x="834" y="92" text-anchor="middle" font-size="13" font-weight="900" fill="#7c3aed">公噸 CO₂ 當量</text>
+                        <text x="834" y="116" text-anchor="middle" font-size="11.5" fill="var(--text-primary)">取小數點後第 3 位</text>
+                        <text x="834" y="135" text-anchor="middle" font-size="11" fill="var(--text-secondary)">（第 4 位四捨五入）</text>
+                        <text x="834" y="155" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">✓ 與法定登錄格式一致</text>
+                    </svg>
+                </div>
+            </section>
+
             <!-- Tool 1: Energy Converter -->
             <section class="uc-card highlight" id="energy-calc">
                 <h3>⚡ 能量與熱值即時換算器（kWh ↔ MJ ↔ kcal ↔ GJ）</h3>
@@ -558,12 +620,94 @@
                 </div>
             </section>
 
+            <!-- Fuel Energy Density Bar Chart SVG -->
+            <section class="uc-card" id="fuel-chart-sec">
+                <h3>🔥 常見燃料低位熱值（能量密度）視覺比較圖</h3>
+                <p class="uc-card-sub">比較單位常用計量單位（kg / L / m³）之參考低位熱值（MJ/unit），協助快速掌握數量級與考題合理性檢查。</p>
+                <div style="width:100%; overflow-x:auto;">
+                    <svg viewBox="0 0 880 265" style="width:100%; max-width:880px; height:auto; display:block; margin:0 auto;" role="img" aria-label="常見燃料低位熱值比較長條圖">
+                        <!-- Scale: max 50 MJ = 540px -->
+                        <text x="165" y="34" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">液化石油氣 LPG (MJ/kg)</text>
+                        <rect x="180" y="18" width="540" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="180" y="18" width="506" height="22" rx="6" fill="#f59e0b"/>
+                        <text x="698" y="34" font-size="12" font-weight="800" fill="#d97706">~46.9 MJ/kg</text>
+
+                        <text x="165" y="70" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">燃料油／重油 (MJ/L)</text>
+                        <rect x="180" y="54" width="540" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="180" y="54" width="434" height="22" rx="6" fill="#dc2626"/>
+                        <text x="626" y="70" font-size="12" font-weight="800" fill="#dc2626">~40.2 MJ/L</text>
+
+                        <text x="165" y="106" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">柴油 Diesel (MJ/L)</text>
+                        <rect x="180" y="90" width="540" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="180" y="90" width="380" height="22" rx="6" fill="#0284c7"/>
+                        <text x="572" y="106" font-size="12" font-weight="800" fill="#0284c7">~35.2 MJ/L</text>
+
+                        <text x="165" y="142" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">天然氣 NG (MJ/m³)</text>
+                        <rect x="180" y="126" width="540" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="180" y="126" width="362" height="22" rx="6" fill="#059669"/>
+                        <text x="554" y="142" font-size="12" font-weight="800" fill="#059669">~33.5 MJ/m³</text>
+
+                        <text x="165" y="178" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">車用汽油 Gasoline (MJ/L)</text>
+                        <rect x="180" y="162" width="540" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="180" y="162" width="353" height="22" rx="6" fill="#3b82f6"/>
+                        <text x="545" y="178" font-size="12" font-weight="800" fill="#3b82f6">~32.7 MJ/L</text>
+
+                        <text x="165" y="214" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">煙煤 Coal (MJ/kg)</text>
+                        <rect x="180" y="198" width="540" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="180" y="198" width="271" height="22" rx="6" fill="#64748b"/>
+                        <text x="463" y="214" font-size="12" font-weight="800" fill="var(--text-secondary)">~25.1 MJ/kg</text>
+
+                        <text x="165" y="250" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">生質木顆粒 (MJ/kg)</text>
+                        <rect x="180" y="234" width="540" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="180" y="234" width="189" height="22" rx="6" fill="#10b981"/>
+                        <text x="381" y="250" font-size="12" font-weight="800" fill="#10b981">~17.5 MJ/kg</text>
+                    </svg>
+                </div>
+            </section>
+
             <!-- Nm3 and Standard State -->
             <section class="uc-card" id="nm3-sec">
                 <h3>🧪 Nm³ 與「標準狀態（Standard State）」概念速查</h3>
                 <p class="uc-card-sub">
                     氣體體積會隨溫度與壓力熱脹冷縮！在天然氣計量、煙道排氣檢測與盤查計算時，必須先了解 <strong>m³</strong> 與 <strong>Nm³</strong> 的差異。
                 </p>
+                <div style="width:100%; overflow-x:auto; margin-bottom:1.1rem;">
+                    <svg viewBox="0 0 880 205" style="width:100%; max-width:880px; height:auto; display:block; margin:0 auto;" role="img" aria-label="Nm3 與常溫常壓 NTP 氣體體積比較圖">
+                        <defs>
+                            <marker id="nmArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                                <path d="M0 1 L10 5 L0 9 z" fill="#059669"/>
+                            </marker>
+                        </defs>
+                        <!-- Box 1: Nm3 -->
+                        <rect x="24" y="20" width="230" height="160" rx="14" fill="rgba(2,132,199,0.10)" stroke="#0284c7" stroke-width="2"/>
+                        <text x="139" y="48" text-anchor="middle" font-size="15" font-weight="900" fill="#0284c7">1 Nm³ (0°C, 1 atm)</text>
+                        <rect x="89" y="64" width="100" height="68" rx="8" fill="rgba(2,132,199,0.22)" stroke="#0284c7" stroke-width="1.8"/>
+                        <text x="139" y="96" text-anchor="middle" font-size="13" font-weight="800" fill="var(--text-primary)">22.4 L/mol</text>
+                        <text x="139" y="116" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">273.15 K</text>
+                        <text x="139" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">法規煙道 / 盤查基準</text>
+
+                        <!-- Arrow -->
+                        <line x1="262" y1="100" x2="322" y2="100" stroke="#059669" stroke-width="2.5" marker-end="url(#nmArrow)"/>
+                        <text x="292" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#059669">升溫膨脹</text>
+                        <text x="292" y="118" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">+9.2%</text>
+
+                        <!-- Box 2: NTP -->
+                        <rect x="330" y="20" width="230" height="160" rx="14" fill="rgba(245,158,11,0.10)" stroke="#d97706" stroke-width="2"/>
+                        <text x="445" y="48" text-anchor="middle" font-size="15" font-weight="900" fill="#d97706">約 1.092 m³ (25°C)</text>
+                        <rect x="386" y="60" width="118" height="76" rx="8" fill="rgba(245,158,11,0.22)" stroke="#d97706" stroke-width="1.8"/>
+                        <text x="445" y="96" text-anchor="middle" font-size="13" font-weight="800" fill="var(--text-primary)">24.5 L/mol</text>
+                        <text x="445" y="116" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">298.15 K (NTP)</text>
+                        <text x="445" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">一般室溫體積較大</text>
+
+                        <!-- Box 3: Conversion Formula -->
+                        <rect x="596" y="20" width="260" height="160" rx="14" fill="rgba(5,150,105,0.10)" stroke="#059669" stroke-width="2"/>
+                        <text x="726" y="50" text-anchor="middle" font-size="14" font-weight="800" fill="#059669">📐 絕對溫度換算重點</text>
+                        <text x="726" y="84" text-anchor="middle" font-size="14.5" font-weight="900" fill="var(--text-primary)">V₀ = V₁ × (P₁/P₀) × (T₀/T₁)</text>
+                        <text x="726" y="112" text-anchor="middle" font-size="11.5" fill="var(--text-secondary)">T₀ = 273.15 K (0°C)</text>
+                        <text x="726" y="132" text-anchor="middle" font-size="11.5" fill="var(--text-secondary)">T₁ = t(°C) + 273.15</text>
+                        <text x="726" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">⚠️ 切忌直接用 °C 相除！</text>
+                    </svg>
+                </div>
                 <div class="table-scroll">
                     <table class="ref-table">
                         <thead>
@@ -612,6 +756,46 @@
                     <span class="formula-pill">P₁V₁ / T₁ = P₂V₂ / T₂</span>
                     （溫度 <strong>T</strong> 必須使用<strong>絕對溫度 Kelvin = °C + 273.15</strong>！千萬不可直接用攝氏溫度相除）。
                     此外，<strong>1 公秉 (kL) = 1 立方公尺 (m³) = 1,000 公升 (L)</strong>；計算氣體排放時，若帳單單位是 m³ 但排放係數單位是 Nm³，應確認表頭溫壓條件是否需修正。
+                </div>
+            </section>
+            <!-- 3 Worked Exam Calculation Examples -->
+            <section class="uc-card" id="worked-examples">
+                <h3>📝 3 大高頻考場計算範例（逐步拆解演練）</h3>
+                <p class="uc-card-sub">考前親自跟著算過這三種經典題型（外購電力、天然氣體積校正、混合冷媒逸散），考場看到數字就不會慌。</p>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:1rem;">
+                    <div style="background:var(--bg-main); border:1px solid var(--border-color); border-top:4px solid #0284c7; border-radius:var(--radius-md); padding:1.1rem;">
+                        <div style="font-size:0.78rem; font-weight:800; color:#0284c7; margin-bottom:0.3rem;">範例 1｜外購電力（類別 2）</div>
+                        <p style="font-size:0.88rem; margin:0 0 0.6rem 0; line-height:1.55;">
+                            <strong>題目：</strong>某商辦年用電量 <strong>1,250 MWh</strong>，採用 113 年公告電力排碳係數 <strong>0.474 kg CO₂e/kWh</strong>，請問年排放量為多少公噸 CO₂e？
+                        </p>
+                        <div style="font-size:0.84rem; color:var(--text-secondary); line-height:1.65;">
+                            ① 先統一單位：1,250 MWh = 1,250,000 kWh<br>
+                            ② 乘排放係數：1,250,000 × 0.474 = 592,500 kg CO₂e<br>
+                            ③ 換算公噸：592,500 ÷ 1,000 = <strong style="color:var(--primary);">592.500 tCO₂e</strong>
+                        </div>
+                    </div>
+                    <div style="background:var(--bg-main); border:1px solid var(--border-color); border-top:4px solid #059669; border-radius:var(--radius-md); padding:1.1rem;">
+                        <div style="font-size:0.78rem; font-weight:800; color:#059669; margin-bottom:0.3rem;">範例 2｜天然氣 Nm³ 校正（類別 1）</div>
+                        <p style="font-size:0.88rem; margin:0 0 0.6rem 0; line-height:1.55;">
+                            <strong>題目：</strong>鍋爐在 <strong>25°C、1 atm</strong> 下消耗天然氣 <strong>1,000 m³</strong>，若排放係數為 <strong>1.879 kg CO₂/Nm³</strong>，估算校正後碳排？
+                        </p>
+                        <div style="font-size:0.84rem; color:var(--text-secondary); line-height:1.65;">
+                            ① 溫度轉 K：T₀=273.15、T₁=25+273.15=298.15<br>
+                            ② 校正體積：V₀ = 1,000 × (273.15 ÷ 298.15) ≈ <strong>916.15 Nm³</strong><br>
+                            ③ 計算排放：916.15 × 1.879 ÷ 1,000 ≈ <strong style="color:var(--primary);">1.721 tCO₂</strong>
+                        </div>
+                    </div>
+                    <div style="background:var(--bg-main); border:1px solid var(--border-color); border-top:4px solid #d97706; border-radius:var(--radius-md); padding:1.1rem;">
+                        <div style="font-size:0.78rem; font-weight:800; color:#d97706; margin-bottom:0.3rem;">範例 3｜R-410A 混合冷媒逸散（類別 1）</div>
+                        <p style="font-size:0.88rem; margin:0 0 0.6rem 0; line-height:1.55;">
+                            <strong>題目：</strong>辦公室維修分離式冷氣補充 <strong>R-410A 共 8 kg</strong>（50% HFC-32 + 50% HFC-125），依 AR5 計算排放量？
+                        </p>
+                        <div style="font-size:0.84rem; color:var(--text-secondary); line-height:1.65;">
+                            ① 加權 GWP：0.5×677 + 0.5×3,170 = <strong>1,923.5</strong><br>
+                            ② 乘逸散量：8 kg × 1,923.5 = 15,388 kg CO₂e<br>
+                            ③ 換算公噸：15,388 ÷ 1,000 = <strong style="color:var(--primary);">15.388 tCO₂e</strong>
+                        </div>
+                    </div>
                 </div>
             </section>
         </main>

@@ -93,6 +93,16 @@
             gap: 0.75rem; margin-top: 1rem; padding: 0.85rem 1.1rem;
             background: var(--bg-main); border-radius: var(--radius-sm); font-weight: 700;
         }
+        .svg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; margin-top: 0.5rem; }
+        .svg-card { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 1rem; }
+        .svg-card-title { font-size: 0.95rem; font-weight: 800; color: var(--text-primary); margin: 0 0 0.65rem 0; }
+        .trap-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin-top: 0.75rem; }
+        .trap-card {
+            background: var(--bg-main); border: 1px solid var(--border-color); border-left: 4px solid #7c3aed;
+            border-radius: var(--radius-sm); padding: 1rem 1.15rem; font-size: 0.89rem; line-height: 1.6;
+        }
+        .trap-card strong.trap-title { display: block; color: #6d28d9; margin-bottom: 0.35rem; font-size: 0.95rem; }
+        [data-theme="dark"] .trap-card strong.trap-title { color: #c4b5fd; }
         .site-footer { text-align: center; padding: 1.5rem 1rem 2.25rem; font-size: 0.85rem; color: var(--text-muted); }
         @media (max-width: 640px) {
             .page-main { padding: 1rem; }
@@ -198,12 +208,144 @@
                 </div>
             </section>
 
+            <!-- 3 Custom SVG Diagrams -->
+            <section class="section-card">
+                <h3>📊 視覺化圖解：重大性原則、四大支柱與金管會接軌時間軸</h3>
+                <div class="svg-grid">
+                    <div class="svg-card">
+                        <div class="svg-card-title">圖 1：單一財務重大性 vs. 雙重重大性比較（GRI／IFRS／ESRS）</div>
+                        <svg viewBox="0 0 460 240" style="width:100%;max-width:460px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="10" width="440" height="220" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+                            <circle cx="170" cy="118" r="78" fill="rgba(5,150,105,0.22)" stroke="#059669" stroke-width="2.5"/>
+                            <circle cx="290" cy="118" r="78" fill="rgba(124,58,237,0.22)" stroke="#7c3aed" stroke-width="2.5"/>
+
+                            <text x="132" y="96" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">衝擊重大性</text>
+                            <text x="132" y="114" text-anchor="middle" fill="#047857" font-size="9.5">(由內而外 Inside-Out)</text>
+                            <text x="132" y="135" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">GRI 準則</text>
+                            <text x="132" y="151" text-anchor="middle" fill="#334155" font-size="9">多元利害關係人</text>
+
+                            <text x="328" y="96" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">財務重大性</text>
+                            <text x="328" y="114" text-anchor="middle" fill="#6d28d9" font-size="9.5">(由外而內 Outside-In)</text>
+                            <text x="328" y="135" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="800">IFRS S1/S2・SASB</text>
+                            <text x="328" y="151" text-anchor="middle" fill="#334155" font-size="9">投資人・債權人</text>
+
+                            <text x="230" y="114" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="800">雙重重大性</text>
+                            <text x="230" y="131" text-anchor="middle" fill="#0f172a" font-size="9.5" font-weight="700">歐盟 ESRS</text>
+                            <text x="230" y="146" text-anchor="middle" fill="#334155" font-size="8.5">(CSRD)</text>
+                            <text x="230" y="216" text-anchor="middle" fill="#64748b" font-size="9.5" font-weight="700">口訣：GRI 看企業對社會的衝擊；IFRS/SASB 看氣候對企業財報的影響</text>
+                        </svg>
+                    </div>
+
+                    <div class="svg-card">
+                        <div class="svg-card-title">圖 2：TCFD／TNFD／IFRS S2 共通四大核心支柱</div>
+                        <svg viewBox="0 0 460 240" style="width:100%;max-width:460px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="10" width="440" height="220" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+                            <rect x="40" y="26" width="380" height="36" rx="8" fill="#4c1d95"/>
+                            <text x="230" y="49" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800">治理（Governance）— 董事會與管理階層監督</text>
+
+                            <rect x="40" y="72" width="380" height="44" rx="8" fill="#0284c7"/>
+                            <text x="230" y="92" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800">策略（Strategy）— 短中長期風險機會與情境分析</text>
+                            <text x="230" y="108" text-anchor="middle" fill="#e0f2fe" font-size="9.5">轉型風險（法規/技術/市場/聲譽）＋ 實體風險（急性/慢性）</text>
+
+                            <rect x="40" y="126" width="380" height="36" rx="8" fill="#d97706"/>
+                            <text x="230" y="149" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800">風險管理（Risk Management）— 辨識、評估與整合流程</text>
+
+                            <rect x="40" y="172" width="380" height="44" rx="8" fill="#059669"/>
+                            <text x="230" y="192" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800">指標與目標（Metrics &amp; Targets）— Scope 1/2/3 與減碳目標</text>
+                            <text x="230" y="208" text-anchor="middle" fill="#d1fae5" font-size="9.5">搭配內部碳定價（ICP）、SBTi 目標與財務影響量化</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="svg-card" style="margin-top: 1.25rem;">
+                    <div class="svg-card-title">圖 3：金管會 IFRS S1/S2 三階段接軌時間軸（2026–2029）</div>
+                    <div class="svg-scroll-wrap">
+                        <svg viewBox="0 0 880 150" style="width:100%;max-width:880px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="70" y1="76" x2="810" y2="76" stroke="#7c3aed" stroke-width="5" stroke-linecap="round"/>
+                            <circle cx="150" cy="76" r="13" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
+                            <text x="150" y="36" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">2026 會計年度</text>
+                            <text x="150" y="53" text-anchor="middle" fill="#6d28d9" font-size="10.5">2027 年年報專章揭露</text>
+                            <text x="150" y="109" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="800">資本額 ≥ 100 億元</text>
+                            <text x="150" y="126" text-anchor="middle" fill="#64748b" font-size="9.5">上市櫃公司（約 125 家）</text>
+
+                            <circle cx="440" cy="76" r="13" fill="#0284c7" stroke="#fff" stroke-width="3"/>
+                            <text x="440" y="36" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">2027 會計年度</text>
+                            <text x="440" y="53" text-anchor="middle" fill="#0369a1" font-size="10.5">2028 年年報專章揭露</text>
+                            <text x="440" y="109" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="800">資本額 50～100 億元</text>
+                            <text x="440" y="126" text-anchor="middle" fill="#64748b" font-size="9.5">中型上市櫃供應鏈企業</text>
+
+                            <circle cx="730" cy="76" r="13" fill="#059669" stroke="#fff" stroke-width="3"/>
+                            <text x="730" y="36" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">2028 會計年度</text>
+                            <text x="730" y="53" text-anchor="middle" fill="#047857" font-size="10.5">2029 年年報專章揭露</text>
+                            <text x="730" y="109" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="800">資本額 ＜ 50 億元</text>
+                            <text x="730" y="126" text-anchor="middle" fill="#64748b" font-size="9.5">全體上市櫃 100% 接軌</text>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interoperability Matrix -->
+            <section class="section-card">
+                <h3>🔗 框架互通關係對照：GRI ↔ SASB ↔ TCFD ↔ IFRS S2</h3>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>框架組合</th>
+                                <th>彼此關係說明</th>
+                                <th>企業實務應用建議</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>TCFD → IFRS S2</strong></td>
+                                <td>IFRS S2 完整承襲 TCFD 四大支柱，FSB 已於 2024 年將監督任務移交 ISSB。</td>
+                                <td>已有 TCFD 報告基礎者，可無痛升級接軌 IFRS S2 並補強 Scope 3 與財務量化。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>SASB → IFRS S1</strong></td>
+                                <td>SASB 77 個細項行業指標已整合進 IFRS S1 作為辨識風險與揭露參考。</td>
+                                <td>依公司所屬產業先找出 SASB 關鍵主題，作為年報永續專章的核心指標。</td>
+                            </tr>
+                            <tr>
+                                <td><strong>GRI ↔ IFRS S1/S2</strong></td>
+                                <td>兩者採「互補（Building Blocks）」模式：GRI 偏衝擊面、IFRS 偏財務面。</td>
+                                <td>台灣企業常見配置：<strong>永續報告書用 GRI</strong> ＋ <strong>股東會年報專章用 IFRS S1/S2</strong>。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Common Pitfalls -->
+            <section class="section-card">
+                <h3>⚠️ 常見考點陷阱速查</h3>
+                <div class="trap-grid">
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 1：TCFD 實體風險 vs. 轉型風險搞混</strong>
+                        颱風、淹水、海平面上升屬<strong>實體風險（急性/慢性）</strong>；碳稅、法規收緊、消費者轉向屬<strong>轉型風險</strong>。
+                    </div>
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 2：誤以為 RE100 涵蓋燃料與冷媒</strong>
+                        RE100 只規範<strong>範疇二「100% 再生電力」</strong>，不包含鍋爐天然氣、公務車柴油或冷媒逸散（範疇一）。
+                    </div>
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 3：SBTi 淨零可以全部靠買碳權嗎？</strong>
+                        <strong>絕對不行！</strong>SBTi 淨零標準要求價值鏈實質減排 <strong>≥ 90%</strong>，僅最後 ≤ 10% 殘餘排放可用碳移除中和。
+                    </div>
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 4：IFRS S1/S2 揭露位置是獨立 PDF 嗎？</strong>
+                        台灣金管會規劃上市櫃公司須於<strong>股東會年報「永續相關財務資訊專章」</strong>與財報同期間揭露，提高可比性。
+                    </div>
+                </div>
+            </section>
+
             <!-- Quiz -->
             <section class="section-card">
-                <h3>📝 隨堂測驗：5 題 ESG 永續揭露框架高頻考題</h3>
+                <h3>📝 隨堂測驗：10 題 ESG 永續揭露框架高頻考題</h3>
                 <div id="quiz-container"></div>
                 <div class="quiz-score-bar">
-                    <span id="quiz-score">目前已作答 0 / 5 題｜答對 0 題</span>
+                    <span id="quiz-score">目前已作答 0 / 10 題｜答對 0 題</span>
                     <button class="btn btn-primary" id="quiz-reset" style="min-height: 44px;">🔄 重新測驗</button>
                 </div>
             </section>
@@ -316,6 +458,36 @@
                     opts: ["直接購買 100% 國外碳權即可宣告淨零", "長期必須實質減排至少 90% 以上，僅剩餘 ≤ 10% 殘餘排放以永久碳移除中和", "只要每年揭露 GRI 報告書即可", "減碳路徑只需符合 4°C 升溫情境"],
                     ans: 1,
                     exp: "SBTi 淨零標準要求企業在 2050 年前實質削減價值鏈排放達 90% 以上，剩餘不超過 10% 的殘餘排放才可使用碳移除中和。"
+                },
+                {
+                    q: "6. 歐盟 CSRD／ESRS 永續揭露準則所採用的核心概念為下列何者？",
+                    opts: ["僅看單一財務重大性", "僅看環境衝擊", "雙重重大性（同時評估財務重大性與衝擊重大性）", "完全自願揭露、無重大性評估"],
+                    ans: 2,
+                    exp: "雙重重大性（Double Materiality）結合了「由內而外（衝擊重大性）」與「由外而內（財務重大性）」雙視角。"
+                },
+                {
+                    q: "7. 在 TCFD 四大核心要素中，「辨識、評估與管理氣候相關風險之流程並整合進企業整體風險管理」屬於哪一項支柱？",
+                    opts: ["治理（Governance）", "策略（Strategy）", "風險管理（Risk Management）", "指標與目標（Metrics & Targets）"],
+                    ans: 2,
+                    exp: "風險管理（Risk Management）說明組織如何辨識、評估及管理氣候相關風險，並整合進整體風險管理體系。"
+                },
+                {
+                    q: "8. 依 TCFD 分類，政府開徵碳費或收緊排放法規導致企業合規成本上升，屬於哪一類氣候風險？",
+                    opts: ["急性實體風險", "慢性實體風險", "轉型風險（政策與法規風險）", "市場聲譽無關風險"],
+                    ans: 2,
+                    exp: "碳稅/碳費、法規限制、技術替代與市場偏好轉變皆屬於「轉型風險」；颱風洪水屬急性實體風險，海平面上升屬慢性實體風險。"
+                },
+                {
+                    q: "9. 哪一個國際準則將全球經濟細分為 11 大產業、77 個細項行業，且已被整合進 IFRS S1 作為辨識風險與指標的重要參考？",
+                    opts: ["GRI 準則", "SASB 準則", "RE100", "ISO 14064-2"],
+                    ans: 1,
+                    exp: "SASB（永續會計準則委員會）準則以財務重大性為核心，針對 77 個細項行業提供可比較的量化指標。"
+                },
+                {
+                    q: "10. 依金管會規劃，台灣上市櫃公司於接軌 IFRS S1/S2 後，應在何處揭露永續相關財務資訊？",
+                    opts: ["僅於公司內部網站放置非公開檔案", "股東會年報之「永續相關財務資訊專章」", "僅於財政部報稅系統申報", "無須與財報同步揭露"],
+                    ans: 1,
+                    exp: "金管會規定上市櫃公司應於股東會年報設置「永續相關財務資訊專章」揭露 IFRS S1/S2，與財務報表銜接。"
                 }
             ];
 

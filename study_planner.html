@@ -451,7 +451,129 @@
                 </div>
             </section>
 
+            <!-- Visual Overview: 30-Day Phase Gantt & Daily Time Donut SVGs -->
+            <section style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.15rem; margin-bottom:1.5rem;">
+                <!-- Gantt Chart SVG -->
+                <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:1.25rem; box-shadow:var(--shadow-sm);">
+                    <h3 style="margin:0 0 0.35rem 0; font-size:1.08rem; font-weight:800; color:var(--primary);">📊 30 天備戰四階段甘特圖</h3>
+                    <p style="margin:0 0 0.75rem 0; font-size:0.83rem; color:var(--text-secondary);">由淺入深四階段推進，最後 9 天集中全真模擬考與錯題爆破。</p>
+                    <div style="width:100%; overflow-x:auto;">
+                        <svg viewBox="0 0 540 215" style="width:100%; max-width:540px; height:auto; display:block; margin:0 auto;" role="img" aria-label="30 天備戰四階段甘特圖">
+                            <!-- Grid lines -->
+                            <g stroke="var(--border-color)" stroke-dasharray="3 3" stroke-width="1">
+                                <line x1="120" y1="26" x2="120" y2="178"/>
+                                <line x1="215" y1="26" x2="215" y2="178"/>
+                                <line x1="310" y1="26" x2="310" y2="178"/>
+                                <line x1="405" y1="26" x2="405" y2="178"/>
+                                <line x1="518" y1="26" x2="518" y2="178"/>
+                            </g>
+                            <text x="120" y="196" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">D1</text>
+                            <text x="215" y="196" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">D7</text>
+                            <text x="310" y="196" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">D14</text>
+                            <text x="405" y="196" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">D21</text>
+                            <text x="518" y="196" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">D30</text>
+
+                            <!-- Phase 1: D1-D7 -->
+                            <text x="110" y="53" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--text-primary)">第1週 打底觀念</text>
+                            <rect x="120" y="36" width="95" height="24" rx="6" fill="#059669"/>
+                            <text x="167.5" y="52" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">法規·趨勢</text>
+
+                            <!-- Phase 2: D8-D14 -->
+                            <text x="110" y="90" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--text-primary)">第2週 盤查計算</text>
+                            <rect x="215" y="73" width="95" height="24" rx="6" fill="#0284c7"/>
+                            <text x="262.5" y="89" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">14064·換算</text>
+
+                            <!-- Phase 3: D15-D21 -->
+                            <text x="110" y="127" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--text-primary)">第3週 案例查驗</text>
+                            <rect x="310" y="110" width="95" height="24" rx="6" fill="#7c3aed"/>
+                            <text x="357.5" y="126" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">14067·稽核</text>
+
+                            <!-- Phase 4: D22-D30 -->
+                            <text x="110" y="164" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--text-primary)">第4週 衝刺刷題</text>
+                            <rect x="405" y="147" width="113" height="24" rx="6" fill="#d97706"/>
+                            <text x="461.5" y="163" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">模考·錯題爆破</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Daily Time Allocation Donut Chart SVG -->
+                <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:1.25rem; box-shadow:var(--shadow-sm);">
+                    <h3 style="margin:0 0 0.35rem 0; font-size:1.08rem; font-weight:800; color:var(--primary);">🍩 每日黃金學習時間配置建議</h3>
+                    <p style="margin:0 0 0.75rem 0; font-size:0.83rem; color:var(--text-secondary);">以每日 90 分鐘為基準，兼顧理解、輸出刷題與零碎記憶。</p>
+                    <div style="width:100%; overflow-x:auto;">
+                        <svg viewBox="0 0 480 215" style="width:100%; max-width:480px; height:auto; display:block; margin:0 auto;" role="img" aria-label="每日學習時間分配圓餅圖">
+                            <!-- Donut circumference r=62 -> C = 389.56 -->
+                            <g transform="translate(115, 108) rotate(-90)">
+                                <!-- 35% 核心觀念 = 136.35 -->
+                                <circle r="62" cx="0" cy="0" fill="transparent" stroke="#059669" stroke-width="30" stroke-dasharray="136.35 389.56" stroke-dashoffset="0"/>
+                                <!-- 35% 刷題檢討 = 136.35 -->
+                                <circle r="62" cx="0" cy="0" fill="transparent" stroke="#0284c7" stroke-width="30" stroke-dasharray="136.35 389.56" stroke-dashoffset="-136.35"/>
+                                <!-- 15% 計算換算 = 58.43 -->
+                                <circle r="62" cx="0" cy="0" fill="transparent" stroke="#d97706" stroke-width="30" stroke-dasharray="58.43 389.56" stroke-dashoffset="-272.7"/>
+                                <!-- 15% 閃卡複習 = 58.43 -->
+                                <circle r="62" cx="0" cy="0" fill="transparent" stroke="#7c3aed" stroke-width="30" stroke-dasharray="58.43 389.56" stroke-dashoffset="-331.13"/>
+                            </g>
+                            <text x="115" y="103" text-anchor="middle" font-size="14" font-weight="900" fill="var(--text-primary)">每日 90m</text>
+                            <text x="115" y="121" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">最佳節奏</text>
+
+                            <!-- Legend -->
+                            <g transform="translate(225, 42)">
+                                <rect x="0" y="0" width="14" height="14" rx="3" fill="#059669"/>
+                                <text x="22" y="12" font-size="12.5" font-weight="700" fill="var(--text-primary)">核心觀念與指引 35%</text>
+                                <text x="22" y="27" font-size="10.5" fill="var(--text-secondary)">約 32 分鐘｜專頁與法規</text>
+
+                                <rect x="0" y="42" width="14" height="14" rx="3" fill="#0284c7"/>
+                                <text x="22" y="54" font-size="12.5" font-weight="700" fill="var(--text-primary)">刷題與錯題檢討 35%</text>
+                                <text x="22" y="69" font-size="10.5" fill="var(--text-secondary)">約 32 分鐘｜考古題實戰</text>
+
+                                <rect x="0" y="84" width="14" height="14" rx="3" fill="#d97706"/>
+                                <text x="22" y="96" font-size="12.5" font-weight="700" fill="var(--text-primary)">公式與單位換算 15%</text>
+                                <text x="22" y="111" font-size="10.5" fill="var(--text-secondary)">約 13 分鐘｜碳費/GWP</text>
+
+                                <rect x="0" y="126" width="14" height="14" rx="3" fill="#7c3aed"/>
+                                <text x="22" y="138" font-size="12.5" font-weight="700" fill="var(--text-primary)">閃卡與數字口訣 15%</text>
+                                <text x="22" y="153" font-size="10.5" fill="var(--text-secondary)">約 13 分鐘｜通勤零碎時間</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
             <section id="sp-plan-container" aria-label="每日任務清單"></section>
+
+            <!-- Exam-day Checklist & Scoring Strategy Card -->
+            <section style="background:var(--bg-card); border:1.5px solid var(--primary); border-radius:var(--radius-lg); padding:1.35rem 1.5rem; margin-top:1.75rem; box-shadow:var(--shadow-sm);">
+                <h3 style="margin:0 0 0.45rem 0; font-size:1.18rem; font-weight:800; color:var(--primary);">🎯 考場實戰檢查清單與 70 分過關配時策略</h3>
+                <p style="margin:0 0 1rem 0; font-size:0.88rem; color:var(--text-secondary);">掌握「平均 70 分及格、單科不低於 60 分」的得分策略（確切規則仍以當屆簡章為準），把時間投資在投資報酬率最高的題型。</p>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1rem;">
+                    <div style="background:var(--bg-main); border:1px solid var(--border-color); border-radius:var(--radius-md); padding:1rem;">
+                        <h4 style="margin:0 0 0.5rem 0; font-size:0.98rem; color:var(--primary);">⏱️ 答題時間分配建議</h4>
+                        <ul style="margin:0; padding-left:1.2rem; font-size:0.86rem; color:var(--text-secondary); line-height:1.75;">
+                            <li><strong>前 10 分鐘：</strong>快掃基本定義與法規名詞題，穩拿送分題。</li>
+                            <li><strong>中段 35 分鐘：</strong>攻克 ISO 條文判斷、分類與情境題（卡題超過 90 秒先跳過作記號）。</li>
+                            <li><strong>後 20 分鐘：</strong>回頭細算 GWP、碳費、電力排放計算題（特別檢查 <strong>÷1,000</strong> 與小數位數）。</li>
+                            <li><strong>最後 10 分鐘：</strong>全面檢查有無漏答與「何者錯誤 / 何者正確」看反！</li>
+                        </ul>
+                    </div>
+                    <div style="background:var(--bg-main); border:1px solid var(--border-color); border-radius:var(--radius-md); padding:1rem;">
+                        <h4 style="margin:0 0 0.5rem 0; font-size:0.98rem; color:var(--primary);">✅ 考前一日＆當天必帶清單</h4>
+                        <ul style="margin:0; padding-left:1.2rem; font-size:0.86rem; color:var(--text-secondary); line-height:1.75;">
+                            <li>身分證件（正本）與准考證資訊</li>
+                            <li>考試簡章核准之基本型計算機（備妥電池）</li>
+                            <li>2B 鉛筆／原子筆、橡皮擦與輕便外套（考場冷氣強）</li>
+                            <li>考前 30 分鐘只掃描 <a href="quick_numbers.html" style="color:var(--primary); font-weight:700;">數字一頁通</a> 與 <a href="formula_notes.html" style="color:var(--primary); font-weight:700;">公式速記</a></li>
+                        </ul>
+                    </div>
+                    <div style="background:var(--accent-light); border-left:4px solid var(--accent); border-radius:var(--radius-md); padding:1rem;">
+                        <h4 style="margin:0 0 0.5rem 0; font-size:0.98rem; color:var(--text-primary);">💡 初級 / 中級得分重點提醒</h4>
+                        <ul style="margin:0; padding-left:1.2rem; font-size:0.86rem; color:var(--text-primary); line-height:1.75;">
+                            <li><strong>初級重點：</strong>基本名詞縮寫、氣候法與碳費門檻、範疇 1/2/3 與 ISO 14064-1/14067 基礎觀念。</li>
+                            <li><strong>中級重點：</strong>多步計算（GWP 加權、碳費扣抵、EnB 正規化）、CBAM 與實務案例稽核缺失判定。</li>
+                            <li><strong>防呆守則：</strong>選擇題不倒扣，<strong>絕對不要留白</strong>！</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
         </main>
 
         <footer class="sp-footer">

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ISO 50001:2018 能源管理系統專頁｜PDCA、EnB/EnPI/SEU 與節能計算</title>
-    <meta name="description" content="iPAS 淨零碳規劃管理師中級一高頻必讀：ISO 50001:2018 能源管理系統完整解析，含 PDCA 循環 SVG 流程圖、EnB 能源基線 / EnPI 能源績效指標 / SEU 重大能源使用判定表、節能績效互動試算器及 5 題隨堂測驗。">
+    <meta name="description" content="iPAS 淨零碳規劃管理師中級一必讀：ISO 50001:2018 能源管理系統圖文詳解，含 4 張響應式 SVG 圖解（PDCA 循環、EnB 正規化迴歸線、SEU 柏拉圖、能源審查流程）、2 大節能實例、HLS 第 4–10 章總表、常見考點陷阱及 10 題隨堂測驗。">
     <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/iso_50001.html">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="apple-touch-icon" href="./icon-192.png">
@@ -14,9 +14,9 @@
     <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
     <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/iso_50001.html">
     <meta property="og:title" content="ISO 50001:2018 能源管理系統專頁｜PDCA、EnB/EnPI/SEU 與節能計算">
-    <meta property="og:description" content="ISO 50001:2018 PDCA 循環圖解、EnB/EnPI/SEU 核心解析與節能績效互動算例，含 5 題 iPAS 隨堂測驗。">
+    <meta property="og:description" content="ISO 50001:2018 4 張 SVG 圖解（PDCA/迴歸/柏拉圖/能源審查）、2 大節能算例、條文總表與 10 題 iPAS 隨堂測驗。">
     <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ISO 50001:2018 能源管理系統專頁","url":"https://echomanrido.github.io/ipas-net_zero/iso_50001.html","description":"ISO 50001:2018 能源管理系統完整解析，含 PDCA 循環 SVG 流程圖、EnB/EnPI/SEU 判定表、節能績效計算互動算例及 5 題隨堂測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ISO 50001:2018 能源管理系統專頁","url":"https://echomanrido.github.io/ipas-net_zero/iso_50001.html","description":"ISO 50001:2018 能源管理系統圖文詳解，含 4 張響應式 SVG 圖解、EnB/EnPI/SEU 判定表、節能績效計算互動算例、2 大實例、第 4–10 章總表及 10 題隨堂測驗。","inLanguage":"zh-Hant","educationalLevel":"iPAS 淨零碳規劃管理師","isPartOf":{"@type":"WebSite","name":"iPAS 淨零碳規劃管理師考古題學習系統","url":"https://echomanrido.github.io/ipas-net_zero/"}}</script>
     <link rel="stylesheet" href="styles.css?v=20261223m1">
     <style>
         .page-main {
@@ -384,11 +384,14 @@
             <nav class="toc-box" aria-label="章節導覽">
                 <strong>🧭 章節快速導覽</strong>
                 <div class="toc-links">
-                    <a class="toc-link" href="#pdca">1. PDCA 循環 SVG 圖解</a>
-                    <a class="toc-link" href="#core">2. EnB / EnPI / SEU 判定表</a>
-                    <a class="toc-link" href="#calc">3. 節能績效互動算例</a>
-                    <a class="toc-link" href="#exam">4. 中級一高頻考點</a>
-                    <a class="toc-link" href="#quiz">5. 5 題隨堂測驗</a>
+                    <a class="toc-link" href="#pdca">1. PDCA 循環 SVG</a>
+                    <a class="toc-link" href="#core">2. EnB/EnPI/SEU 與迴歸・柏拉圖</a>
+                    <a class="toc-link" href="#review">3. 能源審查流程圖</a>
+                    <a class="toc-link" href="#calc">4. 節能績效互動算例</a>
+                    <a class="toc-link" href="#examples">5. 冰水機與空壓機實例</a>
+                    <a class="toc-link" href="#clauses">6. 第 4–10 章條文總表</a>
+                    <a class="toc-link" href="#exam">7. 高頻考點與陷阱</a>
+                    <a class="toc-link" href="#quiz">8. 10 題隨堂測驗</a>
                 </div>
             </nav>
 
@@ -500,12 +503,179 @@
                     • <strong>相關變數</strong>：會<strong>經常性變動</strong>並顯著影響耗能的因素（如：產量、稼動時間、室外氣溫 HDD/CDD）→ 用來做<strong>正規化計算</strong>。<br>
                     • <strong>靜態因子</strong>：平時<strong>不常改變</strong>的結構性條件（如：廠房面積、設備額定容量、產品線種類）→ 一旦重大變動，須評估<strong>修訂能源基線（EnB）</strong>！
                 </div>
+
+                <h4 style="margin:1.35rem 0 0.5rem;font-size:1rem;color:var(--primary);">📈 EnB 能源基線正規化迴歸分析圖（節能改善前 vs. 後）</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EnB 能源基線正規化迴歸散佈圖">
+                        <rect x="4" y="4" width="872" height="292" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="30" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">EnB 正規化線性迴歸圖：證明「實質節能」而非單純減產</text>
+
+                        <!-- Axes -->
+                        <line x1="90" y1="242" x2="780" y2="242" stroke="#334155" stroke-width="2"/>
+                        <line x1="90" y1="56" x2="90" y2="242" stroke="#334155" stroke-width="2"/>
+                        <text x="80" y="64" text-anchor="end" fill="#334155" font-size="10.5" font-weight="700">用電量</text>
+                        <text x="80" y="78" text-anchor="end" fill="#334155" font-size="9.5">(kWh)</text>
+                        <text x="780" y="264" text-anchor="end" fill="#334155" font-size="11" font-weight="700">相關變數：月產量（單位）→</text>
+
+                        <!-- Grid -->
+                        <line x1="90" y1="180" x2="780" y2="180" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+                        <line x1="90" y1="118" x2="780" y2="118" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+
+                        <!-- Baseline Regression Line -->
+                        <line x1="120" y1="205" x2="740" y2="75" stroke="#dc2626" stroke-width="2.8" stroke-dasharray="7 4"/>
+                        <text x="736" y="66" text-anchor="end" fill="#b91c1c" font-size="11" font-weight="800">EnB 基準迴歸線：E = a + b × 產量（R² = 0.94）</text>
+
+                        <!-- Baseline dots (red) -->
+                        <circle cx="170" cy="196" r="5" fill="#dc2626"/>
+                        <circle cx="250" cy="176" r="5" fill="#dc2626"/>
+                        <circle cx="330" cy="164" r="5" fill="#dc2626"/>
+                        <circle cx="420" cy="138" r="5" fill="#dc2626"/>
+                        <circle cx="520" cy="122" r="5" fill="#dc2626"/>
+                        <circle cx="620" cy="96" r="5" fill="#dc2626"/>
+
+                        <!-- Reporting period line / dots (green, below baseline) -->
+                        <line x1="120" y1="220" x2="740" y2="116" stroke="#059669" stroke-width="2.4"/>
+                        <circle cx="220" cy="204" r="5.5" fill="#059669"/>
+                        <circle cx="360" cy="182" r="5.5" fill="#059669"/>
+                        <circle cx="490" cy="158" r="5.5" fill="#059669"/>
+                        <circle cx="610" cy="138" r="5.5" fill="#059669"/>
+                        <circle cx="700" cy="124" r="5.5" fill="#059669"/>
+
+                        <!-- Savings vertical gap indicator -->
+                        <line x1="610" y1="102" x2="610" y2="138" stroke="#0284c7" stroke-width="3"/>
+                        <rect x="622" y="106" width="150" height="36" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+                        <text x="697" y="121" text-anchor="middle" fill="#0369a1" font-size="10.2" font-weight="800">垂直差距 ＝ 實質節電量</text>
+                        <text x="697" y="135" text-anchor="middle" fill="#0f172a" font-size="9.5">預期耗電 − 實測耗電 &gt; 0 ✅</text>
+
+                        <!-- Legend -->
+                        <circle cx="210" cy="278" r="5" fill="#dc2626"/>
+                        <text x="222" y="282" fill="#334155" font-size="10.5">基準期實測點（EnB）</text>
+                        <circle cx="400" cy="278" r="5" fill="#059669"/>
+                        <text x="412" y="282" fill="#334155" font-size="10.5">報告期改善後實測點（皆低於基準線）</text>
+                        <text x="670" y="282" fill="#475569" font-size="10">※ 越靠近右上且低於紅線＝增產又節能</text>
+                    </svg>
+                </div>
+
+                <h4 style="margin:1.35rem 0 0.5rem;font-size:1rem;color:var(--primary);">📊 SEU 重大能源使用柏拉圖（Pareto Chart：掌握 80/20 法則）</h4>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SEU 重大能源使用柏拉圖">
+                        <rect x="4" y="4" width="872" height="277" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="30" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">全廠設備耗能柏拉圖：前三大 SEU 設備合計佔比 82%（優先管制對象）</text>
+
+                        <!-- Axes -->
+                        <line x1="90" y1="226" x2="790" y2="226" stroke="#334155" stroke-width="2"/>
+                        <line x1="90" y1="58" x2="90" y2="226" stroke="#334155" stroke-width="2"/>
+                        <line x1="790" y1="58" x2="790" y2="226" stroke="#64748b" stroke-width="1.6"/>
+                        <text x="80" y="64" text-anchor="end" fill="#334155" font-size="10">40%</text>
+                        <text x="80" y="145" text-anchor="end" fill="#334155" font-size="10">20%</text>
+                        <text x="80" y="228" text-anchor="end" fill="#334155" font-size="10">0%</text>
+                        <text x="800" y="64" fill="#475569" font-size="10">100%</text>
+                        <text x="800" y="98" fill="#dc2626" font-size="10" font-weight="700">80%</text>
+                        <text x="800" y="228" fill="#475569" font-size="10">0%</text>
+
+                        <!-- 80% threshold line -->
+                        <line x1="90" y1="92" x2="790" y2="92" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+                        <!-- Bars (max height 168px = 40%) -->
+                        <!-- 1. Chiller 32% -> 134px -->
+                        <rect x="125" y="92" width="90" height="134" rx="4" fill="#2563eb"/>
+                        <text x="170" y="86" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="800">32% ★SEU</text>
+                        <text x="170" y="246" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">冰水空調系統</text>
+
+                        <!-- 2. Air Compressor 28% -> 118px -->
+                        <rect x="255" y="108" width="90" height="118" rx="4" fill="#0284c7"/>
+                        <text x="300" y="102" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="800">28% ★SEU</text>
+                        <text x="300" y="246" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">空壓機系統</text>
+
+                        <!-- 3. Furnace 22% -> 92px -->
+                        <rect x="385" y="134" width="90" height="92" rx="4" fill="#059669"/>
+                        <text x="430" y="128" text-anchor="middle" fill="#047857" font-size="11" font-weight="800">22% ★SEU</text>
+                        <text x="430" y="246" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">製程加熱爐</text>
+
+                        <!-- 4. Lighting 10% -> 42px -->
+                        <rect x="515" y="184" width="90" height="42" rx="4" fill="#94a3b8"/>
+                        <text x="560" y="178" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="700">10%</text>
+                        <text x="560" y="246" text-anchor="middle" fill="#334155" font-size="11">廠房照明</text>
+
+                        <!-- 5. Others 8% -> 34px -->
+                        <rect x="645" y="192" width="90" height="34" rx="4" fill="#cbd5e1"/>
+                        <text x="690" y="186" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="700">8%</text>
+                        <text x="690" y="246" text-anchor="middle" fill="#334155" font-size="11">其他辦公插座</text>
+
+                        <!-- Cumulative % polyline: 32%, 60%, 82%, 92%, 100% (y = 226 - pct*1.68) -->
+                        <polyline points="170,172 300,125 430,88 560,71 690,58" fill="none" stroke="#d97706" stroke-width="2.8"/>
+                        <circle cx="170" cy="172" r="4.5" fill="#d97706"/>
+                        <circle cx="300" cy="125" r="4.5" fill="#d97706"/>
+                        <circle cx="430" cy="88" r="5" fill="#dc2626"/>
+                        <circle cx="560" cy="71" r="4.5" fill="#d97706"/>
+                        <circle cx="690" cy="58" r="4.5" fill="#d97706"/>
+                        <text x="430" y="76" text-anchor="middle" fill="#b45309" font-size="10.2" font-weight="800">累計 82%</text>
+
+                        <text x="440" y="269" text-anchor="middle" fill="#475569" font-size="10">※ 依 ISO 50001 §6.3：SEU 須納入獨立電表量測、操作控制準則、人員培訓與年度改善目標</text>
+                    </svg>
+                </div>
             </section>
 
-            <!-- 3. Interactive Calculator -->
+            <!-- 3. Energy Review Flowchart -->
+            <section class="section-card" id="review">
+                <div class="section-head">
+                    <h3>3. 能源審查（Energy Review）與改善行動計畫流程圖</h3>
+                    <span class="sec-tag">§6.3–§6.6 實務</span>
+                </div>
+                <div class="svg-wrap">
+                    <svg viewBox="0 0 880 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ISO 50001 能源審查與行動計畫流程圖">
+                        <defs>
+                            <marker id="arr-er" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+                            </marker>
+                        </defs>
+                        <rect x="4" y="4" width="872" height="172" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="440" y="30" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">ISO 50001:2018 能源審查六步驟（將數據轉化為節能行動）</text>
+
+                        <rect x="20" y="50" width="124" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+                        <text x="82" y="76" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="800">1. 盤點能源</text>
+                        <text x="82" y="96" text-anchor="middle" fill="#0f172a" font-size="9.6">電力/天然氣/燃油</text>
+                        <text x="82" y="114" text-anchor="middle" fill="#0f172a" font-size="9.6">歷史趨勢與熱點</text>
+                        <line x1="144" y1="95" x2="160" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-er)"/>
+
+                        <rect x="164" y="50" width="124" height="90" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+                        <text x="226" y="76" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="800">2. 鑑別 SEU</text>
+                        <text x="226" y="96" text-anchor="middle" fill="#0f172a" font-size="9.6">找出佔比重大設備</text>
+                        <text x="226" y="114" text-anchor="middle" fill="#0f172a" font-size="9.6">與相關變數因子</text>
+                        <line x1="288" y1="95" x2="304" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-er)"/>
+
+                        <rect x="308" y="50" width="124" height="90" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="1.8"/>
+                        <text x="370" y="76" text-anchor="middle" fill="#047857" font-size="11" font-weight="800">3. 建立 EnB/EnPI</text>
+                        <text x="370" y="96" text-anchor="middle" fill="#0f172a" font-size="9.6">設定基準線模型</text>
+                        <text x="370" y="114" text-anchor="middle" fill="#0f172a" font-size="9.6">與量化績效指標</text>
+                        <line x1="432" y1="95" x2="448" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-er)"/>
+
+                        <rect x="452" y="50" width="124" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+                        <text x="514" y="76" text-anchor="middle" fill="#b45309" font-size="11" font-weight="800">4. 排序機會</text>
+                        <text x="514" y="96" text-anchor="middle" fill="#0f172a" font-size="9.6">評估節能潛力</text>
+                        <text x="514" y="114" text-anchor="middle" fill="#0f172a" font-size="9.6">投資成本與回收期</text>
+                        <line x1="576" y1="95" x2="592" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-er)"/>
+
+                        <rect x="596" y="50" width="124" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+                        <text x="658" y="76" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="800">5. 行動計畫</text>
+                        <text x="658" y="96" text-anchor="middle" fill="#0f172a" font-size="9.6">訂目標、責任人</text>
+                        <text x="658" y="114" text-anchor="middle" fill="#0f172a" font-size="9.6">預算與完成期限</text>
+                        <line x1="720" y1="95" x2="736" y2="95" stroke="#475569" stroke-width="2" marker-end="url(#arr-er)"/>
+
+                        <rect x="740" y="50" width="120" height="90" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+                        <text x="800" y="76" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="800">6. 量測驗證</text>
+                        <text x="800" y="96" text-anchor="middle" fill="#ffffff" font-size="9.6">數據收集計畫</text>
+                        <text x="800" y="114" text-anchor="middle" fill="#e2e8f0" font-size="9.6">定期更新審查</text>
+
+                        <text x="440" y="162" text-anchor="middle" fill="#475569" font-size="10">※ 能源審查須「按規劃間隔」及在設備、製程或能源系統有重大變更時定期更新（§6.3）</text>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- 4. Interactive Calculator -->
             <section class="section-card" id="calc">
                 <div class="section-head">
-                    <h3>3. 節能績效計算互動算例（EnPI 與正規化節電試算）</h3>
+                    <h3>4. 節能績效計算互動算例（EnPI 與正規化節電試算）</h3>
                     <span class="sec-tag">互動試算</span>
                 </div>
                 <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0;">
@@ -540,10 +710,69 @@
                 <div class="calc-result" id="calc-out"></div>
             </section>
 
-            <!-- 4. Mid-level Key Points -->
+            <!-- 5. Two Worked EnPI Examples -->
+            <section class="section-card" id="examples">
+                <div class="section-head">
+                    <h3>5. 兩大工廠 SEU 節能實戰算例（冰水主機 &amp; 空壓機）</h3>
+                    <span class="sec-tag">中級一計算演練</span>
+                </div>
+                <div class="grid-2">
+                    <div class="mini-card">
+                        <h4>❄️ 算例一：冰水主機系統性能改善（kW/RT）</h4>
+                        <ul>
+                            <li><strong>EnPI 指標定義：</strong>冷凍噸耗電率 <code>kW/RT</code>（越低越省電；換算公式：<code>COP = 3.517 ÷ (kW/RT)</code>）</li>
+                            <li><strong>基準期（定頻舊機）：</strong>年提供冷量 <code>800,000 RT·hr</code>，耗電 <code>720,000 kWh</code> → <strong>EnPI = 0.90 kW/RT（COP = 3.91）</strong></li>
+                            <li><strong>報告期（變頻磁懸浮）：</strong>年提供冷量 <code>900,000 RT·hr</code>，耗電 <code>585,000 kWh</code> → <strong>EnPI = 0.65 kW/RT（COP = 5.41）</strong></li>
+                            <li><strong>正規化節電量：</strong><code>(0.90 − 0.65) × 900,000 = 225,000 kWh/年</code>（改善率 <strong>27.8%</strong>）</li>
+                            <li><strong>減碳效益：</strong><code>225,000 × 0.494 ÷ 1,000 = 111.15 tCO₂e/年</code>（約省電費 90 萬元/年）</li>
+                        </ul>
+                    </div>
+                    <div class="mini-card">
+                        <h4>💨 算例二：空壓機變頻 VFD＋管路抓漏改善</h4>
+                        <ul>
+                            <li><strong>EnPI 指標定義：</strong>比功率 <code>kWh / Nm³</code>（產出每立方米壓縮空氣耗電）</li>
+                            <li><strong>基準期（壓力 8.0 bar）：</strong>年供氣 <code>4,000,000 Nm³</code>，耗電 <code>520,000 kWh</code> → <strong>EnPI = 0.130 kWh/Nm³</strong></li>
+                            <li><strong>改善措施：</strong>管路測漏修復並調降系統壓力至 <code>7.0 bar</code>（每降 1 bar 約省 6%–8%）＋加裝 VFD 變頻控制</li>
+                            <li><strong>報告期實測：</strong>年供氣 <code>4,000,000 Nm³</code>，耗電 <code>440,000 kWh</code> → <strong>EnPI = 0.110 kWh/Nm³</strong></li>
+                            <li><strong>節電與減碳：</strong>年節電 <strong>80,000 kWh（改善 15.4%）</strong> → 年減碳 <strong>39.52 tCO₂e</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. HLS Clause 4-10 Table -->
+            <section class="section-card" id="clauses">
+                <div class="section-head">
+                    <h3>6. ISO 50001:2018 HLS 第 4～10 章條文對照總表</h3>
+                    <span class="sec-tag">稽查必對照</span>
+                </div>
+                <div class="table-scroll">
+                    <table class="iso-table">
+                        <thead>
+                            <tr>
+                                <th>章節</th>
+                                <th>HLS 標題</th>
+                                <th>核心條文重點</th>
+                                <th>稽查常見佐證文件</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>§4</strong></td><td>組織全景</td><td>利害關係人需求、EnMS 適用範圍與邊界（不得排除重大耗能）</td><td>全景分析表、邊界圖</td></tr>
+                            <tr><td><strong>§5</strong></td><td>領導力</td><td>最高管理階層承諾、能源政策、能源管理小組權責指派</td><td>能源政策公告、組織圖</td></tr>
+                            <tr><td><strong>§6</strong></td><td>規劃（Plan）</td><td>風險與機會、<strong>能源審查、SEU、EnB、EnPI</strong>、目標與數據收集計畫</td><td>能源審查報告、EnB 計算表</td></tr>
+                            <tr><td><strong>§7</strong></td><td>支持</td><td>資源提供、人員能力與認知、內外部溝通與文件化資訊控制</td><td>教育訓練紀錄、儀表清單</td></tr>
+                            <tr><td><strong>§8</strong></td><td>運作（Do）</td><td>SEU 操作控制、<strong>設計階段評估能源績效（§8.2）</strong>、<strong>採購評估效率（§8.3）</strong></td><td>SOP、設備採購規範書</td></tr>
+                            <tr><td><strong>§9</strong></td><td>績效評估（Check）</td><td>監督量測與正規化評估、法規查核、內部稽核與管理審查</td><td>EnPI 趨勢表、內稽/管審紀錄</td></tr>
+                            <tr><td><strong>§10</strong></td><td>改善（Act）</td><td>不符合事項與矯正措施、持續改善 EnMS 與實質能源績效</td><td>矯正預防單（CAR）、改善成果</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 7. Mid-level Key Points & Traps -->
             <section class="section-card" id="exam">
                 <div class="section-head">
-                    <h3>4. 中級一高頻考點與系統比較</h3>
+                    <h3>7. 中級一高頻考點與常見考點陷阱</h3>
                     <span class="sec-tag">考點統整</span>
                 </div>
                 <div class="grid-2">
@@ -563,18 +792,30 @@
                             <li><strong>ISO 14068-1</strong>：以實質節能成果履行碳中和第一階層「優先減量」。</li>
                         </ul>
                     </div>
+                    <div class="mini-card">
+                        <h4>🪤 陷阱一：把「總用電減少」誤認一定改善</h4>
+                        <ul>
+                            <li>若因訂單下滑減產 30% 而用電只少 15%，其實單位產量耗電（EnPI）反而<strong>惡化</strong>！務必透過正規化比較。</li>
+                        </ul>
+                    </div>
+                    <div class="mini-card">
+                        <h4>🪤 陷阱二：混淆相關變數與靜態因子</h4>
+                        <ul>
+                            <li>氣溫與產量屬「相關變數」→ 做<strong>正規化</strong>；廠房擴建或新增產線屬「靜態因子」→ 須檢討<strong>修訂 EnB</strong>。</li>
+                        </ul>
+                    </div>
                 </div>
             </section>
 
-            <!-- 5. Quiz -->
+            <!-- 8. Quiz -->
             <section class="section-card" id="quiz">
                 <div class="section-head">
-                    <h3>5. 隨堂測驗（5 題｜即時解析）</h3>
+                    <h3>8. 隨堂測驗（10 題｜即時解析）</h3>
                     <span class="sec-tag">自我檢核</span>
                 </div>
                 <div id="quiz-container"></div>
                 <div class="quiz-score-bar">
-                    <div id="quiz-score" style="font-weight:800;font-size:0.95rem;">目前作答進度：0 / 5 題（答對 0 題）</div>
+                    <div id="quiz-score" style="font-weight:800;font-size:0.95rem;">目前作答進度：0 / 10 題（答對 0 題）</div>
                     <button type="button" class="reset-btn" id="quiz-reset">🔄 重新測驗</button>
                 </div>
             </section>
@@ -706,6 +947,46 @@
                     opts: ["A. Plan（規劃｜第 6 章）", "B. Do（執行｜第 8 章）", "C. Check（查核｜第 9 章）", "D. Act（行動｜第 10 章）"],
                     ans: 0,
                     exp: "第 6 章「規劃（Plan）」涵蓋風險機會、能源審查、SEU、EnB、EnPI、目標及能源數據收集計畫。"
+                },
+                {
+                    q: "6. 下列何者屬於 ISO 50001:2018 定義之「相關變數（Relevant Variables）」，常用於正規化（Normalization）比較？",
+                    opts: ["A. 廠房總樓地板面積", "B. 設備額定馬力", "C. 室外氣溫（HDD/CDD）與產量", "D. 廠房土地地號"],
+                    ans: 2,
+                    exp: "室外氣溫與產量會經常性變動並顯著影響能耗，屬於相關變數，用以進行正規化比較；廠房面積與設備容量屬靜態因子。"
+                },
+                {
+                    q: "7. 某辦公大樓總用電與空調效率分析時，最常用的建築能源密集度指標 EUI 單位為何？",
+                    opts: ["A. kW / RT", "B. kWh / (m²·年)", "C. tCO₂e / 萬元營收", "D. kg / t·km"],
+                    ans: 1,
+                    exp: "EUI（Energy Use Intensity）為每平方公尺每年之耗電量，單位是 kWh/(m²·yr)。"
+                },
+                {
+                    q: "8. 某冰水主機系統改善後，耗電率由 0.90 kW/RT 降至 0.65 kW/RT，年提供冷量為 900,000 RT·hr，請問年節電量約為多少？",
+                    opts: ["A. 125,000 kWh", "B. 225,000 kWh", "C. 315,000 kWh", "D. 585,000 kWh"],
+                    ans: 1,
+                    exp: "正規化節電量 ＝ (0.90 − 0.65) × 900,000 ＝ 0.25 × 900,000 ＝ 225,000 kWh。"
+                },
+                {
+                    q: "9. 依 ISO 50001:2018 §8.2「設計」與 §8.3「採購」，組織在採購可能對重大能源使用產生顯著影響的設備時應如何考量？",
+                    opts: [
+                        "A. 僅需選擇採購單價最低的設備",
+                        "B. 告知供應商採購決策將部分依據能源績效，並評估預期使用壽命內之能源績效",
+                        "C. 可完全略過能源效率評估",
+                        "D. 僅需在設備報廢後才評估耗電量"
+                    ],
+                    ans: 1,
+                    exp: "§8.3 規定組織採購影響 SEU 之能源使用產品、設備與服務時，應告知供應商將評估其壽命週期能源績效。"
+                },
+                {
+                    q: "10. 下列哪一項最能正確區分「ISO 50001（EnMS）」與「ISO 14001（EMS）」？",
+                    opts: [
+                        "A. ISO 50001 僅適用製造業，ISO 14001 僅適用服務業",
+                        "B. ISO 50001 專注能源使用、消費與能源效率之量化改善；ISO 14001 涵蓋空氣、水、廢棄物等廣泛環境面",
+                        "C. 兩者無法同時通過第三方驗證",
+                        "D. ISO 50001 不需要最高管理階層參與管理審查"
+                    ],
+                    ans: 1,
+                    exp: "兩者均採 HLS 高階架構並強調持續改善與管理審查，但 ISO 50001 聚焦能源績效量化（EnB/EnPI/SEU）。"
                 }
             ];
 

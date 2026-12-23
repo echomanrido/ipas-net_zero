@@ -266,6 +266,58 @@
             border-radius: var(--radius-sm);
             font-weight: 700;
         }
+        .svg-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.25rem;
+            margin-top: 0.5rem;
+        }
+        .svg-card {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 1rem;
+        }
+        .svg-card-title {
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin: 0 0 0.65rem 0;
+        }
+        .worked-grid, .trap-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 1rem;
+            margin-top: 0.75rem;
+        }
+        .worked-card {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid #0284c7;
+            border-radius: var(--radius-sm);
+            padding: 1.15rem 1.25rem;
+            font-size: 0.9rem;
+            line-height: 1.65;
+        }
+        .worked-card h4 { margin: 0 0 0.5rem; color: #0284c7; font-size: 1rem; }
+        [data-theme="dark"] .worked-card h4 { color: #38bdf8; }
+        .worked-step { margin: 0.35rem 0; color: var(--text-secondary); }
+        .worked-ans {
+            margin-top: 0.65rem; padding: 0.55rem 0.75rem; border-radius: 6px;
+            background: rgba(5, 150, 105, 0.12); color: #065f46; font-weight: 800; font-size: 0.9rem;
+        }
+        [data-theme="dark"] .worked-ans { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+        .trap-card {
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid #e11d48;
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.15rem;
+            font-size: 0.89rem;
+            line-height: 1.6;
+        }
+        .trap-card strong.trap-title { display: block; color: #be123c; margin-bottom: 0.35rem; font-size: 0.95rem; }
+        [data-theme="dark"] .trap-card strong.trap-title { color: #fda4af; }
         .site-footer {
             text-align: center;
             padding: 1.5rem 1rem 2.25rem;
@@ -476,12 +528,169 @@
                 </div>
             </section>
 
+            <!-- 3 Additional Visual Diagrams -->
+            <section class="section-card">
+                <h3>📊 進階圖解：量化方法階層、產業熱點與易混淆邊界決策圖</h3>
+                <div class="svg-grid">
+                    <div class="svg-card">
+                        <div class="svg-card-title">圖 2：Scope 3 量化方法精度金字塔（越往上越精準）</div>
+                        <svg viewBox="0 0 460 250" style="width:100%;max-width:460px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="230,16 158,72 302,72" fill="#059669" stroke="#ffffff" stroke-width="2"/>
+                            <text x="230" y="54" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">① 供應商特定法</text>
+                            <text x="230" y="67" text-anchor="middle" fill="#d1fae5" font-size="9">一級實測數據・最高精度</text>
+
+                            <polygon points="154,76 306,76 352,128 108,128" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+                            <text x="230" y="100" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">② 混合法（Hybrid）</text>
+                            <text x="230" y="117" text-anchor="middle" fill="#e0f2fe" font-size="9.5">部分供應商實測＋二級係數補足</text>
+
+                            <polygon points="104,132 356,132 400,184 60,184" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+                            <text x="230" y="156" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">③ 平均數據法（Average-data）</text>
+                            <text x="230" y="173" text-anchor="middle" fill="#fef3c7" font-size="9.5">重量/數量 × 國家或產業平均排放係數</text>
+
+                            <polygon points="56,188 404,188 446,238 14,238" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+                            <text x="230" y="211" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">④ 支出基礎法（Spend-based）</text>
+                            <text x="230" y="228" text-anchor="middle" fill="#f1f5f9" font-size="9.5">採購金額 × EEIO 金額係數（精度最低・快速篩選）</text>
+                        </svg>
+                    </div>
+
+                    <div class="svg-card">
+                        <div class="svg-card-title">圖 3：典型產業 Scope 3 排放熱點占比比較（示意）</div>
+                        <svg viewBox="0 0 460 250" style="width:100%;max-width:460px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="12" width="440" height="226" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+                            <!-- Legend -->
+                            <rect x="26" y="24" width="12" height="12" rx="2" fill="#059669"/>
+                            <text x="43" y="34" fill="#334155" font-size="10.5" font-weight="700">Cat.1 採購</text>
+                            <rect x="115" y="24" width="12" height="12" rx="2" fill="#0284c7"/>
+                            <text x="132" y="34" fill="#334155" font-size="10.5" font-weight="700">Cat.4/9 運輸</text>
+                            <rect x="220" y="24" width="12" height="12" rx="2" fill="#d97706"/>
+                            <text x="237" y="34" fill="#334155" font-size="10.5" font-weight="700">Cat.11 使用</text>
+                            <rect x="318" y="24" width="12" height="12" rx="2" fill="#7c3aed"/>
+                            <text x="335" y="34" fill="#334155" font-size="10.5" font-weight="700">Cat.15 投資</text>
+
+                            <!-- Manufacturing -->
+                            <text x="26" y="72" fill="#0f172a" font-size="11.5" font-weight="800">電子／傳統製造業（約 75% 在 Scope 3）</text>
+                            <rect x="26" y="80" width="210" height="24" rx="3" fill="#059669"/>
+                            <text x="131" y="96" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">52% 採購</text>
+                            <rect x="236" y="80" width="52" height="24" fill="#0284c7"/>
+                            <text x="262" y="96" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="700">13%</text>
+                            <rect x="288" y="80" width="108" height="24" fill="#d97706"/>
+                            <text x="342" y="96" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">27% 使用</text>
+                            <rect x="396" y="80" width="32" height="24" rx="3" fill="#94a3b8"/>
+
+                            <!-- Retail -->
+                            <text x="26" y="132" fill="#0f172a" font-size="11.5" font-weight="800">零售／消費品業（約 85% 在 Scope 3）</text>
+                            <rect x="26" y="140" width="244" height="24" rx="3" fill="#059669"/>
+                            <text x="148" y="156" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">61% 採購商品</text>
+                            <rect x="270" y="140" width="76" height="24" fill="#0284c7"/>
+                            <text x="308" y="156" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="700">19% 物流</text>
+                            <rect x="346" y="140" width="44" height="24" fill="#d97706"/>
+                            <rect x="390" y="140" width="38" height="24" rx="3" fill="#94a3b8"/>
+
+                            <!-- Finance -->
+                            <text x="26" y="192" fill="#0f172a" font-size="11.5" font-weight="800">金融／投融資服務業（逾 95% 在 Scope 3）</text>
+                            <rect x="26" y="200" width="34" height="24" rx="3" fill="#059669"/>
+                            <rect x="60" y="200" width="348" height="24" fill="#7c3aed"/>
+                            <text x="234" y="216" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800">88%+ Cat.15 投融資排放（PCAF）</text>
+                            <rect x="408" y="200" width="20" height="24" rx="3" fill="#94a3b8"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="svg-card" style="margin-top: 1.25rem;">
+                    <div class="svg-card-title">圖 4：考場必考邊界決策樹 — Cat.1 vs Cat.2 vs Cat.4 vs Cat.9 怎麼分？</div>
+                    <div class="svg-scroll-wrap">
+                        <svg viewBox="0 0 880 215" style="width:100%;max-width:880px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="305" y="12" width="270" height="40" rx="10" fill="#0f172a"/>
+                            <text x="440" y="37" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800">這筆外部活動屬於「買東西」還是「運貨」？</text>
+                            <line x1="365" y1="52" x2="220" y2="86" stroke="#64748b" stroke-width="2"/>
+                            <line x1="515" y1="52" x2="660" y2="86" stroke="#64748b" stroke-width="2"/>
+                            <text x="275" y="68" fill="#0284c7" font-size="11" font-weight="800">買東西／資產</text>
+                            <text x="580" y="68" fill="#d97706" font-size="11" font-weight="800">第三方物流運輸</text>
+
+                            <rect x="115" y="86" width="210" height="36" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+                            <text x="220" y="109" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">是否列為「固定資產／折舊」？</text>
+                            <line x1="165" y1="122" x2="105" y2="152" stroke="#0284c7" stroke-width="1.8"/>
+                            <line x1="275" y1="122" x2="330" y2="152" stroke="#0284c7" stroke-width="1.8"/>
+                            <text x="112" y="140" fill="#0369a1" font-size="10.5" font-weight="700">否（耗材/原料）</text>
+                            <text x="292" y="140" fill="#0369a1" font-size="10.5" font-weight="700">是（機器/廠房）</text>
+
+                            <rect x="18" y="152" width="176" height="50" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+                            <text x="106" y="174" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">Cat.1 購買商品與服務</text>
+                            <text x="106" y="192" text-anchor="middle" fill="#047857" font-size="10">原物料、包材、外包勞務</text>
+
+                            <rect x="234" y="152" width="186" height="50" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                            <text x="327" y="174" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">Cat.2 資本財</text>
+                            <text x="327" y="192" text-anchor="middle" fill="#0369a1" font-size="10">購置當年一次性全額認列</text>
+
+                            <rect x="550" y="86" width="220" height="36" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+                            <text x="660" y="109" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="800">「誰支付」這筆運費？</text>
+                            <line x1="600" y1="122" x2="545" y2="152" stroke="#d97706" stroke-width="1.8"/>
+                            <line x1="720" y1="122" x2="775" y2="152" stroke="#d97706" stroke-width="1.8"/>
+                            <text x="530" y="140" fill="#b45309" font-size="10.5" font-weight="700">本公司付費</text>
+                            <text x="735" y="140" fill="#b45309" font-size="10.5" font-weight="700">客戶自付／自提</text>
+
+                            <rect x="456" y="152" width="184" height="50" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                            <text x="548" y="174" text-anchor="middle" fill="#78350f" font-size="12" font-weight="800">Cat.4 上游運輸與配送</text>
+                            <text x="548" y="192" text-anchor="middle" fill="#92400e" font-size="10">進料或出貨只要公司付費皆屬之</text>
+
+                            <rect x="676" y="152" width="186" height="50" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+                            <text x="769" y="174" text-anchor="middle" fill="#881337" font-size="12" font-weight="800">Cat.9 下游運輸與配送</text>
+                            <text x="769" y="192" text-anchor="middle" fill="#be123c" font-size="10">售後非公司付費之物流</text>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2 Worked Calculation Examples -->
+            <section class="section-card">
+                <h3>🧮 實務計算演練：2 大 Scope 3 經典算例</h3>
+                <div class="worked-grid">
+                    <div class="worked-card">
+                        <h4>算例 1｜支出基礎法（Cat.1 採購服務）</h4>
+                        <div class="worked-step"><strong>情境：</strong>某資訊顧問公司全年外購雲端與軟體服務支出 <strong>新台幣 800 萬元</strong>（換算 25 萬美元），採用 EEIO 係數 <strong>0.18 kgCO₂e / 美元</strong>。</div>
+                        <div class="worked-step"><strong>公式：</strong>活動數據（金額）× 金額排放係數 ÷ 1,000</div>
+                        <div class="worked-step"><strong>計算：</strong>250,000 × 0.18 ÷ 1,000 ＝ 45.0</div>
+                        <div class="worked-ans">✅ 結果：Cat.1 排放量 ＝ 45.0 公噸 CO₂e</div>
+                    </div>
+                    <div class="worked-card">
+                        <h4>算例 2｜延噸公里法（Cat.4 上游貨運）</h4>
+                        <div class="worked-step"><strong>情境：</strong>某工廠付運費委託大貨車從高雄港載運 <strong>30 公噸</strong>原料至桃園廠，運距 <strong>350 公里</strong>，貨運係數 <strong>0.12 kgCO₂e / t-km</strong>。</div>
+                        <div class="worked-step"><strong>公式：</strong>重量（t）× 距離（km）× 排放係數 ÷ 1,000</div>
+                        <div class="worked-step"><strong>計算：</strong>30 × 350 × 0.12 ÷ 1,000 ＝ 10,500 × 0.12 ÷ 1,000 ＝ 1.26</div>
+                        <div class="worked-ans">✅ 結果：Cat.4 排放量 ＝ 1.26 公噸 CO₂e</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Common Pitfall Cards -->
+            <section class="section-card">
+                <h3>⚠️ 考場常見分類陷阱速查</h3>
+                <div class="trap-grid">
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 1：自有貨車送貨 ≠ Cat.4 或 Cat.9</strong>
+                        公司開「自有貨車」載原料或送貨，柴油燃燒由本公司直接控制，應計入 <strong>範疇一（Scope 1 移動燃燒源）</strong>，不是範疇三！
+                    </div>
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 2：資本財不可分年折舊攤提</strong>
+                        購入設備（Cat.2）必須在「購置當年度」一次性認列製造排放，切勿依會計折舊年限（例如 5 年或 10 年）分年計算。
+                    </div>
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 3：房客 vs. 房東方向搞反</strong>
+                        公司「承租」倉庫／辦公室付租金給別人 → <strong>Cat.8 上游租賃</strong>；公司「出租」大樓收租金給別人 → <strong>Cat.13 下游租賃</strong>。
+                    </div>
+                    <div class="trap-card">
+                        <strong class="trap-title">陷阱 4：電力線損不是範疇二</strong>
+                        台電電廠發電碳排屬範疇二；但電力經過高壓輸配電網的<strong>輸配電損失（T&D loss）</strong>屬於 <strong>Cat.3 燃料與能源相關活動</strong>。
+                    </div>
+                </div>
+            </section>
+
             <!-- Quiz Section -->
             <section class="section-card">
-                <h3>📝 隨堂測驗：5 題範疇三分類判斷挑戰</h3>
+                <h3>📝 隨堂測驗：10 題範疇三分類判斷挑戰</h3>
                 <div id="quiz-container"></div>
                 <div class="quiz-score-bar">
-                    <span id="quiz-score">目前已作答 0 / 5 題｜答對 0 題</span>
+                    <span id="quiz-score">目前已作答 0 / 10 題｜答對 0 題</span>
                     <button class="btn btn-primary" id="quiz-reset" style="min-height: 44px;">🔄 重新測驗</button>
                 </div>
             </section>
@@ -607,6 +816,36 @@
                     opts: ["類別 3：運輸產生的間接排放", "類別 4：組織使用的產品產生的間接排放", "類別 5：與使用組織的產品有關的間接排放", "類別 6：其他來源產生的間接排放"],
                     ans: 1,
                     exp: "ISO 14064-1 類別 4 包含組織購買的產品以及廢棄物處理服務（Cat.1、2、3、5、8）；類別 5 才是銷售後產品加工、使用與報廢。"
+                },
+                {
+                    q: "6. 某商業大樓物業公司（採營運控制權法）將自有大樓 3 樓出租給科技公司使用，且電表獨立由租戶自付。該 3 樓用電排放應歸類於？",
+                    opts: ["範疇三 類別 8（上游租賃資產）", "範疇三 類別 13（下游租賃資產）", "範疇三 類別 14（加盟）", "範疇一（固定燃燒源）"],
+                    ans: 1,
+                    exp: "物業公司身為「出租人（房東）」，將自有資產出租予他人使用且未納管於自身 Scope 1/2，屬於下游 Cat.13。"
+                },
+                {
+                    q: "7. 下列四種 Scope 3 排放量化方法中，哪一種資料精度「最低」、通常僅用於熱點快速篩選？",
+                    opts: ["供應商特定法（Supplier-specific）", "混合法（Hybrid）", "平均數據法（Average-data）", "支出基礎法（Spend-based）"],
+                    ans: 3,
+                    exp: "支出基礎法以採購金額乘上 EEIO 平均係數估算，受通膨與價格波動影響大，精度最低；供應商特定法精度最高。"
+                },
+                {
+                    q: "8. 某家電廠今年賣出 10 萬台變頻冷氣，每台預計使用 10 年。依 GHG Protocol，該批冷氣未來 10 年的用電排放應如何認列於類別 11？",
+                    opts: ["僅認列銷售當年（第 1 年）的用電排放", "在銷售當年一次性預估認列整批產品「整個壽命 10 年」的使用排放", "待消費者實際繳電費後每年回報", "冷氣用電屬於台電範疇一，無須計算"],
+                    ans: 1,
+                    exp: "Cat.11（銷售產品之使用）須於產品售出年度，一次性預估該批產品預期使用壽命內之總排放量。"
+                },
+                {
+                    q: "9. 銀行與壽險等金融機構，其整體溫室氣體排放量通常超過 90% 來自於哪一個範疇三類別？",
+                    opts: ["類別 6（商務差旅）", "類別 7（員工通勤）", "類別 12（銷售產品之報廢處理）", "類別 15（投資）"],
+                    ans: 3,
+                    exp: "金融業之投融資排放（Financed Emissions）皆歸類於類別 15（投資），實務上多依循 PCAF 方法學進行計算。"
+                },
+                {
+                    q: "10. 某製造商出售「鋼捲（半成品）」給汽車廠進一步沖壓焊接成車體，汽車廠加工鋼捲過程產生的排放應歸類於該製造商的？",
+                    opts: ["類別 1（購買的商品與服務）", "類別 4（上游運輸與配送）", "類別 10（銷售產品之加工）", "類別 11（銷售產品之使用）"],
+                    ans: 2,
+                    exp: "銷售給下游客戶的「中間產品／半成品」經後續加工所產生的排放，歸屬於類別 10（銷售產品之加工）。"
                 }
             ];
 

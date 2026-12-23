@@ -492,7 +492,7 @@
                 <div class="logo-icon">🗂️</div>
                 <div class="logo-text">
                     <h1>淨零專有名詞互動閃卡</h1>
-                    <p>48 張高頻英文縮寫與雙語考點</p>
+                    <p>66 張高頻英文縮寫與雙語考點</p>
                 </div>
             </a>
             <div class="header-actions">
@@ -511,21 +511,93 @@
         <main class="fc-main">
             <section class="fc-hero">
                 <div class="fc-hero-badges">
-                    <span class="fc-badge">48 張核心縮寫</span>
+                    <span class="fc-badge">66 張核心縮寫</span>
                     <span class="fc-badge">3D 翻卡動畫</span>
                     <span class="fc-badge">進度自動儲存本機</span>
                 </div>
                 <h2>淨零專有名詞／英文縮寫雙語互動閃卡</h2>
                 <p>
-                    涵蓋 GWP、EnB、EnPI、SEU、PCR、CFP、LCA、CBAM、ETS、ICP、CPPA、T-REC、VCM、CORSIA、SBTi、RE100、TNFD、TCFD、GRI、SASB、IFRS S1/S2、ESCO、MRV、CCUS、BECCS、NDC、BAU 等高頻考點縮寫。點擊卡片翻面，熟記後勾選即可追蹤學習進度！
+                    涵蓋 GWP、EnB、EnPI、SEU、EnMS、EUI、COP、VFD、CHP、PCR、CFP、LCA、A1–C4、CBAM、ETS、ICP、CPPA、T-REC、VCM、CORSIA、SBTi、RE100、TNFD、TCFD、GRI、SASB、IFRS S1/S2、CSRD、ESCO、MRV、PDD、SSR、CCUS、BECCS、NDC、BAU 等高頻考點縮寫。點擊卡片翻面，熟記後勾選即可追蹤學習進度！
                 </p>
+            </section>
+
+            <!-- Concept Relationship Map SVG -->
+            <section style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.35rem; margin-bottom: 1.35rem; box-shadow: var(--shadow-sm);">
+                <h3 style="margin: 0 0 0.35rem 0; font-size: 1.15rem; font-weight: 800; color: var(--primary);">🗺️ 淨零專有名詞五大核心脈絡關聯圖</h3>
+                <p style="margin: 0 0 0.85rem 0; font-size: 0.88rem; color: var(--text-secondary);">從「組織盤查」出發，串聯「產品足跡 → 碳中和減排 → 永續揭露 → 碳定價與國際貿易」完整知識網。</p>
+                <div style="width:100%; overflow-x:auto;">
+                    <svg viewBox="0 0 960 220" style="width:100%; max-width:960px; height:auto; display:block; margin:0 auto;" role="img" aria-label="淨零縮寫五大模組關聯圖">
+                        <defs>
+                            <marker id="fcArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                                <path d="M0 1 L10 5 L0 9 z" fill="#059669"/>
+                            </marker>
+                        </defs>
+                        <!-- Box 1 -->
+                        <rect x="16" y="34" width="160" height="150" rx="14" fill="rgba(5,150,105,0.10)" stroke="#059669" stroke-width="2"/>
+                        <rect x="16" y="34" width="160" height="32" rx="10" fill="#059669"/>
+                        <text x="96" y="55" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">① 組織盤查量化</text>
+                        <text x="96" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">ISO 14064-1 / GHG</text>
+                        <text x="96" y="109" text-anchor="middle" font-size="11" fill="var(--text-secondary)">AD × EF × GWP</text>
+                        <text x="96" y="130" text-anchor="middle" font-size="11" fill="var(--text-secondary)">MRV / SSR / LULUCF</text>
+                        <text x="96" y="151" text-anchor="middle" font-size="11" fill="var(--text-secondary)">EnMS: EnB / EnPI / SEU</text>
+                        <text x="96" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">產出：組織排放清冊</text>
+
+                        <line x1="178" y1="109" x2="206" y2="109" stroke="#059669" stroke-width="2.5" marker-end="url(#fcArrow)"/>
+
+                        <!-- Box 2 -->
+                        <rect x="208" y="34" width="160" height="150" rx="14" fill="rgba(2,132,199,0.10)" stroke="#0284c7" stroke-width="2"/>
+                        <rect x="208" y="34" width="160" height="32" rx="10" fill="#0284c7"/>
+                        <text x="288" y="55" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">② 產品碳足跡</text>
+                        <text x="288" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">ISO 14067 / LCA</text>
+                        <text x="288" y="109" text-anchor="middle" font-size="11" fill="var(--text-secondary)">PCR / CFP / EPD</text>
+                        <text x="288" y="130" text-anchor="middle" font-size="11" fill="var(--text-secondary)">LCI → LCIA</text>
+                        <text x="288" y="151" text-anchor="middle" font-size="11" fill="var(--text-secondary)">A1–C4 / B2B / B2C</text>
+                        <text x="288" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">產出：單位產品碳量</text>
+
+                        <line x1="370" y1="109" x2="398" y2="109" stroke="#059669" stroke-width="2.5" marker-end="url(#fcArrow)"/>
+
+                        <!-- Box 3 -->
+                        <rect x="400" y="34" width="160" height="150" rx="14" fill="rgba(16,185,129,0.10)" stroke="#10b981" stroke-width="2"/>
+                        <rect x="400" y="34" width="160" height="32" rx="10" fill="#10b981"/>
+                        <text x="480" y="55" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">③ 減碳與碳中和</text>
+                        <text x="480" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">ISO 14064-2 / 14068-1</text>
+                        <text x="480" y="109" text-anchor="middle" font-size="11" fill="var(--text-secondary)">ESCO / CPPA / T-REC</text>
+                        <text x="480" y="130" text-anchor="middle" font-size="11" fill="var(--text-secondary)">CCUS / BECCS / DAC</text>
+                        <text x="480" y="151" text-anchor="middle" font-size="11" fill="var(--text-secondary)">NbS / MACC / SAF / VFD</text>
+                        <text x="480" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">產出：減量額度與中和</text>
+
+                        <line x1="562" y1="109" x2="590" y2="109" stroke="#059669" stroke-width="2.5" marker-end="url(#fcArrow)"/>
+
+                        <!-- Box 4 -->
+                        <rect x="592" y="34" width="160" height="150" rx="14" fill="rgba(124,58,237,0.10)" stroke="#7c3aed" stroke-width="2"/>
+                        <rect x="592" y="34" width="160" height="32" rx="10" fill="#7c3aed"/>
+                        <text x="672" y="55" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">④ 倡議與永續揭露</text>
+                        <text x="672" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">IFRS S1/S2 / CSRD</text>
+                        <text x="672" y="109" text-anchor="middle" font-size="11" fill="var(--text-secondary)">TCFD / TNFD / GRI</text>
+                        <text x="672" y="130" text-anchor="middle" font-size="11" fill="var(--text-secondary)">SASB / CDP / ESG</text>
+                        <text x="672" y="151" text-anchor="middle" font-size="11" fill="var(--text-secondary)">SBTi / RE100 / EV100</text>
+                        <text x="672" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7c3aed">產出：投資人與供應鏈</text>
+
+                        <line x1="754" y1="109" x2="782" y2="109" stroke="#059669" stroke-width="2.5" marker-end="url(#fcArrow)"/>
+
+                        <!-- Box 5 -->
+                        <rect x="784" y="34" width="160" height="150" rx="14" fill="rgba(217,119,6,0.10)" stroke="#d97706" stroke-width="2"/>
+                        <rect x="784" y="34" width="160" height="32" rx="10" fill="#d97706"/>
+                        <text x="864" y="55" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">⑤ 碳定價與法規</text>
+                        <text x="864" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">CBAM / ETS / 碳費</text>
+                        <text x="864" y="109" text-anchor="middle" font-size="11" fill="var(--text-secondary)">ICP / VCM / CORSIA</text>
+                        <text x="864" y="130" text-anchor="middle" font-size="11" fill="var(--text-secondary)">NDC / BAU / CBDR</text>
+                        <text x="864" y="151" text-anchor="middle" font-size="11" fill="var(--text-secondary)">UNFCCC / COP28</text>
+                        <text x="864" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d97706">產出：法規合規與競爭力</text>
+                    </svg>
+                </div>
             </section>
 
             <section class="fc-progress-card" aria-label="學習熟記進度">
                 <div class="fc-prog-left">
                     <div class="fc-prog-label">
                         <span>📈 熟記進度</span>
-                        <span id="fc-prog-text">0 / 48 (0%)</span>
+                        <span id="fc-prog-text">0 / 66 (0%)</span>
                     </div>
                     <div class="fc-prog-bar">
                         <div class="fc-prog-fill" id="fc-prog-fill"></div>
@@ -547,19 +619,19 @@
                     </div>
                 </div>
                 <div class="fc-tabs" id="fc-tabs" role="tablist" aria-label="名詞分類">
-                    <button type="button" class="fc-tab active" data-cat="all">全部 (48)</button>
-                    <button type="button" class="fc-tab" data-cat="inventory">盤查量化</button>
-                    <button type="button" class="fc-tab" data-cat="energy">能源管理</button>
-                    <button type="button" class="fc-tab" data-cat="cfp">產品碳足跡</button>
-                    <button type="button" class="fc-tab" data-cat="policy">碳定價與法規</button>
-                    <button type="button" class="fc-tab" data-cat="disclosure">倡議與永續揭露</button>
-                    <button type="button" class="fc-tab" data-cat="tech">減碳技術與抵換</button>
+                    <button type="button" class="fc-tab active" data-cat="all">全部 (66)</button>
+                    <button type="button" class="fc-tab" data-cat="inventory">盤查量化 (14)</button>
+                    <button type="button" class="fc-tab" data-cat="energy">能源管理 (12)</button>
+                    <button type="button" class="fc-tab" data-cat="cfp">產品碳足跡 (9)</button>
+                    <button type="button" class="fc-tab" data-cat="policy">碳定價與法規 (9)</button>
+                    <button type="button" class="fc-tab" data-cat="disclosure">倡議與永續揭露 (12)</button>
+                    <button type="button" class="fc-tab" data-cat="tech">減碳技術與抵換 (10)</button>
                 </div>
             </section>
 
             <!-- Single Flip Card Mode -->
             <section id="fc-single-section" class="fc-stage-wrap" aria-label="單張閃卡練習區">
-                <div class="fc-counter" id="fc-counter">第 1 / 48 張</div>
+                <div class="fc-counter" id="fc-counter">第 1 / 66 張</div>
                 <div class="fc-perspective" id="fc-stage-container">
                     <div class="fc-card-3d" id="fc-card-3d" role="button" tabindex="0" aria-label="點擊翻轉閃卡">
                         <div class="fc-face fc-front" id="fc-front"></div>
@@ -579,6 +651,100 @@
             <!-- Grid Overview Mode -->
             <section id="fc-grid-section" class="hidden" aria-label="閃卡總覽清單">
                 <div class="fc-grid" id="fc-grid"></div>
+            </section>
+
+            <!-- Category Distribution Bar Chart SVG -->
+            <section style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.35rem; margin: 1.75rem 0 1.35rem; box-shadow: var(--shadow-sm);">
+                <h3 style="margin: 0 0 0.35rem 0; font-size: 1.15rem; font-weight: 800; color: var(--primary);">📊 66 張高頻縮寫分類分布統計</h3>
+                <p style="margin: 0 0 0.85rem 0; font-size: 0.88rem; color: var(--text-secondary);">盤查量化、能源管理與永續揭露為歷屆選擇題最高頻出現三大區塊，建議優先全部標記熟記。</p>
+                <div style="width:100%; overflow-x:auto;">
+                    <svg viewBox="0 0 820 220" style="width:100%; max-width:820px; height:auto; display:block; margin:0 auto;" role="img" aria-label="66 張閃卡分類數量橫條圖">
+                        <!-- Row 1: inventory 14/15 -->
+                        <text x="155" y="34" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">盤查量化</text>
+                        <rect x="170" y="18" width="560" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="170" y="18" width="522" height="22" rx="6" fill="#059669"/>
+                        <text x="742" y="34" font-size="12.5" font-weight="800" fill="#059669">14 張</text>
+                        <!-- Row 2: energy 12 -->
+                        <text x="155" y="68" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">能源管理</text>
+                        <rect x="170" y="52" width="560" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="170" y="52" width="448" height="22" rx="6" fill="#0d9488"/>
+                        <text x="742" y="68" font-size="12.5" font-weight="800" fill="#0d9488">12 張</text>
+                        <!-- Row 3: disclosure 12 -->
+                        <text x="155" y="102" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">倡議與永續揭露</text>
+                        <rect x="170" y="86" width="560" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="170" y="86" width="448" height="22" rx="6" fill="#7c3aed"/>
+                        <text x="742" y="102" font-size="12.5" font-weight="800" fill="#7c3aed">12 張</text>
+                        <!-- Row 4: tech 10 -->
+                        <text x="155" y="136" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">減碳技術與抵換</text>
+                        <rect x="170" y="120" width="560" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="170" y="120" width="373" height="22" rx="6" fill="#10b981"/>
+                        <text x="742" y="136" font-size="12.5" font-weight="800" fill="#10b981">10 張</text>
+                        <!-- Row 5: cfp 9 -->
+                        <text x="155" y="170" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">產品碳足跡</text>
+                        <rect x="170" y="154" width="560" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="170" y="154" width="336" height="22" rx="6" fill="#0284c7"/>
+                        <text x="742" y="170" font-size="12.5" font-weight="800" fill="#0284c7">9 張</text>
+                        <!-- Row 6: policy 9 -->
+                        <text x="155" y="204" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--text-primary)">碳定價與法規</text>
+                        <rect x="170" y="188" width="560" height="22" rx="6" fill="var(--bg-main)"/>
+                        <rect x="170" y="188" width="336" height="22" rx="6" fill="#d97706"/>
+                        <text x="742" y="204" font-size="12.5" font-weight="800" fill="#d97706">9 張</text>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- Confusing Acronym Twins -->
+            <section style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.35rem; box-shadow: var(--shadow-sm);">
+                <h3 style="margin: 0 0 0.35rem 0; font-size: 1.15rem; font-weight: 800; color: var(--primary);">⚠️ 考場易混淆「縮寫雙胞胎」比較區</h3>
+                <p style="margin: 0 0 0.85rem 0; font-size: 0.88rem; color: var(--text-secondary);">長得很像卻完全不同意義的英文縮寫，考前一眼看破誘答選項。</p>
+                <div class="table-scroll">
+                    <table style="width:100%; border-collapse:collapse; font-size:0.89rem;">
+                        <thead>
+                            <tr style="background:var(--primary-light); color:var(--primary);">
+                                <th style="border:1px solid var(--border-color); padding:0.65rem 0.8rem; text-align:left;">易混淆組合</th>
+                                <th style="border:1px solid var(--border-color); padding:0.65rem 0.8rem; text-align:left;">左邊縮寫</th>
+                                <th style="border:1px solid var(--border-color); padding:0.65rem 0.8rem; text-align:left;">右邊縮寫</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem; font-weight:700; white-space:nowrap;">EnB vs EnPI</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>EnB：</strong>能源<strong>基線</strong>（比較起點的基準值）</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>EnPI：</strong>能源<strong>績效指標</strong>（用來量測績效的指標）</td>
+                            </tr>
+                            <tr style="background:var(--bg-main);">
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem; font-weight:700; white-space:nowrap;">LCI vs LCIA</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>LCI：</strong>盤查分析（收集投入/產出活動數據）</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>LCIA：</strong>衝擊評估（乘以 GWP 等係數換算衝擊）</td>
+                            </tr>
+                            <tr>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem; font-weight:700; white-space:nowrap;">TCFD vs TNFD</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>TCFD：</strong><strong>氣候</strong>相關財務揭露（碳排、極端氣候）</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>TNFD：</strong><strong>自然</strong>相關財務揭露（生物多樣性＋LEAP）</td>
+                            </tr>
+                            <tr style="background:var(--bg-main);">
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem; font-weight:700; white-space:nowrap;">GRI vs SASB</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>GRI：</strong>衝擊重大性（企業對外部環境社會之影響）</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>SASB：</strong>財務重大性（依 77 產業給投資人比較）</td>
+                            </tr>
+                            <tr>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem; font-weight:700; white-space:nowrap;">ETS vs CBAM</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>ETS：</strong>境內<strong>總量管制與交易</strong>制度</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>CBAM：</strong>對<strong>進口商品</strong>課徵之碳邊境調整機制</td>
+                            </tr>
+                            <tr style="background:var(--bg-main);">
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem; font-weight:700; white-space:nowrap;">COP vs COP28</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>COP（能源）：</strong>冰水主機<strong>性能係數</strong>（冷凍量 ÷ 耗電）</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>COP（氣候）：</strong>聯合國氣候公約<strong>締約方大會</strong></td>
+                            </tr>
+                            <tr>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem; font-weight:700; white-space:nowrap;">CCS vs CCUS</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>CCS：</strong>碳捕捉與<strong>封存</strong>（Capture &amp; Storage）</td>
+                                <td style="border:1px solid var(--border-color); padding:0.6rem 0.8rem;"><strong>CCUS：</strong>多了 <strong>Utilization 再利用</strong>（化工/建材原料）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
         </main>
 
@@ -675,7 +841,32 @@
                 { id: "DAC", cat: "tech", catLabel: "減碳技術與抵換", abbr: "DAC", en: "Direct Air Capture", zh: "直接空氣捕捉技術", def: "直接以化學吸收或吸附材料從環境大氣中捕捉低濃度（約 420 ppm）的 CO₂，若結合封存稱為 DACCS。", tip: "優點是不受排放源地點限制，缺點是目前能耗高、單位捕捉成本昂貴。" },
                 { id: "NBS", cat: "tech", catLabel: "減碳技術與抵換", abbr: "NbS", en: "Nature-based Solutions", zh: "以自然為本的解決方案", def: "透過保護、永續管理及復育森林（綠碳）、海洋生態（藍碳）、濕地與土壤（黃碳）吸收並儲存二氧化碳，同時創造生物多樣性效益。", tip: "綠碳＝陸地森林、藍碳＝紅樹林/海草床/鹽沼、黃碳＝土壤有機碳。" },
                 { id: "MACC", cat: "tech", catLabel: "減碳技術與抵換", abbr: "MACC", en: "Marginal Abatement Cost Curve", zh: "邊際減量成本曲線", def: "橫軸為減量潛力（tCO₂e），縱軸為單位減碳成本（元/tCO₂e）。位於橫軸下方（負成本）代表採取後不僅減碳還能省錢（如換 LED、變頻改造）。", tip: "企業規劃減碳路徑的排序原則：先做負成本項目，再往高成本項目推進！" },
-                { id: "ISO14068", cat: "tech", catLabel: "減碳技術與抵換", abbr: "ISO 14068-1", en: "Climate Change Management — Transition to Net Zero (Carbon Neutrality)", zh: "碳中和國際標準（取代 PAS 2060）", def: "規範組織或產品宣告「碳中和（Carbon Neutrality）」之階層原則：優先量化與實質減排，殘餘排放才使用高品質碳權抵換，並防範漂綠。", tip: "2023 年底發布，逐步取代英國標準協會之 PAS 2060。" }
+                { id: "ISO14068", cat: "tech", catLabel: "減碳技術與抵換", abbr: "ISO 14068-1", en: "Climate Change Management — Transition to Net Zero (Carbon Neutrality)", zh: "碳中和國際標準（取代 PAS 2060）", def: "規範組織或產品宣告「碳中和（Carbon Neutrality）」之階層原則：優先量化與實質減排，殘餘排放才使用高品質碳權抵換，並防範漂綠。", tip: "2023 年底發布，逐步取代英國標準協會之 PAS 2060。" },
+
+                // 新增高頻考點 18 張（總計 66 張：盤查14、能源12、碳足跡9、法規9、揭露12、技術10）
+                { id: "SSR", cat: "inventory", catLabel: "盤查量化", abbr: "SSR", en: "Sources, Sinks and Reservoirs", zh: "溫室氣體源、匯與儲庫", def: "ISO 14064-2 用語：排放溫室氣體者為「源 (Source)」，移除大氣中溫室氣體者為「匯 (Sink)」，儲存碳之空間為「儲庫 (Reservoir)」。", tip: "執行減量專案時必須完整鑑別邊界內相關的 SSR。" },
+                { id: "PDD", cat: "inventory", catLabel: "盤查量化", abbr: "PDD", en: "Project Design Document", zh: "專案設計文件", def: "自願減量專案／CDM 專案申請註冊時的核心計畫書，詳載基準線情境、外加性證明、方法學與監測計畫。", tip: "須通過第三方確證（Validation）確認 PDD 符合方法學規範。" },
+                { id: "SF6", cat: "inventory", catLabel: "盤查量化", abbr: "SF₆", en: "Sulfur Hexafluoride", zh: "六氟化硫", def: "主要用於高壓電力開關（GIS）絕緣氣體與半導體蝕刻，AR5 GWP 高達 23,500，是七大管制溫室氣體中暖化潛勢最高之一。", tip: "極微量逸散即可產生巨大 CO₂e 排放（1 kg SF₆ = 23.5 tCO₂e）！" },
+                { id: "NF3", cat: "inventory", catLabel: "盤查量化", abbr: "NF₃", en: "Nitrogen Trifluoride", zh: "三氟化氮", def: "用於半導體與 TFT-LCD 面板腔體清潔氣體，京都議定書第二承諾期新增的第 7 種管制氣體，AR5 GWP 為 16,100。", tip: "常考題：哪一種氣體是後來新增的第七大溫室氣體？答案就是 NF₃。" },
+                { id: "HFCs", cat: "inventory", catLabel: "盤查量化", abbr: "HFCs / PFCs", en: "Hydrofluorocarbons / Perfluorocarbons", zh: "氫氟碳化物／全氟碳化物", def: "人造含氟溫室氣體：HFCs 常見於空調冰箱冷媒（如 R-134a、R-410A）；PFCs 常見於半導體蝕刻與煉鋁業（如 CF₄、C₂F₆）。", tip: "冷媒屬於「逸散排放（類別 1）」，常因維修充填紀錄遺失成為查驗缺失。" },
+
+                { id: "EnMS", cat: "energy", catLabel: "能源管理", abbr: "EnMS", en: "Energy Management System", zh: "能源管理系統", def: "依循 ISO 50001 之系統化能源治理架構，透過能源政策、目標、EnB/EnPI 監控與管理審查達成持續改善能源績效。", tip: "採高階架構（HLS）與 ISO 14001/9001 相同的 4–10 章節架構。" },
+                { id: "EUI", cat: "energy", catLabel: "能源管理", abbr: "EUI", en: "Energy Use Intensity", zh: "能源使用強度（單位面積耗電）", def: "建築物或商辦大樓常用的能源績效指標，公式為「年總用電量 (kWh) ÷ 總樓地板面積 (m²)」，單位 kWh/m²·yr。", tip: "EUI 越低代表建築節能效率越佳，商辦大樓常見於空調與照明管理。" },
+                { id: "COP_ENERGY", cat: "energy", catLabel: "能源管理", abbr: "COP (能效)", en: "Coefficient of Performance", zh: "性能係數（冷氣／熱泵效率）", def: "冷凍空調或冰水主機效率指標：COP = 製冷（熱）量 (kW) ÷ 輸入電功率 (kW)。COP 越高代表設備越省電。", tip: "別與氣候公約締約方大會（COP28）混淆，考試會看上下文區分！" },
+                { id: "VFD", cat: "energy", catLabel: "能源管理", abbr: "VFD", en: "Variable Frequency Drive", zh: "變頻器（變頻驅動技術）", def: "依實際負載動態調整馬達轉速以大幅省電（泵浦/風機適用三次方定律：轉速降為 80%，功耗約降為 51%）。", tip: "工廠空壓機、冷卻水塔與冰水泵最常見的「負成本」節能改善方案。" },
+                { id: "CHP", cat: "energy", catLabel: "能源管理", abbr: "CHP", en: "Combined Heat and Power", zh: "汽電共生系統", def: "同時產生電力與製程所需蒸汽/熱能的系統，回收傳統發電浪費的廢熱，綜合能源利用效率可達 75%–85%。", tip: "常見於造紙、紡織、石化與大型製造園區。" },
+
+                { id: "A1-C4", cat: "cfp", catLabel: "產品碳足跡", abbr: "A1–C4", en: "LCA System Boundary Modules", zh: "生命週期模組階段代碼", def: "營建與 EPD 常用階段劃分：A1–A3 產品生產（搖籃到大門）、A4–A5 運輸與施工、B1–B7 使用維護、C1–C4 廢棄處置（墳墓）。", tip: "Module D 為系統邊界外的回收再利用淨效益（不可直接抵扣總排放）。" },
+                { id: "B2B-B2C", cat: "cfp", catLabel: "產品碳足跡", abbr: "B2B / B2C", en: "Business-to-Business / Consumer", zh: "搖籃到大門 vs 搖籃到墳墓", def: "產品碳足跡兩大邊界：B2B 多採「搖籃到大門（A1–A3，不含使用與廢棄）」；B2C 則須完整計算「搖籃到墳墓（含運輸、使用與廢棄處理）」。", tip: "原物料與零組件供應商交給品牌商時，通常提供 B2B 部分碳足跡。" },
+                { id: "LCF", cat: "cfp", catLabel: "產品碳足跡", abbr: "Cut-off / LCF", en: "Cut-off Criteria (Life Cycle)", zh: "截斷原則（生命週期盤查）", def: "在產品碳足跡計算中，對總環境衝擊貢獻極小（通常單項 <1%、累計 <5%）且取得數據困難之項目可依 PCR 規定省略。", tip: "但若涉及高危害物質或高 GWP 排放，即使質量占比低仍不得截斷。" },
+
+                { id: "UNFCCC", cat: "policy", catLabel: "碳定價與法規", abbr: "UNFCCC", en: "UN Framework Convention on Climate Change", zh: "聯合國氣候變化綱要公約", def: "1992 年地球高峰會通過、1994 年生效之全球氣候治理母公約，旗下衍生《京都議定書》與《巴黎協定》兩大關鍵協定。", tip: "確立了「共同但有區別的責任（CBDR）」與每年舉辦 COP 大會機制。" },
+                { id: "COP28", cat: "policy", catLabel: "碳定價與法規", abbr: "COP28", en: "28th Conference of the Parties", zh: "聯合國第 28 屆氣候大會（杜拜）", def: "2023 年於杜拜舉行，完成《巴黎協定》首次「全球盤點（GST）」，提出 2030 年再生能源 3 倍、能效 2 倍並轉型脫離化石燃料。", tip: "同時正式啟動「損失與損害基金（Loss and Damage Fund）」。" },
+
+                { id: "CSRD", cat: "disclosure", catLabel: "倡議與永續揭露", abbr: "CSRD / ESRS", en: "Corporate Sustainability Reporting Directive", zh: "歐盟企業永續報告指令", def: "歐盟強制大企業及符合門檻之外國企業依歐洲永續報告準則（ESRS）揭露資訊，最大特色是採嚴格的「雙重重大性」原則。", tip: "雙重重大性＝同時揭露「財務重大性（外部對公司）」＋「衝擊重大性（公司對外部）」。" },
+
+                { id: "SAF", cat: "tech", catLabel: "減碳技術與抵換", abbr: "SAF", en: "Sustainable Aviation Fuel", zh: "永續航空燃油", def: "以廢食用油、生質原料或綠氫捕碳合成之航空燃油，全生命週期相較傳統航空煤油可減碳約 50%–80%，支援 CORSIA 減量。", tip: "目前航空業在長程航班無法全面電動化前最關鍵的減碳替代方案。" },
+                { id: "CCS", cat: "tech", catLabel: "減碳技術與抵換", abbr: "CCS", en: "Carbon Capture and Storage", zh: "碳捕捉與封存", def: "僅包含捕捉煙道 CO₂ 與將其注入深層地質（如枯竭油氣田、深層鹽水層）永久隔離封存，不含再利用（U）環節。", tip: "對照：CCS＝捕捉＋封存；CCUS＝捕捉＋再利用＋封存。" }
             ];
 
             let masteredSet = new Set();

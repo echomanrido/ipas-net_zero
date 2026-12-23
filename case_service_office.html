@@ -384,6 +384,198 @@
       </div>
     </section>
 
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🍩 圖 5：商辦系統別用電占比（960,000 kWh）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="商辦大樓系統別用電圓環與堆疊圖" style="max-width:100%;height:auto;">
+            <!-- Donut chart (r=64, C=402.12) -->
+            <g transform="translate(108,112) rotate(-90)">
+              <circle r="64" cx="0" cy="0" fill="none" stroke="#e2e8f0" stroke-width="26"/>
+              <!-- HVAC 52% = 209.10 -->
+              <circle r="64" cx="0" cy="0" fill="none" stroke="#0284c7" stroke-width="26" stroke-dasharray="209.10 402.12" stroke-dashoffset="0"/>
+              <!-- Lighting 24% = 96.51 -->
+              <circle r="64" cx="0" cy="0" fill="none" stroke="#d97706" stroke-width="26" stroke-dasharray="96.51 402.12" stroke-dashoffset="-209.10"/>
+              <!-- Plug loads 16% = 64.34 -->
+              <circle r="64" cx="0" cy="0" fill="none" stroke="#7c3aed" stroke-width="26" stroke-dasharray="64.34 402.12" stroke-dashoffset="-305.61"/>
+              <!-- Elevators 8% = 32.17 -->
+              <circle r="64" cx="0" cy="0" fill="none" stroke="#059669" stroke-width="26" stroke-dasharray="32.17 402.12" stroke-dashoffset="-369.95"/>
+            </g>
+            <circle cx="108" cy="112" r="44" fill="#f8fafc"/>
+            <text x="108" y="106" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="900">960,000</text>
+            <text x="108" y="123" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="700">kWh/年</text>
+
+            <!-- Legend right -->
+            <rect x="208" y="34" width="234" height="34" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.2"/>
+            <rect x="218" y="45" width="12" height="12" rx="3" fill="#0284c7"/>
+            <text x="236" y="55" fill="#0f172a" font-size="11.2" font-weight="800">空調 HVAC 52%</text>
+            <text x="432" y="55" text-anchor="end" fill="#0369a1" font-size="10.5" font-weight="700">499,200 kWh</text>
+
+            <rect x="208" y="76" width="234" height="34" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+            <rect x="218" y="87" width="12" height="12" rx="3" fill="#d97706"/>
+            <text x="236" y="97" fill="#0f172a" font-size="11.2" font-weight="800">照明系統 24%</text>
+            <text x="432" y="97" text-anchor="end" fill="#b45309" font-size="10.5" font-weight="700">230,400 kWh</text>
+
+            <rect x="208" y="118" width="234" height="34" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+            <rect x="218" y="129" width="12" height="12" rx="3" fill="#7c3aed"/>
+            <text x="236" y="139" fill="#0f172a" font-size="11.2" font-weight="800">插座／機房 16%</text>
+            <text x="432" y="139" text-anchor="end" fill="#6d28d9" font-size="10.5" font-weight="700">153,600 kWh</text>
+
+            <rect x="208" y="160" width="234" height="34" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+            <rect x="218" y="171" width="12" height="12" rx="3" fill="#059669"/>
+            <text x="236" y="181" fill="#0f172a" font-size="11.2" font-weight="800">電梯／水泵 8%</text>
+            <text x="432" y="181" text-anchor="end" fill="#047857" font-size="10.5" font-weight="700">76,800 kWh</text>
+
+            <!-- Stacked horizontal bar -->
+            <text x="18" y="213" fill="#475569" font-size="10" font-weight="700">系統用電結構堆疊條（空調＋照明合計佔 76%，為首要節能熱點）</text>
+            <rect x="18" y="220" width="220.5" height="14" rx="3" fill="#0284c7"/>
+            <rect x="239.5" y="220" width="101.8" height="14" fill="#d97706"/>
+            <rect x="342.3" y="220" width="67.8" height="14" fill="#7c3aed"/>
+            <rect x="411.1" y="220" width="33.9" height="14" rx="3" fill="#059669"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">📉 圖 6：節能減碳前後瀑布圖（tCO₂e/年）</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="商辦大樓減碳瀑布圖" style="max-width:100%;height:auto;">
+            <!-- Y axis grid: base y=195 (0t), top y=35 (550t) => scale 160/550 = 0.2909 px/t -->
+            <line x1="36" y1="195" x2="446" y2="195" stroke="#94a3b8" stroke-width="1.2"/>
+            <line x1="36" y1="137" x2="446" y2="137" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+            <line x1="36" y1="79" x2="446" y2="79" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+            <text x="32" y="198" text-anchor="end" fill="#64748b" font-size="9.5">0</text>
+            <text x="32" y="140" text-anchor="end" fill="#64748b" font-size="9.5">200</text>
+            <text x="32" y="82" text-anchor="end" fill="#64748b" font-size="9.5">400</text>
+
+            <!-- Bar 1: Baseline 504.16t (h=146.7, y=48.3) -->
+            <rect x="48" y="48.3" width="52" height="146.7" rx="4" fill="#64748b"/>
+            <text x="74" y="43" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="800">504.2</text>
+            <text x="74" y="210" text-anchor="middle" fill="#334155" font-size="9.5" font-weight="700">基準年</text>
+
+            <!-- Connector -->
+            <line x1="100" y1="48.3" x2="114" y2="48.3" stroke="#94a3b8" stroke-dasharray="2,2"/>
+            <!-- Bar 2: LED+26C -37.9t (y=48.3 to 59.3, h=11) -->
+            <rect x="114" y="48.3" width="52" height="12" rx="3" fill="#059669"/>
+            <text x="140" y="42" text-anchor="middle" fill="#047857" font-size="9.5" font-weight="800">-37.9</text>
+            <text x="140" y="210" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">LED＋</text>
+            <text x="140" y="222" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">26°C定溫</text>
+
+            <!-- Connector -->
+            <line x1="166" y1="59.3" x2="180" y2="59.3" stroke="#94a3b8" stroke-dasharray="2,2"/>
+            <!-- Bar 3: Chiller VFD+BMS -56.9t (y=59.3 to 75.9, h=16.6) -->
+            <rect x="180" y="59.3" width="52" height="17" rx="3" fill="#059669"/>
+            <text x="206" y="53" text-anchor="middle" fill="#047857" font-size="9.5" font-weight="800">-56.9</text>
+            <text x="206" y="210" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">變頻冰水</text>
+            <text x="206" y="222" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">＋BMS</text>
+
+            <!-- Connector -->
+            <line x1="232" y1="75.9" x2="246" y2="75.9" stroke="#94a3b8" stroke-dasharray="2,2"/>
+            <!-- Bar 4: CPPA Green Power -49.4t (y=75.9 to 90.3, h=14.4) -->
+            <rect x="246" y="75.9" width="52" height="14.5" rx="3" fill="#0284c7"/>
+            <text x="272" y="70" text-anchor="middle" fill="#0369a1" font-size="9.5" font-weight="800">-49.4</text>
+            <text x="272" y="210" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">綠電CPPA</text>
+            <text x="272" y="222" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">10萬度</text>
+
+            <!-- Connector -->
+            <line x1="298" y1="90.3" x2="312" y2="90.3" stroke="#94a3b8" stroke-dasharray="2,2"/>
+            <!-- Bar 5: EV Fleet -10.6t (y=90.3 to 93.4, h=6 min visible) -->
+            <rect x="312" y="90.3" width="52" height="6" rx="2" fill="#7c3aed"/>
+            <text x="338" y="84" text-anchor="middle" fill="#6d28d9" font-size="9.5" font-weight="800">-10.6</text>
+            <text x="338" y="210" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">公務車</text>
+            <text x="338" y="222" text-anchor="middle" fill="#334155" font-size="9" font-weight="700">電動化</text>
+
+            <!-- Connector -->
+            <line x1="364" y1="93.4" x2="378" y2="93.4" stroke="#94a3b8" stroke-dasharray="2,2"/>
+            <!-- Bar 6: Final 349.4t (h=101.6, y=93.4) -->
+            <rect x="378" y="93.4" width="56" height="101.6" rx="4" fill="#0d9488"/>
+            <text x="406" y="87" text-anchor="middle" fill="#0f766e" font-size="10" font-weight="800">349.4</text>
+            <text x="406" y="148" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="800">-30.7%</text>
+            <text x="406" y="210" text-anchor="middle" fill="#0f766e" font-size="9.5" font-weight="800">改善後</text>
+            <text x="406" y="222" text-anchor="middle" fill="#0f766e" font-size="9" font-weight="700">淨排放</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔍 圖 7：商辦垂直追溯與水平稽核路徑圖</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="商辦垂直與水平查證路徑圖" style="max-width:100%;height:auto;">
+            <text x="120" y="22" text-anchor="middle" fill="#5b21b6" font-size="11.5" font-weight="800">↕ 垂直查證（數據追溯）</text>
+            <rect x="18" y="32" width="204" height="33" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="120" y="53" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">盤查報告書 504.16 tCO₂e</text>
+            <line x1="120" y1="65" x2="120" y2="78" stroke="#7c3aed" stroke-width="1.8"/>
+
+            <rect x="18" y="78" width="204" height="33" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="120" y="99" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">排放清冊 Excel＋跨年拆算</text>
+            <line x1="120" y1="111" x2="120" y2="124" stroke="#7c3aed" stroke-width="1.8"/>
+
+            <rect x="18" y="124" width="204" height="33" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="120" y="145" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">台電帳單 / 油卡 / 冷媒秤重單</text>
+            <line x1="120" y1="157" x2="120" y2="170" stroke="#7c3aed" stroke-width="1.8"/>
+
+            <rect x="18" y="170" width="204" height="33" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+            <text x="120" y="191" text-anchor="middle" fill="#4c1d95" font-size="10.5" font-weight="700">現場電錶與冰水主機銘牌</text>
+
+            <text x="342" y="22" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">↔ 水平查證（跨部門比對）</text>
+            <rect x="242" y="32" width="200" height="33" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="342" y="53" text-anchor="middle" fill="#065f46" font-size="10.2" font-weight="700">總電錶 − 租戶分錶 ＝ 公設用電</text>
+
+            <rect x="242" y="78" width="200" height="33" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="342" y="99" text-anchor="middle" fill="#065f46" font-size="10.2" font-weight="700">派車紀錄 ↔ 加油卡公升數</text>
+
+            <rect x="242" y="124" width="200" height="33" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="342" y="145" text-anchor="middle" fill="#065f46" font-size="10.2" font-weight="700">試運轉日誌 ↔ 柴油槽液位</text>
+
+            <rect x="242" y="170" width="200" height="33" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+            <text x="342" y="191" text-anchor="middle" fill="#065f46" font-size="10.2" font-weight="700">HR 名冊人數 ↔ 通勤問卷數</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🚇 圖 8：Scope 3 員工通勤「人數 vs 碳排」對比</h2>
+        <div class="cs-svg-wrap compact">
+          <svg viewBox="0 0 460 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="員工通勤人數占比與碳排占比比較圖" style="max-width:100%;height:auto;">
+            <!-- Legend -->
+            <rect x="18" y="14" width="12" height="12" rx="3" fill="#0284c7"/>
+            <text x="34" y="24" fill="#334155" font-size="10.5" font-weight="700">人數占比（320 人）</text>
+            <rect x="160" y="14" width="12" height="12" rx="3" fill="#e11d48"/>
+            <text x="176" y="24" fill="#334155" font-size="10.5" font-weight="700">碳排占比（126.0 tCO₂e）</text>
+
+            <!-- MRT/Bus: 56.3% people vs 28.6% carbon -->
+            <text x="18" y="54" fill="#0f172a" font-size="11.2" font-weight="800">捷運／公車（180 人｜36.0 t）</text>
+            <rect x="18" y="61" width="290" height="13" rx="3" fill="#e2e8f0"/>
+            <rect x="18" y="61" width="163" height="13" rx="3" fill="#0284c7"/>
+            <text x="316" y="72" fill="#0369a1" font-size="10.5" font-weight="700">56.3% 人數</text>
+            <rect x="18" y="78" width="290" height="13" rx="3" fill="#e2e8f0"/>
+            <rect x="18" y="78" width="83" height="13" rx="3" fill="#e11d48"/>
+            <text x="316" y="89" fill="#be123c" font-size="10.5" font-weight="700">28.6% 碳排</text>
+
+            <!-- Scooter: 25.0% people vs 22.9% carbon -->
+            <text x="18" y="116" fill="#0f172a" font-size="11.2" font-weight="800">機車（80 人｜28.8 t）</text>
+            <rect x="18" y="123" width="290" height="13" rx="3" fill="#e2e8f0"/>
+            <rect x="18" y="123" width="72.5" height="13" rx="3" fill="#0284c7"/>
+            <text x="316" y="134" fill="#0369a1" font-size="10.5" font-weight="700">25.0% 人數</text>
+            <rect x="18" y="140" width="290" height="13" rx="3" fill="#e2e8f0"/>
+            <rect x="18" y="140" width="66.4" height="13" rx="3" fill="#e11d48"/>
+            <text x="316" y="151" fill="#be123c" font-size="10.5" font-weight="700">22.9% 碳排</text>
+
+            <!-- Car: 18.8% people vs 48.6% carbon -->
+            <text x="18" y="178" fill="#0f172a" font-size="11.2" font-weight="800">自小客車（60 人｜61.2 t）⚠️ 熱點</text>
+            <rect x="18" y="185" width="290" height="13" rx="3" fill="#e2e8f0"/>
+            <rect x="18" y="185" width="54.5" height="13" rx="3" fill="#0284c7"/>
+            <text x="316" y="196" fill="#0369a1" font-size="10.5" font-weight="700">18.8% 人數</text>
+            <rect x="18" y="202" width="290" height="13" rx="3" fill="#e2e8f0"/>
+            <rect x="18" y="202" width="141" height="13" rx="3" fill="#e11d48"/>
+            <text x="316" y="213" fill="#be123c" font-size="10.5" font-weight="800">48.6% 碳排</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
     <article class="cs-step-card" id="step-0">
       <div class="cs-step-head">
         <h2 class="cs-step-title"><span class="cs-step-num">Step 0</span>專案背景與盤查小組分工</h2>
@@ -583,12 +775,14 @@
       <div class="cs-table-wrap">
         <table class="cs-table">
           <thead>
-            <tr><th>階段</th><th>商辦核心減碳措施</th><th>年節電／減量估算</th><th>年減碳量</th><th>投資回收期參考</th></tr>
+            <tr><th>階段</th><th>商辦核心減碳措施</th><th>預估投資 (CapEx)</th><th>年節電／減量</th><th>年省成本 (NT$)</th><th>年減碳量</th><th>投資回收期</th></tr>
           </thead>
           <tbody>
-            <tr><td><span class="cs-roadmap-tag short">短期</span></td><td>空調定溫 26°C＋LED 全數汰換＋下班分區斷電</td><td>約 76,800 kWh (8%)</td><td>37.9 tCO₂e</td><td>約 1.0–1.5 年</td></tr>
-            <tr><td><span class="cs-roadmap-tag mid">中期</span></td><td>冰水主機與冷卻水泵加裝變頻器＋智慧能源管理 (EMS)</td><td>約 115,200 kWh (12%)</td><td>56.9 tCO₂e</td><td>約 2.5–3.5 年</td></tr>
-            <tr><td><span class="cs-roadmap-tag long">長期</span></td><td>公務車汰換電動車＋頂樓太陽能光電＋員工通勤補助</td><td>油電雙降＋綠電自發</td><td>~28.0 tCO₂e</td><td>約 4–6 年</td></tr>
+            <tr><td><span class="cs-roadmap-tag short">短期</span></td><td>空調定溫 26°C＋LED 全數汰換＋下班分區斷電</td><td>NT$ 42 萬</td><td>76,800 kWh (8%)</td><td>NT$ 30.7 萬</td><td>37.9 tCO₂e</td><td>約 1.4 年</td></tr>
+            <tr><td><span class="cs-roadmap-tag mid">中期</span></td><td>冰水主機與水泵變頻＋智慧 BMS 能源管理</td><td>NT$ 135 萬</td><td>115,200 kWh (12%)</td><td>NT$ 46.1 萬</td><td>56.9 tCO₂e</td><td>約 2.9 年</td></tr>
+            <tr><td><span class="cs-roadmap-tag long">中期</span></td><td>簽署綠電 CPPA（100,000 kWh/年，含 T-REC）</td><td>價差約 NT$ 12 萬/年</td><td>100,000 kWh 綠電</td><td>—（範疇 2 市場別減排）</td><td>49.4 tCO₂e</td><td>ESG/RE100 效益</td></tr>
+            <tr><td><span class="cs-roadmap-tag long">長期</span></td><td>3 輛公務車汰換電動車（扣除充電用電淨減）</td><td>NT$ 240 萬</td><td>省汽油 4,500 L</td><td>NT$ 11.2 萬</td><td>10.6 tCO₂e</td><td>約 6+ 年</td></tr>
+            <tr class="total-row"><td>合計</td><td>四項措施合計淨減碳效益</td><td>—</td><td>節電 19.2 萬度＋綠電 10 萬度</td><td>NT$ 88.0 萬/年</td><td>154.8 tCO₂e (-30.7%)</td><td>綜合約 2.8 年（含補助更短）</td></tr>
           </tbody>
         </table>
       </div>
@@ -618,12 +812,29 @@
         <div class="cs-mistake-card"><strong>❌ 用電費「金額」反推度數</strong><div class="fix">✅ 夏月與非夏月電價不同，必須以台電帳單 <strong>kWh</strong> 為準。</div></div>
         <div class="cs-mistake-card"><strong>❌ 同一報告混用 AR4 與 AR5 GWP</strong><div class="fix">✅ 全份清冊必須統一 GWP 版本並於報告書中明確揭露。</div></div>
       </div>
+
+      <h3 style="margin:18px 0 8px;font-size:1.02rem;font-weight:800;color:var(--text-main);">📋 內部查證佐證文件檢核清單（Audit Evidence Checklist）</h3>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr><th>檢核項目</th><th>應備原始佐證</th><th>抽核比率</th><th>常見缺失風險</th><th>檢核狀態</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>台電外購電力（1–6F+公設）</td><td>12 期電子繳費單＋跨年天數拆算表</td><td>100% 逐期核對</td><td>漏扣 7–10F 分錶或跨年重算</td><td><span class="cs-status-pill pass">必備</span></td></tr>
+            <tr><td>租戶獨立電錶邊界證明</td><td>租賃合約影本＋台電獨立電號清冊</td><td>抽查 50% 樓層</td><td>合約續約變更未更新清冊</td><td><span class="cs-status-pill pass">必備</span></td></tr>
+            <tr><td>冰水主機 R-134a 逸散</td><td>設備銘牌照＋維保廠商充填秤重單</td><td>100% 全數檢視</td><td>未附鋼瓶淨重前後差異</td><td><span class="cs-status-pill warn">高風險</span></td></tr>
+            <tr><td>公務車 95 汽油明細</td><td>加油卡月結明細（車牌＋公升數）</td><td>抽查 20% 單據</td><td>混入員工私車報帳發票</td><td><span class="cs-status-pill warn">中風險</span></td></tr>
+            <tr><td>緊急發電機柴油試車</td><td>例行試運轉日誌＋油箱盤點紀錄</td><td>100% 年度核對</td><td>僅有採購發票無庫存盤點</td><td><span class="cs-status-pill pass">必備</span></td></tr>
+            <tr><td>員工通勤問卷 (Scope 3)</td><td>問卷統計原始檔＋未填寫推估公式</td><td>抽查異常極端值</td><td>回收率低於 60% 未說明</td><td><span class="cs-status-pill warn">中風險</span></td></tr>
+          </tbody>
+        </table>
+      </div>
     </article>
 
     <article class="cs-step-card u4" id="step-8">
       <div class="cs-step-head">
-        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>隨堂練習（5 題，點擊選項即時批改）</h2>
-        <span class="cs-quiz-score" id="off-quiz-score">已答 0 / 5 題｜答對 0 題</span>
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>隨堂練習（10 題，點擊選項即時批改）</h2>
+        <span class="cs-quiz-score" id="off-quiz-score">已答 0 / 10 題｜答對 0 題</span>
       </div>
       <div class="cs-quiz-list" id="off-quiz-list"></div>
       <button type="button" class="cs-btn-reset" id="off-quiz-reset">🔄 重新作答</button>
@@ -735,6 +946,61 @@
           ],
           ans: 1,
           exp: "504.16 × 5% ＝ 25.21 tCO₂e；504.16 × 0.5% ＝ 2.52 tCO₂e。"
+        },
+        {
+          q: "Q6. 依據本案商辦系統用電分析，年總用電 960,000 kWh 中佔比最高者為空調系統 HVAC（52%），請問空調系統年用電量約為多少 kWh？",
+          opts: [
+            "230,400 kWh",
+            "384,000 kWh",
+            "499,200 kWh",
+            "624,000 kWh"
+          ],
+          ans: 2,
+          exp: "960,000 × 52% ＝ 499,200 kWh（佔總排碳約 246.6 tCO₂e），為商辦最優先的節能熱點。"
+        },
+        {
+          q: "Q7. 若商辦簽署 100,000 kWh/年的再生能源購電協議（CPPA）並取得對應綠電憑證（T-REC），在 Scope 2「市場別法（Market-based）」計算中，可降低多少外購電力碳排？（以電力係數 0.494 kgCO₂e/kWh 計算）",
+          opts: [
+            "4.94 tCO₂e",
+            "49.40 tCO₂e",
+            "98.80 tCO₂e",
+            "綠電憑證無法用於市場別法"
+          ],
+          ans: 1,
+          exp: "100,000 kWh × 0.494 kgCO₂e/kWh ÷ 1,000 ＝ 49.40 tCO₂e；注意區域別法（Location-based）仍須以電網平均係數揭露。"
+        },
+        {
+          q: "Q8. 本案 Scope 3 員工通勤共 320 人、合計 126.00 tCO₂e/年，其中「自小客車通勤」僅 60 人（18.8%），卻造成多少碳排與占比？",
+          opts: [
+            "28.80 tCO₂e（22.9%）",
+            "36.00 tCO₂e（28.6%）",
+            "61.20 tCO₂e（48.6%）",
+            "90.00 tCO₂e（71.4%）"
+          ],
+          ans: 2,
+          exp: "60 人 × 24 km × 250 天 × 0.17 ÷ 1,000 ＝ 61.20 tCO₂e，佔通勤總排放 48.6%，顯示鼓勵共乘或大眾運輸效益極高。"
+        },
+        {
+          q: "Q9. 商辦大樓進行「垂直查證（Vertical Audit）」時，下列哪一組追溯路徑最正確？",
+          opts: [
+            "盤查報告書總量 → Excel 彙總表 → 台電帳單／冷媒工單 → 現場電錶與設備銘牌",
+            "員工通勤問卷 → 財務薪資表 → 會議記錄",
+            "新聞報導 → 同業 ESG 報告 → 推估值",
+            "電費總金額 → 預估平均電價 → 反推碳排"
+          ],
+          ans: 0,
+          exp: "垂直查證強調從最終報告書數字一層層向下追溯至原始單據與現場設備銘牌，確保數據完整且可驗證。"
+        },
+        {
+          q: "Q10. 若商辦大樓僅有單一總電錶且租金採「含水電固定價」、空調由房東統一控制，依營運控制權法，整棟總電錶用電應如何處理？",
+          opts: [
+            "完全不計入任何單位的 Scope 2",
+            "通常須納入房東的 Scope 2（或依明確分攤原則揭露）",
+            "直接改列為房東的 Scope 1 固定燃燒",
+            "僅計算地下停車場電燈即可"
+          ],
+          ans: 1,
+          exp: "房東掌握空調與總電錶的營運控制權時，總電錶用電須納入房東的 Scope 2；若日後改設獨立分錶並移交控制權給租戶，則須依重算政策檢討邊界。"
         }
       ];
 
