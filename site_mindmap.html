@@ -790,30 +790,121 @@
                 });
             };
 
-            // Pan with mouse / touch
-            let dragging = false, startX = 0, startY = 0, moved = false;
+            // Pan with mouse (desktop)
+            let dragging = false, startX = 0, startY = 0;
             viewport.addEventListener("pointerdown", (e) => {
+                if (e.pointerType === "touch") return; // handled by touch events below for reliable pinch-zoom
                 if (e.target.closest("a, button")) return;
                 dragging = true;
-                moved = false;
                 startX = e.clientX - panX;
                 startY = e.clientY - panY;
                 viewport.classList.add("dragging");
-                viewport.setPointerCapture(e.pointerId);
+                try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
             });
             viewport.addEventListener("pointermove", (e) => {
-                if (!dragging) return;
-                moved = true;
+                if (!dragging || e.pointerType === "touch") return;
                 panX = e.clientX - startX;
                 panY = e.clientY - startY;
                 applyTransform();
             });
-            const endDrag = () => {
+            const endDrag = (e) => {
+                if (e && e.pointerType === "touch") return;
                 dragging = false;
                 viewport.classList.remove("dragging");
             };
             viewport.addEventListener("pointerup", endDrag);
             viewport.addEventListener("pointercancel", endDrag);
+
+            // Touch pan + two-finger pinch-to-zoom (iOS Safari & Android Chrome)
+            let touchMode = null; // "pan" | "pinch"
+            let touchStartX = 0, touchStartY = 0, touchMoved = false;
+            let pinchStartDist = 0, pinchStartScale = 1;
+            let pinchOriginX = 0, pinchOriginY = 0; // canvas coords under initial midpoint
+            let lastTapTime = 0;
+
+            const getTouchDist = (t1, t2) => Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
+            const getTouchMid = (t1, t2) => ({
+                x: (t1.clientX + t2.clientX) / 2,
+                y: (t1.clientY + t2.clientY) / 2
+            });
+
+            viewport.addEventListener("touchstart", (e) => {
+                if (e.touches.length === 2) {
+                    e.preventDefault();
+                    touchMode = "pinch";
+                    touchMoved = true;
+                    const rect = viewport.getBoundingClientRect();
+                    const mid = getTouchMid(e.touches[0], e.touches[1]);
+                    pinchStartDist = Math.max(10, getTouchDist(e.touches[0], e.touches[1]));
+                    pinchStartScale = scale;
+                    pinchOriginX = (mid.x - rect.left - panX) / scale;
+                    pinchOriginY = (mid.y - rect.top - panY) / scale;
+                } else if (e.touches.length === 1) {
+                    if (e.target.closest("a, button")) {
+                        touchMode = null;
+                        return;
+                    }
+                    touchMode = "pan";
+                    touchMoved = false;
+                    touchStartX = e.touches[0].clientX - panX;
+                    touchStartY = e.touches[0].clientY - panY;
+                }
+            }, { passive: false });
+
+            viewport.addEventListener("touchmove", (e) => {
+                if (touchMode === "pinch" && e.touches.length === 2) {
+                    e.preventDefault();
+                    const rect = viewport.getBoundingClientRect();
+                    const dist = Math.max(10, getTouchDist(e.touches[0], e.touches[1]));
+                    const mid = getTouchMid(e.touches[0], e.touches[1]);
+                    const nextScale = Math.max(0.2, Math.min(3.0, pinchStartScale * (dist / pinchStartDist)));
+                    scale = nextScale;
+                    panX = (mid.x - rect.left) - pinchOriginX * scale;
+                    panY = (mid.y - rect.top) - pinchOriginY * scale;
+                    applyTransform();
+                } else if (touchMode === "pan" && e.touches.length === 1) {
+                    e.preventDefault();
+                    touchMoved = true;
+                    panX = e.touches[0].clientX - touchStartX;
+                    panY = e.touches[0].clientY - touchStartY;
+                    applyTransform();
+                }
+            }, { passive: false });
+
+            viewport.addEventListener("touchend", (e) => {
+                if (e.touches.length === 1 && touchMode === "pinch") {
+                    // Smoothly transition back to single-finger pan
+                    touchMode = "pan";
+                    touchStartX = e.touches[0].clientX - panX;
+                    touchStartY = e.touches[0].clientY - panY;
+                } else if (e.touches.length === 0) {
+                    if (touchMode === "pan" && !touchMoved && !e.target.closest("a, button")) {
+                        const now = Date.now();
+                        if (now - lastTapTime < 280) {
+                            const rect = viewport.getBoundingClientRect();
+                            const tapX = e.changedTouches[0].clientX - rect.left;
+                            const tapY = e.changedTouches[0].clientY - rect.top;
+                            if (scale < 0.9) {
+                                const target = 1.15;
+                                panX = tapX - (tapX - panX) * (target / scale);
+                                panY = tapY - (tapY - panY) * (target / scale);
+                                scale = target;
+                                applyTransform();
+                            } else {
+                                fitAll();
+                            }
+                            lastTapTime = 0;
+                        } else {
+                            lastTapTime = now;
+                        }
+                    }
+                    touchMode = null;
+                }
+            });
+
+            viewport.addEventListener("touchcancel", () => {
+                touchMode = null;
+            });
 
             // Wheel zoom
             viewport.addEventListener("wheel", (e) => {
