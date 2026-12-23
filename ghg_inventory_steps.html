@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>溫室氣體碳盤查完整步驟（ISO 14064-1:2018 實戰流程全攻略）｜iPAS 淨零碳規劃管理師</title>
+  <link rel="stylesheet" href="case_study.css">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/ghg_inventory_steps.html">
+  <meta name="description" content="完整拆解 ISO 14064-1:2018 溫室氣體碳盤查 Step 0～Step 9 實戰流程：組織邊界、重大間接排放、基準年重算、活動數據拆算、係數 6 層優先序、AR4/AR5/AR6 GWP、電力雙軌揭露與內外部查證重點。">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#059669">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+  <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/ghg_inventory_steps.html">
+  <meta property="og:title" content="溫室氣體碳盤查完整步驟（ISO 14064-1:2018 實戰流程全攻略）">
+  <meta property="og:description" content="Step 0～Step 9 實戰流程、4 張 SVG 架構圖、逐步手算示範、常見錯誤與修正、可互動檢核清單與 10 題官方考古題直達連結。">
+  <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "溫室氣體碳盤查完整步驟（ISO 14064-1:2018 實戰流程全攻略）", "url": "https://echomanrido.github.io/ipas-net_zero/ghg_inventory_steps.html", "description": "完整拆解 ISO 14064-1:2018 溫室氣體碳盤查 Step 0～Step 9 實戰流程，含圖解、手算示範、稽查路徑與考古題連結。", "inLanguage": "zh-Hant", "educationalLevel": "iPAS 淨零碳規劃管理師", "isPartOf": {"@type": "WebSite", "name": "iPAS 淨零碳規劃管理師考古題學習系統", "url": "https://echomanrido.github.io/ipas-net_zero/"}}</script>
+  <link rel="apple-touch-icon" href="./icon-192.png">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">GHG</span><span>碳盤查完整步驟</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link active" href="ghg_inventory_steps.html">🧭 盤查 10 步驟</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="iso_lead_verifier.html">🎓 主導查證員</a>
+        <a class="cs-nav-link" href="iso_internal_audit.html">🔍 內稽重點</a>
+        <a class="cs-nav-link" href="iso_external_audit.html">🏢 外稽重點</a>
+        <a class="cs-nav-link" href="report_ghg_sample.html">📄 碳盤查報告書</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero life">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">🧭 ISO 14064-1:2018（CNS 14064-1:2021）</span>
+        <span class="cs-hero-badge">Step 0～Step 9 端到端實戰全流程</span>
+        <span class="cs-hero-badge">✅ 含可互動檢核清單與手算示範</span>
+      </div>
+      <h1>溫室氣體碳盤查完整步驟（ISO 14064-1:2018 實戰流程全攻略）</h1>
+      <p>從零啟動專案到取得外部查證聲明書！本攻略依實務執行順序拆解 <strong>Step 0～Step 9 共 10 個完整步驟</strong>，涵蓋組織與報告邊界、基準年重算、活動數據拆算、排放係數 6 層優先序、AR4/AR5/AR6 GWP 差異、電力雙軌揭露與垂直／水平查證技巧，讓你一次打通企業盤查實務與 iPAS 必考觀念。</p>
+    </section>
+
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">完整實戰流程</div><div class="cs-kpi-value">10 步驟</div><div class="cs-kpi-note">Step 0 啟動專案 → Step 9 外部查證</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">標準導入週期</div><div class="cs-kpi-value">3～6 個月</div><div class="cs-kpi-note">首年建立清冊與品管制度所需時間</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">佐證單據法定保存</div><div class="cs-kpi-value">至少 6 年</div><div class="cs-kpi-note">環境部管理辦法規定留存備查</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">關鍵誤差／排除門檻</div><div class="cs-kpi-value">0.5% / 3% / 5%</div><div class="cs-kpi-note">單源忽略／實質性或重算參考門檻</div></div>
+    </section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🗺️ 10 步驟快速導覽與實戰檢核進度</h2>
+      <div class="cs-progress-wrap">
+        <span>檢核完成度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0%</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#step0">Step 0｜啟動與時程</a>
+        <a class="cs-toc-link" href="#step1">Step 1｜組織邊界</a>
+        <a class="cs-toc-link" href="#step2">Step 2｜報告邊界</a>
+        <a class="cs-toc-link" href="#step3">Step 3｜基準年重算</a>
+        <a class="cs-toc-link" href="#step4">Step 4｜排放源清冊</a>
+        <a class="cs-toc-link" href="#step5">Step 5｜活動數據</a>
+        <a class="cs-toc-link" href="#step6">Step 6｜係數與 GWP</a>
+        <a class="cs-toc-link" href="#step7">Step 7｜量化與雙軌</a>
+        <a class="cs-toc-link" href="#step8">Step 8｜品管與內稽</a>
+        <a class="cs-toc-link" href="#step9">Step 9｜報告與外稽</a>
+        <a class="cs-toc-link" href="#mistakes">常見錯誤與修正</a>
+        <a class="cs-toc-link" href="#exam-links">考古題直達練習</a>
+      </div>
+    </section>
+
+    <!-- Visual Pair 1: SVG 1 & SVG 2 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔄 圖 1：溫室氣體碳盤查 Step 0～Step 9 實戰流程圖</h2>
+        <div class="cs-svg-wrap">
+          <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+              </marker>
+            </defs>
+            <text x="350" y="22" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">第一階段：規劃與邊界設定（Step 0 → Step 4）</text>
+            <!-- Row 1 -->
+            <rect x="14" y="34" width="118" height="62" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="73" y="55" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">Step 0 啟動專案</text>
+            <text x="73" y="72" text-anchor="middle" fill="#047857" font-size="9.5">成立委員會</text>
+            <text x="73" y="86" text-anchor="middle" fill="#047857" font-size="9.5">排定年度時程</text>
+            <line x1="132" y1="65" x2="148" y2="65" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="150" y="34" width="118" height="62" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="209" y="55" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">Step 1 組織邊界</text>
+            <text x="209" y="72" text-anchor="middle" fill="#0369a1" font-size="9.5">營運／財務／股權</text>
+            <text x="209" y="86" text-anchor="middle" fill="#0369a1" font-size="9.5">租賃歸屬判定</text>
+            <line x1="268" y1="65" x2="284" y2="65" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="286" y="34" width="118" height="62" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="345" y="55" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="800">Step 2 報告邊界</text>
+            <text x="345" y="72" text-anchor="middle" fill="#5b21b6" font-size="9.5">類別 1～6 鑑別</text>
+            <text x="345" y="86" text-anchor="middle" fill="#5b21b6" font-size="9.5">重大性三大準則</text>
+            <line x1="404" y1="65" x2="420" y2="65" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="422" y="34" width="118" height="62" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="481" y="55" text-anchor="middle" fill="#78350f" font-size="11" font-weight="800">Step 3 基準年</text>
+            <text x="481" y="72" text-anchor="middle" fill="#92400e" font-size="9.5">基準年設立政策</text>
+            <text x="481" y="86" text-anchor="middle" fill="#92400e" font-size="9.5">重算觸發門檻</text>
+            <line x1="540" y1="65" x2="556" y2="65" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="558" y="34" width="128" height="62" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="622" y="55" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">Step 4 排放源鑑別</text>
+            <text x="622" y="72" text-anchor="middle" fill="#be123c" font-size="9.5">現場巡檢走查</text>
+            <text x="622" y="86" text-anchor="middle" fill="#be123c" font-size="9.5">建立排放源清冊</text>
+
+            <!-- Connector down -->
+            <path d="M 622 96 L 622 118 L 73 118 L 73 136" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrG)"/>
+
+            <text x="350" y="132" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">第二階段：數據蒐集、量化與查證（Step 5 → Step 9）</text>
+            <!-- Row 2 -->
+            <rect x="14" y="142" width="118" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="73" y="164" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">Step 5 活動數據</text>
+            <text x="73" y="181" text-anchor="middle" fill="#047857" font-size="9.5">跨月電費拆算</text>
+            <text x="73" y="196" text-anchor="middle" fill="#047857" font-size="9.5">單據留存 6 年</text>
+            <line x1="132" y1="175" x2="148" y2="175" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="150" y="142" width="118" height="66" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="209" y="164" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">Step 6 係數選擇</text>
+            <text x="209" y="181" text-anchor="middle" fill="#0369a1" font-size="9.5">6 層優先序</text>
+            <text x="209" y="196" text-anchor="middle" fill="#0369a1" font-size="9.5">AR4/AR5/AR6</text>
+            <line x1="268" y1="175" x2="284" y2="175" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="286" y="142" width="118" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="345" y="164" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="800">Step 7 量化計算</text>
+            <text x="345" y="181" text-anchor="middle" fill="#5b21b6" font-size="9.5">逐步手算檢核</text>
+            <text x="345" y="196" text-anchor="middle" fill="#5b21b6" font-size="9.5">電力雙軌揭露</text>
+            <line x1="404" y1="175" x2="420" y2="175" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="422" y="142" width="118" height="66" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="481" y="164" text-anchor="middle" fill="#78350f" font-size="11" font-weight="800">Step 8 品管內稽</text>
+            <text x="481" y="181" text-anchor="middle" fill="#92400e" font-size="9.5">不確定性評估</text>
+            <text x="481" y="196" text-anchor="middle" fill="#92400e" font-size="9.5">垂直／水平查證</text>
+            <line x1="540" y1="175" x2="556" y2="175" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+            <rect x="558" y="142" width="128" height="66" rx="8" fill="#059669" stroke="#065f46" stroke-width="2"/>
+            <text x="622" y="164" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">Step 9 報告外稽</text>
+            <text x="622" y="181" text-anchor="middle" fill="#ecfdf5" font-size="9.5">撰寫盤查報告書</text>
+            <text x="622" y="196" text-anchor="middle" fill="#ecfdf5" font-size="9.5">合理／有限保證</text>
+
+            <!-- PDCA Footer bar -->
+            <rect x="14" y="220" width="672" height="28" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+            <text x="350" y="238" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="700">PDCA 持續改善閉環：查證完成後進入減量專案規劃（ISO 14064-2／SBTi）並於次年度滾動更新基準與清冊</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🌐 圖 2：類別 1～6 報告邊界與 GHG Protocol 範疇對照圖</h2>
+        <div class="cs-svg-wrap">
+          <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
+            <!-- Upstream -->
+            <rect x="14" y="22" width="195" height="196" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="6,3"/>
+            <text x="111" y="42" text-anchor="middle" fill="#4c1d95" font-size="11.5" font-weight="800">上游間接（Scope 3）</text>
+            <rect x="26" y="54" width="171" height="68" rx="7" fill="#ffffff" stroke="#a78bfa" stroke-width="1.4"/>
+            <text x="111" y="74" text-anchor="middle" fill="#5b21b6" font-size="10.5" font-weight="800">類別 3：運輸間接</text>
+            <text x="111" y="91" text-anchor="middle" fill="#475569" font-size="9.2">上下游貨運、員工通勤</text>
+            <text x="111" y="106" text-anchor="middle" fill="#475569" font-size="9.2">商務差旅、訪客交通</text>
+
+            <rect x="26" y="132" width="171" height="72" rx="7" fill="#ffffff" stroke="#a78bfa" stroke-width="1.4"/>
+            <text x="111" y="152" text-anchor="middle" fill="#5b21b6" font-size="10.5" font-weight="800">類別 4：組織使用產品</text>
+            <text x="111" y="169" text-anchor="middle" fill="#475569" font-size="9.2">外購原物料、資本財</text>
+            <text x="111" y="184" text-anchor="middle" fill="#475569" font-size="9.2">委外廢棄物清運處理</text>
+            <text x="111" y="198" text-anchor="middle" fill="#7c3aed" font-size="8.8" font-weight="700">上游租賃資產、外購服務</text>
+
+            <!-- Organization Boundary -->
+            <rect x="228" y="22" width="244" height="196" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2.4"/>
+            <text x="350" y="42" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">組織邊界內（必盤・核心）</text>
+
+            <rect x="242" y="54" width="216" height="84" rx="7" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+            <text x="350" y="74" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">類別 1：直接排放（Scope 1）</text>
+            <text x="350" y="92" text-anchor="middle" fill="#334155" font-size="9.4">固定燃燒（鍋爐、發電機、爐窯）</text>
+            <text x="350" y="108" text-anchor="middle" fill="#334155" font-size="9.4">移動燃燒（公務車、自有堆高機）</text>
+            <text x="350" y="124" text-anchor="middle" fill="#334155" font-size="9.4">製程＋逸散（冷媒、化糞池、SF₆）</text>
+
+            <rect x="242" y="148" width="216" height="56" rx="7" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+            <text x="350" y="168" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="800">類別 2：輸入能源間接（Scope 2）</text>
+            <text x="350" y="185" text-anchor="middle" fill="#0369a1" font-size="9.4">外購電力、蒸氣、熱能、冷能</text>
+            <text x="350" y="198" text-anchor="middle" fill="#0284c7" font-size="8.8" font-weight="700">建議同時揭露：地點別 ＋ 市場別</text>
+
+            <!-- Downstream -->
+            <rect x="491" y="22" width="195" height="196" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" stroke-dasharray="6,3"/>
+            <text x="588" y="42" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="800">下游與其他（Scope 3）</text>
+            <rect x="503" y="54" width="171" height="72" rx="7" fill="#ffffff" stroke="#fbbf24" stroke-width="1.4"/>
+            <text x="588" y="74" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="800">類別 5：產品使用相關</text>
+            <text x="588" y="91" text-anchor="middle" fill="#475569" font-size="9.2">已售出產品加工／使用</text>
+            <text x="588" y="106" text-anchor="middle" fill="#475569" font-size="9.2">報廢處理階段排放</text>
+            <text x="588" y="120" text-anchor="middle" fill="#d97706" font-size="8.8" font-weight="700">下游租賃、加盟店、投資</text>
+
+            <rect x="503" y="136" width="171" height="68" rx="7" fill="#ffffff" stroke="#fbbf24" stroke-width="1.4"/>
+            <text x="588" y="158" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="800">類別 6：其他間接排放</text>
+            <text x="588" y="176" text-anchor="middle" fill="#475569" font-size="9.2">無法歸入上述五類者</text>
+            <text x="588" y="191" text-anchor="middle" fill="#475569" font-size="9.2">須留存判定與排除理由</text>
+
+            <!-- Bottom note -->
+            <rect x="14" y="226" width="672" height="24" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+            <text x="350" y="242" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">類別 1、2 為強制納入；類別 3～6 依「重大性準則」評分篩選，重大者納入量化，非重大者須記錄排除理由</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Pair 2: SVG 3 & SVG 4 -->
+    <section class="cs-svg-grid">
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🧮 圖 3：量化方法選擇與計算公式決策流程圖</h2>
+        <div class="cs-svg-wrap">
+          <svg viewBox="0 0 700 225" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+              </marker>
+            </defs>
+            <rect x="16" y="18" width="150" height="58" rx="8" fill="#0284c7"/>
+            <text x="91" y="42" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">排放源量化方法</text>
+            <text x="91" y="60" text-anchor="middle" fill="#e0f2fe" font-size="9.5">優先序：準確度高→低</text>
+
+            <line x1="166" y1="47" x2="198" y2="47" stroke="#0284c7" stroke-width="2" marker-end="url(#arrB)"/>
+            <line x1="166" y1="47" x2="198" y2="112" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arrB)"/>
+            <line x1="166" y1="47" x2="198" y2="176" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arrB)"/>
+
+            <rect x="200" y="18" width="210" height="56" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+            <text x="305" y="40" text-anchor="middle" fill="#065f46" font-size="10.8" font-weight="800">1. 直接監測法（CEMS）</text>
+            <text x="305" y="58" text-anchor="middle" fill="#047857" font-size="9.3">連續監測濃度×流速（大電廠／煙囪）</text>
+
+            <rect x="200" y="84" width="210" height="56" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="305" y="106" text-anchor="middle" fill="#4c1d95" font-size="10.8" font-weight="800">2. 質量平衡法（Mass Balance）</text>
+            <text x="305" y="124" text-anchor="middle" fill="#5b21b6" font-size="9.3">投入碳量－產品／廢棄含碳（製程類）</text>
+
+            <rect x="200" y="150" width="210" height="56" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+            <text x="305" y="172" text-anchor="middle" fill="#0c4a6e" font-size="10.8" font-weight="800">3. 排放係數法（最常用）</text>
+            <text x="305" y="190" text-anchor="middle" fill="#0369a1" font-size="9.3">活動數據 AD × 排放係數 EF × GWP</text>
+
+            <!-- Formula output box -->
+            <line x1="410" y1="178" x2="438" y2="178" stroke="#0284c7" stroke-width="2" marker-end="url(#arrB)"/>
+            <rect x="440" y="20" width="244" height="186" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+            <text x="562" y="46" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="800">標準排放量計算公式</text>
+            <rect x="456" y="58" width="212" height="38" rx="6" fill="#ffffff" stroke="#fbbf24"/>
+            <text x="562" y="81" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="800">E = AD × EF × GWP</text>
+            <text x="462" y="116" fill="#334155" font-size="9.5">• AD：實際耗用量（kWh, L, m³, kg）</text>
+            <text x="462" y="135" fill="#334155" font-size="9.5">• 燃料熱值：環境部規定採「低位熱值」</text>
+            <text x="462" y="154" fill="#334155" font-size="9.5">• EF：優先採場址／國家公告係數</text>
+            <text x="462" y="173" fill="#334155" font-size="9.5">• GWP：依標準一致選 AR4/AR5/AR6</text>
+            <text x="562" y="195" text-anchor="middle" fill="#d97706" font-size="9.5" font-weight="800">單位統一：tCO₂e（小數點第 3 位）</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cs-diagram-card">
+        <h2 class="cs-diagram-title">🔍 圖 4：垂直查證（溯源）＋水平查證（比對）稽查路徑圖</h2>
+        <div class="cs-svg-wrap">
+          <svg viewBox="0 0 700 225" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48"/>
+              </marker>
+              <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+              </marker>
+            </defs>
+            <!-- Vertical Audit -->
+            <rect x="16" y="16" width="320" height="192" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="176" y="38" text-anchor="middle" fill="#881337" font-size="11.5" font-weight="800">⬇️ 垂直查證（Vertical Audit｜由上往下溯源）</text>
+
+            <rect x="46" y="49" width="260" height="28" rx="6" fill="#ffffff" stroke="#fb7185"/>
+            <text x="176" y="67" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">盤查報告書摘要總量（12,680.125 tCO₂e）</text>
+            <line x1="176" y1="77" x2="176" y2="91" stroke="#e11d48" stroke-width="1.8" marker-end="url(#arrR)"/>
+
+            <rect x="46" y="93" width="260" height="28" rx="6" fill="#ffffff" stroke="#fb7185"/>
+            <text x="176" y="111" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">Excel 計算清冊（公式、係數、GWP、進位）</text>
+            <line x1="176" y1="121" x2="176" y2="135" stroke="#e11d48" stroke-width="1.8" marker-end="url(#arrR)"/>
+
+            <rect x="46" y="137" width="260" height="28" rx="6" fill="#ffffff" stroke="#fb7185"/>
+            <text x="176" y="155" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">原始憑證（電費單、加油卡明細、冷媒工單）</text>
+            <line x1="176" y1="165" x2="176" y2="177" stroke="#e11d48" stroke-width="1.8" marker-end="url(#arrR)"/>
+
+            <rect x="46" y="178" width="260" height="22" rx="5" fill="#e11d48"/>
+            <text x="176" y="193" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="800">實體設備現場銘牌／校正標籤（Site Tour）</text>
+
+            <!-- Horizontal Audit -->
+            <rect x="358" y="16" width="326" height="192" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+            <text x="521" y="38" text-anchor="middle" fill="#4c1d95" font-size="11.5" font-weight="800">➡️ 水平查證（Horizontal Audit｜跨期異常比對）</text>
+
+            <rect x="380" y="54" width="84" height="54" rx="6" fill="#ffffff" stroke="#a78bfa"/>
+            <text x="422" y="75" text-anchor="middle" fill="#5b21b6" font-size="10" font-weight="800">Q1 用電</text>
+            <text x="422" y="93" text-anchor="middle" fill="#334155" font-size="9.5">1,250 MWh</text>
+            <line x1="464" y1="81" x2="478" y2="81" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#arrP)"/>
+
+            <rect x="480" y="54" width="84" height="54" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+            <text x="522" y="75" text-anchor="middle" fill="#be123c" font-size="10" font-weight="800">Q2 異常！</text>
+            <text x="522" y="93" text-anchor="middle" fill="#be123c" font-size="9.5">420 MWh ⚠️</text>
+            <line x1="564" y1="81" x2="578" y2="81" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#arrP)"/>
+
+            <rect x="580" y="54" width="84" height="54" rx="6" fill="#ffffff" stroke="#a78bfa"/>
+            <text x="622" y="75" text-anchor="middle" fill="#5b21b6" font-size="10" font-weight="800">Q3 用電</text>
+            <text x="622" y="93" text-anchor="middle" fill="#334155" font-size="9.5">1,310 MWh</text>
+
+            <rect x="380" y="124" width="284" height="72" rx="7" fill="#ffffff" stroke="#c4b5fd"/>
+            <text x="522" y="144" text-anchor="middle" fill="#4c1d95" font-size="10.2" font-weight="800">常用交叉比對指標（快速抓漏）</text>
+            <text x="392" y="162" fill="#334155" font-size="9.4">• 逐月／逐季趨勢：查是否漏算某月帳單或抄錯小數點</text>
+            <text x="392" y="177" fill="#334155" font-size="9.4">• 排放強度：每萬元營收或每噸產量之碳排波動比對</text>
+            <text x="392" y="192" fill="#334155" font-size="9.4">• 財務帳勾稽：油資／電費傳票總額 vs 申報用量</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 0 -->
+    <article class="cs-step-card" id="step0">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">0</span>啟動專案、成立推行委員會與制定時程</h2><span class="cs-ch-tag">第 1～2 週</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 核心任務</h4>
+        <p>由最高管理階層簽署承諾啟動專案，釐清<strong>盤查目的</strong>（環境部強制申報、金管會上市櫃永續揭露、歐盟 CBAM 或客戶供應鏈要求），並成立跨部門「溫室氣體盤查推行委員會」，明確指派<strong>管理代表、盤查小組、數據提供部門與內部查證人員（須獨立於數據填報作業）</strong>。</p>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>角色／部門</th><th>主要權責分工</th><th>產出文件</th></tr></thead>
+          <tbody>
+            <tr><td><strong>主任委員（高階主管）</strong></td><td>核定邊界、資源配置、簽署管理審查與盤查聲明</td><td>專案啟動令、管理審查紀錄</td></tr>
+            <tr><td><strong>環安／永續窗口（主導）</strong></td><td>擬定盤查程序書、清冊設計、係數更新、報告彙編</td><td>盤查計畫書、清冊總表、報告書</td></tr>
+            <tr><td><strong>總務／廠務／採購／財務</strong></td><td>提供電費單、油單、冷媒保養單、庫存盤點與原物料帳</td><td>活動數據與原始佐證憑證</td></tr>
+            <tr><td><strong>內部查證小組（獨立）</strong></td><td>執行查證計畫、抽樣核對單據、追蹤缺失矯正（CAR）</td><td>內部查證報告、矯正預防措施單</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s0"><span>Step 0 完成：已指派跨部門窗口、確認法規目的並排定年度甘特圖時程</span></label>
+    </article>
+
+    <!-- STEP 1 -->
+    <article class="cs-step-card u2" id="step1">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">1</span>設定組織邊界（Organizational Boundary）</h2><span class="cs-ch-tag">ISO §5.1</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 組織邊界三大彙總方法</h4>
+        <p>決定哪些廠區、子公司、合資企業或租賃據點要納入盤查範圍。一旦選定方法，原則上應跨年度保持一致（五大原則之「一致性」）。</p>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>彙總方法</th><th>判定標準</th><th>納入比例</th><th>適用情境</th></tr></thead>
+          <tbody>
+            <tr><td><strong>營運控制權法<br>Operational Control</strong></td><td>組織對該營運活動具有<strong>制定與執行營運政策之完整權力</strong></td><td>100% 或 0%</td><td><strong>台灣環境部與企業最常採用</strong>（對齊工廠登記證）</td></tr>
+            <tr><td><strong>財務控制權法<br>Financial Control</strong></td><td>能主導財務與營運政策，以獲取活動之經濟利益</td><td>100% 或 0%</td><td>對齊合併財務報表範圍（IFRS 永續揭露常見）</td></tr>
+            <tr><td><strong>股權持分法<br>Equity Share</strong></td><td>依對子公司或合資事業之<strong>實際持股比例</strong>認列</td><td>依持股 % 分攤</td><td>跨國控股集團、多方合資電廠／石化廠</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-box amber" style="margin-top:10px;">
+        <strong>🔑 租賃資產判斷口訣（考試超高頻！）：</strong>採<strong>營運控制權法</strong>時——「<strong>租入</strong>辦公室／設備且由我方自行操作繳電費」→ 歸我方 Cat.1 / Cat.2；「<strong>出租</strong>屋頂給能源業者裝太陽能並全數售予台電，我方未自用且無營運控制權」→ <strong>不計入</strong>我方 Cat.1 / Cat.2！
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s1"><span>Step 1 完成：已選定彙總方法、盤點所有據點／子公司並釐清租賃邊界</span></label>
+    </article>
+
+    <!-- STEP 2 -->
+    <article class="cs-step-card u3" id="step2">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">2</span>界定報告邊界與重大間接排放</h2><span class="cs-ch-tag">ISO §5.2 &amp; 附錄 H</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 類別 1～6 盤查與重大間接排放篩選</h4>
+        <p><strong>類別 1（直接）與類別 2（輸入能源間接）為強制納入</strong>；<strong>類別 3～6（其他間接）</strong>則須建立客觀、可驗證的「<strong>重大間接排放鑑別準則</strong>」，針對所有潛在間接排放源進行評分，超過門檻者納入量化與揭露，未達門檻者須於報告書記錄排除理由。</p>
+      </div>
+      <div class="cs-grid-3" style="margin-top:10px;">
+        <div class="cs-box green"><strong>準則 1｜排放規模（Magnitude）</strong><br>預估排放量佔總體間接排放比例（常佔最高權重，例 40%～50%）。</div>
+        <div class="cs-box blue"><strong>準則 2｜影響程度與可控性</strong><br>組織是否有能力透過採購策略、設計變更或議約降低該排放。</div>
+        <div class="cs-box purple"><strong>準則 3｜數據可得性與預期使用者</strong><br>上下游是否能提供合理可信數據，以及客戶、投資人或法規是否高度關注。</div>
+      </div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>🔍 稽查紅線</span><span class="cs-audit-tag">避免刻意排除</span></div>
+        <ul class="cs-audit-list">
+          <li>不可僅因「數據不好拿」就把明顯最大的間接排放源（如製造業的外購鋼材／鋁錠原料）評為非重大。</li>
+          <li>評分表之權重、分數級距與重大性門檻（如總分 ≥ 60% 或前 80% 排放量）必須書面化並跨年一致套用。</li>
+        </ul>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s2"><span>Step 2 完成：已建立重大性評分表並完成類別 3～6 納入／排除清單</span></label>
+    </article>
+
+    <!-- STEP 3 -->
+    <article class="cs-step-card u4" id="step3">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">3</span>基準年設立與重新計算原則</h2><span class="cs-ch-tag">ISO §6.4</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 基準年設立 3 大條件</h4>
+        <p>選擇具有<strong>① 數據完整可驗證、② 代表正常營運年份（避開疫情停工等異常年）、③ 符合法規或減碳目標要求（如 SBTi、2030/2050 淨零路徑）</strong>的歷史年度作為基準年，並訂定「<strong>重新計算顯著性門檻</strong>」（實務常見設定為 3% 或 5%）。</p>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>情境類型</th><th>具體發生案例</th><th>是否啟動基準年重算？</th></tr></thead>
+          <tbody>
+            <tr><td><strong>結構性變化</strong></td><td>併購新廠、出售／關閉既有產線、部門分割、租賃轉移</td><td><strong style="color:#be123c;">✅ 是</strong>（累計影響達門檻時必重算）</td></tr>
+            <tr><td><strong>方法／係數重大變更</strong></td><td>計算方法改版、排放係數或 GWP 版本由 AR4 改為 AR5/AR6</td><td><strong style="color:#be123c;">✅ 是</strong>（達門檻時須維持可比較性）</td></tr>
+            <tr><td><strong>重大歷史錯誤</strong></td><td>發現基準年漏盤大型發電機、電費單位抄錯 1,000 倍</td><td><strong style="color:#be123c;">✅ 是</strong>（修正錯誤並說明差異）</td></tr>
+            <tr><td><strong>有機成長／減量成果</strong></td><td>訂單增加、產能自然擴張、自建新廠房、導入變頻省電設備</td><td><strong style="color:#059669;">❌ 否</strong>（反映真實績效，不得重算）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s3"><span>Step 3 完成：已明定基準年、顯著性門檻及重算觸發程序</span></label>
+    </article>
+
+    <!-- STEP 4 -->
+    <article class="cs-step-card u5" id="step4">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">4</span>排放源鑑別與清冊建立</h2><span class="cs-ch-tag">ISO §6.1 &amp; 現場走查</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 六大必盤排放源對照表（別漏掉隱藏殺手！）</h4>
+        <p>結合平面圖、設備財產清冊、能源採購帳目與<strong>現場走查（Site Walk）</strong>，逐棟逐層盤點所有溫室氣體排放源，建立唯一編號的「排放源清冊」。</p>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>排放型態</th><th>常見設備與現場標的</th><th>對應氣體</th><th>最常漏盤盲點</th></tr></thead>
+          <tbody>
+            <tr><td><strong>固定燃燒（Cat.1）</strong></td><td>鍋爐、加熱爐、熔煉爐、緊急發電機、消防泵浦引擎</td><td>CO₂, CH₄, N₂O</td><td>屋頂／地下室的<strong>緊急發電機測試用柴油</strong>、廚房桶裝瓦斯</td></tr>
+            <tr><td><strong>移動燃燒（Cat.1）</strong></td><td>公務車、貨車、堆高機、堆土機、割草機</td><td>CO₂, CH₄, N₂O</td><td>油電混合車汽油、租賃公務車（我方加油）、柴油堆高機</td></tr>
+            <tr><td><strong>製程排放（Cat.1）</strong></td><td>乙炔／CO₂ 焊接氣瓶、酸洗碳酸鹽反應、半導體蝕刻</td><td>CO₂, PFCs, NF₃</td><td>維護保養室的<strong>乙炔鋼瓶</strong>與 CO₂ 保護氣</td></tr>
+            <tr><td><strong>逸散排放（Cat.1）</strong></td><td>空調／冰水主機、飲水機、除濕機冷媒；GIS 開關；滅火器</td><td>HFCs, SF₆, CO₂</td><td><strong>小型飲水機／冰箱冷媒</strong>、高壓變電室 SF₆、CO₂ 滅火器</td></tr>
+            <tr><td><strong>化糞池逸散（Cat.1）</strong></td><td>廠區生活污水化糞池（厭氧分解）</td><td>CH₄</td><td>僅接納公共污水下水道且無化糞池者可免計，須留證</td></tr>
+            <tr><td><strong>輸入能源（Cat.2）</strong></td><td>台電外購電力、工業區外購蒸汽／冷凍水</td><td>CO₂e</td><td>多張獨立電號漏加總（如宿舍、倉庫、警衛室獨立電表）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s4"><span>Step 4 完成：完成現場走查並為每項排放源完成唯一編號與歸類</span></label>
+    </article>
+
+    <!-- STEP 5 -->
+    <article class="cs-step-card" id="step5">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">5</span>活動數據蒐集與佐證單據</h2><span class="cs-ch-tag">6 年法定保存</span></div>
+      <div class="cs-grid-2">
+        <div class="cs-box blue">
+          <strong>⚡ 跨月電費單拆算公式（超常考！）</strong><br>
+          當台電抄表區間跨越 12 月 31 日（如 <code>2024/12/16～2025/01/15</code>，共 31 天，度數 31,000 kWh）時，須依<strong>實際天數比例拆算</strong>歸屬年度：<br>
+          <code>2024 年度應計 = 31,000 × (16 ÷ 31) = 16,000 kWh</code><br>
+          （2025 年 1/1～1/15 的 15 天度數歸入下一年度）。
+        </div>
+        <div class="cs-box green">
+          <strong>📦 採購庫存法（避免把買的當用的）</strong><br>
+          針對煤炭、柴油、重油、冷媒、乙炔等可囤積物資，不可直接拿「發票採購量」當「實際消耗量」，必須套用庫存盤點公式：<br>
+          <code>年度實際用量 = 期初庫存 + 本期採購 − 期末庫存</code><br>
+          並檢附倉庫領用單或期末盤點表佐證。
+        </div>
+      </div>
+      <div class="cs-clause-box" style="margin-top:12px;">
+        <h4>🗂️ 單據品質階層與保存規定</h4>
+        <p><strong>數據品質優先序：</strong>連續自動監測紀錄／正式公用事業帳單（度數、m³）＞ 校正過之內部流量計／電子加油卡公升明細 ＞ 採購發票推估。依台灣《溫室氣體排放量盤查登錄及查驗管理辦法》，所有活動數據原始憑證、計算表、係數來源截圖與查證紀錄均須<strong>妥善保存至少 6 年</strong>。</p>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s5"><span>Step 5 完成：完成跨月電費拆算、採購庫存核對並建立 6 年電子歸檔</span></label>
+    </article>
+
+    <!-- STEP 6 -->
+    <article class="cs-step-card u2" id="step6">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">6</span>量化方法、排放係數 6 層優先序與 GWP 版本</h2><span class="cs-ch-tag">ISO §6.2 &amp; §6.3</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 排放係數（EF）選用 6 層優先序（由高至低）</h4>
+        <ol style="margin:6px 0 0;padding-left:20px;font-size:0.93rem;">
+          <li><strong>自廠實測係數</strong>（如 CEMS 連續監測、第三方實驗室燃料含碳率／熱值檢測）</li>
+          <li><strong>同製程／同設備量測或供應商專屬係數</strong>（具查證聲明書之供應商係數）</li>
+          <li><strong>國家公告係數</strong>（如台灣環境部《溫室氣體排放係數管理表》6.0.4 版、能源署電力排碳係數）</li>
+          <li><strong>區域／產業公協會係數</strong>（如經濟部工業局、國際鋁業協會、電子業公協會數據）</li>
+          <li><strong>國際權威資料庫係數</strong>（如 IPCC 2006／2019 指南、IEA、DEFRA、EPA、Ecoinvent）</li>
+          <li><strong>同類替代或文獻推估係數</strong>（應清楚揭露假設與較高不確定性）</li>
+        </ol>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>GWP 評估報告版本</th><th>CO₂</th><th>CH₄（甲烷）</th><th>N₂O（氧化亞氮）</th><th>SF₆（六氟化硫）</th><th>常見適用情境</th></tr></thead>
+          <tbody>
+            <tr><td><strong>IPCC AR4（2007）</strong></td><td>1</td><td>25</td><td>298</td><td>22,800</td><td>部分舊版法規／早期歷史比較</td></tr>
+            <tr><td><strong>IPCC AR5（2013）</strong></td><td>1</td><td>28</td><td>265</td><td>23,500</td><td><strong>台灣環境部目前強制申報主流</strong></td></tr>
+            <tr><td><strong>IPCC AR6（2021）</strong></td><td>1</td><td>27.9（化石）/ 29.8（註）</td><td>273</td><td>25,200</td><td>國際供應鏈／SBTi 最新接軌建議</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.84rem;color:var(--text-muted);margin:4px 0 0;">註：AR6 區分非化石來源 CH₄（27.0）與化石來源 CH₄（29.8），無碳回饋條件下常見簡化引用 27.9／29.8，實際請依該年度官方公告或國際客戶指定表填列。</p>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s6"><span>Step 6 完成：確認全清冊係數出處年份、燃料低位熱值及統一之 GWP 版本</span></label>
+    </article>
+
+    <!-- STEP 7 -->
+    <article class="cs-step-card u3" id="step7">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">7</span>逐步量化計算與電力雙軌揭露</h2><span class="cs-ch-tag">實戰手算示範</span></div>
+      <div class="cs-formula-box">
+        <strong>① 電力排碳「雙軌揭露」（ISO 14064-1 附錄 E / GHG Protocol Scope 2）</strong><br>
+        • <strong>地點別（Location-based）</strong>：以電網平均排碳係數計算（台灣採經濟部能源署公告值，例如 <code>0.474 kgCO₂e/kWh</code>）。<br>
+        • <strong>市場別（Market-based）</strong>：反映企業實際綠電採購合約，須具備合法註銷之再生能源憑證（T-REC / CPPA）方可將對應度數以 <strong>0</strong> 計列，其餘電網電力採剩餘組合係數計算。
+      </div>
+      <div class="cs-box green" style="margin-top:12px;">
+        <strong>🧮 實戰手算示範（請跟著驗算一次！）：</strong><br>
+        1. <strong>外購電力（Cat.2）</strong>：年度用電 1,000,000 kWh，能源署係數 0.474 kgCO₂e/kWh：<br>
+        <code>1,000,000 × 0.474 ÷ 1,000 = 474.000 tCO₂e</code>（若已取得 200,000 kWh 之 T-REC 憑證，市場別降為 <code>800,000 × 0.474 ÷ 1,000 = 379.200 tCO₂e</code>）。<br><br>
+        2. <strong>冰水機冷媒逸散（Cat.1）</strong>：R-134a 原始填充量 0.007 公噸、年溢散率 7.4%、GWP（AR4）= 1,430 或題設 1,136：<br>
+        <code>0.007 t × 7.4% × 1,136 = 0.588 tCO₂e</code>（實務上若有實際補充量工單，優先以「實際補充量」計算！）。<br><br>
+        3. <strong>固定源柴油（Cat.1）</strong>：1,000 公升柴油，若題設係數 2.606 kgCO₂e/L：<br>
+        <code>1,000 × 2.606 ÷ 1,000 = 2.606 tCO₂e</code>（台灣環境部正式清冊應依「公升 × 低位熱值 × 氣體係數 × GWP」分別算出 CO₂、CH₄、N₂O）。
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s7"><span>Step 7 完成：完成全部排放源公式驗算、小數點第三位對齊與電力雙軌揭露</span></label>
+    </article>
+
+    <!-- STEP 8 -->
+    <article class="cs-step-card u4" id="step8">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">8</span>不確定性評估、資訊品質管理與內部查證</h2><span class="cs-ch-tag">ISO §8 &amp; 附錄 C</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 品質管理三大門檻與不確定性區別</h4>
+        <p><strong>不確定性（Uncertainty）≠ 錯誤（Error）</strong>：錯誤是可以修正的計算／抄錄失誤；不確定性則是因儀表精度或係數統計推估而天然存在的合理變異範圍（95% 信賴區間）。</p>
+        <p style="margin-top:6px;">常見盤查品質門檻：<strong>0.5%</strong>（單一排放源可考慮忽略或簡化之參考值，但須列冊說明）、<strong>3%</strong>（部分高標準企業內部重算／警示門檻）、<strong>5%</strong>（外部查證常見之<strong>實質性門檻 Materiality</strong>，累計誤差逾 5% 將無法取得無保留意見）。</p>
+      </div>
+      <div class="cs-grid-2" style="margin-top:12px;">
+        <div class="cs-box purple">
+          <strong>🔎 內部查證「垂直＋水平」雙法</strong><br>
+          • <strong>垂直查證</strong>：報告書數字 → 清冊 Excel → 原始發票／電費單 → 現場設備銘牌。<br>
+          • <strong>水平查證</strong>：逐月度數比較、跨年排放強度對照、與財務帳目（油資／電費傳票）勾稽。
+        </div>
+        <div class="cs-box amber">
+          <strong>🧪 查證員常用「四種測試法」</strong><br>
+          1. <strong>重新計算（Recalculation）</strong>：重算 Excel 加總與公式。<br>
+          2. <strong>追溯（Tracing）</strong>：由原始單據順查至最終報告書。<br>
+          3. <strong>逆查（Vouching）</strong>：由報告書數字反查回原始憑證。<br>
+          4. <strong>確認／詢證（Confirmation）</strong>：訪談現場人員或比對第三方證明。
+        </div>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s8"><span>Step 8 完成：完成不確定性評估、儀表校正核對與獨立內部查證矯正</span></label>
+    </article>
+
+    <!-- STEP 9 -->
+    <article class="cs-step-card u5" id="step9">
+      <div class="cs-step-head"><h2 class="cs-step-title"><span class="cs-step-num">9</span>盤查報告書撰寫、管理審查與外部查證</h2><span class="cs-ch-tag">ISO §9 &amp; §10</span></div>
+      <div class="cs-clause-box">
+        <h4>📌 報告書必要內容與管理審查</h4>
+        <p>依 ISO 14064-1 第 9.3.1 條編製正式報告書（含組織與報告邊界、類別 1 七大氣體分項量、生物源 CO₂ 獨立揭露、類別 2 雙軌、重大間接排放、排除理由、基準年與重算、係數與 GWP 版本、不確定性結果），完成高階<strong>管理審查</strong>後，即可交付第三方查驗機構（依 ISO 14064-3 執行外部查證）。</p>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>比較維度</th><th>合理保證（Reasonable Assurance）</th><th>有限保證（Limited Assurance）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>查證深度</strong></td><td>高深度；廣泛抽樣、現場全面勘查與嚴格測試</td><td>中度；以分析性程序與訪談為主，抽樣較少</td></tr>
+            <tr><td><strong>聲明用語</strong></td><td>正面肯定：「…<strong>係屬允當表達</strong>，符合準則要求」</td><td>負面保證：「…<strong>未發現</strong>不實表達之情事」</td></tr>
+            <tr><td><strong>常見適用對象</strong></td><td>環境部法定強制申報、類別 1＋2 核心總量</td><td>多數企業範疇 3 自願性揭露、中小型供應鏈初審</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-box green" style="margin-top:10px;">
+        <strong>📄 延伸閱讀範例：</strong>想直接參考符合 ISO 14064-1 第 9.3.1 條的完整範本？請開啟 <a href="report_ghg_sample.html" style="color:var(--primary);font-weight:800;">綠鋁科技溫室氣體盤查報告書完整實例 ➔</a>
+      </div>
+      <label class="cs-check-item" style="margin-top:10px;"><input type="checkbox" id="gs_s9"><span>Step 9 完成：完成管理審查、確認保證等級並備妥外部查證佐證資料</span></label>
+    </article>
+
+    <!-- Common Mistakes & Fixes -->
+    <section class="cs-step-card" id="mistakes">
+      <div class="cs-step-head"><h2 class="cs-step-title">⚠️ 企業碳盤查 6 大常見錯誤與修正對策</h2><span class="cs-ch-tag">外稽高頻缺失</span></div>
+      <div class="cs-mistake-grid">
+        <div class="cs-mistake-card">
+          <h4>❌ 錯誤 1：用「電費／油資金額」推算用量</h4>
+          <p>電價與油價隨季節浮動，以金額反推會嚴重違反「準確性」。</p>
+          <p><strong>✅ 修正：</strong>一律改取實際度數（kWh）或公升數（L），如中油電子加油卡明細。</p>
+        </div>
+        <div class="cs-mistake-card">
+          <h4>❌ 錯誤 2：跨月帳單直接整張認列當年度</h4>
+          <p>將 12/16～1/15 整月電量全算進當年或漏算，導致邊界時間不一致。</p>
+          <p><strong>✅ 修正：</strong>依跨年實際天數比例拆算，並於清冊註記公式。</p>
+        </div>
+        <div class="cs-mistake-card">
+          <h4>❌ 錯誤 3：漏盤小型冷媒、發電機與公務車</h4>
+          <p>現場走查發現飲水機冷媒、屋頂發電機或主管公務車未入清冊。</p>
+          <p><strong>✅ 修正：</strong>搭配財產清冊與設備維護商保養紀錄進行 100% 現場核對。</p>
+        </div>
+        <div class="cs-mistake-card">
+          <h4>❌ 錯誤 4：Excel 公式寫死常數、未標出處</h4>
+          <p>出現 <code>=B2*0.474</code> 等硬編碼公式，未記載公告年份與來源連結。</p>
+          <p><strong>✅ 修正：</strong>獨立建立「排放係數表」工作表，標註版本、單位與參考網址。</p>
+        </div>
+        <div class="cs-mistake-card">
+          <h4>❌ 錯誤 5：把「有機成長／節能」拿去重算基準年</h4>
+          <p>因訂單成長或換裝變頻馬達就擅自調整基準年，扭曲減量趨勢。</p>
+          <p><strong>✅ 修正：</strong>僅於結構性變化、方法／GWP 重大變更或重大錯誤時重算。</p>
+        </div>
+        <div class="cs-mistake-card">
+          <h4>❌ 錯誤 6：沒買 T-REC 卻直接把綠電算成 0</h4>
+          <p>僅憑房東口頭宣稱使用綠電，無法提供註銷憑證。</p>
+          <p><strong>✅ 修正：</strong>無憑證者須依地點別電網係數計算，有憑證方得計入市場別。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Exam Links -->
+    <section class="cs-step-card" id="exam-links">
+      <div class="cs-step-head"><h2 class="cs-step-title">🎯 關聯官方考古題直達練習（共 10 題・已驗證題號）</h2><span class="cs-ch-tag">點擊直接刷題</span></div>
+      <div class="cs-exam-links">
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_1&q=2" target="_blank">115-1 中級一 Q2｜範疇二能源間接排放 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=middle_115_1_2&q=25" target="_blank">115-1 中級二 Q25｜排放係數選用優先序 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=4" target="_blank">115-1 初級二 Q4｜營運控制權組織邊界 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=6" target="_blank">115-1 初級二 Q6｜不確定性與誤差差異 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=9" target="_blank">115-1 初級二 Q9｜冰水機冷媒逸散手算 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=17" target="_blank">115-1 初級二 Q17｜燃料低位熱值規定 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=23" target="_blank">115-1 初級二 Q23｜再生能源係數計 0 條件 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=29" target="_blank">115-1 初級二 Q29｜基準年不需重算情境 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=30" target="_blank">115-1 初級二 Q30｜電力係數透明度揭露 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=13" target="_blank">115-3 初級二 Q13｜租賃邊界與 5% 門檻 ↗</a>
+      </div>
+    </section>
+
+    <footer class="cs-footer">
+      <span><a href="index.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 返回考古題主頁</a></span>
+      <span><a href="iso_14064_1.html" style="color:var(--primary);font-weight:700;text-decoration:none;">深入研讀：ISO 14064-1:2018 全條文解析 →</a></span>
+    </footer>
+  </main>
+
+  <script src="case_study.js"></script>
+</body>
+</html>

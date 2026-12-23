@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>產品碳足跡完整步驟（ISO 14067:2018 實戰流程全攻略）｜iPAS 淨零碳規劃管理師</title>
+  <link rel="stylesheet" href="case_study.css">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/cfp_full_steps.html">
+  <meta name="description" content="依 ISO 14067:2018 完整拆解產品碳足跡（CFP）Step 0～Step 9 實戰步驟：PCR 查找、功能／宣告單位、B2B/B2C 系統邊界、一／二級數據、4 層分配、6 層排放係數、特定排放、DQR 系譜矩陣、5 項分開揭露與查證／關鍵性審查全攻略。">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#059669">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+  <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/cfp_full_steps.html">
+  <meta property="og:title" content="產品碳足跡完整步驟（ISO 14067:2018 實戰流程全攻略）">
+  <meta property="og:description" content="從 Step 0 專案啟動到 Step 9 報告書、第三方查證與環境部平台匯入，含 4 張流程 SVG 圖解、互動檢核表、常見地雷與歷屆考題直連。">
+  <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "產品碳足跡完整步驟（ISO 14067:2018 實戰流程全攻略）", "url": "https://echomanrido.github.io/ipas-net_zero/cfp_full_steps.html", "description": "依 ISO 14067:2018 完整拆解產品碳足跡（CFP）Step 0～Step 9 實戰步驟、4 張 inline SVG 流程圖、互動檢核表與歷屆考古題連結。", "inLanguage": "zh-Hant", "educationalLevel": "iPAS 淨零碳規劃管理師", "isPartOf": {"@type": "WebSite", "name": "iPAS 淨零碳規劃管理師考古題學習系統", "url": "https://echomanrido.github.io/ipas-net_zero/"}}</script>
+  <link rel="apple-touch-icon" href="./icon-192.png">
+</head>
+<body>
+  <header class="cs-topbar">
+    <div class="cs-topbar-inner">
+      <a class="cs-brand" href="index.html"><span class="cs-brand-icon">CFP</span><span>產品碳足跡完整步驟</span></a>
+      <nav class="cs-nav-links">
+        <a class="cs-nav-link" href="index.html">🌱 考古題主頁</a>
+        <a class="cs-nav-link" href="ghg_inventory_steps.html">🧭 碳盤查步驟</a>
+        <a class="cs-nav-link active" href="cfp_full_steps.html">👣 碳足跡步驟</a>
+        <a class="cs-nav-link" href="iso_14064_1.html">📘 ISO 14064-1</a>
+        <a class="cs-nav-link" href="iso_14067.html">📗 ISO 14067</a>
+        <a class="cs-nav-link" href="report_cfp_sample.html">📋 碳足跡報告書</a>
+        <button class="cs-theme-btn" id="cs-theme-btn" onclick="toggleCaseTheme()">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-container">
+    <section class="cs-hero industry">
+      <div class="cs-hero-badge-row">
+        <span class="cs-hero-badge">👣 ISO 14067:2018（CNS 14067:2019）</span>
+        <span class="cs-hero-badge">Step 0～Step 9 全流程實戰指南</span>
+        <span class="cs-hero-badge">4 張高解析 SVG 圖解 × 互動進度檢核</span>
+      </div>
+      <h1>產品碳足跡完整步驟（ISO 14067:2018 實戰流程全攻略）</h1>
+      <p>從<strong>啟動選定標的產品、查找 CFP-PCR、界定功能／宣告單位、繪製 5 步驟製程流程圖</strong>，到<strong>蒐集一／二級數據、4 層分配、6 層排放係數挑選、DQR 系譜矩陣、5 項必須分開揭露項目與查證／環境部平台匯入</strong>，一次打通考照重點與工廠落地實務。</p>
+    </section>
+
+    <section class="cs-kpi-grid">
+      <div class="cs-kpi-card"><div class="cs-kpi-label">完整實戰步驟</div><div class="cs-kpi-value">Step 0–9</div><div class="cs-kpi-note">共 10 大階段涵蓋規劃至查證</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">B2C 生命週期階段</div><div class="cs-kpi-value">5 大階段</div><div class="cs-kpi-note">原料／製造／配送／使用／廢棄</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">高品質數據品質門檻</div><div class="cs-kpi-value">DQR ≤ 1.7</div><div class="cs-kpi-note">Re/Co/Ti/Ge/Te 五維度評分</div></div>
+      <div class="cs-kpi-card"><div class="cs-kpi-label">台灣合理保證覆蓋率</div><div class="cs-kpi-value">前 75%</div><div class="cs-kpi-note">累計前 75% 排放源須經查證</div></div>
+    </section>
+
+    <section class="cs-toc-card">
+      <h2 class="cs-diagram-title" style="margin-bottom:4px;">🧭 Step 0～Step 9 快速導覽與實作檢核進度</h2>
+      <div class="cs-progress-wrap">
+        <span>實戰步驟完成進度</span>
+        <div class="cs-progress-track"><div class="cs-progress-fill" id="cs-progress-fill"></div></div>
+        <span id="cs-progress-text">0 / 10 項完成（0%）</span>
+      </div>
+      <div class="cs-toc-grid">
+        <a class="cs-toc-link" href="#step0">Step 0｜啟動與選定標的產品</a>
+        <a class="cs-toc-link" href="#step1">Step 1｜查找／制定 CFP-PCR</a>
+        <a class="cs-toc-link" href="#step2">Step 2｜目的範疇與功能／宣告單位</a>
+        <a class="cs-toc-link" href="#step3">Step 3｜製程流程圖與系統邊界</a>
+        <a class="cs-toc-link" href="#step4">Step 4｜活動數據分類與質量平衡</a>
+        <a class="cs-toc-link" href="#step5">Step 5｜分配原則（4 層優先序）</a>
+        <a class="cs-toc-link" href="#step6">Step 6｜排放係數挑選（6 層優先序）</a>
+        <a class="cs-toc-link" href="#step7">Step 7｜量化計算、特定排放與紅線</a>
+        <a class="cs-toc-link" href="#step8">Step 8｜DQR 系譜矩陣與熱點分析</a>
+        <a class="cs-toc-link" href="#step9">Step 9｜報告書、查證與平台匯入</a>
+        <a class="cs-toc-link" href="#mistakes">⚠️ 常見地雷與修正對照</a>
+        <a class="cs-toc-link" href="#exams">🎯 歷屆考古題直連刷題</a>
+      </div>
+    </section>
+
+    <!-- SVG 1: Full 10-step flowchart -->
+    <section class="cs-diagram-card">
+      <h2 class="cs-diagram-title">🗺️ 圖 1：產品碳足跡（CFP）Step 0～Step 9 實戰全流程圖</h2>
+      <div class="cs-svg-wrap">
+        <svg viewBox="0 0 920 235" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+            </marker>
+            <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+            </marker>
+          </defs>
+          <!-- Row 1: Step 0 -> Step 4 -->
+          <rect x="14" y="18" width="160" height="72" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+          <text x="94" y="42" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">Step 0 啟動與選品</text>
+          <text x="94" y="61" text-anchor="middle" fill="#047857" font-size="10">法規／客戶驅動</text>
+          <text x="94" y="76" text-anchor="middle" fill="#047857" font-size="10">跨部門任務編組</text>
+
+          <line x1="174" y1="54" x2="195" y2="54" stroke="#059669" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+          <rect x="197" y="18" width="160" height="72" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+          <text x="277" y="42" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">Step 1 查找 PCR</text>
+          <text x="277" y="61" text-anchor="middle" fill="#0369a1" font-size="10">CCC Code 比對</text>
+          <text x="277" y="76" text-anchor="middle" fill="#0369a1" font-size="10">ISO 14027 制定流程</text>
+
+          <line x1="357" y1="54" x2="378" y2="54" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+          <rect x="380" y="18" width="160" height="72" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+          <text x="460" y="42" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">Step 2 目的與單位</text>
+          <text x="460" y="61" text-anchor="middle" fill="#5b21b6" font-size="10">功能單位 vs 宣告單位</text>
+          <text x="460" y="76" text-anchor="middle" fill="#5b21b6" font-size="10">參考流（Reference Flow）</text>
+
+          <line x1="540" y1="54" x2="561" y2="54" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+          <rect x="563" y="18" width="160" height="72" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+          <text x="643" y="42" text-anchor="middle" fill="#78350f" font-size="12" font-weight="800">Step 3 流程與邊界</text>
+          <text x="643" y="61" text-anchor="middle" fill="#92400e" font-size="10">5 步驟繪製製程圖</text>
+          <text x="643" y="76" text-anchor="middle" fill="#92400e" font-size="10">B2B/B2C＋切斷原則</text>
+
+          <line x1="723" y1="54" x2="744" y2="54" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+          <rect x="746" y="18" width="160" height="72" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+          <text x="826" y="42" text-anchor="middle" fill="#881337" font-size="12" font-weight="800">Step 4 數據蒐集</text>
+          <text x="826" y="61" text-anchor="middle" fill="#be123c" font-size="10">一級／二級數據、BOM</text>
+          <text x="826" y="76" text-anchor="middle" fill="#be123c" font-size="10">5 階段盤查＋質量平衡</text>
+
+          <!-- Connector Row 1 -> Row 2 -->
+          <path d="M 826 90 L 826 112 L 94 112 L 94 130" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
+
+          <!-- Row 2: Step 5 -> Step 9 -->
+          <rect x="14" y="132" width="160" height="72" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+          <text x="94" y="156" text-anchor="middle" fill="#881337" font-size="12" font-weight="800">Step 5 分配原則</text>
+          <text x="94" y="175" text-anchor="middle" fill="#be123c" font-size="10">細分→系統擴張→</text>
+          <text x="94" y="190" text-anchor="middle" fill="#be123c" font-size="10">物理關係→經濟價值</text>
+
+          <line x1="174" y1="168" x2="195" y2="168" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+          <rect x="197" y="132" width="160" height="72" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+          <text x="277" y="156" text-anchor="middle" fill="#78350f" font-size="12" font-weight="800">Step 6 挑選係數</text>
+          <text x="277" y="175" text-anchor="middle" fill="#92400e" font-size="10">6 層優先序＋拆解</text>
+          <text x="277" y="190" text-anchor="middle" fill="#92400e" font-size="10">G/J 欄單位一致性</text>
+
+          <line x1="357" y1="168" x2="378" y2="168" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+          <rect x="380" y="132" width="160" height="72" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+          <text x="460" y="156" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="800">Step 7 量化計算</text>
+          <text x="460" y="175" text-anchor="middle" fill="#5b21b6" font-size="10">化石/生物/dLUC/空運</text>
+          <text x="460" y="190" text-anchor="middle" fill="#5b21b6" font-size="10">紅線：禁止碳抵換</text>
+
+          <line x1="540" y1="168" x2="561" y2="168" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+          <rect x="563" y="132" width="160" height="72" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.8"/>
+          <text x="643" y="156" text-anchor="middle" fill="#0c4a6e" font-size="12" font-weight="800">Step 8 DQR 與熱點</text>
+          <text x="643" y="175" text-anchor="middle" fill="#0369a1" font-size="10">Re/Co/Ti/Ge/Te 評分</text>
+          <text x="643" y="190" text-anchor="middle" fill="#0369a1" font-size="10">熱點鑑別＋敏感度</text>
+
+          <line x1="723" y1="168" x2="744" y2="168" stroke="#059669" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+          <rect x="746" y="132" width="160" height="72" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+          <text x="826" y="156" text-anchor="middle" fill="#065f46" font-size="12" font-weight="800">Step 9 報告與查證</text>
+          <text x="826" y="175" text-anchor="middle" fill="#047857" font-size="10">5 項分開描述揭露</text>
+          <text x="826" y="190" text-anchor="middle" fill="#047857" font-size="10">查證／平台匯入</text>
+
+          <text x="460" y="224" text-anchor="middle" fill="#64748b" font-size="10.5" font-weight="700">※ 採 ISO 14040/14044「反覆法（Iterative Approach）」：若熱點佔比異常或數據缺漏，隨時退回 Step 3～6 精進邊界與一級數據</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- STEP 0 -->
+    <article class="cs-step-card" id="step0">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 0</span>啟動與選定標的產品</h2>
+        <span class="cs-ch-tag">專案立項 × 跨部門分工</span>
+      </div>
+      <p>啟動產品碳足跡（CFP）前，企業必須先確認<strong>驅動力（為什麼要做）</strong>與<strong>標的產品（算哪一支 SKU）</strong>，避免資源分散在低營收或即將停產的品項。</p>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>🎯 常見四大驅動力</h4>
+          <ul class="cs-walk-list">
+            <li><strong>法規／政府採購</strong>：申請台灣環境部「碳足跡標籤」或綠色採購加分。</li>
+            <li><strong>客戶供應鏈要求</strong>：品牌大廠（如歐美 OEM／通路）要求提交 SKU 層級 PCF。</li>
+            <li><strong>綠色出口門檻</strong>：對應歐盟 CBAM、電池法或數位產品護照（DPP）。</li>
+            <li><strong>內部減碳與行銷</strong>：辨識材料熱點、推動 Eco-design 綠色設計。</li>
+          </ul>
+        </div>
+        <div class="cs-box blue">
+          <h4>👥 跨部門分工矩陣（RACI）</h4>
+          <ul class="cs-walk-list">
+            <li><strong>研發／製程工程</strong>：提供 BOM 表、良率、製程流程圖與損耗率。</li>
+            <li><strong>採購／資材</strong>：蒐集原料供應商產地、重量、包材與進廠運輸距離。</li>
+            <li><strong>生管／廠務</strong>：提供 12 個月電費、天然氣、用水、冷媒與廢棄物紀錄。</li>
+            <li><strong>環安／永續推動小組</strong>：統籌 PCR 比對、係數挑選、DQR 計算與外部查證。</li>
+          </ul>
+        </div>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s0"><span>已確認標的產品 SKU、專案驅動力、12 個月數據基準期間與跨部門窗口名單</span></label>
+    </article>
+
+    <!-- STEP 1 -->
+    <article class="cs-step-card u2" id="step1">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 1</span>查找或制定適用 CFP-PCR（產品類別規則）</h2>
+        <span class="cs-ch-tag">CCC Code × ISO/TS 14027</span>
+      </div>
+      <p>依 ISO 14067 §6.2，執行量化前<strong>必須優先查找適用的 CFP-PCR（Product Category Rules）</strong>，確保同類產品在宣告單位、系統邊界、使用年限與廢棄回收率上基準一致，避免各說各話。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>情境</th><th>實務作法與依據</th><th>關鍵注意事項</th></tr></thead>
+          <tbody>
+            <tr><td><strong>已有國內有效 PCR</strong></td><td>上<strong>環境部「產品碳足跡資訊網」</strong>以產品名稱或 <strong>CCC Code（中華民國貨品標準分類號列）</strong>檢索</td><td>確認 PCR 版本號與<strong>有效期限（通常 5 年）</strong>，過期不得直接沿用申請碳標籤</td></tr>
+            <tr><td><strong>僅有國際 PCR</strong></td><td>參考國際平台（如 EPD International、UL、SuMPO）同類 PCR，或申請引用修訂</td><td>須符合 ISO 14067 要求；若欲在台灣申請碳標籤，仍須先經環境部程序</td></tr>
+            <tr><td><strong>無適用 PCR</strong></td><td>依 <strong>ISO/TS 14027（CNS 14027）</strong>制定新 CFP-PCR</td><td>取得環境部文件登錄編號後，須於<strong>規定時限內完成草案並提送工作小組審查</strong>；包含利害關係人公聽與獨立專家審查</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>🔍 Step 1 稽查重點</span><span class="cs-audit-sub">PCR 有效性與偏離說明</span></div>
+        <ul>
+          <li><strong>CCC Code 對齊</strong>：查證員會核對出口報單或稅則號列，確認所引用 PCR 確實涵蓋該產品規格與材質。</li>
+          <li><strong>偏離 PCR 須書面舉證</strong>：若實際製程與 PCR 預設情境不符（如 PCR 規定使用年限 5 年、產品實際保證 10 年），必須提出科學依據與合理說明，否則開立不符合事項。</li>
+        </ul>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s1"><span>已完成 CCC Code 檢索，確認適用 CFP-PCR 編號、有效期限與關鍵預設情境</span></label>
+    </article>
+
+    <!-- STEP 2 -->
+    <article class="cs-step-card u3" id="step2">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 2</span>界定研究目的、範疇與宣告／功能單位</h2>
+        <span class="cs-ch-tag">不比較 vs 要比較 × 參考流</span>
+      </div>
+      <p>ISO 14067 §6.3 要求先釐清<strong>「要不要對外比較不同產品」</strong>，這直接決定你要用<strong>宣告單位（Declared Unit）</strong>還是<strong>功能單位（Functional Unit）</strong>，並進一步推導出計算用的<strong>參考流（Reference Flow）</strong>。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>比較項目</th><th>宣告單位（Declared Unit）</th><th>功能單位（Functional Unit）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>適用情境</strong></td><td><strong>不進行跨產品比較</strong>，或僅計算 B2B 部分碳足跡（Partial CFP）</td><td><strong>需要比較不同產品／設計方案</strong>（尤其是公開對外比較主張）</td></tr>
+            <tr><td><strong>定義方式</strong></td><td>以<strong>物理數量</strong>表示（例如：1 支、1 kg、1 公升、1 平方公尺）</td><td>以<strong>量化之產品效能／服務功能</strong>表示（含品質、壽命、使用條件）</td></tr>
+            <tr><td><strong>實戰範例</strong></td><td>「1 支 1.80 kg 之 6061 鋁合金塗裝車架」或「1 kg 工業用聚丙烯粒」</td><td>「提供 10,000 公里騎乘距離之自行車車架服務」或「乾燥雙手 10,000 次（擦手紙 vs 烘手機）」</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-formula-box">
+        <div><strong>📐 參考流（Reference Flow）換算概念：</strong>滿足 1 個「功能單位」實際需要投入的產品數量。</div>
+        <div class="eq">範例：若功能單位＝「使用 10 年之 LED 照明」，燈具 A 壽命 10 年 → 參考流＝1 盞；燈具 B 壽命 5 年 → 參考流＝2 盞！</div>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s2"><span>已明確寫出研究目的、預期受眾、是否公開比較，以及宣告／功能單位與參考流</span></label>
+    </article>
+
+    <!-- STEP 3 + SVG 2 -->
+    <article class="cs-step-card u4" id="step3">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 3</span>繪製製程流程圖（5 步驟）與界定系統邊界</h2>
+        <span class="cs-ch-tag">B2B 搖籃至大門 vs B2C 搖籃到墳墓</span>
+      </div>
+      <p>繪製清楚的<strong>製程流程圖（Process Map）</strong>是防止漏算排放源的第一道防線。實務上建議依下列<strong> 5 步驟</strong>完成：</p>
+      <ol class="cs-walk-list">
+        <li><strong>標出主線工序</strong>：由原料進廠開始，按生產順序畫出裁切、加工、組裝、檢測、包裝至出貨。</li>
+        <li><strong>補齊輔助／公用單元</strong>：空壓機、冰水主機、鍋爐、純水系統、廢水處理場與空調照明。</li>
+        <li><strong>標註所有投入（Inputs）</strong>：主原料、副料、添加劑、內外包材、電力、燃料、製程氣體與自來水。</li>
+        <li><strong>標註所有產出（Outputs）</strong>：合格成品、副產品、不良品、下腳料／廢棄物與逸散氣體。</li>
+        <li><strong>框選系統邊界與切斷項</strong>：區分 B2B／B2C 範圍，將非屬本產品的資本財（廠房／機台製造）、員工通勤與差旅（依 PCR 規定）明確標記排除。</li>
+      </ol>
+
+      <!-- SVG 2: 5-stage B2B/B2C lifecycle boundary map -->
+      <div class="cs-svg-wrap" style="margin-top:14px;">
+        <svg viewBox="0 0 880 265" xmlns="http://www.w3.org/2000/svg">
+          <!-- Stage Boxes -->
+          <rect x="14" y="34" width="156" height="114" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="92" y="58" text-anchor="middle" fill="#881337" font-size="12.5" font-weight="800">1. 原料取得階段</text>
+          <text x="92" y="78" text-anchor="middle" fill="#be123c" font-size="10">主原料／副料開採與加工</text>
+          <text x="92" y="95" text-anchor="middle" fill="#be123c" font-size="10">內／外包裝材料製造</text>
+          <text x="92" y="112" text-anchor="middle" fill="#be123c" font-size="10">原料進廠運輸（海／陸／空）</text>
+          <rect x="34" y="122" width="116" height="18" rx="4" fill="#ffe4e6"/>
+          <text x="92" y="135" text-anchor="middle" fill="#9f1239" font-size="9.5" font-weight="700">上游二級＋供應商一級</text>
+
+          <rect x="188" y="34" width="156" height="114" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+          <text x="266" y="58" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="800">2. 製造階段</text>
+          <text x="266" y="78" text-anchor="middle" fill="#0369a1" font-size="10">廠內電力、燃料、蒸氣</text>
+          <text x="266" y="95" text-anchor="middle" fill="#0369a1" font-size="10">製程排放、冷媒逸散</text>
+          <text x="266" y="112" text-anchor="middle" fill="#0369a1" font-size="10">製程廢水／廢棄物清運處理</text>
+          <rect x="208" y="122" width="116" height="18" rx="4" fill="#dbeafe"/>
+          <text x="266" y="135" text-anchor="middle" fill="#1e40af" font-size="9.5" font-weight="700">核心必採 12 個月一級數據</text>
+
+          <rect x="362" y="34" width="156" height="114" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="440" y="58" text-anchor="middle" fill="#78350f" font-size="12.5" font-weight="800">3. 配送銷售階段</text>
+          <text x="440" y="78" text-anchor="middle" fill="#92400e" font-size="10">成品出廠至倉庫／通路</text>
+          <text x="440" y="95" text-anchor="middle" fill="#92400e" font-size="10">貨櫃海運／卡車／空運</text>
+          <text x="440" y="112" text-anchor="middle" fill="#92400e" font-size="10">倉儲冷凍／冷藏耗電</text>
+          <rect x="382" y="122" width="116" height="18" rx="4" fill="#fef3c7"/>
+          <text x="440" y="135" text-anchor="middle" fill="#92400e" font-size="9.5" font-weight="700">含包材重 t·km 計算</text>
+
+          <rect x="536" y="34" width="156" height="114" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="614" y="58" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">4. 使用階段</text>
+          <text x="614" y="78" text-anchor="middle" fill="#047857" font-size="10">消費者使用耗電／耗水</text>
+          <text x="614" y="95" text-anchor="middle" fill="#047857" font-size="10">清潔劑、耗材更換</text>
+          <text x="614" y="112" text-anchor="middle" fill="#047857" font-size="10">維修保養情境假設</text>
+          <rect x="556" y="122" width="116" height="18" rx="4" fill="#d1fae5"/>
+          <text x="614" y="135" text-anchor="middle" fill="#065f46" font-size="9.5" font-weight="700">依 PCR 或標準情境推估</text>
+
+          <rect x="710" y="34" width="156" height="114" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="788" y="58" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="800">5. 廢棄處理階段</text>
+          <text x="788" y="78" text-anchor="middle" fill="#5b21b6" font-size="10">廢棄產品與包材清運</text>
+          <text x="788" y="95" text-anchor="middle" fill="#5b21b6" font-size="10">資源回收、掩埋、焚化</text>
+          <text x="788" y="112" text-anchor="middle" fill="#5b21b6" font-size="10">國內回收率統計引用</text>
+          <rect x="730" y="122" width="116" height="18" rx="4" fill="#ede9fe"/>
+          <text x="788" y="135" text-anchor="middle" fill="#5b21b6" font-size="9.5" font-weight="700">區分開環／閉環回收</text>
+
+          <!-- Boundary brackets -->
+          <rect x="14" y="162" width="330" height="34" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+          <text x="179" y="183" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="800">B2B 搖籃至大門（Cradle-to-Gate）＝ 部分 CFP</text>
+
+          <rect x="14" y="204" width="852" height="34" rx="6" fill="#dcfce7" stroke="#059669" stroke-width="1.6"/>
+          <text x="440" y="225" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="800">B2C 搖籃到墳墓（Cradle-to-Grave）＝ 完整產品碳足跡 CFP（涵蓋 1～5 階段）</text>
+
+          <!-- Cut-off note -->
+          <rect x="362" y="162" width="504" height="34" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4" stroke-dasharray="5,3"/>
+          <text x="614" y="183" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="800">✂️ 切斷原則（Cut-off）：單項貢獻 &lt; 1% 且累計不超過總排放 5%（高環境衝擊物質不可任意排除）</text>
+
+          <text x="440" y="256" text-anchor="middle" fill="#64748b" font-size="10" font-weight="700">圖 2：僅含階段 1+2 須明確標示為「部分產品碳足跡（Partial CFP）」，不得宣稱為完整 CFP</text>
+        </svg>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s3"><span>已完成 5 步驟製程流程圖，並確認 B2B/B2C 邊界與切斷項目（單項 &lt;1%、累計 ≤5%）</span></label>
+    </article>
+
+    <!-- STEP 4 -->
+    <article class="cs-step-card u5" id="step4">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 4</span>活動數據分類與蒐集（含質量平衡檢核）</h2>
+        <span class="cs-ch-tag">一級／二級數據 × BOM 表</span>
+      </div>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>🟢 一級數據（Primary Data）</h4>
+          <p>直接量測、電表／氣表紀錄、ERP 領料單、磅單、發票或由<strong>原料供應商實測提供</strong>之特定廠址數據。台灣 CFP-PCR 規定：<strong>製造階段必須蒐集完整 12 個月一級數據</strong>，上游佔比高的關鍵原料亦應優先爭取供應商一級數據。</p>
+        </div>
+        <div class="cs-box amber">
+          <h4>🟡 二級數據（Secondary Data）</h4>
+          <p>來自政府公開統計（如環境部回收率、交通部運輸距離）、產業平均報告或 LCA 資料庫（Ecoinvent、GaBi 等）之通用數據。多用於非關鍵上游原料、使用情境與廢棄處理階段，但須於報告中誠實揭露來源。</p>
+        </div>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>生命週期階段</th><th>核心活動數據來源與單據</th><th>常見遺漏提醒</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. 原料取得</strong></td><td>BOM 表、採購單、進貨驗收單、包材規格書、供應商地址與運輸方式</td><td>別忘了<strong>裁切損耗／不良品</strong>導致的實際投入重，以及<strong>一、二、三級包材</strong>（防潮袋／紙箱／棧板）</td></tr>
+            <tr><td><strong>2. 製造階段</strong></td><td>台電電費單、分表抄表、天然氣／柴油發票、冷媒充填單、製程水費、事業廢棄物三聯單</td><td>廠內堆高機柴油、員工宿舍／餐廳公用電（依 PCR 判定）、空壓機與廢水處理場耗電</td></tr>
+            <tr><td><strong>3. 配送銷售</strong></td><td>出貨單、貨櫃海運提單（B/L）、卡車里程、載重與空車回程紀錄、倉儲冷鏈用電</td><td>重量須用<strong>「成品淨重 ＋ 外包裝重量」</strong>（毛重），單位統一換算為 <code>t·km</code>（公噸·公里）</td></tr>
+            <tr><td><strong>4. 使用階段</strong></td><td>產品額定功率（W）、每日使用時數、使用年限（年）、保養耗材與水電需求</td><td>若為 B2C 耗能產品（如家電／車燈），使用階段常佔 <strong>70%～90%</strong> 排放熱點</td></tr>
+            <tr><td><strong>5. 廢棄處理</strong></td><td>環境部公告各縣市／材質回收率、焚化與掩埋比例、清潔隊／處理廠運距</td><td>區分<strong>產品本體</strong>與<strong>包裝材料</strong>之材質別（塑膠／鋁／瓦楞紙）分開設定去向</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-formula-box">
+        <div><strong>⚖️ 質量平衡（Mass Balance）驗算公式（查證員必驗）：</strong></div>
+        <div class="eq">原料實際投入總重 ＝ 合格成品淨重 ＋ 副產品重量 ＋ 不良品／下腳料重量 ＋ 製程損耗（揮發／切削屑）</div>
+        <div style="font-size:0.86rem;color:var(--text-secondary);">例：成品淨重 1.80 kg，製程良率 90%（10% 鋁屑報廢），BOM 投入原料量應為 <code>1.80 ÷ 0.90 ＝ 2.00 kg</code>（或依實際領料單核實），絕非直接填 1.80 kg！</div>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s4"><span>已完成 5 階段活動數據蒐集（含 BOM 與單據），並通過投入＝產出之質量平衡檢核</span></label>
+    </article>
+
+    <!-- STEP 5 & STEP 6 + SVG 3 -->
+    <article class="cs-step-card" id="step5">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 5</span>分配原則（4 層優先序，ISO 14067 §6.4.6）</h2>
+        <span class="cs-ch-tag">共用製程 × 聯產品分攤</span>
+      </div>
+      <p>當同一產線、同一座廠房或同一台公用設備同時生產多種產品（或產出副產品）時，必須嚴格遵守<strong> 4 層優先順序</strong>進行分配；<strong>不可跳階</strong>，若採用多種可行分配法且結果差異顯著，應執行敏感度分析。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>優先序</th><th>方法名稱</th><th>操作方式與實戰舉例</th></tr></thead>
+          <tbody>
+            <tr><td><strong>第 1 優先</strong></td><td><strong>細分單元製程（避免分配）</strong></td><td>加裝獨立電表、氣表或將共用流程拆細為單一產品專線，直接實測耗能，完全不需分攤</td></tr>
+            <tr><td><strong>第 2 優先</strong></td><td><strong>系統擴張（避免分配）</strong></td><td>將副產品之額外功能納入系統邊界，避免硬性切分共同製程之環境負荷</td></tr>
+            <tr><td><strong>第 3 優先</strong></td><td><strong>物理關係分配</strong></td><td>依產品間基礎物理關聯分攤，如<strong>質量（重量）、數量、體積、面積、產出熱值或工時</strong>（最常用）</td></tr>
+            <tr><td><strong>第 4 優先</strong></td><td><strong>其他關係（經濟價值）分配</strong></td><td>僅在<strong>無法建立合理物理關係</strong>時始得採用（如營收／市價佔比），報告書須詳述採用理由</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s5"><span>共用設備與聯產品均依 4 層優先序分配，且全廠分攤總和 ≤ 100% 原始總量</span></label>
+    </article>
+
+    <article class="cs-step-card u2" id="step6">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 6</span>排放係數挑選（6 層優先序）、單位一致性與拆解</h2>
+        <span class="cs-ch-tag">G/J 欄核對 × 係數拆解</span>
+      </div>
+      <p>挑選排放係數時，應同時考量<strong>地理、時間與技術代表性</strong>，並依 6 層優先序逐層往下選擇。於 Excel 計算表（常見如環境部標準表單 <strong>G 欄活動數據單位</strong> vs <strong>J 欄排放係數分母單位</strong>）中，兩者單位必須 100% 一致或設置明確換算係數（如 <code>kg ÷ 1,000 ＝ t</code>）。</p>
+
+      <!-- SVG 3: 4-tier allocation + 6-tier EF decision flow -->
+      <div class="cs-svg-wrap" style="margin-top:12px;">
+        <svg viewBox="0 0 880 250" xmlns="http://www.w3.org/2000/svg">
+          <!-- Left: 4-tier allocation -->
+          <rect x="14" y="14" width="415" height="222" rx="12" fill="#f8fafc" stroke="#0284c7" stroke-width="1.8"/>
+          <text x="221" y="38" text-anchor="middle" fill="#0c4a6e" font-size="13" font-weight="800">Step 5｜分配原則 4 層優先序（§6.4.6）</text>
+
+          <rect x="34" y="54" width="375" height="36" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+          <text x="221" y="76" text-anchor="middle" fill="#065f46" font-size="11.2" font-weight="800">① 細分單元製程（避免分配）→ 獨立電表／專線實測</text>
+
+          <rect x="54" y="98" width="335" height="36" rx="8" fill="#eff6ff" stroke="#0284c7" stroke-width="1.6"/>
+          <text x="221" y="120" text-anchor="middle" fill="#0c4a6e" font-size="11.2" font-weight="800">② 系統擴張（避免分配）→ 納入副產品替代功能</text>
+
+          <rect x="74" y="142" width="295" height="36" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+          <text x="221" y="164" text-anchor="middle" fill="#4c1d95" font-size="11.2" font-weight="800">③ 物理關係分配 → 重量／數量／體積／工時</text>
+
+          <rect x="94" y="186" width="255" height="36" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+          <text x="221" y="208" text-anchor="middle" fill="#78350f" font-size="11.2" font-weight="800">④ 經濟價值分配 → 最後手段，須說明理由</text>
+
+          <!-- Right: 6-tier EF -->
+          <rect x="451" y="14" width="415" height="222" rx="12" fill="#f8fafc" stroke="#059669" stroke-width="1.8"/>
+          <text x="658" y="38" text-anchor="middle" fill="#065f46" font-size="13" font-weight="800">Step 6｜排放係數 6 層挑選優先序</text>
+
+          <rect x="471" y="52" width="375" height="25" rx="6" fill="#059669"/>
+          <text x="658" y="69" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="800">1. 供應商經查證之一級 CFP 數據（最優先／DQR 最佳）</text>
+
+          <rect x="471" y="81" width="375" height="25" rx="6" fill="#0d9488"/>
+          <text x="658" y="98" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">2. 環境部「產品碳足跡資訊網」公告本土係數</text>
+
+          <rect x="471" y="110" width="375" height="25" rx="6" fill="#0284c7"/>
+          <text x="658" y="127" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">3. 國內公協會／工研院／本土 LCA 資料庫</text>
+
+          <rect x="471" y="139" width="375" height="25" rx="6" fill="#4f46e5"/>
+          <text x="658" y="156" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">4. 國際商業 LCA 資料庫（Ecoinvent / GaBi）</text>
+
+          <rect x="471" y="168" width="375" height="25" rx="6" fill="#64748b"/>
+          <text x="658" y="185" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">5. 同業平均數據／國際權威學術文獻</text>
+
+          <rect x="471" y="197" width="375" height="25" rx="6" fill="#e11d48"/>
+          <text x="658" y="214" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">6. 近似材料替代（須降 DQR 分數並詳述差異）</text>
+        </svg>
+      </div>
+      <div class="cs-tip-box"><strong>💡 什麼是「係數拆解」？</strong>當某複合材料（例如「鋁塑複合膜」）在資料庫找不到完全對應的單一係數時，應向供應商取得材質組成比例（例：PET 30% + 鋁箔 15% + PE 55%），分別套用各自原料與加工係數後加總，避免直接拿不準確的通用係數蒙混過關。</div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s6"><span>已依 6 層優先序選定排放係數、完成複合材質拆解，並核對 G/J 欄單位完全一致</span></label>
+    </article>
+
+    <!-- STEP 7 -->
+    <article class="cs-step-card u3" id="step7">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 7</span>量化計算、特定排放處理與禁止碳抵換紅線</h2>
+        <span class="cs-ch-tag">§6.4.9 特定排放 × §6.3.4.1 紅線</span>
+      </div>
+      <div class="cs-formula-box">
+        <div><strong>🧮 單一排放源計算基本公式：</strong></div>
+        <div class="eq">排放量（kgCO₂e / 單位產品）＝ 單位產品活動數據 × 單位換算係數 × 排放係數（kgCO₂e / 單位）</div>
+        <div style="font-size:0.86rem;color:var(--text-secondary);">注意：應採用一致之 <strong>IPCC 100 年期 GWP（AR5 或 AR6）</strong>，並將 5 大生命週期階段加總得出總 CFP（或 Partial CFP）。</div>
+      </div>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>特定溫室氣體項目（§6.4.9）</th><th>ISO 14067 規定處理方式</th></tr></thead>
+          <tbody>
+            <tr><td><strong>化石碳 vs 生物碳</strong></td><td>兩者須<strong>分開紀錄與揭露</strong>；生質材料（如木材、紙箱）之生物碳排放與移除不可與化石碳混為一談</td></tr>
+            <tr><td><strong>直接土地利用變化（dLUC）</strong></td><td>若原料來自<strong>過去 20 年內</strong>由森林／草地等轉為農地生產，<strong>必須量化並獨立列示</strong>（間接 iLUC 僅於有國際共識方法時考量）</td></tr>
+            <tr><td><strong>飛機運輸（Aircraft）</strong></td><td>空運具高空輻射強迫效應，若產品或原料使用空運，其排放量<strong>必須獨立計算與列示</strong></td></tr>
+            <tr><td><strong>電力使用（Electricity）</strong></td><td>依序採用特定供應商契約（綠電憑證／直供，須符防重複計算條件）或區域電網平均係數；若涉及 EACs 造成差異須補充分析</td></tr>
+            <tr><td><strong>產品碳儲存（Carbon Storage）</strong></td><td>如木製家具長期固碳（延遲排放），應獨立揭露，不得直接從產品 CFP 總值隨意抵消而未說明時間性</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-audit-box">
+        <div class="cs-audit-box-head"><span>🚨 最高鐵律紅線：禁止碳抵換（Carbon Offsetting）</span><span class="cs-audit-sub">考試與查證必考</span></div>
+        <ul>
+          <li>依 ISO 14067 §6.3.4.1，<strong>嚴禁將購買之碳權、造林抵換額度或碳信用（Carbon Credits）從產品碳足跡數值中扣減！</strong>即使企業已完成「碳中和（ISO 14068-1）」，對外揭露之原始產品 CFP 數值仍必須保留未抵換前之真實排放量。</li>
+        </ul>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s7"><span>已完成各階段計算、獨立分列化石／生物／dLUC／空運排放，且無任何碳抵換扣減</span></label>
+    </article>
+
+    <!-- STEP 8 -->
+    <article class="cs-step-card u4" id="step8">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 8</span>數據品質 DQR 系譜矩陣與熱點／敏感度分析</h2>
+        <span class="cs-ch-tag">Re/Co/Ti/Ge/Te × ≤1.7 高品質</span>
+      </div>
+      <p>ISO 14067 要求評估盤查數據的<strong>可靠性與代表性</strong>。實務上常採<strong>五維度系譜矩陣（Pedigree Matrix）</strong>評分（<strong>1 分最佳，5 分最差</strong>），再計算加權數據品質等級（DQR）。</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>DQR 維度</th><th>代號</th><th>評估重點（1 分最佳 → 5 分最差）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>可靠性（Reliability）</strong></td><td><code>Re</code></td><td>1＝經第三方查證之實測數據 → 5＝未經查證之粗略估算或假設</td></tr>
+            <tr><td><strong>完整性（Completeness）</strong></td><td><code>Co</code></td><td>1＝涵蓋所有相關場址且期間完整 → 5＝代表性不明或樣本極少</td></tr>
+            <tr><td><strong>時間代表性（Temporal）</strong></td><td><code>Ti</code></td><td>1＝數據年份差距 ≤ 3 年 → 5＝數據年份差距 &gt; 10 年或未知</td></tr>
+            <tr><td><strong>地理代表性（Geographical）</strong></td><td><code>Ge</code></td><td>1＝相同地區／國家之本土數據 → 5＝地理區域不明或完全不同</td></tr>
+            <tr><td><strong>技術代表性（Technological）</strong></td><td><code>Te</code></td><td>1＝來自相同製程、設備與企業 → 5＝不同產業或僅近似技術替代</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs-grid-2">
+        <div class="cs-box green">
+          <h4>📊 DQR 評等標準參考</h4>
+          <p>常見判定基準：<strong>DQR ≤ 1.7 為「高品質（極佳）」</strong>；<code>1.7 &lt; DQR ≤ 3.0</code> 為「中等／基本可接受」；<code>DQR &gt; 3.0</code> 代表不確定性過高，必須優先回頭補採供應商一級數據或更換更貼近的本土係數！</p>
+        </div>
+        <div class="cs-box purple">
+          <h4>🔥 熱點與敏感度分析</h4>
+          <p>列出排放佔比排序（如原料佔 71%、製造佔 20%），對<strong>主要熱點</strong>或<strong>分配／係數假設改動</strong>進行敏感度分析（例如：「改用 50% 再生料，CFP 可降 28%」；「改採經濟分配 vs 質量分配差異達 X%」）。</p>
+        </div>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s8"><span>已完成 DQR 五維度評分（確認關鍵項目品質），並完成熱點排序與敏感度分析</span></label>
+    </article>
+
+    <!-- STEP 9 + SVG 4 -->
+    <article class="cs-step-card u5" id="step9">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title"><span class="cs-step-num">Step 9</span>研究報告書、查證／關鍵性審查與環境部平台匯入</h2>
+        <span class="cs-ch-tag">5 項必須分開描述 × 前 75% 覆蓋</span>
+      </div>
+      <p>依 <strong>ISO 14067 §7.3</strong>，CFP 研究報告書中<strong>下列 5 項資訊必須分開獨立列示</strong>（即使數值為 0 也要保留欄位標示 <code>0.00</code>，不可整行刪除）：</p>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead><tr><th>序號</th><th>ISO 14067 §7.3 必須分開描述之 5 大項目</th><th>查證員檢核重點</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1</strong></td><td><strong>各主要生命週期階段</strong>之 GHG 排放與移除量</td><td>原料／製造／配送／使用／廢棄（Partial CFP 僅列相關階段）</td></tr>
+            <tr><td><strong>2</strong></td><td><strong>化石（Fossil）</strong>淨 GHG 排放與移除量</td><td>燃料、電力化石發電、石化原料、製程與交通排放</td></tr>
+            <tr><td><strong>3</strong></td><td><strong>生物（Biogenic）</strong>淨 GHG 排放與移除量</td><td>木質、紙箱、農作物等生質來源之吸收與釋放</td></tr>
+            <tr><td><strong>4</strong></td><td><strong>直接土地利用變化（dLUC）</strong>造成之排放量</td><td>20 年內土地轉用排放；無轉用仍須列 <code>0.00 kgCO₂e</code></td></tr>
+            <tr><td><strong>5</strong></td><td><strong>飛機運輸（Aircraft）</strong>造成之排放量</td><td>急件空運等航空排放；全數海陸運仍須列 <code>0.00 kgCO₂e</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- SVG 4: 2-stage verification vs critical review flow -->
+      <div class="cs-svg-wrap" style="margin-top:14px;">
+        <svg viewBox="0 0 880 232" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+            </marker>
+          </defs>
+          <!-- Path A: Standard Verification -->
+          <rect x="14" y="14" width="852" height="96" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+          <text x="30" y="36" fill="#065f46" font-size="12" font-weight="800">路徑 A｜不對外比較（申請碳標籤／客戶揭露）→ 第三方查證（ISO 14064-3，合理保證）</text>
+
+          <rect x="30" y="48" width="180" height="48" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+          <text x="120" y="69" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">第 1 階段：書面審查</text>
+          <text x="120" y="85" text-anchor="middle" fill="#047857" font-size="9.5">邊界／PCR／報告書／公式</text>
+
+          <line x1="210" y1="72" x2="238" y2="72" stroke="#475569" stroke-width="1.8" marker-end="url(#arrDark)"/>
+
+          <rect x="240" y="48" width="210" height="48" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+          <text x="345" y="69" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">第 2 階段：現場查證</text>
+          <text x="345" y="85" text-anchor="middle" fill="#047857" font-size="9.5">走查製程＋抽查前 75% 排放單據</text>
+
+          <line x1="450" y1="72" x2="478" y2="72" stroke="#475569" stroke-width="1.8" marker-end="url(#arrDark)"/>
+
+          <rect x="480" y="48" width="180" height="48" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+          <text x="570" y="69" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">缺失改善與核發聲明</text>
+          <text x="570" y="85" text-anchor="middle" fill="#047857" font-size="9.5">CAR 矯正 → 查證聲明書</text>
+
+          <line x1="660" y1="72" x2="688" y2="72" stroke="#475569" stroke-width="1.8" marker-end="url(#arrDark)"/>
+
+          <rect x="690" y="48" width="160" height="48" rx="8" fill="#059669"/>
+          <text x="770" y="69" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">環境部平台匯入</text>
+          <text x="770" y="85" text-anchor="middle" fill="#d1fae5" font-size="9.5">申請核發碳足跡標籤</text>
+
+          <!-- Path B: Critical Review -->
+          <rect x="14" y="122" width="852" height="96" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+          <text x="30" y="144" fill="#881337" font-size="12" font-weight="800">路徑 B｜公開對外比較（宣稱優於競品）→ 關鍵性審查（ISO 14071 Critical Review Panel）</text>
+
+          <rect x="30" y="156" width="225" height="48" rx="8" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+          <text x="142" y="177" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">組成獨立專家審查小組</text>
+          <text x="142" y="193" text-anchor="middle" fill="#be123c" font-size="9.5">主席＋至少 2 位利害關係人專家</text>
+
+          <line x1="255" y1="180" x2="285" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#arrDark)"/>
+
+          <rect x="287" y="156" width="265" height="48" rx="8" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+          <text x="419" y="177" text-anchor="middle" fill="#881337" font-size="11" font-weight="800">審查方法論／功能單位對等性</text>
+          <text x="419" y="193" text-anchor="middle" fill="#be123c" font-size="9.5">確認比較雙方數據品質與邊界一致</text>
+
+          <line x1="552" y1="180" x2="582" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#arrDark)"/>
+
+          <rect x="584" y="156" width="266" height="48" rx="8" fill="#e11d48"/>
+          <text x="717" y="177" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">出具關鍵性審查報告與聲明</text>
+          <text x="717" y="193" text-anchor="middle" fill="#ffe4e6" font-size="9.5">僅單人查證無效，須保留審查紀錄</text>
+        </svg>
+      </div>
+
+      <div class="cs-box blue" style="margin-top:12px;">
+        <h4>🇹🇼 台灣環境部認可產品碳足跡查證機構（常見 5 家）與平台匯入</h4>
+        <p>向環境部申請碳足跡標籤，必須委託經<strong>環境部許可之產品碳足跡查證機構</strong>辦理合理保證等級查證（涵蓋累計前 75% 排放源）。常見國內外認可機構包括：<strong>台灣衛理（BV）、台灣檢驗科技（SGS）、英國標準協會（BSI）、台灣德國萊因（TÜV Rheinland）、金屬工業研究發展中心（MIRDC）</strong>（實際名單與最新許可範圍以環境部氣候變遷署公告為準）。取得查證聲明書後，將清冊與報告匯入<strong>環境部「產品碳足跡資訊網」</strong>審查，通過即可取得碳標籤使用權。</p>
+      </div>
+      <label class="cs-check-item" style="margin-top:12px;"><input type="checkbox" id="cfp_s9"><span>報告書已分列 5 大必要項目，確認查證／關鍵性審查路徑與環境部平台匯入文件</span></label>
+    </article>
+
+    <!-- Common Mistakes & Fixes -->
+    <section class="cs-step-card" id="mistakes" style="border-left-color:#e11d48;">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">⚠️ 產品碳足跡 6 大常見地雷與修正對照</h2>
+        <span class="cs-ch-tag">考場＋外稽最常扣分</span>
+      </div>
+      <div class="cs-mistake-grid">
+        <div class="cs-mistake-card">
+          <strong>地雷 1：用碳權扣減產品 CFP 數值</strong>
+          <div class="fix">✅ 修正：ISO 14067 <strong>嚴禁碳抵換</strong>！碳中和宣告應另依 ISO 14068-1 揭露，原始產品 CFP 不可扣減。</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>地雷 2：只算原料＋製造卻自稱「完整 CFP」</strong>
+          <div class="fix">✅ 修正：B2B 搖籃至大門僅涵蓋 1+2 階段，必須標示為<strong>「部分產品碳足跡（Partial CFP）」</strong>。</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>地雷 3：BOM 只填成品淨重，漏算裁切損耗</strong>
+          <div class="fix">✅ 修正：須做<strong>質量平衡檢核</strong>，補入不良品、下腳料與損耗率，反映實際投入原料重量。</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>地雷 4：運輸單位把 kg·km 當成 t·km 或漏算包材</strong>
+          <div class="fix">✅ 修正：重量須採「淨重＋外包材毛重」並除以 1,000 轉公噸，同時核對 Excel <code>G/J 欄</code> 單位一致。</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>地雷 5：跳階直接用「經濟價值」分配公用電力</strong>
+          <div class="fix">✅ 修正：嚴守 4 層順序（細分→擴張→物理→經濟），能用重量／工時／數量分配時不得改用營收。</div>
+        </div>
+        <div class="cs-mistake-card">
+          <strong>地雷 6：報告書把 dLUC 或空運為 0 的欄位整行刪掉</strong>
+          <div class="fix">✅ 修正：依 §7.3 規定，<strong>5 項分開描述項目缺一不可</strong>；即使數值為 0，也須獨立列項填寫 <code>0.00</code>。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Exam Links -->
+    <section class="cs-step-card u2" id="exams">
+      <div class="cs-step-head">
+        <h2 class="cs-step-title">🎯 歷屆考古題直連刷題（10 題已驗證題庫連結）</h2>
+        <span class="cs-ch-tag">點擊新分頁直達單題解析</span>
+      </div>
+      <div class="cs-exam-links">
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=44" target="_blank">115-1 初級二 Q44｜環境部 PCR 制定時限 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=37" target="_blank">115-2 初級二 Q37｜CNS 14027 PCR 必備內容 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=32" target="_blank">115-2 初級二 Q32｜功能單位主要作用 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=28" target="_blank">115-3 初級二 Q28｜搖籃到大門邊界範圍 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=31" target="_blank">115-1 初級二 Q31｜切斷原則百分比（1%/5%） ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_2_2&q=30" target="_blank">115-2 初級二 Q30｜ISO 14067 分配優先序 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=30" target="_blank">115-3 初級二 Q30｜替代分配敏感度分析 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=47" target="_blank">115-3 初級二 Q47｜產品生命週期禁止抵換 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_1_2&q=49" target="_blank">115-1 初級二 Q49｜研究報告分開描述項目 ↗</a>
+        <a class="cs-exam-pill" href="index.html?subj=primary_115_3_2&q=35" target="_blank">115-3 初級二 Q35｜公開比較關鍵性審查 ↗</a>
+      </div>
+    </section>
+
+    <footer class="cs-footer">
+      <span><a href="ghg_inventory_steps.html" style="color:var(--primary);font-weight:700;text-decoration:none;">← 溫室氣體碳盤查完整步驟（ISO 14064-1）</a></span>
+      <span><a href="iso_14067.html" style="color:var(--primary);font-weight:700;text-decoration:none;">📗 ISO 14067 條文與稽查重點</a> ｜ <a href="report_cfp_sample.html" style="color:var(--primary);font-weight:700;text-decoration:none;">📋 碳足跡報告書完整實例 →</a></span>
+    </footer>
+  </main>
+
+  <script src="case_study.js"></script>
+</body>
+</html>

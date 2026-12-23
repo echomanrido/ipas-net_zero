@@ -1,4 +1,4 @@
-const CACHE_NAME = "ipas-netzero-v20261223p5";
+const CACHE_NAME = "ipas-netzero-v20261224p1";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -14,7 +14,9 @@ const CORE_ASSETS = [
   "./sprint_practice.html",
   "./concept_pk_cards.html",
   "./regulation_quick_ref.html",
-  "./errata_guide.html"
+  "./errata_guide.html",
+  "./ghg_inventory_steps.html",
+  "./cfp_full_steps.html"
 ];
 
 self.addEventListener("install", (event) => {
