@@ -6,434 +6,370 @@
     <title>全站學習心智圖｜iPAS 淨零碳規劃管理師學習地圖</title>
     <meta name="description" content="iPAS 淨零碳規劃管理師全站互動式學習心智圖，一圖掌握 500 題考古題、四冊官方學習指引、ISO 14064-1/14067、報告書範本、6 大實務案例與 12 篇知識百科並支援點擊直達。">
     <meta property="og:title" content="全站學習心智圖｜iPAS 淨零碳規劃管理師">
-    <meta property="og:description" content="互動式可展開收合與搜尋的淨零碳全站知識地圖，點擊節點直達對應考古題、指引與案例。">
+    <meta property="og:description" content="互動式雙側展開、可縮放拖曳與全覽的淨零碳全站知識心智圖，點擊節點直達對應考古題、指引與案例。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
+    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/site_mindmap.html">
+    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
     <link rel="canonical" href="https://echomanrido.github.io/ipas-net_zero/site_mindmap.html">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#059669">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "全站學習心智圖｜iPAS 淨零碳規劃管理師學習地圖", "url": "https://echomanrido.github.io/ipas-net_zero/site_mindmap.html", "description": "iPAS 淨零碳規劃管理師全站互動式學習心智圖，一圖掌握 500 題考古題、四冊官方學習指引、ISO 14064-1/14067、報告書範本、6 大實務案例與 12 篇知識百科並支援點擊直達。", "inLanguage": "zh-Hant", "educationalLevel": "iPAS 淨零碳規劃管理師", "isPartOf": {"@type": "WebSite", "name": "iPAS 淨零碳規劃管理師考古題學習系統", "url": "https://echomanrido.github.io/ipas-net_zero/"}}</script>
     <link rel="stylesheet" href="styles.css?v=20261223m1">
     <style>
+        html, body {
+            background: #070d19 !important;
+            color: #e2e8f0 !important;
+            margin: 0;
+            padding: 0;
+            overflow-x: clip;
+        }
         .mm-page {
-            max-width: 1440px;
+            max-width: 1480px;
             margin: 0 auto;
-            padding: 1.25rem 1.25rem 3.5rem;
+            padding: 0.9rem 0.9rem 2rem;
             box-sizing: border-box;
         }
-        .mm-header {
-            background: linear-gradient(135deg, #0b1528 0%, #112240 100%) !important;
-            border-bottom: 1px solid #1d2d47 !important;
-            padding: 0.65rem 1.25rem !important;
+        .mm-card-shell {
+            background: #0d1626;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+        }
+        .mm-top-bar {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 0.75rem;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
+            gap: 0.85rem;
+            flex-wrap: wrap;
+            padding: 1rem 1.25rem;
+            background: linear-gradient(180deg, #111c30 0%, #0d1626 100%);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.16);
         }
-        .mm-header-title {
+        .mm-title-wrap {
             display: flex;
             align-items: center;
-            gap: 0.65rem;
-            text-decoration: none;
-            color: #ffffff;
+            gap: 0.7rem;
             min-width: 0;
         }
-        .mm-header-title h1 {
-            margin: 0;
-            font-size: 1.08rem;
-            font-weight: 800;
-            color: #ffffff !important;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-        .mm-header-title p {
-            margin: 0;
-            font-size: 0.74rem;
-            color: #94a3b8 !important;
-            white-space: nowrap;
-        }
-        .mm-header-actions {
-            display: flex;
+        .mm-share-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: inline-flex;
             align-items: center;
-            gap: 0.5rem;
+            justify-content: center;
+            color: #38bdf8;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.3);
             flex-shrink: 0;
         }
-        .mm-hdr-btn {
+        .mm-title-wrap h1 {
+            margin: 0;
+            font-size: 1.22rem;
+            font-weight: 800;
+            color: #f8fafc;
+            line-height: 1.3;
+        }
+        .mm-title-wrap span {
+            display: block;
+            font-size: 0.82rem;
+            color: #94a3b8;
+            font-weight: 600;
+        }
+        .mm-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            flex-wrap: wrap;
+        }
+        .mm-ctrl-btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 0.35rem;
-            padding: 0.42rem 0.85rem;
             min-height: 40px;
-            border-radius: 8px;
-            border: 1px solid rgba(255,255,255,0.28);
-            background: rgba(255,255,255,0.09);
-            color: #f8fafc;
-            font-size: 0.84rem;
+            padding: 0.42rem 0.88rem;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, 0.28);
+            background: #1a2438;
+            color: #f1f5f9;
+            font-size: 0.86rem;
             font-weight: 700;
-            text-decoration: none;
             cursor: pointer;
-            white-space: nowrap;
             font-family: inherit;
-        }
-        .mm-hdr-btn:hover {
-            background: rgba(255,255,255,0.18);
-            border-color: #93c5fd;
-        }
-
-        /* Hero & Roadmap */
-        .mm-hero {
-            margin-bottom: 1rem;
-        }
-        .mm-hero h2 {
-            font-size: 1.55rem;
-            font-weight: 800;
-            margin: 0 0 0.35rem;
-            background: linear-gradient(135deg, var(--text-primary), var(--primary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .mm-hero p {
-            margin: 0;
-            font-size: 0.92rem;
-            color: var(--text-secondary);
-        }
-        .mm-roadmap {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 0.7rem;
-            margin: 1rem 0 1.15rem;
-        }
-        .mm-step {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 0.75rem 0.9rem;
             text-decoration: none;
-            color: inherit;
-            display: flex;
-            flex-direction: column;
-            gap: 0.2rem;
-            border-left: 4px solid var(--step-color, #059669);
-            transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+            white-space: nowrap;
+            transition: all 0.16s ease;
         }
-        .mm-step:hover {
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-md);
-            border-color: var(--step-color, #059669);
+        .mm-ctrl-btn:hover {
+            border-color: #38bdf8;
+            background: #22304a;
+            color: #ffffff;
         }
-        .mm-step-num {
-            font-size: 0.72rem;
-            font-weight: 800;
-            color: var(--step-color, #059669);
-            letter-spacing: 0.03em;
+        .mm-ctrl-btn.active {
+            border-color: #38bdf8;
+            background: rgba(14, 165, 233, 0.25);
+            color: #7dd3fc;
         }
-        .mm-step-title {
-            font-size: 0.92rem;
-            font-weight: 800;
-            color: var(--text-primary);
-        }
-        .mm-step-desc {
-            font-size: 0.78rem;
-            color: var(--text-muted);
-            line-height: 1.4;
+        .mm-ctrl-btn.home-btn {
+            border-color: rgba(52, 211, 153, 0.4);
+            color: #6ee7b7;
+            background: rgba(16, 185, 129, 0.12);
         }
 
-        /* Toolbar */
-        .mm-toolbar {
+        /* Sub toolbar: search */
+        .mm-sub-bar {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 0.65rem;
+            gap: 0.7rem;
             flex-wrap: wrap;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 14px;
-            padding: 0.75rem 0.9rem;
-            margin-bottom: 1rem;
-            box-shadow: var(--shadow-sm);
+            padding: 0.65rem 1.25rem;
+            background: #0a1220;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
         }
         .mm-search-wrap {
             position: relative;
-            flex: 1 1 260px;
+            flex: 1 1 240px;
             min-width: 0;
         }
         .mm-search-wrap span {
             position: absolute;
-            left: 0.75rem;
+            left: 0.72rem;
             top: 50%;
             transform: translateY(-50%);
             pointer-events: none;
-            color: var(--text-muted);
+            font-size: 0.9rem;
         }
         .mm-search-input {
             width: 100%;
-            min-height: 42px;
-            padding: 0.45rem 0.85rem 0.45rem 2.25rem;
+            min-height: 38px;
+            padding: 0.36rem 0.8rem 0.36rem 2.15rem;
             font-size: 16px;
             font-family: inherit;
-            border-radius: 10px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-main);
-            color: var(--text-primary);
+            border-radius: 9px;
+            border: 1px solid rgba(148, 163, 184, 0.24);
+            background: #111c30;
+            color: #f8fafc;
             outline: none;
             box-sizing: border-box;
         }
+        .mm-search-input::placeholder {
+            color: #64748b;
+        }
         .mm-search-input:focus {
-            border-color: var(--primary);
-            box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.14);
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
         }
-        .mm-tools-right {
-            display: flex;
-            align-items: center;
-            gap: 0.4rem;
-            flex-wrap: wrap;
-        }
-        .mm-tool-btn {
-            min-height: 38px;
-            padding: 0.36rem 0.75rem;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-main);
-            color: var(--text-secondary);
-            font-size: 0.82rem;
-            font-weight: 700;
-            cursor: pointer;
-            font-family: inherit;
+        .mm-status-text {
+            font-size: 0.8rem;
+            color: #94a3b8;
             white-space: nowrap;
         }
-        .mm-tool-btn:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-        }
-        .mm-tool-btn.active {
-            background: var(--primary);
-            border-color: var(--primary);
-            color: #ffffff;
-        }
-        .mm-stats {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            margin-bottom: 0.65rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-        }
 
-        /* Mind Map Canvas (Horizontal Collapsible Tree with SVG Links) */
-        .mm-canvas-outer {
+        /* Bilateral Canvas Viewport */
+        .mm-viewport {
             position: relative;
             width: 100%;
-            overflow: auto;
-            -webkit-overflow-scrolling: touch;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            box-shadow: var(--shadow-sm);
-            background-image: radial-gradient(var(--border-color) 1px, transparent 1px);
-            background-size: 20px 20px;
+            height: min(74dvh, 780px);
             min-height: 460px;
-            max-height: 76dvh;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.08) 0%, transparent 55%),
+                #060b16;
+            cursor: grab;
+            touch-action: none;
+            user-select: none;
         }
-        .mm-canvas-scaler {
-            transform-origin: 0 0;
-            padding: 1.75rem 2rem;
-            display: inline-block;
-            min-width: 100%;
-            box-sizing: border-box;
+        .mm-viewport.dragging {
+            cursor: grabbing;
         }
-        .mm-stage {
-            position: relative;
-            display: flex;
-            align-items: center;
-            gap: 64px;
-            width: max-content;
-            min-height: 400px;
+        .mm-viewport.hidden {
+            display: none;
         }
-        .mm-svg-links {
+        .mm-canvas-inner {
             position: absolute;
             top: 0;
             left: 0;
+            transform-origin: 0 0;
+            will-change: transform;
+        }
+        .mm-stage {
+            position: relative;
+            display: grid;
+            grid-template-columns: auto 108px auto 108px auto;
+            align-items: center;
+            padding: 56px 64px;
+            width: max-content;
+        }
+        .mm-svg-layer {
+            position: absolute;
+            inset: 0;
             pointer-events: none;
             overflow: visible;
             z-index: 1;
         }
-        .mm-root-node {
+
+        /* Center Hub Node */
+        .mm-hub {
             position: relative;
-            z-index: 2;
-            padding: 1rem 1.25rem;
+            z-index: 3;
+            padding: 16px 26px;
             border-radius: 16px;
-            background: linear-gradient(135deg, #059669 0%, #0284c7 100%);
+            background: linear-gradient(135deg, #0b2c4d 0%, #0f3f66 100%);
+            border: 2px solid #38bdf8;
+            box-shadow: 0 0 28px rgba(56, 189, 248, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.2);
             color: #ffffff;
-            font-weight: 800;
-            font-size: 1.05rem;
             text-align: center;
-            box-shadow: 0 10px 26px rgba(5, 150, 105, 0.28);
-            min-width: 185px;
-            flex-shrink: 0;
-            line-height: 1.4;
+            min-width: 220px;
         }
-        .mm-root-node small {
-            display: block;
-            margin-top: 0.28rem;
-            font-size: 0.75rem;
-            font-weight: 600;
-            opacity: 0.9;
-        }
-        .mm-branches-col {
-            position: relative;
-            z-index: 2;
-            display: flex;
-            flex-direction: column;
-            gap: 1.15rem;
-        }
-        .mm-branch-row {
-            display: flex;
-            align-items: center;
-            gap: 54px;
-        }
-        .mm-branch-node {
-            display: inline-flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.65rem;
-            padding: 0.68rem 0.95rem;
-            border-radius: 12px;
-            background: var(--bg-card);
-            border: 2px solid var(--branch-color, #059669);
-            color: var(--text-primary);
+        .mm-hub-title {
+            font-size: 1.08rem;
             font-weight: 800;
-            font-size: 0.92rem;
-            cursor: pointer;
-            min-width: 228px;
-            box-shadow: var(--shadow-sm);
-            font-family: inherit;
-            transition: transform 0.14s ease, box-shadow 0.14s ease;
-            text-align: left;
-        }
-        .mm-branch-node:hover {
-            transform: translateY(-1px);
-            box-shadow: var(--shadow-md);
-        }
-        .mm-branch-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.25rem;
-            font-size: 0.73rem;
-            font-weight: 700;
-            padding: 0.14rem 0.48rem;
-            border-radius: 9999px;
-            background: color-mix(in srgb, var(--branch-color, #059669) 14%, transparent);
-            color: var(--branch-color, #059669);
+            letter-spacing: 0.02em;
             white-space: nowrap;
         }
-        .mm-children-col {
+        .mm-hub-sub {
+            font-size: 0.76rem;
+            color: #bae6fd;
+            margin-top: 4px;
+            white-space: nowrap;
+        }
+
+        /* Side Columns */
+        .mm-side {
+            position: relative;
+            z-index: 2;
             display: flex;
             flex-direction: column;
-            gap: 0.48rem;
+            gap: 28px;
         }
-        .mm-children-col.collapsed {
-            display: none;
-        }
-        .mm-group-row {
+        .mm-side-branch {
             display: flex;
             align-items: center;
-            gap: 44px;
+            gap: 64px;
         }
-        .mm-sub-label {
-            padding: 0.34rem 0.72rem;
-            border-radius: 8px;
-            border: 1px dashed var(--branch-color, #059669);
-            background: var(--bg-main);
-            color: var(--text-primary);
-            font-size: 0.8rem;
-            font-weight: 700;
-            min-width: 112px;
-            text-align: center;
-            flex-shrink: 0;
+        .mm-side.left .mm-side-branch {
+            flex-direction: row-reverse;
         }
-        .mm-leaves-col {
-            display: flex;
-            flex-direction: column;
-            gap: 0.38rem;
-        }
-        .mm-leaf {
+        .mm-branch-pill {
             display: inline-flex;
             align-items: center;
-            gap: 0.42rem;
-            padding: 0.42rem 0.78rem;
-            border-radius: 9px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-main);
-            color: var(--text-primary);
-            font-size: 0.82rem;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 18px;
+            border-radius: 12px;
+            background: #10192b;
+            border: 2px solid var(--bc, #38bdf8);
+            box-shadow: 0 0 14px color-mix(in srgb, var(--bc, #38bdf8) 28%, transparent);
+            color: #f8fafc;
+            font-size: 0.9rem;
+            font-weight: 800;
+            white-space: nowrap;
+            cursor: pointer;
+            font-family: inherit;
+            min-width: 196px;
+            transition: transform 0.14s ease, box-shadow 0.14s ease;
+        }
+        .mm-branch-pill:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 22px color-mix(in srgb, var(--bc, #38bdf8) 52%, transparent);
+        }
+        .mm-branch-pill .cnt {
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: var(--bc, #38bdf8);
+            opacity: 0.95;
+        }
+        .mm-leaf-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .mm-leaf-stack.collapsed {
+            display: none;
+        }
+        .mm-side.left .mm-leaf-stack {
+            align-items: flex-end;
+        }
+        .mm-side.right .mm-leaf-stack {
+            align-items: flex-start;
+        }
+        .mm-leaf-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 14px;
+            border-radius: 10px;
+            background: #0d1729;
+            border: 1.5px solid color-mix(in srgb, var(--lc, #38bdf8) 72%, #1e293b);
+            color: #e2e8f0;
+            font-size: 0.8rem;
             font-weight: 600;
             text-decoration: none;
             white-space: nowrap;
             transition: all 0.14s ease;
         }
-        .mm-leaf:hover {
-            border-color: var(--branch-color, #059669);
-            background: var(--bg-card);
-            color: var(--branch-color, #059669);
-            transform: translateX(3px);
-            box-shadow: var(--shadow-sm);
+        .mm-leaf-pill:hover {
+            background: color-mix(in srgb, var(--lc, #38bdf8) 18%, #0d1729);
+            border-color: var(--lc, #38bdf8);
+            color: #ffffff;
+            box-shadow: 0 0 12px color-mix(in srgb, var(--lc, #38bdf8) 42%, transparent);
         }
-        .mm-leaf.matched {
-            border-color: #f59e0b;
-            background: #fef9c3;
-            color: #0f172a;
-            box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.35);
-        }
-        [data-theme="dark"] .mm-leaf.matched {
-            background: rgba(250, 204, 21, 0.25);
+        .mm-leaf-pill.matched {
+            background: rgba(250, 204, 21, 0.24);
+            border-color: #facc15;
             color: #fef9c3;
+            box-shadow: 0 0 16px rgba(250, 204, 21, 0.55);
         }
-        .mm-leaf.dimmed {
-            opacity: 0.28;
+        .mm-leaf-pill.dimmed {
+            opacity: 0.22;
         }
 
-        /* Card Grid Overview Mode */
+        /* Floating zoom indicator */
+        .mm-zoom-badge {
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            z-index: 10;
+            padding: 4px 10px;
+            border-radius: 9999px;
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid rgba(148, 163, 184, 0.28);
+            color: #94a3b8;
+            font-size: 0.75rem;
+            font-weight: 700;
+            pointer-events: none;
+        }
+
+        /* List Overview Mode */
         .mm-grid-view {
             display: none;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
-            gap: 1rem;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+            gap: 0.9rem;
+            padding: 1rem 1.25rem 1.25rem;
+            background: #060b16;
         }
         .mm-grid-view.active {
             display: grid;
         }
-        .mm-canvas-outer.hidden {
-            display: none;
-        }
         .mm-grid-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-top: 4px solid var(--branch-color, #059669);
+            background: #0f192c;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-top: 3px solid var(--bc, #38bdf8);
             border-radius: 14px;
-            padding: 1rem 1.05rem;
-            box-shadow: var(--shadow-sm);
-            display: flex;
-            flex-direction: column;
-            gap: 0.7rem;
-            min-width: 0;
+            padding: 0.95rem 1rem;
         }
         .mm-grid-card h3 {
-            margin: 0;
-            font-size: 1rem;
-            font-weight: 800;
-            color: var(--text-primary);
+            margin: 0 0 0.65rem;
+            font-size: 0.96rem;
+            color: #f8fafc;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 0.5rem;
-        }
-        .mm-grid-sub {
-            font-size: 0.76rem;
-            font-weight: 700;
-            color: var(--branch-color, #059669);
-            margin: 0.35rem 0 0.25rem;
         }
         .mm-grid-links {
             display: flex;
@@ -445,11 +381,11 @@
             align-items: center;
             justify-content: space-between;
             gap: 0.5rem;
-            padding: 0.5rem 0.7rem;
+            padding: 0.48rem 0.7rem;
             border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-main);
-            color: var(--text-primary);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            background: #0a1222;
+            color: #e2e8f0;
             text-decoration: none;
             font-size: 0.84rem;
             font-weight: 600;
@@ -457,584 +393,480 @@
             box-sizing: border-box;
         }
         .mm-grid-link:hover {
-            border-color: var(--branch-color, #059669);
-            color: var(--branch-color, #059669);
+            border-color: var(--bc, #38bdf8);
+            color: #ffffff;
         }
         .mm-grid-link.matched {
-            border-color: #f59e0b;
-            background: #fef9c3;
-            color: #0f172a;
-        }
-        [data-theme="dark"] .mm-grid-link.matched {
-            background: rgba(250, 204, 21, 0.25);
+            border-color: #facc15;
+            background: rgba(250, 204, 21, 0.22);
             color: #fef9c3;
         }
 
-        .mm-hint-bar {
-            margin-top: 0.65rem;
-            font-size: 0.78rem;
-            color: var(--text-muted);
+        .mm-footer {
             text-align: center;
-        }
-
-        @media (max-width: 960px) {
-            .mm-roadmap {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
+            padding: 0.9rem 0.5rem 0.2rem;
+            font-size: 0.8rem;
+            color: #64748b;
+            font-variant-numeric: tabular-nums;
         }
         @media (max-width: 768px) {
-            .mm-header-title p {
-                display: none;
-            }
             .mm-page {
-                padding: 0.85rem 0.75rem 3rem;
+                padding: 0.5rem 0.45rem 1.25rem;
             }
-            .mm-hero h2 {
-                font-size: 1.25rem;
+            .mm-top-bar {
+                padding: 0.85rem;
             }
-            .mm-roadmap {
-                grid-template-columns: 1fr;
-                gap: 0.5rem;
+            .mm-title-wrap h1 {
+                font-size: 1.08rem;
             }
-            .mm-canvas-outer {
-                max-height: 68dvh;
+            .mm-controls {
+                width: 100%;
+                justify-content: flex-start;
+            }
+            .mm-ctrl-btn {
+                padding: 0.38rem 0.7rem;
+                font-size: 0.8rem;
+                min-height: 38px;
+            }
+            .mm-viewport {
+                height: 68dvh;
             }
         }
     </style>
-    <link rel="manifest" href="./manifest.json">
-    <meta name="theme-color" content="#059669">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="iPAS 淨零碳規劃管理師學習系統">
-    <meta property="og:url" content="https://echomanrido.github.io/ipas-net_zero/site_mindmap.html">
-    <meta property="og:image" content="https://echomanrido.github.io/ipas-net_zero/og-cover.png">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "全站學習心智圖｜iPAS 淨零碳規劃管理師學習地圖", "url": "https://echomanrido.github.io/ipas-net_zero/site_mindmap.html", "description": "iPAS 淨零碳規劃管理師全站互動式學習心智圖，一圖掌握 500 題考古題、四冊官方學習指引、ISO 14064-1/14067、報告書範本、6 大實務案例與 12 篇知識百科並支援點擊直達。", "inLanguage": "zh-Hant", "educationalLevel": "iPAS 淨零碳規劃管理師", "isPartOf": {"@type": "WebSite", "name": "iPAS 淨零碳規劃管理師考古題學習系統", "url": "https://echomanrido.github.io/ipas-net_zero/"}}</script>
 </head>
 <body>
-    <header class="mm-header">
-        <a href="index.html" class="mm-header-title">
-            <div class="logo-icon" style="width: 34px; height: 34px; font-size: 0.9rem; flex-shrink: 0;">🧠</div>
-            <div>
-                <h1>全站學習心智圖</h1>
-                <p>iPAS 淨零碳規劃管理師・一圖串聯全站 6 大模組與 45 個學習節點</p>
-            </div>
-        </a>
-        <div class="mm-header-actions">
-            <a href="index.html" class="mm-hdr-btn">← 回首頁</a>
-            <button type="button" class="mm-hdr-btn" id="mm-theme-toggle" aria-label="切換深淺色主題">🌓 主題</button>
-        </div>
-    </header>
-
     <main class="mm-page">
-        <section class="mm-hero">
-            <h2>🗺️ iPAS 淨零碳規劃管理師 — 全站知識心智圖</h2>
-            <p>點擊任一分支可展開／收合，點擊葉節點直接跳轉至對應考古題、官方指引、ISO 條文、實務案例或知識百科。</p>
-        </section>
-
-        <!-- Recommended Study Path -->
-        <section class="mm-roadmap" aria-label="建議學習路線">
-            <a href="full_guide_reader.html" class="mm-step" style="--step-color: #0284c7;">
-                <span class="mm-step-num">STEP 1・打底</span>
-                <span class="mm-step-title">📖 指引精讀 & 簡報</span>
-                <span class="mm-step-desc">從 4 冊指引與 5 日課程簡報建立完整框架</span>
-            </a>
-            <a href="iso_14064_1.html" class="mm-step" style="--step-color: #059669;">
-                <span class="mm-step-num">STEP 2・規範</span>
-                <span class="mm-step-title">🧭 ISO 條文 & 公式</span>
-                <span class="mm-step-desc">熟記 14064-1、14067、碳費與計算公式</span>
-            </a>
-            <a href="case_ind_steel.html" class="mm-step" style="--step-color: #7c3aed;">
-                <span class="mm-step-num">STEP 3・實務</span>
-                <span class="mm-step-title">🏭 案例 & 報告書</span>
-                <span class="mm-step-desc">透過 6 大生活／工業案例掌握實際算法</span>
-            </a>
-            <a href="index.html?subj=primary_115_1_1" class="mm-step" style="--step-color: #ea580c;">
-                <span class="mm-step-num">STEP 4・衝刺</span>
-                <span class="mm-step-title">📝 500 題考古題實戰</span>
-                <span class="mm-step-desc">背題模式＋模擬考計時 70 分及格檢定</span>
-            </a>
-        </section>
-
-        <!-- Controls Toolbar -->
-        <div class="mm-toolbar">
-            <div class="mm-search-wrap">
-                <span aria-hidden="true">🔍</span>
-                <input type="search" id="mm-search" class="mm-search-input" placeholder="搜尋心智圖節點（例如：CBAM、14064、鋼鐵、中級、公式）" autocomplete="off">
-            </div>
-            <div class="mm-tools-right">
-                <button type="button" class="mm-tool-btn active" id="btn-view-tree">🌳 心智圖</button>
-                <button type="button" class="mm-tool-btn" id="btn-view-grid">🗂️ 分類總覽</button>
-                <button type="button" class="mm-tool-btn" id="btn-expand-all">全部展開</button>
-                <button type="button" class="mm-tool-btn" id="btn-collapse-all">全部收合</button>
-                <button type="button" class="mm-tool-btn" id="btn-zoom-out" title="縮小">－</button>
-                <button type="button" class="mm-tool-btn" id="btn-zoom-reset" title="重設縮放">100%</button>
-                <button type="button" class="mm-tool-btn" id="btn-zoom-in" title="放大">＋</button>
-            </div>
-        </div>
-
-        <div class="mm-stats">
-            <span id="mm-match-status">共 6 大模組、45 個學習節點（點擊分支展開／收合）</span>
-            <span>小技巧：搜尋會自動展開符合的分支並以黃底高亮</span>
-        </div>
-
-        <!-- Interactive Mind Map Tree -->
-        <div class="mm-canvas-outer" id="mm-canvas-outer">
-            <div class="mm-canvas-scaler" id="mm-canvas-scaler">
-                <div class="mm-stage" id="mm-stage">
-                    <svg class="mm-svg-links" id="mm-svg-links"></svg>
-                    <div class="mm-root-node" id="mm-root-node">
-                        🌱 iPAS 淨零碳<br>規劃管理師
-                        <small>全站學習資源地圖</small>
+        <div class="mm-card-shell">
+            <div class="mm-top-bar">
+                <div class="mm-title-wrap">
+                    <div class="mm-share-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="18" cy="5" r="3"></circle>
+                            <circle cx="6" cy="12" r="3"></circle>
+                            <circle cx="18" cy="19" r="3"></circle>
+                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                        </svg>
                     </div>
-                    <div class="mm-branches-col" id="mm-branches-col"></div>
+                    <div>
+                        <h1>全站學習架構互動心智圖</h1>
+                        <span>(Interactive Mindmap・6 大模組・45 節點)</span>
+                    </div>
+                </div>
+                <div class="mm-controls">
+                    <button type="button" class="mm-ctrl-btn" id="btn-zoom-in">＋ 放大</button>
+                    <button type="button" class="mm-ctrl-btn" id="btn-zoom-out">－ 縮小</button>
+                    <button type="button" class="mm-ctrl-btn" id="btn-reset">❖ 重設</button>
+                    <button type="button" class="mm-ctrl-btn" id="btn-fit">≡ 全覽</button>
+                    <button type="button" class="mm-ctrl-btn" id="btn-toggle-grid">🗂️ 清單</button>
+                    <a href="index.html" class="mm-ctrl-btn home-btn">← 首頁</a>
                 </div>
             </div>
+
+            <div class="mm-sub-bar">
+                <div class="mm-search-wrap">
+                    <span aria-hidden="true">🔍</span>
+                    <input type="search" id="mm-search" class="mm-search-input" placeholder="搜尋節點（例：CBAM、14064、鋼鐵、中級、公式）" autocomplete="off">
+                </div>
+                <div class="mm-status-text" id="mm-status">拖曳平移・滾輪縮放・點擊節點直達頁面</div>
+            </div>
+
+            <!-- Bilateral Interactive Canvas -->
+            <div class="mm-viewport" id="mm-viewport">
+                <div class="mm-canvas-inner" id="mm-canvas-inner">
+                    <div class="mm-stage" id="mm-stage">
+                        <svg class="mm-svg-layer" id="mm-svg-layer"></svg>
+                        <div class="mm-side left" id="mm-left"></div>
+                        <div></div>
+                        <div class="mm-hub" id="mm-hub">
+                            <div class="mm-hub-title">🌱 淨零碳規劃管理師</div>
+                            <div class="mm-hub-sub">全站學習系統 (6大模組・45節點)</div>
+                        </div>
+                        <div></div>
+                        <div class="mm-side right" id="mm-right"></div>
+                    </div>
+                </div>
+                <div class="mm-zoom-badge" id="mm-zoom-badge">100%</div>
+            </div>
+
+            <!-- Grid List Alternative -->
+            <div class="mm-grid-view" id="mm-grid-view"></div>
         </div>
 
-        <!-- Card Grid Overview (Mobile Friendly Alternative) -->
-        <div class="mm-grid-view" id="mm-grid-view"></div>
-
-        <div class="mm-hint-bar">
-            ← 左右／上下滑動檢視完整心智圖，或切換上方「🗂️ 分類總覽」方便手機單手瀏覽 →
-        </div>
-        <div id="mm-last-updated" style="margin-top: 1.1rem; text-align: center; font-size: 0.82rem; color: var(--text-muted); font-variant-numeric: tabular-nums;">
-            🕒 最後更新：2026-12-23 18:46（台灣時間）
+        <div class="mm-footer" id="mm-last-updated">
+            🕒 最後更新：2026-12-23 19:05（台灣時間）
         </div>
     </main>
 
     <script>
         (function () {
-            const MINDMAP_DATA = [
+            const BRANCHES = [
                 {
+                    side: "left",
                     id: "exams",
-                    title: "📝 考古題實戰（500 題）",
-                    color: "#ea580c",
+                    title: "考古題實戰（10科）",
+                    color: "#0ea5e9",
                     expanded: true,
-                    groups: [
-                        {
-                            label: "初級（L11/L12）",
-                            items: [
-                                { text: "115-1 初級一：基礎概論 (50題)", href: "index.html?subj=primary_115_1_1" },
-                                { text: "115-1 初級二：盤查規範 (50題)", href: "index.html?subj=primary_115_1_2" },
-                                { text: "115-2 初級一：基礎概論 (50題)", href: "index.html?subj=primary_115_2_1" },
-                                { text: "115-2 初級二：盤查規範 (50題)", href: "index.html?subj=primary_115_2_2" },
-                                { text: "115-3 初級一：基礎概論 (50題)", href: "index.html?subj=primary_115_3_1" },
-                                { text: "115-3 初級二：盤查規範 (50題)", href: "index.html?subj=primary_115_3_2" }
-                            ]
-                        },
-                        {
-                            label: "中級（考科一/二）",
-                            items: [
-                                { text: "115-1 中級一：節能減碳技術 (50題)", href: "index.html?subj=middle_115_1_1" },
-                                { text: "115-1 中級二：碳管理制度 (50題)", href: "index.html?subj=middle_115_1_2" },
-                                { text: "115-2 中級一：節能減碳技術 (50題)", href: "index.html?subj=middle_115_2_1" },
-                                { text: "115-2 中級二：碳管理制度 (50題)", href: "index.html?subj=middle_115_2_2" }
-                            ]
-                        }
+                    items: [
+                        { text: "115-1 初級一：基礎概論 (50題)", href: "index.html?subj=primary_115_1_1", c: "#38bdf8" },
+                        { text: "115-1 初級二：盤查規範 (50題)", href: "index.html?subj=primary_115_1_2", c: "#38bdf8" },
+                        { text: "115-2 初級一：基礎概論 (50題)", href: "index.html?subj=primary_115_2_1", c: "#38bdf8" },
+                        { text: "115-2 初級二：盤查規範 (50題)", href: "index.html?subj=primary_115_2_2", c: "#38bdf8" },
+                        { text: "115-3 初級一：基礎概論 (50題)", href: "index.html?subj=primary_115_3_1", c: "#38bdf8" },
+                        { text: "115-3 初級二：盤查規範 (50題)", href: "index.html?subj=primary_115_3_2", c: "#38bdf8" },
+                        { text: "115-1 中級一：節能減碳 (50題)", href: "index.html?subj=middle_115_1_1", c: "#fbbf24" },
+                        { text: "115-1 中級二：碳管理 (50題)", href: "index.html?subj=middle_115_1_2", c: "#fbbf24" },
+                        { text: "115-2 中級一：節能減碳 (50題)", href: "index.html?subj=middle_115_2_1", c: "#fbbf24" },
+                        { text: "115-2 中級二：碳管理 (50題)", href: "index.html?subj=middle_115_2_2", c: "#fbbf24" }
                     ]
                 },
                 {
+                    side: "left",
                     id: "guides",
-                    title: "📖 學習指引與互動簡報",
-                    color: "#0284c7",
+                    title: "官方指引與簡報",
+                    color: "#8b5cf6",
                     expanded: true,
-                    groups: [
-                        {
-                            label: "精讀與簡報",
-                            items: [
-                                { text: "📚 指引完整精讀（4冊35章+346題）", href: "full_guide_reader.html" },
-                                { text: "🎓 5日課程互動簡報（1,404頁）", href: "netzero_courses_slides.html" },
-                                { text: "🧮 碳費與盤查公式速記寶典", href: "formula_notes.html" }
-                            ]
-                        },
-                        {
-                            label: "30張速記卡",
-                            items: [
-                                { text: "📖 速記卡總覽", href: "study_guide_notes.html" },
-                                { text: "⚡ 中級一速記（節能減碳）", href: "study_guide_notes.html?cat=mid1" },
-                                { text: "⚡ 中級二速記（碳管理）", href: "study_guide_notes.html?cat=mid2" },
-                                { text: "⚡ 初級一速記（基礎概論）", href: "study_guide_notes.html?cat=pri1" },
-                                { text: "⚡ 初級二速記（盤查規範）", href: "study_guide_notes.html?cat=pri2" }
-                            ]
-                        }
+                    items: [
+                        { text: "指引完整精讀 (4冊35章)", href: "full_guide_reader.html", c: "#a78bfa" },
+                        { text: "5日課程互動簡報 (1,404頁)", href: "netzero_courses_slides.html", c: "#a78bfa" },
+                        { text: "碳費與盤查公式寶典", href: "formula_notes.html", c: "#a78bfa" },
+                        { text: "30張速記卡總覽", href: "study_guide_notes.html", c: "#c4b5fd" },
+                        { text: "中級一速記 (節能減碳)", href: "study_guide_notes.html?cat=mid1", c: "#c4b5fd" },
+                        { text: "中級二速記 (碳管理)", href: "study_guide_notes.html?cat=mid2", c: "#c4b5fd" },
+                        { text: "初級一速記 (基礎概論)", href: "study_guide_notes.html?cat=pri1", c: "#c4b5fd" },
+                        { text: "初級二速記 (盤查規範)", href: "study_guide_notes.html?cat=pri2", c: "#c4b5fd" }
                     ]
                 },
                 {
+                    side: "left",
                     id: "iso",
-                    title: "🧭 ISO 標準與稽核查證",
-                    color: "#059669",
+                    title: "ISO 標準與稽核",
+                    color: "#ec4899",
                     expanded: true,
-                    groups: [
-                        {
-                            label: "國際標準",
-                            items: [
-                                { text: "📘 ISO 14064-1:2018 組織盤查", href: "iso_14064_1.html" },
-                                { text: "📗 ISO 14067:2018 產品碳足跡", href: "iso_14067.html" }
-                            ]
-                        },
-                        {
-                            label: "查證與稽核",
-                            items: [
-                                { text: "🎓 主導查證員實戰指南", href: "iso_lead_verifier.html" },
-                                { text: "🔍 內部稽核（內稽）全攻略", href: "iso_internal_audit.html" },
-                                { text: "🏢 第三方查證（外稽）全攻略", href: "iso_external_audit.html" }
-                            ]
-                        }
+                    items: [
+                        { text: "ISO 14064-1:2018 組織盤查", href: "iso_14064_1.html", c: "#f472b6" },
+                        { text: "ISO 14067:2018 產品碳足跡", href: "iso_14067.html", c: "#f472b6" },
+                        { text: "主導查證員養成指南", href: "iso_lead_verifier.html", c: "#f9a8d4" },
+                        { text: "內部稽核 (內稽) 全攻略", href: "iso_internal_audit.html", c: "#f9a8d4" },
+                        { text: "第三方查證 (外稽) 全攻略", href: "iso_external_audit.html", c: "#f9a8d4" }
                     ]
                 },
                 {
+                    side: "right",
                     id: "reports",
-                    title: "📄 官方指引與報告書實例",
-                    color: "#0d9488",
+                    title: "國內指引與報告書",
+                    color: "#10b981",
                     expanded: true,
-                    groups: [
-                        {
-                            label: "國內指引",
-                            items: [
-                                { text: "🏭 113年盤查指引（製造業）", href: "guide_moenv_113_mfg.html" },
-                                { text: "🏪 2022盤查指引（中小／服務業）", href: "guide_epa_2022_sme.html" }
-                            ]
-                        },
-                        {
-                            label: "報告書範本",
-                            items: [
-                                { text: "📄 溫室氣體盤查報告書（綠鋁科技）", href: "report_ghg_sample.html" },
-                                { text: "📋 產品碳足跡報告書（鋁合金車架）", href: "report_cfp_sample.html" }
-                            ]
-                        }
+                    items: [
+                        { text: "113年盤查指引 (製造業)", href: "guide_moenv_113_mfg.html", c: "#34d399" },
+                        { text: "2022盤查指引 (中小/服務)", href: "guide_epa_2022_sme.html", c: "#34d399" },
+                        { text: "溫室氣體盤查報告書實例", href: "report_ghg_sample.html", c: "#6ee7b7" },
+                        { text: "產品碳足跡報告書實例", href: "report_cfp_sample.html", c: "#6ee7b7" }
                     ]
                 },
                 {
+                    side: "right",
                     id: "cases",
-                    title: "🏭 實務案例演練（6 大案例）",
-                    color: "#7c3aed",
+                    title: "實務案例 (6大案例)",
+                    color: "#f59e0b",
                     expanded: true,
-                    groups: [
-                        {
-                            label: "生活案例",
-                            items: [
-                                { text: "🧋 生活1：社區手搖飲店", href: "case_life_cafe.html" },
-                                { text: "🏡 生活2：四口之家碳帳本", href: "case_life_home.html" }
-                            ]
-                        },
-                        {
-                            label: "工業案例",
-                            items: [
-                                { text: "🏗️ 工業1：H型鋼廠 × CBAM", href: "case_ind_steel.html" },
-                                { text: "💻 工業2：PCB 電子廠與綠電", href: "case_ind_pcb.html" }
-                            ]
-                        },
-                        {
-                            label: "機電丙級",
-                            items: [
-                                { text: "🤖 丙級1：第一站（形狀分揀）", href: "case_mecha_s1.html" },
-                                { text: "⚙️ 丙級2：第二站（加工裝配）", href: "case_mecha_s2.html" }
-                            ]
-                        }
+                    items: [
+                        { text: "生活1：社區手搖飲店", href: "case_life_cafe.html", c: "#fbbf24" },
+                        { text: "生活2：四口之家碳帳本", href: "case_life_home.html", c: "#fbbf24" },
+                        { text: "工業1：H型鋼廠 × CBAM", href: "case_ind_steel.html", c: "#fcd34d" },
+                        { text: "工業2：PCB 電子廠綠電", href: "case_ind_pcb.html", c: "#fcd34d" },
+                        { text: "丙級1：第一站 (形狀分揀)", href: "case_mecha_s1.html", c: "#fde68a" },
+                        { text: "丙級2：第二站 (加工裝配)", href: "case_mecha_s2.html", c: "#fde68a" }
                     ]
                 },
                 {
+                    side: "right",
                     id: "wiki",
-                    title: "📚 核心考點知識百科（12 篇）",
-                    color: "#db2777",
+                    title: "知識百科 (12篇)",
+                    color: "#06b6d4",
                     expanded: true,
-                    groups: [
-                        {
-                            label: "總覽與盤查",
-                            items: [
-                                { text: "👑 能力鑑定總覽與評鑑大綱", href: "index.html?wiki=ExamSyllabus" },
-                                { text: "ISO 14064-1 組織型盤查", href: "index.html?wiki=ISO14064_1" },
-                                { text: "ISO 14067 產品碳足跡 / LCA", href: "index.html?wiki=ISO14067_CFP" }
-                            ]
-                        },
-                        {
-                            label: "法規與揭露",
-                            items: [
-                                { text: "ISO 14068-1 碳中和標準", href: "index.html?wiki=ISO14068_Neutrality" },
-                                { text: "氣候變遷因應法與碳費制度", href: "index.html?wiki=ClimateLaw_CarbonFee" },
-                                { text: "UNFCCC / COP / 歐盟 CBAM", href: "index.html?wiki=UNFCCC_COP_CBAM" },
-                                { text: "IFRS S1/S2、GRI、TCFD、TNFD", href: "index.html?wiki=ESG_Disclosure_IFRS_GRI_TCFD_TNFD" }
-                            ]
-                        },
-                        {
-                            label: "策略與節能",
-                            items: [
-                                { text: "SBTi 與 RE100 倡議", href: "index.html?wiki=SBTi_RE100" },
-                                { text: "內部碳定價 (ICP) 與碳資產", href: "index.html?wiki=ICP_CarbonAsset" },
-                                { text: "節能技術、ISO 50001 與 ESCO", href: "index.html?wiki=EnergySaving_ISO50001_ESCO" },
-                                { text: "再生能源、CPPA / T-REC 綠電", href: "index.html?wiki=Renewable_GreenPower_SmartGrid" },
-                                { text: "範疇三 (Scope 3) 與供應鏈", href: "index.html?wiki=SupplyChain_Scope3" }
-                            ]
-                        }
+                    items: [
+                        { text: "能力鑑定總覽與評鑑大綱", href: "index.html?wiki=ExamSyllabus", c: "#22d3ee" },
+                        { text: "ISO 14064-1 組織型盤查", href: "index.html?wiki=ISO14064_1", c: "#22d3ee" },
+                        { text: "ISO 14067 產品碳足跡 / LCA", href: "index.html?wiki=ISO14067_CFP", c: "#22d3ee" },
+                        { text: "ISO 14068-1 碳中和標準", href: "index.html?wiki=ISO14068_Neutrality", c: "#67e8f9" },
+                        { text: "氣候變遷因應法與碳費", href: "index.html?wiki=ClimateLaw_CarbonFee", c: "#67e8f9" },
+                        { text: "UNFCCC / COP / 歐盟 CBAM", href: "index.html?wiki=UNFCCC_COP_CBAM", c: "#67e8f9" },
+                        { text: "IFRS / GRI / TCFD / TNFD", href: "index.html?wiki=ESG_Disclosure_IFRS_GRI_TCFD_TNFD", c: "#67e8f9" },
+                        { text: "SBTi 與 RE100 倡議", href: "index.html?wiki=SBTi_RE100", c: "#34d399" },
+                        { text: "內部碳定價 (ICP) 與碳資產", href: "index.html?wiki=ICP_CarbonAsset", c: "#34d399" },
+                        { text: "節能技術、ISO 50001 / ESCO", href: "index.html?wiki=EnergySaving_ISO50001_ESCO", c: "#34d399" },
+                        { text: "再生能源 / CPPA / T-REC", href: "index.html?wiki=Renewable_GreenPower_SmartGrid", c: "#34d399" },
+                        { text: "範疇三 (Scope 3) 與供應鏈", href: "index.html?wiki=SupplyChain_Scope3", c: "#34d399" }
                     ]
                 }
             ];
 
-            // Theme sync
-            const savedTheme = localStorage.getItem("theme");
-            if (savedTheme === "dark") {
-                document.documentElement.setAttribute("data-theme", "dark");
-            }
-            document.getElementById("mm-theme-toggle").addEventListener("click", () => {
-                const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-                const next = isDark ? "light" : "dark";
-                if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
-                else document.documentElement.removeAttribute("data-theme");
-                localStorage.setItem("theme", next);
-                drawLinks();
-            });
-
-            const branchesCol = document.getElementById("mm-branches-col");
-            const svgLinks = document.getElementById("mm-svg-links");
-            const rootNode = document.getElementById("mm-root-node");
+            const viewport = document.getElementById("mm-viewport");
+            const inner = document.getElementById("mm-canvas-inner");
             const stage = document.getElementById("mm-stage");
-            const scaler = document.getElementById("mm-canvas-scaler");
-            const canvasOuter = document.getElementById("mm-canvas-outer");
+            const svgLayer = document.getElementById("mm-svg-layer");
+            const hub = document.getElementById("mm-hub");
+            const leftCol = document.getElementById("mm-left");
+            const rightCol = document.getElementById("mm-right");
+            const zoomBadge = document.getElementById("mm-zoom-badge");
             const gridView = document.getElementById("mm-grid-view");
             const searchInput = document.getElementById("mm-search");
-            const matchStatus = document.getElementById("mm-match-status");
+            const statusEl = document.getElementById("mm-status");
 
-            let currentZoom = window.innerWidth <= 768 ? 0.78 : 1;
+            let scale = 1;
+            let panX = 0;
+            let panY = 0;
+            let isGrid = false;
             let searchKw = "";
-            let viewMode = window.innerWidth <= 640 ? "grid" : "tree";
 
-            const countItems = (branch) => branch.groups.reduce((sum, g) => sum + g.items.length, 0);
-            const totalItems = MINDMAP_DATA.reduce((sum, b) => sum + countItems(b), 0);
+            const applyTransform = () => {
+                inner.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+                zoomBadge.textContent = `${Math.round(scale * 100)}%`;
+            };
 
-            function renderTree() {
-                branchesCol.innerHTML = "";
+            const renderMindMap = () => {
+                leftCol.innerHTML = "";
+                rightCol.innerHTML = "";
                 const kw = searchKw.trim().toLowerCase();
-                let matchCount = 0;
+                let matches = 0;
 
-                MINDMAP_DATA.forEach(branch => {
+                BRANCHES.forEach(branch => {
+                    const container = branch.side === "left" ? leftCol : rightCol;
                     const row = document.createElement("div");
-                    row.className = "mm-branch-row";
-                    row.style.setProperty("--branch-color", branch.color);
+                    row.className = "mm-side-branch";
+                    row.dataset.id = branch.id;
 
-                    let branchHasMatch = branch.title.toLowerCase().includes(kw);
-                    branch.groups.forEach(g => {
-                        if (g.label.toLowerCase().includes(kw)) branchHasMatch = true;
-                        g.items.forEach(it => {
-                            if (kw && it.text.toLowerCase().includes(kw)) {
-                                branchHasMatch = true;
-                                matchCount++;
-                            }
-                        });
+                    let branchHit = branch.title.toLowerCase().includes(kw);
+                    branch.items.forEach(it => {
+                        if (kw && it.text.toLowerCase().includes(kw)) {
+                            branchHit = true;
+                            matches++;
+                        }
                     });
+                    const expanded = kw ? branchHit : branch.expanded;
 
-                    const isExpanded = kw ? branchHasMatch : branch.expanded;
-
-                    const bBtn = document.createElement("button");
-                    bBtn.type = "button";
-                    bBtn.className = "mm-branch-node";
-                    bBtn.dataset.branchId = branch.id;
-                    bBtn.innerHTML = `<span>${branch.title}</span><span class="mm-branch-badge">${isExpanded ? "▾" : "▸"} ${countItems(branch)}</span>`;
-                    bBtn.addEventListener("click", () => {
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "mm-branch-pill";
+                    btn.style.setProperty("--bc", branch.color);
+                    btn.innerHTML = `<span>${branch.title}</span><span class="cnt">${expanded ? "▾" : "▸"} ${branch.items.length}</span>`;
+                    btn.addEventListener("click", (e) => {
+                        e.stopPropagation();
                         branch.expanded = !branch.expanded;
-                        renderTree();
-                    });
-                    row.appendChild(bBtn);
-
-                    const childrenCol = document.createElement("div");
-                    childrenCol.className = "mm-children-col" + (isExpanded ? "" : " collapsed");
-
-                    branch.groups.forEach(group => {
-                        const gRow = document.createElement("div");
-                        gRow.className = "mm-group-row";
-
-                        const gLabel = document.createElement("div");
-                        gLabel.className = "mm-sub-label";
-                        gLabel.textContent = group.label;
-                        gRow.appendChild(gLabel);
-
-                        const leavesCol = document.createElement("div");
-                        leavesCol.className = "mm-leaves-col";
-
-                        group.items.forEach(item => {
-                            const a = document.createElement("a");
-                            a.className = "mm-leaf";
-                            a.href = item.href;
-                            a.textContent = item.text;
-                            if (kw) {
-                                const hit = item.text.toLowerCase().includes(kw) || group.label.toLowerCase().includes(kw) || branch.title.toLowerCase().includes(kw);
-                                a.classList.add(hit ? "matched" : "dimmed");
-                            }
-                            leavesCol.appendChild(a);
-                        });
-
-                        gRow.appendChild(leavesCol);
-                        childrenCol.appendChild(gRow);
+                        renderMindMap();
                     });
 
-                    row.appendChild(childrenCol);
-                    branchesCol.appendChild(row);
+                    const stack = document.createElement("div");
+                    stack.className = "mm-leaf-stack" + (expanded ? "" : " collapsed");
+
+                    branch.items.forEach(item => {
+                        const a = document.createElement("a");
+                        a.className = "mm-leaf-pill";
+                        a.style.setProperty("--lc", item.c || branch.color);
+                        a.href = item.href;
+                        a.textContent = item.text;
+                        if (kw) {
+                            const hit = item.text.toLowerCase().includes(kw) || branch.title.toLowerCase().includes(kw);
+                            a.classList.add(hit ? "matched" : "dimmed");
+                        }
+                        stack.appendChild(a);
+                    });
+
+                    row.appendChild(btn);
+                    row.appendChild(stack);
+                    container.appendChild(row);
                 });
 
-                if (kw) {
-                    matchStatus.textContent = `搜尋「${searchKw.trim()}」找到 ${matchCount} 個相符學習節點`;
-                } else {
-                    matchStatus.textContent = `共 ${MINDMAP_DATA.length} 大模組、${totalItems} 個學習節點（點擊分支展開／收合）`;
-                }
+                statusEl.textContent = kw
+                    ? `搜尋「${searchKw.trim()}」找到 ${matches} 個節點`
+                    : "拖曳平移・滾輪縮放・點擊分支收合・點擊節點直達";
 
-                applyZoom();
-                requestAnimationFrame(drawLinks);
-            }
+                requestAnimationFrame(drawConnectors);
+            };
 
-            function renderGrid() {
-                gridView.innerHTML = "";
-                const kw = searchKw.trim().toLowerCase();
-                let matchCount = 0;
-
-                MINDMAP_DATA.forEach(branch => {
-                    const card = document.createElement("div");
-                    card.className = "mm-grid-card";
-                    card.style.setProperty("--branch-color", branch.color);
-
-                    const h3 = document.createElement("h3");
-                    h3.innerHTML = `<span>${branch.title}</span><span class="mm-branch-badge">${countItems(branch)}</span>`;
-                    card.appendChild(h3);
-
-                    let hasAnyInBranch = false;
-                    branch.groups.forEach(group => {
-                        const visibleItems = group.items.filter(it => {
-                            if (!kw) return true;
-                            return it.text.toLowerCase().includes(kw) || group.label.toLowerCase().includes(kw) || branch.title.toLowerCase().includes(kw);
-                        });
-                        if (visibleItems.length === 0) return;
-                        hasAnyInBranch = true;
-
-                        const sub = document.createElement("div");
-                        sub.className = "mm-grid-sub";
-                        sub.textContent = group.label;
-                        card.appendChild(sub);
-
-                        const list = document.createElement("div");
-                        list.className = "mm-grid-links";
-                        visibleItems.forEach(it => {
-                            if (kw && it.text.toLowerCase().includes(kw)) matchCount++;
-                            const a = document.createElement("a");
-                            a.className = "mm-grid-link" + (kw && it.text.toLowerCase().includes(kw) ? " matched" : "");
-                            a.href = it.href;
-                            a.innerHTML = `<span>${it.text}</span><span style="color: var(--branch-color); flex-shrink:0;">➔</span>`;
-                            list.appendChild(a);
-                        });
-                        card.appendChild(list);
-                    });
-
-                    if (hasAnyInBranch) gridView.appendChild(card);
-                });
-
-                if (kw && viewMode === "grid") {
-                    matchStatus.textContent = `搜尋「${searchKw.trim()}」找到 ${matchCount} 個相符學習節點`;
-                }
-            }
-
-            function drawLinks() {
-                if (viewMode !== "tree") return;
-                const stageRect = stage.getBoundingClientRect();
-                const scale = currentZoom || 1;
-                const w = stage.scrollWidth;
-                const h = stage.scrollHeight;
-                svgLinks.setAttribute("width", w);
-                svgLinks.setAttribute("height", h);
-                svgLinks.setAttribute("viewBox", `0 0 ${w} ${h}`);
+            const drawConnectors = () => {
+                const stRect = stage.getBoundingClientRect();
+                const w = stage.offsetWidth;
+                const h = stage.offsetHeight;
+                svgLayer.setAttribute("width", w);
+                svgLayer.setAttribute("height", h);
+                svgLayer.setAttribute("viewBox", `0 0 ${w} ${h}`);
 
                 const rel = (el) => {
                     const r = el.getBoundingClientRect();
                     return {
-                        left: (r.left - stageRect.left) / scale,
-                        right: (r.right - stageRect.left) / scale,
-                        top: (r.top - stageRect.top) / scale,
-                        bottom: (r.bottom - stageRect.top) / scale,
-                        cy: (r.top + r.height / 2 - stageRect.top) / scale
+                        left: (r.left - stRect.left) / scale,
+                        right: (r.right - stRect.left) / scale,
+                        cy: (r.top + r.height / 2 - stRect.top) / scale
                     };
                 };
 
-                const curve = (x1, y1, x2, y2, color, sw) => {
-                    const mx = (x1 + x2) / 2;
-                    return `<path d="M ${x1} ${y1} C ${mx} ${y1}, ${mx} ${y2}, ${x2} ${y2}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" opacity="0.72"/>`;
+                const hBox = rel(hub);
+                const paths = [];
+
+                const bezier = (x1, y1, x2, y2, color, sw, dashed) => {
+                    const dx = (x2 - x1) * 0.52;
+                    return `<path d="M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" ${dashed ? 'stroke-dasharray="4 4" opacity="0.72"' : 'opacity="0.92"'}/>`;
                 };
 
-                const paths = [];
-                const rBox = rel(rootNode);
+                BRANCHES.forEach(branch => {
+                    const row = stage.querySelector(`.mm-side-branch[data-id="${branch.id}"]`);
+                    if (!row) return;
+                    const btn = row.querySelector(".mm-branch-pill");
+                    const bBox = rel(btn);
+                    const isLeft = branch.side === "left";
 
-                document.querySelectorAll(".mm-branch-row").forEach((row, bi) => {
-                    const color = MINDMAP_DATA[bi].color;
-                    const bBtn = row.querySelector(".mm-branch-node");
-                    const bBox = rel(bBtn);
-                    paths.push(curve(rBox.right, rBox.cy, bBox.left, bBox.cy, color, 2.8));
+                    if (isLeft) {
+                        paths.push(bezier(hBox.left, hBox.cy, bBox.right, bBox.cy, branch.color, 2.8, false));
+                    } else {
+                        paths.push(bezier(hBox.right, hBox.cy, bBox.left, bBox.cy, branch.color, 2.8, false));
+                    }
 
-                    const childrenCol = row.querySelector(".mm-children-col");
-                    if (!childrenCol || childrenCol.classList.contains("collapsed")) return;
+                    const stack = row.querySelector(".mm-leaf-stack");
+                    if (!stack || stack.classList.contains("collapsed")) return;
 
-                    row.querySelectorAll(".mm-group-row").forEach(gRow => {
-                        const gLabel = gRow.querySelector(".mm-sub-label");
-                        const gBox = rel(gLabel);
-                        paths.push(curve(bBox.right, bBox.cy, gBox.left, gBox.cy, color, 2));
-
-                        gRow.querySelectorAll(".mm-leaf").forEach(leaf => {
-                            const lBox = rel(leaf);
-                            paths.push(curve(gBox.right, gBox.cy, lBox.left, lBox.cy, color, 1.4));
-                        });
+                    stack.querySelectorAll(".mm-leaf-pill").forEach(leaf => {
+                        const lBox = rel(leaf);
+                        const lc = leaf.style.getPropertyValue("--lc") || branch.color;
+                        if (isLeft) {
+                            paths.push(bezier(bBox.left, bBox.cy, lBox.right, lBox.cy, lc, 1.5, true));
+                        } else {
+                            paths.push(bezier(bBox.right, bBox.cy, lBox.left, lBox.cy, lc, 1.5, true));
+                        }
                     });
                 });
 
-                svgLinks.innerHTML = paths.join("");
-            }
+                svgLayer.innerHTML = paths.join("");
+            };
 
-            function applyZoom() {
-                scaler.style.transform = `scale(${currentZoom})`;
-                document.getElementById("btn-zoom-reset").textContent = `${Math.round(currentZoom * 100)}%`;
-            }
+            const fitAll = () => {
+                if (isGrid) return;
+                const vw = viewport.clientWidth;
+                const vh = viewport.clientHeight;
+                const sw = stage.offsetWidth;
+                const sh = stage.offsetHeight;
+                if (!sw || !sh) return;
+                scale = Math.max(0.24, Math.min(1.05, Math.min((vw - 24) / sw, (vh - 24) / sh)));
+                panX = (vw - sw * scale) / 2;
+                panY = (vh - sh * scale) / 2;
+                applyTransform();
+                requestAnimationFrame(drawConnectors);
+            };
 
-            function setViewMode(mode) {
-                viewMode = mode;
-                document.getElementById("btn-view-tree").classList.toggle("active", mode === "tree");
-                document.getElementById("btn-view-grid").classList.toggle("active", mode === "grid");
-                canvasOuter.classList.toggle("hidden", mode !== "tree");
-                gridView.classList.toggle("active", mode === "grid");
-                if (mode === "tree") {
-                    renderTree();
-                } else {
-                    renderGrid();
-                }
-            }
+            const zoomBy = (factor) => {
+                const vw = viewport.clientWidth;
+                const vh = viewport.clientHeight;
+                const cx = vw / 2;
+                const cy = vh / 2;
+                const next = Math.max(0.22, Math.min(2.2, scale * factor));
+                panX = cx - (cx - panX) * (next / scale);
+                panY = cy - (cy - panY) * (next / scale);
+                scale = next;
+                applyTransform();
+            };
 
-            document.getElementById("btn-view-tree").addEventListener("click", () => setViewMode("tree"));
-            document.getElementById("btn-view-grid").addEventListener("click", () => setViewMode("grid"));
+            const renderGrid = () => {
+                gridView.innerHTML = "";
+                const kw = searchKw.trim().toLowerCase();
+                BRANCHES.forEach(branch => {
+                    const visible = branch.items.filter(it => !kw || it.text.toLowerCase().includes(kw) || branch.title.toLowerCase().includes(kw));
+                    if (visible.length === 0) return;
+                    const card = document.createElement("div");
+                    card.className = "mm-grid-card";
+                    card.style.setProperty("--bc", branch.color);
+                    card.innerHTML = `<h3><span>${branch.title}</span><span style="font-size:0.78rem;color:var(--bc);">${visible.length}</span></h3>`;
+                    const list = document.createElement("div");
+                    list.className = "mm-grid-links";
+                    visible.forEach(it => {
+                        const a = document.createElement("a");
+                        a.className = "mm-grid-link" + (kw && it.text.toLowerCase().includes(kw) ? " matched" : "");
+                        a.href = it.href;
+                        a.innerHTML = `<span>${it.text}</span><span style="color:${it.c || branch.color};">➔</span>`;
+                        list.appendChild(a);
+                    });
+                    card.appendChild(list);
+                    gridView.appendChild(card);
+                });
+            };
 
-            document.getElementById("btn-expand-all").addEventListener("click", () => {
-                MINDMAP_DATA.forEach(b => (b.expanded = true));
-                renderTree();
+            // Pan with mouse / touch
+            let dragging = false, startX = 0, startY = 0, moved = false;
+            viewport.addEventListener("pointerdown", (e) => {
+                if (e.target.closest("a, button")) return;
+                dragging = true;
+                moved = false;
+                startX = e.clientX - panX;
+                startY = e.clientY - panY;
+                viewport.classList.add("dragging");
+                viewport.setPointerCapture(e.pointerId);
             });
-            document.getElementById("btn-collapse-all").addEventListener("click", () => {
-                MINDMAP_DATA.forEach(b => (b.expanded = false));
-                renderTree();
+            viewport.addEventListener("pointermove", (e) => {
+                if (!dragging) return;
+                moved = true;
+                panX = e.clientX - startX;
+                panY = e.clientY - startY;
+                applyTransform();
             });
-            document.getElementById("btn-zoom-in").addEventListener("click", () => {
-                currentZoom = Math.min(1.5, Math.round((currentZoom + 0.12) * 100) / 100);
-                applyZoom();
-                requestAnimationFrame(drawLinks);
+            const endDrag = () => {
+                dragging = false;
+                viewport.classList.remove("dragging");
+            };
+            viewport.addEventListener("pointerup", endDrag);
+            viewport.addEventListener("pointercancel", endDrag);
+
+            // Wheel zoom
+            viewport.addEventListener("wheel", (e) => {
+                e.preventDefault();
+                zoomBy(e.deltaY < 0 ? 1.12 : 0.89);
+            }, { passive: false });
+
+            // Buttons
+            document.getElementById("btn-zoom-in").addEventListener("click", () => zoomBy(1.2));
+            document.getElementById("btn-zoom-out").addEventListener("click", () => zoomBy(0.83));
+            document.getElementById("btn-fit").addEventListener("click", fitAll);
+            document.getElementById("btn-reset").addEventListener("click", () => {
+                BRANCHES.forEach(b => (b.expanded = true));
+                searchInput.value = "";
+                searchKw = "";
+                renderMindMap();
+                requestAnimationFrame(() => fitAll());
             });
-            document.getElementById("btn-zoom-out").addEventListener("click", () => {
-                currentZoom = Math.max(0.5, Math.round((currentZoom - 0.12) * 100) / 100);
-                applyZoom();
-                requestAnimationFrame(drawLinks);
-            });
-            document.getElementById("btn-zoom-reset").addEventListener("click", () => {
-                currentZoom = 1;
-                applyZoom();
-                requestAnimationFrame(drawLinks);
+            document.getElementById("btn-toggle-grid").addEventListener("click", (e) => {
+                isGrid = !isGrid;
+                e.currentTarget.classList.toggle("active", isGrid);
+                viewport.classList.toggle("hidden", isGrid);
+                gridView.classList.toggle("active", isGrid);
+                if (isGrid) renderGrid();
+                else requestAnimationFrame(fitAll);
             });
 
             searchInput.addEventListener("input", (e) => {
                 searchKw = e.target.value;
-                renderTree();
-                renderGrid();
+                renderMindMap();
+                if (isGrid) renderGrid();
             });
 
-            window.addEventListener("resize", () => requestAnimationFrame(drawLinks));
+            window.addEventListener("resize", () => {
+                if (!isGrid) fitAll();
+            });
 
-            setViewMode(viewMode);
+            // Auto-format last modified timestamp in Taiwan time when served over HTTP(S)
+            const lastUpdEl = document.getElementById("mm-last-updated");
+            if (lastUpdEl && document.lastModified && window.location.protocol.startsWith("http")) {
+                const lm = new Date(document.lastModified);
+                if (!isNaN(lm.getTime()) && lm.getFullYear() >= 2026) {
+                    const fmt = new Intl.DateTimeFormat("sv-SE", {
+                        timeZone: "Asia/Taipei",
+                        year: "numeric", month: "2-digit", day: "2-digit",
+                        hour: "2-digit", minute: "2-digit", hour12: false
+                    }).format(lm);
+                    lastUpdEl.textContent = `🕒 最後更新：${fmt}（台灣時間）`;
+                }
+            }
+
+            renderMindMap();
+            setTimeout(fitAll, 60);
         })();
     </script>
 </body>
