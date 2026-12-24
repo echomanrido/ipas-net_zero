@@ -1,4 +1,4 @@
-const CACHE_NAME = "ipas-netzero-v20261224p2";
+const CACHE_NAME = "ipas-netzero-v20261224p3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
