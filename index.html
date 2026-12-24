@@ -923,15 +923,15 @@
                         </div>
                     </div>
 
-                    <!-- 新增 13 大進階專頁與考前衝刺工具專區 -->
+                    <!-- 新增 7 大進階標準與法規框架專區 -->
                     <div class="iso-hub-box" style="margin-top: 1.5rem; border-color: rgba(167, 139, 250, 0.5);">
                         <div class="iso-hub-hdr">
                             <div>
                                 <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 3px;">
-                                    <span style="font-size: 1.18rem; font-weight: 800; color: #ffffff;">🚀 進階標準・法規框架與實戰案例（15 專頁）</span>
+                                    <span style="font-size: 1.18rem; font-weight: 800; color: #ffffff;">🚀 進階標準與法規框架（7 專頁）</span>
                                     <span style="background: rgba(139, 92, 246, 0.25); border: 1px solid #a78bfa; color: #ddd6fe; font-size: 0.74rem; font-weight: 800; padding: 2px 9px; border-radius: 999px;">NEW 精選</span>
                                 </div>
-                                <div style="font-size: 0.85rem; color: #cbd5e1;">涵蓋 ISO 進階標準、範疇三與碳費/CBAM 法規，以及 8 大生活・工業・服務・物流・機電整合實戰案例</div>
+                                <div style="font-size: 0.85rem; color: #cbd5e1;">涵蓋 ISO 進階標準、範疇三、台灣碳費、歐盟 CBAM 與 ESG 永續揭露框架</div>
                             </div>
                         </div>
 
@@ -970,7 +970,7 @@
                         </div>
 
                         <div style="font-size: 0.8rem; font-weight: 800; color: #7dd3fc; letter-spacing: 0.04em; margin: 0.25rem 0 0.55rem;">🌍 碳費與揭露框架（4）</div>
-                        <div class="iso-hub-grid" style="margin-bottom: 1.1rem;">
+                        <div class="iso-hub-grid">
                             <a href="scope3_guide.html" class="iso-hub-card accent-blue">
                                 <div>
                                     <div class="iso-hub-card-top">
@@ -1012,91 +1012,240 @@
                                 <div class="iso-hub-foot">查看對照 ➔</div>
                             </a>
                         </div>
+                    </div>
 
-                        <div style="font-size: 0.8rem; font-weight: 800; color: #fcd34d; letter-spacing: 0.04em; margin: 0.25rem 0 0.55rem;">🏭 實戰應用案例全收錄（8）</div>
-                        <div class="iso-hub-grid">
-                            <a href="case_life_cafe.html" class="iso-hub-card accent-amber">
-                                <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">🧋 生活 1：手搖飲店</span>
-                                        <span class="iso-hub-tag amber">Step-by-Step</span>
-                                    </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">從冷氣、製冰機電力、鮮乳杯材到外送碳排，一步步學會門市盤查與減碳。</div>
+                    <!-- 獨立區塊：實務案例演練專區（8 大 Step-by-Step 實戰案例） -->
+                    <style>
+                        .cases-hub-section {
+                            width: 100%;
+                            margin-top: 1.5rem;
+                            background: var(--bg-card);
+                            border: 1.5px solid var(--border-color);
+                            border-radius: 20px;
+                            padding: 1.35rem 1.5rem;
+                            box-shadow: var(--shadow-sm);
+                            text-align: left;
+                        }
+                        .cases-hub-hdr {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            gap: 0.75rem;
+                            flex-wrap: wrap;
+                            margin-bottom: 1rem;
+                        }
+                        .cases-hub-title {
+                            font-size: 1.2rem;
+                            font-weight: 800;
+                            color: var(--text-primary);
+                            margin: 0;
+                        }
+                        .cases-hub-badge {
+                            display: inline-flex;
+                            align-items: center;
+                            background: rgba(245, 158, 11, 0.15);
+                            border: 1px solid rgba(245, 158, 11, 0.5);
+                            color: #b45309;
+                            font-size: 0.74rem;
+                            font-weight: 800;
+                            padding: 0.18rem 0.65rem;
+                            border-radius: 999px;
+                        }
+                        [data-theme="dark"] .cases-hub-badge {
+                            background: rgba(251, 191, 36, 0.18);
+                            border-color: rgba(251, 191, 36, 0.5);
+                            color: #fde68a;
+                        }
+                        .cases-hub-sub {
+                            font-size: 0.85rem;
+                            color: var(--text-secondary);
+                            margin-top: 0.25rem;
+                        }
+                        .cases-group-label {
+                            font-size: 0.8rem;
+                            font-weight: 800;
+                            color: var(--text-secondary);
+                            letter-spacing: 0.03em;
+                            margin: 0.9rem 0 0.5rem;
+                            display: flex;
+                            align-items: center;
+                            gap: 0.35rem;
+                        }
+                        .cases-hub-grid {
+                            display: grid;
+                            grid-template-columns: repeat(2, minmax(0, 1fr));
+                            gap: 0.85rem;
+                        }
+                        .cases-hub-card {
+                            background: var(--bg-secondary, rgba(15, 23, 42, 0.03));
+                            border: 1px solid var(--border-color);
+                            border-left: 4px solid var(--case-accent, #f59e0b);
+                            border-radius: 14px;
+                            padding: 0.95rem 1.1rem;
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: space-between;
+                            gap: 0.45rem;
+                            text-decoration: none;
+                            color: inherit;
+                            transition: transform 0.18s ease, box-shadow 0.18s ease;
+                            min-height: 44px;
+                        }
+                        .cases-hub-card:hover {
+                            transform: translateY(-2px);
+                            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.09);
+                        }
+                        .cases-hub-card-top {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            gap: 0.5rem;
+                            flex-wrap: wrap;
+                        }
+                        .cases-hub-card-title {
+                            font-weight: 800;
+                            font-size: 0.98rem;
+                            color: var(--text-primary);
+                        }
+                        .cases-hub-card-tag {
+                            font-size: 0.7rem;
+                            font-weight: 800;
+                            padding: 2px 8px;
+                            border-radius: 999px;
+                            background: rgba(15, 23, 42, 0.06);
+                            color: var(--case-accent, #d97706);
+                            border: 1px solid var(--case-accent, #f59e0b);
+                        }
+                        [data-theme="dark"] .cases-hub-card-tag {
+                            background: rgba(255, 255, 255, 0.06);
+                        }
+                        .cases-hub-card-desc {
+                            font-size: 0.83rem;
+                            color: var(--text-secondary);
+                            line-height: 1.48;
+                        }
+                        .cases-hub-card-cta {
+                            font-size: 0.82rem;
+                            font-weight: 800;
+                            color: var(--case-accent, #d97706);
+                            margin-top: 0.1rem;
+                        }
+                        @media (max-width: 768px) {
+                            .cases-hub-grid {
+                                grid-template-columns: 1fr;
+                            }
+                            .cases-hub-section {
+                                padding: 1.1rem 1rem;
+                            }
+                        }
+                    </style>
+                    <section class="cases-hub-section" id="cases-hub-section" aria-label="實務案例演練專區">
+                        <div class="cases-hub-hdr">
+                            <div>
+                                <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                                    <h3 class="cases-hub-title">🏭 實務案例演練專區</h3>
+                                    <span class="cases-hub-badge">8 大 Step-by-Step 實戰案例</span>
                                 </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
+                                <div class="cases-hub-sub">從生活、服務／冷鏈物流、重工業到機電整合丙級，完整示範邊界設定、排放計算、減碳試算與稽查缺失</div>
+                            </div>
+                        </div>
+
+                        <div class="cases-group-label" style="margin-top: 0.25rem;">☕ 生活案例（2）</div>
+                        <div class="cases-hub-grid">
+                            <a href="case_life_cafe.html" class="cases-hub-card" style="--case-accent: #10b981;">
+                                <div>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">🧋 生活 1：手搖飲店</span>
+                                        <span class="cases-hub-card-tag">Step-by-Step</span>
+                                    </div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">從冷氣、製冰機電力、鮮乳杯材到外送碳排，一步步學會門市盤查與減碳。</div>
+                                </div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
                             </a>
-                            <a href="case_life_home.html" class="iso-hub-card">
+                            <a href="case_life_home.html" class="cases-hub-card" style="--case-accent: #059669;">
                                 <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">🏡 生活 2：家庭碳帳本</span>
-                                        <span class="iso-hub-tag">生活實踐</span>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">🏡 生活 2：家庭碳帳本</span>
+                                        <span class="cases-hub-card-tag">生活實踐</span>
                                     </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">拆解電費帳單、瓦斯、汽機車通勤與家電冷媒，輕鬆算懂個人與家庭碳足跡。</div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">拆解電費帳單、瓦斯、汽機車通勤與家電冷媒，輕鬆算懂個人與家庭碳足跡。</div>
                                 </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
-                            </a>
-                            <a href="case_ind_steel.html" class="iso-hub-card accent-blue">
-                                <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">🏗️ 工業 1：H 型鋼廠</span>
-                                        <span class="iso-hub-tag blue">重工業</span>
-                                    </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">電弧爐冶煉、燃料燃燒、製程排放與歐盟 CBAM 申報實戰流程完整解析。</div>
-                                </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
-                            </a>
-                            <a href="case_ind_pcb.html" class="iso-hub-card accent-purple">
-                                <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">💻 工業 2：PCB 電子廠</span>
-                                        <span class="iso-hub-tag purple">科技製造</span>
-                                    </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">製程氣體、化學藥水、廠務空調用電、範疇三採購與減量專案全流程。</div>
-                                </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
-                            </a>
-                            <a href="case_service_office.html" class="iso-hub-card accent-amber">
-                                <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">🏢 服務業／商辦大樓</span>
-                                        <span class="iso-hub-tag amber">Step-by-Step</span>
-                                    </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">用電與冷媒逸散、公務車通勤盤查、EUI 指標與節能減碳試算器。</div>
-                                </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
-                            </a>
-                            <a href="case_logistics_coldchain.html" class="iso-hub-card">
-                                <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">🚚 運輸物流／冷鏈倉儲</span>
-                                        <span class="iso-hub-tag">碳強度實戰</span>
-                                    </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">車隊柴油移動源、R-404A 冷媒、延噸公里 t-km 與模式比較試算。</div>
-                                </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
-                            </a>
-                            <a href="case_mecha_s1.html" class="iso-hub-card accent-blue">
-                                <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">🤖 丙級 1：第一站分揀</span>
-                                        <span class="iso-hub-tag blue">機電整合</span>
-                                    </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">將氣壓缸、馬達、感測器耗電與碳排結合，對應機電整合丙級第一站實務。</div>
-                                </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
-                            </a>
-                            <a href="case_mecha_s2.html" class="iso-hub-card accent-purple">
-                                <div>
-                                    <div class="iso-hub-card-top">
-                                        <span class="iso-hub-title">⚙️ 丙級 2：第二站加工</span>
-                                        <span class="iso-hub-tag purple">機電整合</span>
-                                    </div>
-                                    <div class="iso-hub-desc" style="margin-top: 0.4rem;">結合鑽孔加工能耗、良率損耗與空壓洩漏盤查，實作產線碳效率管理。</div>
-                                </div>
-                                <div class="iso-hub-foot">進入案例 ➔</div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
                             </a>
                         </div>
-                    </div>
+
+                        <div class="cases-group-label">🏢 服務與物流（2）</div>
+                        <div class="cases-hub-grid">
+                            <a href="case_service_office.html" class="cases-hub-card" style="--case-accent: #d97706;">
+                                <div>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">🏢 服務業／商辦大樓</span>
+                                        <span class="cases-hub-card-tag">Step-by-Step</span>
+                                    </div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">用電與冷媒逸散、公務車通勤盤查、EUI 指標與節能減碳試算器。</div>
+                                </div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
+                            </a>
+                            <a href="case_logistics_coldchain.html" class="cases-hub-card" style="--case-accent: #0284c7;">
+                                <div>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">🚚 運輸物流／冷鏈倉儲</span>
+                                        <span class="cases-hub-card-tag">碳強度實戰</span>
+                                    </div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">車隊柴油移動源、R-404A 冷媒、延噸公里 t-km 與模式比較試算。</div>
+                                </div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
+                            </a>
+                        </div>
+
+                        <div class="cases-group-label">🏗️ 工業案例（2）</div>
+                        <div class="cases-hub-grid">
+                            <a href="case_ind_steel.html" class="cases-hub-card" style="--case-accent: #e11d48;">
+                                <div>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">🏗️ 工業 1：H 型鋼廠</span>
+                                        <span class="cases-hub-card-tag">重工業</span>
+                                    </div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">電弧爐冶煉、燃料燃燒、製程排放與歐盟 CBAM 申報實戰流程完整解析。</div>
+                                </div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
+                            </a>
+                            <a href="case_ind_pcb.html" class="cases-hub-card" style="--case-accent: #7c3aed;">
+                                <div>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">💻 工業 2：PCB 電子廠</span>
+                                        <span class="cases-hub-card-tag">科技製造</span>
+                                    </div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">製程氣體、化學藥水、廠務空調用電、範疇三採購與減量專案全流程。</div>
+                                </div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
+                            </a>
+                        </div>
+
+                        <div class="cases-group-label">🤖 機電丙級（2）</div>
+                        <div class="cases-hub-grid">
+                            <a href="case_mecha_s1.html" class="cases-hub-card" style="--case-accent: #0891b2;">
+                                <div>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">🤖 丙級 1：第一站分揀</span>
+                                        <span class="cases-hub-card-tag">機電整合</span>
+                                    </div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">將氣壓缸、馬達、感測器耗電與碳排結合，對應機電整合丙級第一站實務。</div>
+                                </div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
+                            </a>
+                            <a href="case_mecha_s2.html" class="cases-hub-card" style="--case-accent: #4f46e5;">
+                                <div>
+                                    <div class="cases-hub-card-top">
+                                        <span class="cases-hub-card-title">⚙️ 丙級 2：第二站加工</span>
+                                        <span class="cases-hub-card-tag">機電整合</span>
+                                    </div>
+                                    <div class="cases-hub-card-desc" style="margin-top: 0.3rem;">結合鑽孔加工能耗、良率損耗與空壓洩漏盤查，實作產線碳效率管理。</div>
+                                </div>
+                                <div class="cases-hub-card-cta">進入案例 →</div>
+                            </a>
+                        </div>
+                    </section>
                 </div>
 
 
