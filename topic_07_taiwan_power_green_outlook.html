@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣電力現況與綠電展望｜互動式教學網頁（含官方出處）</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Inter", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .svg-node {
+      cursor: pointer;
+      transition: transform 0.18s ease, filter 0.18s ease;
+    }
+    .svg-node:hover {
+      filter: brightness(0.96) drop-shadow(0 6px 10px rgba(15, 23, 42, 0.14));
+    }
+    .svg-node.active rect.node-box {
+      stroke: #0284c7;
+      stroke-width: 3;
+      filter: drop-shadow(0 0 8px rgba(2, 132, 199, 0.35));
+    }
+    .badge-source {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.72rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 9999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      text-decoration: none;
+    }
+    .badge-source:hover { background: #bae6fd; }
+    .step-active {
+      border-color: #059669 !important;
+      background-color: #ecfdf5 !important;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.12);
+    }
+    @media (max-width: 640px) {
+      .nav-scroll { overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-200 selection:text-emerald-950">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2 font-bold text-slate-900 text-sm sm:text-base shrink-0">
+        <span class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-600 text-white text-xs font-extrabold">電</span>
+        <span>台灣電力現況與綠電展望</span>
+      </a>
+      <nav class="nav-scroll flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="#overview" class="px-2.5 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900">系統架構</a>
+        <a href="#generation" class="px-2.5 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900">發電結構</a>
+        <a href="#emission" class="px-2.5 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900">排碳係數</a>
+        <a href="#green-market" class="px-2.5 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900">綠電市場</a>
+        <a href="#outlook" class="px-2.5 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900">展望與時程</a>
+        <a href="#laws" class="px-2.5 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900">綠能法規</a>
+        <a href="#sources" class="px-2.5 py-1.5 rounded-md bg-sky-50 text-sky-700 hover:bg-sky-100">官方出處</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-12">
+
+    <!-- Hero & Top Reading Guide -->
+    <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900 text-white p-6 sm:p-10 shadow-xl">
+      <div class="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-emerald-500/20 blur-3xl pointer-events-none"></div>
+      <div class="absolute -left-20 -bottom-20 h-72 w-72 rounded-full bg-sky-500/20 blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 space-y-6">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-3 py-1 rounded-full bg-emerald-500/25 border border-emerald-400/40 text-emerald-200 font-semibold">互動教學版｜資料基準：2025 實績 ～ 2026 年 12 月最新公告</span>
+          <a href="https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14437" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-white/10 border border-white/25 text-sky-200 hover:bg-white/20 transition">主要出處：經濟部能源署 ↗</a>
+          <a href="https://www.taipower.com.tw/2289/2363/2367/2372/10312/" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-white/10 border border-white/25 text-sky-200 hover:bg-white/20 transition">台電公司 ↗</a>
+          <a href="https://www.trec.org.tw/" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-white/10 border border-white/25 text-sky-200 hover:bg-white/20 transition">T-REC 憑證中心 ↗</a>
+        </div>
+
+        <div class="max-w-4xl space-y-3">
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+            台灣電力現況與綠電展望
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed">
+            <strong class="text-emerald-300">一句話說明：</strong>台灣是一個超過 94% 能源仰賴進口的海島電網，正從「燃煤為主」轉向「增氣減煤＋風光綠電＋儲能電網」，並透過電力排碳係數與綠電憑證（T-REC）協助半導體與 AI 產業在 2050 年邁向淨零。
+          </p>
+        </div>
+
+        <!-- At-a-glance Green Energy Visual (Top) -->
+        <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/20 p-4 sm:p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+              <span class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+              一眼看懂：台灣綠能佔幾%？有哪些種類？（114年／2025實績）
+            </h2>
+            <span class="text-[11px] text-emerald-200">全國總發電量 2,897 億度｜綠能合計 386 億度（13.3%）</span>
+          </div>
+
+          <!-- Stacked Bar: Overall Mix -->
+          <div class="space-y-1.5">
+            <div class="flex justify-between text-[11px] text-slate-200 font-medium">
+              <span>全台發電總結構</span>
+              <span>再生能源占 <strong class="text-emerald-300">13.3%</strong></span>
+            </div>
+            <div class="h-8 w-full rounded-xl overflow-hidden flex text-[11px] font-bold shadow-inner border border-white/15">
+              <div style="width: 47.7%;" class="bg-sky-500 flex items-center justify-center text-white truncate px-1" title="燃氣 47.7%">燃氣 47.7%</div>
+              <div style="width: 35.3%;" class="bg-orange-500 flex items-center justify-center text-white truncate px-1" title="燃煤 35.3%">燃煤 35.3%</div>
+              <div style="width: 13.3%;" class="bg-emerald-500 flex items-center justify-center text-slate-950 truncate px-1 ring-2 ring-emerald-200 z-10" title="再生能源 13.3%">綠能 13.3%</div>
+              <div style="width: 3.7%;" class="bg-slate-400 flex items-center justify-center text-slate-900" title="核能 1.1% + 其他 2.6%"></div>
+            </div>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-300">
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-sm bg-sky-500"></span>燃氣 47.7%</span>
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-sm bg-orange-500"></span>燃煤 35.3%</span>
+              <span class="inline-flex items-center gap-1 text-emerald-200 font-semibold"><span class="h-2.5 w-2.5 rounded-sm bg-emerald-500"></span>再生能源（綠能）13.3%</span>
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-sm bg-slate-400"></span>核能 1.1%｜其他 2.6%</span>
+            </div>
+          </div>
+
+          <!-- Breakdown of the 13.3% Green Energy -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center pt-2 border-t border-white/15">
+            <div class="lg:col-span-4 relative h-44 w-full">
+              <canvas id="heroGreenChart"></canvas>
+            </div>
+            <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="rounded-xl bg-amber-500/20 border border-amber-300/40 p-3">
+                <div class="text-lg leading-none mb-1.5">☀️</div>
+                <div class="text-xs text-amber-200 font-semibold">太陽光電</div>
+                <div class="text-xl font-extrabold text-white mt-0.5">43.4<span class="text-xs font-medium">%</span></div>
+                <div class="text-[11px] text-amber-100/90 mt-0.5">占綠電最大宗</div>
+              </div>
+              <div class="rounded-xl bg-emerald-500/20 border border-emerald-300/40 p-3">
+                <div class="text-lg leading-none mb-1.5">💨</div>
+                <div class="text-xs text-emerald-200 font-semibold">風力發電</div>
+                <div class="text-xl font-extrabold text-white mt-0.5">31.6<span class="text-xs font-medium">%</span></div>
+                <div class="text-[11px] text-emerald-100/90 mt-0.5">陸域＋離岸風電</div>
+              </div>
+              <div class="rounded-xl bg-sky-500/20 border border-sky-300/40 p-3">
+                <div class="text-lg leading-none mb-1.5">💧</div>
+                <div class="text-xs text-sky-200 font-semibold">慣常水力</div>
+                <div class="text-xl font-extrabold text-white mt-0.5">14.3<span class="text-xs font-medium">%</span></div>
+                <div class="text-[11px] text-sky-100/90 mt-0.5">川流與水庫發電</div>
+              </div>
+              <div class="rounded-xl bg-violet-500/20 border border-violet-300/40 p-3">
+                <div class="text-lg leading-none mb-1.5">🌿</div>
+                <div class="text-xs text-violet-200 font-semibold">生質能及廢棄物</div>
+                <div class="text-xl font-extrabold text-white mt-0.5">10.7<span class="text-xs font-medium">%</span></div>
+                <div class="text-[11px] text-violet-100/90 mt-0.5">沼氣/生質/垃圾</div>
+              </div>
+            </div>
+          </div>
+          <div class="text-[11px] text-slate-300/90">
+            補充：此外政府自 2024 年起推動「二次能源轉型」，正加速布局<strong class="text-emerald-200">地熱、小水力、海洋能</strong>等多元新興綠能；以上百分比依經濟部能源署《發電概況》（2026-12-21 更新）。
+          </div>
+        </div>
+
+        <!-- 4 KPI Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
+          <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4">
+            <div class="text-xs text-slate-300">114 年（2025）全國總發電量</div>
+            <div class="mt-1 text-2xl sm:text-3xl font-extrabold text-white">2,897 <span class="text-base font-medium text-slate-200">億度</span></div>
+            <div class="mt-1 text-xs text-emerald-300">較 105 年 2,641 億度成長 9.7%</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4">
+            <div class="text-xs text-slate-300">114 年再生能源發電占比</div>
+            <div class="mt-1 text-2xl sm:text-3xl font-extrabold text-emerald-300">13.3<span class="text-lg">%</span></div>
+            <div class="mt-1 text-xs text-slate-200">共 386 億度（105 年僅 4.8%）</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4">
+            <div class="text-xs text-slate-300">114 年度電力排碳係數</div>
+            <div class="mt-1 text-2xl sm:text-3xl font-extrabold text-sky-300">0.467 <span class="text-xs font-medium text-slate-200">kgCO₂e/度</span></div>
+            <div class="mt-1 text-xs text-slate-200">首度分流：產業 0.466｜民生 0.471</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4">
+            <div class="text-xs text-slate-300">企業綠電需求最新預估</div>
+            <div class="mt-1 text-2xl sm:text-3xl font-extrabold text-amber-300">497 → 833 <span class="text-sm font-medium text-slate-200">億度</span></div>
+            <div class="mt-1 text-xs text-slate-200">2030 年 → 2035 年（產發署 2026-12）</div>
+          </div>
+        </div>
+
+        <!-- Top Reading Roadmap -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 border-t border-white/15 text-xs sm:text-sm">
+          <div class="flex items-start gap-2.5">
+            <span class="px-2 py-0.5 rounded bg-emerald-500 text-white font-bold shrink-0">路線</span>
+            <p class="text-slate-200">先看懂綠能占比與種類 → 掌握發電結構與碳排算法 → 了解 T-REC 市場 → 讀懂 2026–2050 展望與重要法規。</p>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="px-2 py-0.5 rounded bg-sky-500 text-white font-bold shrink-0">重點</span>
+            <p class="text-slate-200">所有統計皆標註「全國口徑」與「台電系統口徑」差異，避免將不同報表數字混用。</p>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="px-2 py-0.5 rounded bg-amber-500 text-slate-950 font-bold shrink-0">公式</span>
+            <p class="text-slate-200">外購電力碳排：\(E = Q \times EF\)，就像買飲料總熱量＝杯數 × 每杯熱量，換成綠電就把該部分 \(EF\) 歸零。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 1: 5W1H + Interactive Architecture SVG -->
+    <section id="overview" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold tracking-wider uppercase text-emerald-700">Chapter 01</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 mt-1">為什麼要懂台灣電力現況？</h2>
+        </div>
+        <a href="https://www.ndc.gov.tw/Common/HitCount.ashx?p=C535150A0F617C686388A00201200DDDBC4195A5D2BE5A7F6775BE1F0A0984713A936F7220BEE3FBD26AED98C75F3839739DF8AA4CD22ECD7E47903F05D4600878E95B78E9EBAE7F688DFF49B2FE357AD4EAA3A38056202AC39FEDFCA0E6ECA5AE11A979F468C4B7&type=FB01D469347C76A7&s=DF711B2B55D6BDD1&icon=.pdf" target="_blank" rel="noopener" class="badge-source">出處：國發會專題報告 ↗</a>
+      </div>
+
+      <!-- 5W1H Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-bold text-emerald-600 mb-1">Why｜為什麼關鍵？</div>
+          <p class="text-sm text-slate-700 leading-relaxed">台灣逾 <strong>94% 能源仰賴進口</strong>，同時身為全球半導體與 AI 供應鏈重鎮，必須同時兼顧「不斷電」、「降碳排」與「綠電供應」。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-bold text-sky-600 mb-1">What｜核心轉變是什麼？</div>
+          <p class="text-sm text-slate-700 leading-relaxed">「增氣減煤」搭配「二次能源轉型」：除了太陽光電與離岸風電，擴大布局地熱、小水力、生質能及併網型儲能。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-bold text-amber-600 mb-1">Who｜誰在推動與使用？</div>
+          <p class="text-sm text-slate-700 leading-relaxed">經濟部能源署（政策與係數）、台電（電網調度）、民間發/售電業、T-REC 憑證中心，以及用電大戶（電子資訊業需求最大）。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-bold text-violet-600 mb-1">When｜關鍵時間點？</div>
+          <p class="text-sm text-slate-700 leading-relaxed">2025 年再生能源占 13.3%；原訂 2026 年 20% 目標調整至 <strong>2029 年</strong>，2030 年朝 30% 邁進，2050 年目標 60%–70%。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-bold text-rose-600 mb-1">Where｜區域分布特性？</div>
+          <p class="text-sm text-slate-700 leading-relaxed">太陽光電集中雲嘉南，離岸風電集中彰化外海，而用電與 AI 資料中心多集中在北部，形成「中南電北送」電網考驗。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-bold text-teal-600 mb-1">How｜如何驗證是綠電？</div>
+          <p class="text-sm text-slate-700 leading-relaxed">透過《電業法》開放自由交易，經由台電電網「轉供」並由 T-REC 核發<strong>再生能源憑證（1 張＝1,000 度綠電）</strong>作為身分證。</p>
+        </div>
+      </div>
+
+      <!-- Bidirectional Interactive SVG Diagram -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">互動圖解：台灣電力與綠電運作全景圖</h3>
+            <p class="text-xs sm:text-sm text-slate-500">點擊圖中任一節點，下方立即切換對應的實績數據與生活化比喻。</p>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">可點擊互動 SVG</span>
+        </div>
+
+        <div class="overflow-x-auto pb-2">
+          <svg viewBox="0 0 920 260" class="w-full min-w-[700px] h-auto select-none" role="img" aria-label="台灣電力系統與綠電交易運作流程圖">
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L9,3 z" fill="#64748b" />
+              </marker>
+              <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L9,3 z" fill="#059669" />
+              </marker>
+            </defs>
+
+            <!-- Connectors -->
+            <line x1="190" y1="70" x2="275" y2="115" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+            <line x1="190" y1="190" x2="275" y2="145" stroke="#059669" stroke-width="2.5" marker-end="url(#arrow-green)" />
+            <line x1="455" y1="130" x2="535" y2="130" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+            <line x1="715" y1="115" x2="775" y2="75" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+            <line x1="715" y1="145" x2="775" y2="185" stroke="#059669" stroke-width="2.5" marker-end="url(#arrow-green)" />
+            <path d="M110,225 L110,248 L625,248 L625,180" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow-green)" />
+            <text x="368" y="242" text-anchor="middle" font-size="11" fill="#047857" font-weight="600">T-REC 再生能源憑證（綠電身分證｜1 張 = 1,000 度）</text>
+
+            <!-- Node 1: Thermal & Nuclear -->
+            <g class="svg-node active" data-node="thermal" onclick="selectArchNode('thermal')">
+              <rect class="node-box" x="20" y="30" width="170" height="80" rx="14" fill="#fff7ed" stroke="#f97316" stroke-width="2" />
+              <text x="105" y="58" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">火力與基載電源</text>
+              <text x="105" y="78" text-anchor="middle" font-size="11" fill="#c2410c">燃氣 47.7%｜燃煤 35.3%</text>
+              <text x="105" y="95" text-anchor="middle" font-size="10.5" fill="#7c2d12">核能 1.1%（114年全國口徑）</text>
+            </g>
+
+            <!-- Node 2: Renewables -->
+            <g class="svg-node" data-node="renewable" onclick="selectArchNode('renewable')">
+              <rect class="node-box" x="20" y="145" width="170" height="80" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2" />
+              <text x="105" y="173" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">再生能源（綠電）</text>
+              <text x="105" y="193" text-anchor="middle" font-size="11" fill="#047857">占比 13.3%（386 億度）</text>
+              <text x="105" y="210" text-anchor="middle" font-size="10.5" fill="#064e3b">光電 43.4%｜風力 31.6%</text>
+            </g>
+
+            <!-- Node 3: Grid & Storage -->
+            <g class="svg-node" data-node="grid" onclick="selectArchNode('grid')">
+              <rect class="node-box" x="280" y="78" width="175" height="104" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2" />
+              <text x="367" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">台電強韌電網＋儲能</text>
+              <text x="367" y="128" text-anchor="middle" font-size="11" fill="#1d4ed8">併網型儲能 1.7 GW</text>
+              <text x="367" y="146" text-anchor="middle" font-size="10.5" fill="#1e40af">2025綠燈(&gt;10%)達 342 天</text>
+              <text x="367" y="164" text-anchor="middle" font-size="10.5" fill="#1e40af">收轉供「過路費」調度</text>
+            </g>
+
+            <!-- Node 4: T-REC / Market -->
+            <g class="svg-node" data-node="trec" onclick="selectArchNode('trec')">
+              <rect class="node-box" x="540" y="82" width="175" height="96" rx="14" fill="#fefce8" stroke="#eab308" stroke-width="2" />
+              <text x="627" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="#854d0e">售電與憑證市場</text>
+              <text x="627" y="130" text-anchor="middle" font-size="11" fill="#a16207">直轉供 CPPA / 小額綠電</text>
+              <text x="627" y="148" text-anchor="middle" font-size="10.5" fill="#713f12">2025年交易 57.1 億度</text>
+              <text x="627" y="165" text-anchor="middle" font-size="10.5" fill="#713f12">（較2024年增約 89%）</text>
+            </g>
+
+            <!-- Node 5: Residential -->
+            <g class="svg-node" data-node="home" onclick="selectArchNode('home')">
+              <rect class="node-box" x="780" y="30" width="125" height="80" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2" />
+              <text x="842" y="58" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">民生住宅用戶</text>
+              <text x="842" y="78" text-anchor="middle" font-size="10.5" fill="#475569">表燈非營業</text>
+              <text x="842" y="95" text-anchor="middle" font-size="10.5" fill="#334155">EF: 0.471 kg/度</text>
+            </g>
+
+            <!-- Node 6: Industry -->
+            <g class="svg-node" data-node="industry" onclick="selectArchNode('industry')">
+              <rect class="node-box" x="780" y="145" width="125" height="80" rx="14" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2" />
+              <text x="842" y="173" text-anchor="middle" font-size="13" font-weight="700" fill="#115e59">產業與科技廠</text>
+              <text x="842" y="193" text-anchor="middle" font-size="10.5" fill="#0f766e">RE100 / 碳費</text>
+              <text x="842" y="210" text-anchor="middle" font-size="10.5" fill="#134e4a">EF: 0.466 kg/度</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Dynamic Node Detail Panel -->
+        <div id="arch-detail-panel" class="rounded-2xl bg-slate-50 border border-slate-200 p-4 sm:p-5 grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+          <div class="md:col-span-2 space-y-1.5">
+            <div class="flex items-center gap-2">
+              <span id="arch-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-orange-100 text-orange-800">發電端</span>
+              <h4 id="arch-title" class="text-base font-bold text-slate-900">火力與基載電源（燃氣為主力）</h4>
+            </div>
+            <p id="arch-desc" class="text-sm text-slate-700 leading-relaxed">
+              根據經濟部能源署民國 114 年（2025）全國統計，總發電量 2,897 億度中，燃氣占比由 105 年的 31.5% 提升至 47.7%，燃煤則由 45.9% 降至 35.3%，核能降至 1.1%。「增氣減煤」能在兼顧穩定調度下降低碳排與空污。
+            </p>
+            <div id="arch-source" class="text-xs text-slate-500">資料來源：經濟部能源署《發電概況》（更新日期：2026-12-21）</div>
+          </div>
+          <div class="rounded-xl bg-white border border-slate-200 p-3.5 text-sm">
+            <div class="text-xs font-bold text-emerald-700 mb-1">生活化比喻（ELI5）</div>
+            <p id="arch-analogy" class="text-slate-600 leading-relaxed">就像餐廳的「中央主廚」，負責 24 小時穩定出餐；現在把比較重油重鹹的「炭火烤爐（燃煤）」逐步換成較乾淨、開關火候更快的「瓦斯快炒（燃氣）」。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 2: Generation Mix -->
+    <section id="generation" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold tracking-wider uppercase text-emerald-700">Chapter 02</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 mt-1">台灣發電結構現況：近十年最大改變是什麼？</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14437" target="_blank" rel="noopener" class="badge-source">經濟部能源署 ↗</a>
+          <a href="https://www.taipower.com.tw/2289/2363/2367/2372/10312/" target="_blank" rel="noopener" class="badge-source">台電公司 ↗</a>
+        </div>
+      </div>
+
+      <!-- Toggle between MOEA National vs Taipower System -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 text-xs sm:text-sm font-semibold">
+            <button id="btn-scope-national" type="button" onclick="switchGenScope('national')" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition">全國總發電量口徑（能源署 2,897 億度）</button>
+            <button id="btn-scope-taipower" type="button" onclick="switchGenScope('taipower')" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition">台電系統口徑（2,524.4 億度，不含轉直供）</button>
+          </div>
+          <span id="gen-scope-note" class="text-xs text-slate-500">顯示民國 105 年（2016）與 114 年（2025）全國發電結構對比</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="space-y-2">
+            <h3 id="gen-chart-title" class="text-sm font-bold text-slate-800">105 年 vs 114 年發電配比變化（%）</h3>
+            <div class="relative h-72 w-full">
+              <canvas id="genMixChart"></canvas>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-sm font-bold text-slate-800">114 年再生能源內部結構（總量 386 億度，較 105 年 127 億度翻逾 3 倍）</h3>
+            <div class="relative h-72 w-full">
+              <canvas id="reMixChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Callout explaining why MOEA vs Taipower numbers differ -->
+        <div class="rounded-2xl bg-amber-50 border border-amber-200 p-4 text-sm text-amber-950 leading-relaxed">
+          <strong>新手必學統計觀念｜為什麼能源署和台電的數字不一樣？</strong>
+          因為兩者「統計範圍」不同：經濟部能源署的 <strong>2,897 億度</strong>包含台電系統、自用發電設備與民間轉直供綠電；台電公布的 <strong>2,524.4 億度</strong>則不含民間轉直供與工廠自發自用。就像「全台餐廳總營業額」一定比「連鎖總公司直營店營業額」大一樣，引用時務必寫清楚口徑與年度。
+        </div>
+      </div>
+
+      <!-- Taxonomy Table (ELI5 MUST be rightmost column) -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
+          <h3 class="text-base font-bold text-slate-900">台灣主要電源類型總覽表</h3>
+          <span class="text-xs text-slate-500">單位：114 年（2025）能源署與台電公開統計</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-slate-50 text-slate-700 text-xs uppercase border-b border-slate-200">
+              <tr>
+                <th class="px-4 py-3 font-bold">能源類型</th>
+                <th class="px-4 py-3 font-bold">114 年占比（全國）</th>
+                <th class="px-4 py-3 font-bold">核心特性與挑戰</th>
+                <th class="px-4 py-3 font-bold">生活化比喻（ELI5）</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">天然氣（燃氣）</td>
+                <td class="px-4 py-3"><span class="font-semibold text-sky-700">47.7%</span>（105年 31.5%）</td>
+                <td class="px-4 py-3 text-slate-600">升降載快、排碳約為燃煤一半；挑戰為進口依賴與儲槽接收站建置。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">家用瓦斯爐，轉鈕就能瞬間大小火，適合配合太陽能下山後接棒。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">煤炭（燃煤）</td>
+                <td class="px-4 py-3"><span class="font-semibold text-orange-700">35.3%</span>（105年 45.9%）</td>
+                <td class="px-4 py-3 text-slate-600">燃料便宜易儲存，但碳排與空污最高，正逐步減量除役或轉緊急備用。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">傳統炭火爐，成本低、耐燒，但煙霧重且不好隨時關火。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">太陽光電</td>
+                <td class="px-4 py-3">占綠電 <span class="font-semibold text-amber-700">43.4%</span>（15.474 GW）</td>
+                <td class="px-4 py-3 text-slate-600">白天出力強（最高逾 9,000 MW），夜間為零；地面型需兼顧地方共識。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">白天上班的兼職高手，中午效率最強，傍晚準時下班。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">風力發電</td>
+                <td class="px-4 py-3">占綠電 <span class="font-semibold text-emerald-700">31.6%</span>（4.517 GW）</td>
+                <td class="px-4 py-3 text-slate-600">秋冬東北季風出力佳，可與夏季光電互補；離岸風電受施工與融資成本影響。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">秋冬大夜班主力，正好補上太陽下班後的空檔。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">慣常水力與生質能</td>
+                <td class="px-4 py-3">占綠電 <span class="font-semibold text-teal-700">14.3% / 10.7%</span></td>
+                <td class="px-4 py-3 text-slate-600">受降雨水情與料源穩定度影響，屬於多元穩健的綠能補充。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">看天儲水的蓄水池與廚餘變能源的循環廚房。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">核能</td>
+                <td class="px-4 py-3"><span class="font-semibold text-violet-700">1.1%</span>（105年 12.0%）</td>
+                <td class="px-4 py-3 text-slate-600">發電過程低碳且穩定，但面臨除役期程、核廢料處置與社會共識議題。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">長效續航的大電池，平時很省力，但用完後的電池回收需要高標準管理。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 3: Emission Factor & Interactive Calculator -->
+    <section id="emission" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold tracking-wider uppercase text-emerald-700">Chapter 03</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 mt-1">一度電排多少碳？電力排碳係數與互動試算器</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=122891" target="_blank" rel="noopener" class="badge-source">經濟部 2026-06-02 公告 ↗</a>
+          <a href="https://carbon0.com.tw/learn/electricity-emission-factor" target="_blank" rel="noopener" class="badge-source">歷年序列參考 ↗</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+        <!-- Line Chart -->
+        <div class="lg:col-span-3 bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-base font-bold text-slate-900">近十年公用售電業電力排碳係數趨勢（2016–2025）</h3>
+            <span class="text-xs px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold">高點 0.554 → 114年 0.467</span>
+          </div>
+          <div class="relative h-72 w-full">
+            <canvas id="efChart"></canvas>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center text-xs">
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-2.5">
+              <div class="text-slate-500">公用整體</div>
+              <div class="text-base font-extrabold text-slate-900">0.467</div>
+              <div class="text-[11px] text-slate-500">kgCO₂e/度</div>
+            </div>
+            <div class="rounded-xl bg-sky-50 border border-sky-200 p-2.5">
+              <div class="text-sky-700 font-semibold">產業盤查用</div>
+              <div class="text-base font-extrabold text-sky-800">0.466</div>
+              <div class="text-[11px] text-sky-600">企業類別二</div>
+            </div>
+            <div class="rounded-xl bg-amber-50 border border-amber-200 p-2.5">
+              <div class="text-amber-700 font-semibold">民生住宅用</div>
+              <div class="text-base font-extrabold text-amber-800">0.471</div>
+              <div class="text-[11px] text-amber-600">表燈非營業</div>
+            </div>
+            <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-2.5">
+              <div class="text-emerald-700 font-semibold">全國初估值</div>
+              <div class="text-base font-extrabold text-emerald-800">0.456</div>
+              <div class="text-[11px] text-emerald-600">含民間轉直供</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step-by-step Formula Derivation (Auto-play enabled) -->
+        <div class="lg:col-span-2 bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900">公式推導與生活比喻</h3>
+              <div class="flex gap-1.5">
+                <button id="btn-auto-derive" type="button" onclick="toggleAutoDerive()" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition">▶ 自動推導</button>
+                <button type="button" onclick="resetDerive()" class="px-2 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-semibold hover:bg-slate-200 transition">重置</button>
+              </div>
+            </div>
+
+            <div class="space-y-2.5 text-xs sm:text-sm" id="derive-steps">
+              <div data-step="0" class="derive-step rounded-xl border border-slate-200 p-3 cursor-pointer transition" onclick="showDeriveStep(0)">
+                <div class="font-bold text-slate-800">步驟 1：定義年度排碳係數</div>
+                <div class="my-1.5 text-center">$$EF = \frac{\text{總發購電排放量 (kgCO}_2\text{e)}}{\text{總售電量 (度)}}$$</div>
+                <div class="text-slate-600">比喻：就像計算「整桶奶茶平均每杯有多少糖」，把整年總排放除以總賣出度數。</div>
+              </div>
+              <div data-step="1" class="derive-step rounded-xl border border-slate-200 p-3 cursor-pointer transition" onclick="showDeriveStep(1)">
+                <div class="font-bold text-slate-800">步驟 2：算出總用電碳排量</div>
+                <div class="my-1.5 text-center">$$E_{\text{gross}} = Q \times EF$$</div>
+                <div class="text-slate-600">比喻：喝 \(Q\) 杯奶茶，每杯熱量 \(EF\)，相乘就是總攝取熱量。</div>
+              </div>
+              <div data-step="2" class="derive-step rounded-xl border border-slate-200 p-3 cursor-pointer transition" onclick="showDeriveStep(2)">
+                <div class="font-bold text-slate-800">步驟 3：扣除綠電（零排放）</div>
+                <div class="my-1.5 text-center">$$E_{\text{net}} = Q \times (1 - r_{\text{green}}) \times EF$$</div>
+                <div class="text-slate-600">比喻：把其中 \(r_{\text{green}}\) 比例換成「無糖茶（綠電）」，只有剩下一般電量要計碳。</div>
+              </div>
+            </div>
+          </div>
+          <div class="text-xs text-slate-500 border-t border-slate-100 pt-2.5">
+            註：114 年起因企業大量採購綠電，能源署首度將公用售電業係數分流為產業（0.466）與民生（0.471）。
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Carbon Calculator -->
+      <div class="bg-gradient-to-br from-emerald-50 to-sky-50 rounded-3xl border border-emerald-200 p-5 sm:p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">互動實作：用電碳排與綠電減碳試算器</h3>
+            <p class="text-xs sm:text-sm text-slate-600">調整用戶類型、用電度數與綠電占比，即時看到減碳效益與算式代入結果。</p>
+          </div>
+          <div class="flex gap-2 text-xs">
+            <button type="button" onclick="applyCalcPreset('home')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 font-semibold hover:bg-slate-50">套用家庭（300度/月）</button>
+            <button type="button" onclick="applyCalcPreset('factory')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 font-semibold hover:bg-slate-50">套用中小廠（100萬度/年）</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+            <label for="calc-type" class="block text-xs font-bold text-slate-700">用戶類別（對應 114 年度係數）</label>
+            <select id="calc-type" onchange="updateCarbonCalc()" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+              <option value="0.466">產業用戶盤查（0.466 kgCO₂e/度）</option>
+              <option value="0.471">民生住宅用戶（0.471 kgCO₂e/度）</option>
+              <option value="0.467">公用售電業整體（0.467 kgCO₂e/度）</option>
+            </select>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+            <label for="calc-kwh" class="block text-xs font-bold text-slate-700">用電度數 Q（度 / kWh）</label>
+            <input id="calc-kwh" type="number" min="0" step="100" value="1000000" oninput="updateCarbonCalc()" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+            <div class="flex justify-between text-xs font-bold text-slate-700">
+              <label for="calc-green">綠電採購比例 r</label>
+              <span id="calc-green-label" class="text-emerald-700">30%</span>
+            </div>
+            <input id="calc-green" type="range" min="0" max="100" value="30" oninput="updateCarbonCalc()" class="w-full accent-emerald-600 cursor-pointer" />
+            <div class="flex justify-between text-[11px] text-slate-400"><span>0% 全市電</span><span>50%</span><span>100% RE100</span></div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-4">
+            <div class="text-xs text-slate-500">原始排碳量（未買綠電）</div>
+            <div id="calc-gross" class="text-2xl font-extrabold text-slate-900 mt-1">466.00 <span class="text-xs font-medium text-slate-500">公噸 CO₂e</span></div>
+          </div>
+          <div class="bg-white rounded-2xl border border-emerald-300 p-4">
+            <div class="text-xs text-emerald-700 font-semibold">購買綠電減少排放</div>
+            <div id="calc-saved" class="text-2xl font-extrabold text-emerald-700 mt-1">139.80 <span class="text-xs font-medium text-emerald-600">公噸 CO₂e</span></div>
+          </div>
+          <div class="bg-white rounded-2xl border border-sky-200 p-4">
+            <div class="text-xs text-sky-700 font-semibold">淨剩餘排碳量</div>
+            <div id="calc-net" class="text-2xl font-extrabold text-sky-800 mt-1">326.20 <span class="text-xs font-medium text-sky-600">公噸 CO₂e</span></div>
+          </div>
+        </div>
+
+        <div id="calc-worked-box" class="rounded-xl bg-white/90 border border-slate-200 p-3.5 text-xs sm:text-sm text-slate-700 font-mono leading-relaxed"></div>
+      </div>
+    </section>
+
+    <!-- Chapter 4: Green Energy Market & T-REC -->
+    <section id="green-market" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold tracking-wider uppercase text-emerald-700">Chapter 04</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 mt-1">綠電市場現況：誰在買綠電？成長有多快？</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.trec.org.tw/" target="_blank" rel="noopener" class="badge-source">T-REC 憑證中心 ↗</a>
+          <a href="https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906" target="_blank" rel="noopener" class="badge-source">產發署 2026-12-21 調查 ↗</a>
+          <a href="https://poxa.io/report/20260629" target="_blank" rel="noopener" class="badge-source">POXA 交易統計 ↗</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-3">
+          <h3 class="text-base font-bold text-slate-900">直轉供綠電交易量爆發成長（2023–2025）</h3>
+          <div class="relative h-72 w-full">
+            <canvas id="trecChart"></canvas>
+          </div>
+          <p class="text-xs text-slate-500">
+            來源：POXA Energy 彙整 T-REC 紀錄。2023 年 17.9 億度 → 2024 年 30.2 億度（+69%）→ 2025 年 57.1 億度（+89%）。截至 2026 年 11 月直轉供累計移轉約 176.6 億度（17,663,520 千度）。
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-3">
+          <h3 class="text-base font-bold text-slate-900">企業綠電需求調查連兩年上修（2025 調查 vs 2026 調查）</h3>
+          <div class="relative h-72 w-full">
+            <canvas id="demandChart"></canvas>
+          </div>
+          <p class="text-xs text-slate-500">
+            來源：經濟部產發署《2026年企業綠電需求調查》（調查 988 家業者：製造業 703 家、服務業 285 家），電子資訊業需求最急迫。
+          </p>
+        </div>
+      </div>
+
+      <!-- Installed Capacity Snapshot -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4">
+          <div class="text-xs text-slate-500">太陽光電累計裝置</div>
+          <div class="text-2xl font-extrabold text-amber-600 mt-1">16.34 <span class="text-sm font-medium text-slate-500">GW</span></div>
+          <div class="text-[11px] text-slate-500 mt-1">2026 年 10 月（2025 年底 15.474 GW）</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4">
+          <div class="text-xs text-slate-500">離岸風電累計裝置</div>
+          <div class="text-2xl font-extrabold text-emerald-600 mt-1">4.07 <span class="text-sm font-medium text-slate-500">GW</span></div>
+          <div class="text-[11px] text-slate-500 mt-1">2026 年 4 月（年底目標 5.3 GW）</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4">
+          <div class="text-xs text-slate-500">併網型儲能合格容量</div>
+          <div class="text-2xl font-extrabold text-sky-600 mt-1">1.7 <span class="text-sm font-medium text-slate-500">GW</span></div>
+          <div class="text-[11px] text-slate-500 mt-1">2025 年底（台電自建另 0.16 GW）</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4">
+          <div class="text-xs text-slate-500">T-REC 累計通過案場</div>
+          <div class="text-2xl font-extrabold text-violet-600 mt-1">12,790 <span class="text-sm font-medium text-slate-500">案</span></div>
+          <div class="text-[11px] text-slate-500 mt-1">累計發電 2,074 萬 MWh（207.4 億度）</div>
+        </div>
+      </div>
+
+      <!-- Green Electricity Buying Channels Comparison Table (ELI5 rightmost) -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="px-5 py-4 border-b border-slate-200">
+          <h3 class="text-base font-bold text-slate-900">企業取得綠電的四種常見管道比較</h3>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-slate-50 text-slate-700 text-xs uppercase border-b border-slate-200">
+              <tr>
+                <th class="px-4 py-3 font-bold">取得管道</th>
+                <th class="px-4 py-3 font-bold">適合對象</th>
+                <th class="px-4 py-3 font-bold">運作方式</th>
+                <th class="px-4 py-3 font-bold">生活化比喻（ELI5）</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">自發自用</td>
+                <td class="px-4 py-3 text-slate-600">自有廠房屋頂/土地的企業</td>
+                <td class="px-4 py-3 text-slate-600">自建光電自己用，並可申請自用型 T-REC 憑證。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">自家頂樓種菜自己吃，新鮮又省運費。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">企業購售電合約（CPPA / 轉供）</td>
+                <td class="px-4 py-3 text-slate-600">用電大戶、RE100 科技廠</td>
+                <td class="px-4 py-3 text-slate-600">與發電或售電業簽長約，借用台電電網輸送並付過路費。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">跟產地小農簽包年契作，透過宅配物流送到家。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">台電小額綠電 / 平價專案</td>
+                <td class="px-4 py-3 text-slate-600">中小企業、商辦與門市</td>
+                <td class="px-4 py-3 text-slate-600">以較小度數或短期方案認購，門檻低、流程彈性。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">超商買「有機小包裝」，不用一次買一整噸。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">台電一般市電（灰電）</td>
+                <td class="px-4 py-3 text-slate-600">一般家庭與無綠電義務用戶</td>
+                <td class="px-4 py-3 text-slate-600">依台電整體排碳係數計算（114年民生 0.471／產業 0.466）。</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">直接喝自來水公司混調好的綜合水，穩定方便。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 5: Outlook Timeline (Single Vertical) & 2050 Simulator -->
+    <section id="outlook" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold tracking-wider uppercase text-emerald-700">Chapter 05</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 mt-1">綠電未來展望與 2050 淨零路徑（單一垂直時間軸）</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.e-info.org.tw/node/244016" target="_blank" rel="noopener" class="badge-source">2026-10 目標更新 ↗</a>
+          <a href="https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/7a65a06e-3f71-4c68-b368-85549fbca5d1" target="_blank" rel="noopener" class="badge-source">行政院 2050 淨零 ↗</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Single Vertical Timeline -->
+        <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6">
+          <ol class="relative border-l-2 border-emerald-200 ml-3 space-y-6">
+            <li class="ml-6">
+              <span class="absolute -left-[9px] flex h-4 w-4 items-center justify-center rounded-full bg-amber-500 ring-4 ring-white"></span>
+              <div class="text-xs font-bold text-amber-700">2026 年｜現況與短期調整</div>
+              <h3 class="text-base font-bold text-slate-900 mt-0.5">光電破 16.34 GW，預告 116 年度躉購費率草案</h3>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                離岸風電目標年底達 5.3 GW；2026 年 11 月預告 116 年度躉購費率草案，新增「浮動式離岸型（每度 8.4266 元）」與「混燒生質能（每度 3.0533 元）」。經濟部長於立法院證實 2026 年再生能源占比預計約 14%。
+              </p>
+            </li>
+            <li class="ml-6">
+              <span class="absolute -left-[9px] flex h-4 w-4 items-center justify-center rounded-full bg-sky-500 ring-4 ring-white"></span>
+              <div class="text-xs font-bold text-sky-700">2029 年｜再生能源占比修正里程碑</div>
+              <h3 class="text-base font-bold text-slate-900 mt-0.5">拚再生能源發電占比達 20%</h3>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                受部分地面型光電場疑慮與離岸風電開發期程影響，原訂 2026 年 11 月達成的 20% 目標延後至 2029 年。
+              </p>
+            </li>
+            <li class="ml-6">
+              <span class="absolute -left-[9px] flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500 ring-4 ring-white"></span>
+              <div class="text-xs font-bold text-emerald-700">2030 年｜中期關鍵門檻</div>
+              <h3 class="text-base font-bold text-slate-900 mt-0.5">再生能源占比 30%｜離岸風電 10.9 GW</h3>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                配合區塊開發第 1、2 期完工，朝再生能源 30% 邁進；同時經濟部產發署預估 2030 年企業綠電需求達 <strong>497 億度</strong>。
+              </p>
+            </li>
+            <li class="ml-6">
+              <span class="absolute -left-[9px] flex h-4 w-4 items-center justify-center rounded-full bg-indigo-500 ring-4 ring-white"></span>
+              <div class="text-xs font-bold text-indigo-700">2035 年｜AI 與半導體擴張期</div>
+              <h3 class="text-base font-bold text-slate-900 mt-0.5">新增燃氣 26 GW｜企業綠電需求 833 億度</h3>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                2026–2035 年均用電需求成長率預估上修至 <strong>2.5%</strong>（夜尖峰年均成長 2.7%），政府規劃新增燃氣機組約 25,980 MW 穩定夜間供電。
+              </p>
+            </li>
+            <li class="ml-6">
+              <span class="absolute -left-[9px] flex h-4 w-4 items-center justify-center rounded-full bg-teal-600 ring-4 ring-white"></span>
+              <div class="text-xs font-bold text-teal-700">2039 年｜離岸風電中長程藍圖</div>
+              <h3 class="text-base font-bold text-slate-900 mt-0.5">四大支柱建立長期投資預期</h3>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                經濟部規劃「2026–2039 年離岸風力發電中長程推動計畫」，聚焦「政策明確、產業培植、金融支持、行政效能」。
+              </p>
+            </li>
+            <li class="ml-6">
+              <span class="absolute -left-[9px] flex h-4 w-4 items-center justify-center rounded-full bg-emerald-700 ring-4 ring-white"></span>
+              <div class="text-xs font-bold text-emerald-800">2050 年｜淨零排放終極目標</div>
+              <h3 class="text-base font-bold text-slate-900 mt-0.5">再生能源 60%–70%｜進口依賴降至 50% 以下</h3>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                國發會路徑藍圖：再生能源 60%–70%、氫能 9%–12%、搭配碳捕捉（CCUS）之火力發電 20%–27%。
+              </p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Interactive 2050 Mix Simulator -->
+        <div class="lg:col-span-5 bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-bold text-slate-900">互動模擬：2050 淨零配比調整器</h3>
+              <p class="text-xs text-slate-500">試試國發會官方目標區間內的不同組合（總和自動平衡為 100%）。</p>
+            </div>
+            <button type="button" onclick="resetMix2050()" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-semibold hover:bg-slate-200">還原預設</button>
+          </div>
+
+          <div class="relative h-60 w-full">
+            <canvas id="mix2050Chart"></canvas>
+          </div>
+
+          <div class="space-y-3 text-xs sm:text-sm">
+            <div>
+              <div class="flex justify-between font-semibold mb-1">
+                <span class="text-emerald-700">再生能源（官方目標 60%–70%）</span>
+                <span id="val-2050-re">65%</span>
+              </div>
+              <input id="slider-2050-re" type="range" min="60" max="70" value="65" oninput="update2050Mix()" class="w-full accent-emerald-600 cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold mb-1">
+                <span class="text-sky-700">氫能（官方目標 9%–12%）</span>
+                <span id="val-2050-h2">11%</span>
+              </div>
+              <input id="slider-2050-h2" type="range" min="9" max="12" value="11" oninput="update2050Mix()" class="w-full accent-sky-600 cursor-pointer" />
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 flex justify-between items-center">
+              <span class="font-semibold text-slate-700">搭配 CCUS 之火力發電（20%–27%）</span>
+              <span id="val-2050-ccus" class="font-extrabold text-slate-900">24%</span>
+            </div>
+            <div id="status-2050" class="text-xs px-3 py-2 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200">
+              ✅ 符合國發會 2050 淨零電力配比建議區間（再生 60–70%｜氫能 9–12%｜CCUS 火力 20–27%）。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 6: Taiwan Green Energy Regulations & Policy Framework -->
+    <section id="laws" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold tracking-wider uppercase text-emerald-700">Chapter 06</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 mt-1">台灣綠能重要法規與制度演進（截至 2026 年底）</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html" target="_blank" rel="noopener" class="badge-source">環境部碳費專區 ↗</a>
+          <a href="https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=118271" target="_blank" rel="noopener" class="badge-source">經濟部用電大戶 ↗</a>
+          <a href="https://www.moi.gov.tw/News_Content.aspx?n=4&s=339718" target="_blank" rel="noopener" class="badge-source">內政部屋頂光電新制 ↗</a>
+        </div>
+      </div>
+
+      <!-- 4 Key Legal Milestones Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-100 text-sky-800">市場交易核心</span>
+            <span class="text-xs text-slate-500">2025-05 修法｜2026-01 保護海纜</span>
+          </div>
+          <h3 class="text-base font-bold text-slate-900">《電業法》</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            2017 年開放綠電轉供、直供與再生能源售電業；<strong>2025 年 5 月修法</strong>刪除台電分拆條文（改採會計分離）、<strong>開放再生能源售電業彼此互售綠電</strong>，並新增「特定電力供應業」納管併網型儲能與需量反應。2026 年 1 月將海底電力電纜納入刑責保護（1–7 年徒刑）。
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">企業與建築義務</span>
+            <span class="text-xs text-slate-500">2026-08-01 建築光電新制施行</span>
+          </div>
+          <h3 class="text-base font-bold text-slate-900">《再生能源發展條例》與子法</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            <strong>用電大戶條款：</strong>契約容量 <strong>5,000 瓩以上</strong>須完成 10% 綠電義務（2025 年初檢討維持現行門檻）。<br/>
+            <strong>新建物強制光電（第 12 條之 1）：</strong>建築面積 <strong>1,000 m²（約 300 坪）以上</strong>新建/增建/改建，每 20 m² 設 1 kW（預估年增 660 MW）。2026-07-31 修正首波暫緩住宅（H 類）與店鋪診所旅館（G-3 類）。
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800">用電大戶 2.0</span>
+            <span class="text-xs text-slate-500">2026-08-21 三讀｜09-23 施行</span>
+          </div>
+          <h3 class="text-base font-bold text-slate-900">《能源管理法》第 10 條修正</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            針對<strong>新設或增設</strong>契約容量達規定門檻之用戶（不溯及既有用電大戶），須於期限內<strong>擇一</strong>設置「自用發電設備」或「儲能設備」。屆期未改善者處 <strong>15 萬至 75 萬元罰鍰</strong>，並得按次處罰。
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-violet-100 text-violet-800">碳定價時代</span>
+            <span class="text-xs text-slate-500">2026 年首次實質開徵</span>
+          </div>
+          <h3 class="text-base font-bold text-slate-900">《氣候變遷因應法》與碳費制度</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            針對年排放量達 <strong>2.5 萬公噸 CO₂e</strong> 以上電力、燃氣及製造業（含用電間接排放）收費；2026 年首期 <strong>461 廠、240 家企業</strong>繳費總額 <strong>49.7 億元</strong>。一般費率 <strong>300 元/噸</strong>，提出自主減量計畫適用優惠費率 <strong>A：50 元 / B：100 元</strong>。使用電證合一綠電可將該部分盤查排碳歸零。
+          </p>
+        </div>
+      </div>
+
+      <!-- Summary Regulation Comparison Table (ELI5 rightmost) -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-bold text-slate-900">核心法規一覽與企業合規對照表</h3>
+          <span class="text-xs text-slate-500">法規動態截至 2026 年 12 月</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-slate-50 text-slate-700 text-xs uppercase border-b border-slate-200">
+              <tr>
+                <th class="px-4 py-3 font-bold">法規 / 條款</th>
+                <th class="px-4 py-3 font-bold">納管門檻 / 對象</th>
+                <th class="px-4 py-3 font-bold">核心義務與罰則 / 費率</th>
+                <th class="px-4 py-3 font-bold">生活化比喻（ELI5）</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">用電大戶條款<br/><span class="text-xs font-normal text-slate-500">再生能源發展條例</span></td>
+                <td class="px-4 py-3 text-slate-600">契約容量 ≥ 5,000 kW（約 500 電號）</td>
+                <td class="px-4 py-3 text-slate-600">5 年內完成 10%（自設/儲能/買電證合一綠電/繳代金 4 元/度）</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">大食客規定每頓飯至少要有 1 成是蔬菜，不想自己種就要向小農買。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">建築光電新制<br/><span class="text-xs font-normal text-slate-500">再生能源條例 §12-1</span></td>
+                <td class="px-4 py-3 text-slate-600">新建/增改建 ≥ 1,000 m²（首波暫緩住宅與 G-3）</td>
+                <td class="px-4 py-3 text-slate-600">每 20 m² 設 1 kW，抗風 5,400 Pa（17 級陣風），未設恐影響使照</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">蓋大型新房子時，屋頂要順便鋪好「遮陽又能發電的帽子」。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">用電大戶 2.0<br/><span class="text-xs font-normal text-slate-500">能源管理法 §10</span></td>
+                <td class="px-4 py-3 text-slate-600">新設或增設達規定容量用戶（子法訂門檻）</td>
+                <td class="px-4 py-3 text-slate-600">限期自設發電或儲能（2 選 1）；未改善罰 15–75 萬元並按次罰</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">新開大型餐廳除了拉自來水，還要自己備好「備用水桶或發電機」。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">碳費制度<br/><span class="text-xs font-normal text-slate-500">氣候變遷因應法</span></td>
+                <td class="px-4 py-3 text-slate-600">年排 ≥ 2.5 萬噸 CO₂e 電力/燃氣/製造業</td>
+                <td class="px-4 py-3 text-slate-600">一般 300 元/噸、優惠 A 50 / B 100 元/噸；可憑綠電降盤查量</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">排越多垃圾（碳）收越多清潔費；願意承諾減量就打折收費。</td>
+              </tr>
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3 font-bold text-slate-900">電業法修法<br/><span class="text-xs font-normal text-slate-500">2025–2026 新制</span></td>
+                <td class="px-4 py-3 text-slate-600">發電、輸配電、售電、特定電力供應業</td>
+                <td class="px-4 py-3 text-slate-600">售電業可互售、儲能納管發照、保護海底電纜（1–7 年徒刑）</td>
+                <td class="px-4 py-3 text-slate-700 bg-emerald-50/40">讓綠電超商之間可以「互相調貨」，並把儲能正式發給營業執照。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Future Outlook Highlights -->
+      <div class="rounded-2xl bg-sky-50 border border-sky-200 p-4 sm:p-5 text-sm text-sky-950 space-y-2">
+        <div class="font-bold">綠能未來展望與制度方向（政策重點摘要）</div>
+        <ul class="list-disc pl-5 space-y-1 text-slate-700">
+          <li><strong>餘電電證分離制度研議：</strong>標準檢驗局於 2026 年預告《再生能源憑證實施辦法》修正草案，未來未與台電簽約的餘電有機會取得憑證並讓與用戶，緩解「買綠電卻配不上時段」的餘電痛點。</li>
+          <li><strong>多元綠能與新費率機制：</strong>116 年度（2027）躉購費率草案首度新增「浮動式離岸風電（每度 8.4266 元）」與「混燒生質能（每度 3.0533 元）」，擴大深水風場與循環能源開發。</li>
+          <li><strong>分時綠電與彈性分配 3.0：</strong>2026 年 10 月已上路「彈性分配 3.0」月結媒合機制，未來並朝分時綠電、表前儲能綠電移轉 POC 與 24/7 全天候無碳電力（CFE）邁進。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Chapter 7: Verified Official Sources Index -->
+    <section id="sources" class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span class="text-xs font-bold tracking-wider uppercase text-sky-700">Chapter 07</span>
+          <h2 class="text-xl font-extrabold text-slate-900 mt-0.5">資料出處與官方查核索引</h2>
+        </div>
+        <button type="button" onclick="copyAllSources()" class="px-3 py-1.5 rounded-lg bg-sky-600 text-white text-xs font-semibold hover:bg-sky-700 transition">複製全部出處清單</button>
+      </div>
+      <div id="copy-toast" class="hidden text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-1.5 w-fit">已複製出處清單到剪貼簿</div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs sm:text-sm text-left">
+          <thead class="bg-slate-50 text-slate-700 border-b border-slate-200">
+            <tr>
+              <th class="px-3 py-2.5 font-bold">機構 / 平台</th>
+              <th class="px-3 py-2.5 font-bold">報告 / 網頁名稱</th>
+              <th class="px-3 py-2.5 font-bold">日期</th>
+              <th class="px-3 py-2.5 font-bold">引用核心數據</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">經濟部能源署</td>
+              <td class="px-3 py-2.5"><a href="https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14437" target="_blank" rel="noopener" class="text-sky-700 hover:underline">發電概況 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-12-21 更新</td>
+              <td class="px-3 py-2.5 text-slate-600">114年總發電 2,897 億度、燃氣 47.7%、燃煤 35.3%、再生 13.3%（386 億度）</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">台灣電力公司</td>
+              <td class="px-3 py-2.5"><a href="https://www.taipower.com.tw/2289/2363/2367/2372/10312/" target="_blank" rel="noopener" class="text-sky-700 hover:underline">歷年發購電量占比 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-02-24</td>
+              <td class="px-3 py-2.5 text-slate-600">2025台電系統 2,524.4 億度（燃氣 53.3%、燃煤 26.6%、再生 12.7%）</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">經濟部 / 能源署</td>
+              <td class="px-3 py-2.5"><a href="https://www.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=122891" target="_blank" rel="noopener" class="text-sky-700 hover:underline">114年度公用售電業電力排碳係數 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-06-02</td>
+              <td class="px-3 py-2.5 text-slate-600">整體 0.467、產業 0.466、民生 0.471、全國初估 0.456 kgCO₂e/度</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">淨零研究所</td>
+              <td class="px-3 py-2.5"><a href="https://carbon0.com.tw/learn/electricity-emission-factor" target="_blank" rel="noopener" class="text-sky-700 hover:underline">歷年電力排碳係數 2005–2025 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-09-06</td>
+              <td class="px-3 py-2.5 text-slate-600">彙整能源署歷年公告係數（2016–2025 折線圖序列）</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">經濟部產發署</td>
+              <td class="px-3 py-2.5"><a href="https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906" target="_blank" rel="noopener" class="text-sky-700 hover:underline">2026年企業綠電需求調查 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-12-21</td>
+              <td class="px-3 py-2.5 text-slate-600">988 家指標企業；2030 年 497 億度、2035 年 833 億度</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">經濟部能源署</td>
+              <td class="px-3 py-2.5"><a href="https://www.moeaea.gov.tw/ECW/populace/content/wHandHotLink.ashx?no=39" target="_blank" rel="noopener" class="text-sky-700 hover:underline">再生能源與電力供需規劃報告 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026 年</td>
+              <td class="px-3 py-2.5 text-slate-600">2025 綠燈 342 天、併網型儲能 1.7 GW、2026–2035 新增燃氣 25,980 MW</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">經濟部新聞稿</td>
+              <td class="px-3 py-2.5"><a href="https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=9&menu_id=22333&news_id=124952" target="_blank" rel="noopener" class="text-sky-700 hover:underline">綠電是臺灣產業競爭力的重要基礎 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-12-24</td>
+              <td class="px-3 py-2.5 text-slate-600">太陽光電 2026/10 達 16.34 GW、離岸風電 2026–2039 四大支柱</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">國家再生能源憑證中心</td>
+              <td class="px-3 py-2.5"><a href="https://www.trec.org.tw/" target="_blank" rel="noopener" class="text-sky-700 hover:underline">T-REC 官方網站 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-11 / 12</td>
+              <td class="px-3 py-2.5 text-slate-600">12,790 案、累計發電 2,074 萬 MWh、直轉供累計移轉 176.6 億度</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">POXA Energy</td>
+              <td class="px-3 py-2.5"><a href="https://poxa.io/report/20260629" target="_blank" rel="noopener" class="text-sky-700 hover:underline">綠電交易市場排行榜 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-06-29</td>
+              <td class="px-3 py-2.5 text-slate-600">2023–2025 直轉供交易量（17.9→30.2→57.1 億度）、116年躉購草案</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">環境資訊中心</td>
+              <td class="px-3 py-2.5"><a href="https://www.e-info.org.tw/node/244016" target="_blank" rel="noopener" class="text-sky-700 hover:underline">經濟部長證實目標延後 2029 拚 20% ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-10-29</td>
+              <td class="px-3 py-2.5 text-slate-600">2026 占比約 14%、2029 年達成 20% 目標說明</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">行政院 / 國發會</td>
+              <td class="px-3 py-2.5"><a href="https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/7a65a06e-3f71-4c68-b368-85549fbca5d1" target="_blank" rel="noopener" class="text-sky-700 hover:underline">臺灣 2050 淨零排放 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">官方政策</td>
+              <td class="px-3 py-2.5 text-slate-600">2050 再生 60–70%、氫能 9–12%、CCUS 火力 20–27%、進口依存度 &lt; 50%</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">環境部氣候變遷署</td>
+              <td class="px-3 py-2.5"><a href="https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html" target="_blank" rel="noopener" class="text-sky-700 hover:underline">碳費專區 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026 年施行</td>
+              <td class="px-3 py-2.5 text-slate-600">年排 ≥ 2.5 萬噸、一般 300 元 / 優惠 50・100 元、首期 461 廠 49.7 億元</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">經濟部 / 內政部</td>
+              <td class="px-3 py-2.5"><a href="https://www.moi.gov.tw/News_Content.aspx?n=4&s=339718" target="_blank" rel="noopener" class="text-sky-700 hover:underline">建築光電新制 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-08-01</td>
+              <td class="px-3 py-2.5 text-slate-600">1,000 m² 以上新建/增改建，每 20 m² 設 1 kW；首波暫緩 H 類與 G-3 類</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">經濟部</td>
+              <td class="px-3 py-2.5"><a href="https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=118271" target="_blank" rel="noopener" class="text-sky-700 hover:underline">用電大戶義務檢討 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2025-01-03</td>
+              <td class="px-3 py-2.5 text-slate-600">維持 5,000 kW 門檻 10% 義務；2026-09 能源管理法 2.0 納管新設/增設戶</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">中小企業減碳服務站</td>
+              <td class="px-3 py-2.5"><a href="https://www.sme.gov.tw/caas/article-caas-3040-17183" target="_blank" rel="noopener" class="text-sky-700 hover:underline">電業法修正重點 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2025-05 修法</td>
+              <td class="px-3 py-2.5 text-slate-600">開放售電業互售、新增特定電力供應業納管儲能與需量反應</td>
+            </tr>
+            <tr>
+              <td class="px-3 py-2.5 font-semibold">POXA Energy</td>
+              <td class="px-3 py-2.5"><a href="https://poxa.io/report/20261026" target="_blank" rel="noopener" class="text-sky-700 hover:underline">餘電電證分離草案解析 ↗</a></td>
+              <td class="px-3 py-2.5 text-slate-500">2026-10-26</td>
+              <td class="px-3 py-2.5 text-slate-600">彈性分配 3.0（2026-10-01 上路）、餘電憑證讓與修法方向</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="text-center text-xs text-slate-500 py-4">
+      台灣電力現況與綠電展望互動教學網頁｜所有數據皆依據 2025 實績與 2026 年公開官方資料整理，點擊各章節出處即可查核原始來源。
+    </footer>
+  </main>
+
+  <script>
+    // ---------- 1. KaTeX Auto-Render (NO single '$' delimiter) ----------
+    function renderAllMath() {
+      if (typeof renderMathInElement === 'function') {
+        renderMathInElement(document.body, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '\\(', right: '\\)', display: false }
+          ],
+          ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code', 'svg'],
+          throwOnError: false
+        });
+      }
+    }
+
+    // ---------- 2. Interactive Architecture SVG ----------
+    const archData = {
+      thermal: {
+        badge: '發電端',
+        badgeClass: 'bg-orange-100 text-orange-800',
+        title: '火力與基載電源（燃氣為主力）',
+        desc: '根據經濟部能源署民國 114 年（2025）全國統計，總發電量 2,897 億度中，燃氣占比由 105 年的 31.5% 提升至 47.7%，燃煤則由 45.9% 降至 35.3%，核能降至 1.1%。「增氣減煤」能在兼顧穩定調度下降低碳排與空污。',
+        source: '資料來源：經濟部能源署《發電概況》（更新日期：2026-12-21）',
+        analogy: '就像餐廳的「中央主廚」，負責 24 小時穩定出餐；現在把比較重油重鹹的「炭火烤爐（燃煤）」逐步換成較乾淨、開關火候更快的「瓦斯快炒（燃氣）」。'
+      },
+      renewable: {
+        badge: '綠電來源',
+        badgeClass: 'bg-emerald-100 text-emerald-800',
+        title: '再生能源（風光雙主軸）',
+        desc: '114 年再生能源總發電量達 386 億度（占比 13.3%），較 105 年 127 億度成長逾 3 倍。其中太陽光電占綠電 43.4%、風力發電 31.6%、慣常水力 14.3%、生質能及廢棄物 10.7%。',
+        source: '資料來源：經濟部能源署《發電概況》（更新日期：2026-12-21）',
+        analogy: '像是「順著天氣上班的潔淨幫手」：太陽能白天火力全開，風力秋冬接手，兩者搭檔就能少燒許多化石燃料。'
+      },
+      grid: {
+        badge: '輸配電與儲能',
+        badgeClass: 'bg-sky-100 text-sky-800',
+        title: '台電強韌電網＋併網型儲能',
+        desc: '面對風光間歇性與「中南電北送」挑戰，截至 2025 年底，民間透過電力交易平台提供輔助服務之併網型儲能合格總容量約 1.7 GW（台電自建另 0.16 GW）；2025 年備轉容量率 10% 以上綠燈天數達 342 天。',
+        source: '資料來源：經濟部能源署《再生能源與電力供需規劃報告》',
+        analogy: '就像「高速公路＋緩衝水塔」：把南部產的電穩定送往北部，遇到瞬間用電波動時，儲能電池立刻頂上維持頻率不抖動。'
+      },
+      trec: {
+        badge: '憑證與交易',
+        badgeClass: 'bg-amber-100 text-amber-800',
+        title: '售電市場與 T-REC 再生能源憑證',
+        desc: '2017 年《電業法》開放綠電自由交易後，直轉供交易量從 2023 年 17.9 億度、2024 年 30.2 億度暴增至 2025 年 57.1 億度。T-REC 累計通過案場 12,790 案，發電逾 2,074 萬 MWh。',
+        source: '資料來源：T-REC 官方網站、POXA Energy 統計',
+        analogy: '因為電進到電網後長得都一樣，T-REC 就像「有機農產品產銷履歷」，證明你確實買到並支持了 1,000 度真正的綠電。'
+      },
+      home: {
+        badge: '終端用戶',
+        badgeClass: 'bg-slate-200 text-slate-800',
+        title: '民生住宅用戶（表燈非營業）',
+        desc: '114 年度起能源署首度將電力排碳係數分流，民生住宅適用係數為 0.471 kgCO₂e/度。以一般家庭每月用電 300 度估算，單月約排放 141.3 公斤 CO₂e。',
+        source: '資料來源：經濟部 2026-06-02 新聞稿',
+        analogy: '像社區共用大水塔的家戶，平常不用自己買綠電憑證，只要節電汰換一級能效家電，就能直接減少碳排與電費。'
+      },
+      industry: {
+        badge: '終端用戶',
+        badgeClass: 'bg-teal-100 text-teal-800',
+        title: '產業與科技廠（RE100／碳費對象）',
+        desc: '企業溫室氣體盤查類別二適用「產業電力排碳係數」0.466 kgCO₂e/度。根據產發署 2026 年 12 月最新調查，2030 年企業綠電需求估達 497 億度、2035 年達 833 億度，以電子資訊業最大。',
+        source: '資料來源：經濟部 2026-06-02 / 2026-12-21 新聞稿',
+        analogy: '科技大廠就像必須交出「綠色成績單」的外銷選手，為了符合蘋果等品牌客戶的 RE100 與國內碳費要求，必須積極搶購綠電。'
+      }
+    };
+
+    function selectArchNode(key) {
+      document.querySelectorAll('.svg-node').forEach(el => el.classList.remove('active'));
+      const active = document.querySelector(`.svg-node[data-node="${key}"]`);
+      if (active) active.classList.add('active');
+      const d = archData[key];
+      if (!d) return;
+      const badge = document.getElementById('arch-badge');
+      badge.className = `px-2.5 py-0.5 rounded-full text-xs font-bold ${d.badgeClass}`;
+      badge.textContent = d.badge;
+      document.getElementById('arch-title').textContent = d.title;
+      document.getElementById('arch-desc').textContent = d.desc;
+      document.getElementById('arch-source').textContent = d.source;
+      document.getElementById('arch-analogy').textContent = d.analogy;
+    }
+
+    // ---------- 3. Charts Initialization ----------
+    let genMixChart, reMixChart, efChart, trecChart, demandChart, mix2050Chart;
+
+    let heroGreenChart;
+    function initCharts() {
+      // Hero Green Energy Breakdown Doughnut
+      const heroGreenEl = document.getElementById('heroGreenChart');
+      if (heroGreenEl) {
+        heroGreenChart = new Chart(heroGreenEl.getContext('2d'), {
+          type: 'doughnut',
+          data: {
+            labels: ['太陽光電', '風力發電', '慣常水力', '生質能及廢棄物'],
+            datasets: [{
+              data: [43.4, 31.6, 14.3, 10.7],
+              backgroundColor: ['#f59e0b', '#10b981', '#0ea5e9', '#a78bfa'],
+              borderWidth: 2,
+              borderColor: '#0f172a'
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '62%',
+            plugins: {
+              legend: { display: false },
+              tooltip: { callbacks: { label: ctx => `${ctx.label}: ${ctx.parsed}%（綠能內部占比）` } }
+            }
+          }
+        });
+      }
+
+      // Gen Mix Chart (Default: National MOEA)
+      const genCtx = document.getElementById('genMixChart').getContext('2d');
+      genMixChart = new Chart(genCtx, {
+        type: 'bar',
+        data: {
+          labels: ['燃氣', '燃煤', '再生能源', '核能', '其他'],
+          datasets: [
+            {
+              label: '105年（2016）',
+              data: [31.5, 45.9, 4.8, 12.0, 5.8],
+              backgroundColor: '#94a3b8',
+              borderRadius: 6
+            },
+            {
+              label: '114年（2025）',
+              data: [47.7, 35.3, 13.3, 1.1, 2.6],
+              backgroundColor: '#059669',
+              borderRadius: 6
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'top' },
+            tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: ${ctx.parsed.y}%` } }
+          },
+          scales: {
+            y: { beginAtZero: true, max: 60, ticks: { callback: v => v + '%' } }
+          }
+        }
+      });
+
+      // Renewable Internal Mix Doughnut
+      const reCtx = document.getElementById('reMixChart').getContext('2d');
+      reMixChart = new Chart(reCtx, {
+        type: 'doughnut',
+        data: {
+          labels: ['太陽光電 (43.4%)', '風力發電 (31.6%)', '慣常水力 (14.3%)', '生質能及廢棄物 (10.7%)'],
+          datasets: [{
+            data: [43.4, 31.6, 14.3, 10.7],
+            backgroundColor: ['#f59e0b', '#059669', '#0284c7', '#8b5cf6'],
+            borderWidth: 2,
+            borderColor: '#ffffff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'right', labels: { boxWidth: 12, font: { size: 11 } } },
+            tooltip: { callbacks: { label: ctx => `${ctx.label}` } }
+          }
+        }
+      });
+
+      // Emission Factor Line Chart (2016–2025)
+      const efCtx = document.getElementById('efChart').getContext('2d');
+      efChart = new Chart(efCtx, {
+        type: 'line',
+        data: {
+          labels: ['2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
+          datasets: [{
+            label: '公用售電業電力排碳係數 (kgCO₂e/度)',
+            data: [0.530, 0.554, 0.533, 0.509, 0.502, 0.509, 0.495, 0.494, 0.474, 0.467],
+            borderColor: '#0284c7',
+            backgroundColor: 'rgba(2, 132, 199, 0.12)',
+            fill: true,
+            tension: 0.25,
+            pointRadius: 4,
+            pointBackgroundColor: '#0369a1'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: true } },
+          scales: {
+            y: { min: 0.44, max: 0.57, ticks: { callback: v => v.toFixed(2) } }
+          }
+        }
+      });
+
+      // T-REC Green Power Trading Growth
+      const trecCtx = document.getElementById('trecChart').getContext('2d');
+      trecChart = new Chart(trecCtx, {
+        type: 'bar',
+        data: {
+          labels: ['2023 年', '2024 年', '2025 年'],
+          datasets: [{
+            label: '直轉供綠電交易量（億度）',
+            data: [17.9, 30.2, 57.1],
+            backgroundColor: ['#6ee7b7', '#34d399', '#059669'],
+            borderRadius: 8
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: true } },
+          scales: { y: { beginAtZero: true, ticks: { callback: v => v + ' 億度' } } }
+        }
+      });
+
+      // Demand Survey 2025 vs 2026
+      const demandCtx = document.getElementById('demandChart').getContext('2d');
+      demandChart = new Chart(demandCtx, {
+        type: 'bar',
+        data: {
+          labels: ['2030 年需求', '2035 年需求'],
+          datasets: [
+            {
+              label: '2025 年調查（億度）',
+              data: [475, 742],
+              backgroundColor: '#93c5fd',
+              borderRadius: 6
+            },
+            {
+              label: '2026 年最新調查（億度）',
+              data: [497, 833],
+              backgroundColor: '#0284c7',
+              borderRadius: 6
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'top' } },
+          scales: { y: { beginAtZero: true, ticks: { callback: v => v + ' 億度' } } }
+        }
+      });
+
+      // 2050 Mix Doughnut
+      const m50Ctx = document.getElementById('mix2050Chart').getContext('2d');
+      mix2050Chart = new Chart(m50Ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['再生能源', '氫能', 'CCUS 火力'],
+          datasets: [{
+            data: [65, 11, 24],
+            backgroundColor: ['#059669', '#0284c7', '#64748b'],
+            borderWidth: 2,
+            borderColor: '#ffffff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom' },
+            tooltip: { callbacks: { label: ctx => `${ctx.label}: ${ctx.parsed}%` } }
+          }
+        }
+      });
+    }
+
+    function switchGenScope(scope) {
+      const btnNat = document.getElementById('btn-scope-national');
+      const btnTai = document.getElementById('btn-scope-taipower');
+      const title = document.getElementById('gen-chart-title');
+      const note = document.getElementById('gen-scope-note');
+
+      if (scope === 'national') {
+        btnNat.className = 'px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition';
+        btnTai.className = 'px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition';
+        title.textContent = '105 年 vs 114 年全國發電配比變化（%）';
+        note.textContent = '顯示民國 105 年（2016）與 114 年（2025）全國發電結構對比（能源署）';
+        genMixChart.data.labels = ['燃氣', '燃煤', '再生能源', '核能', '其他'];
+        genMixChart.data.datasets = [
+          { label: '105年（2016）', data: [31.5, 45.9, 4.8, 12.0, 5.8], backgroundColor: '#94a3b8', borderRadius: 6 },
+          { label: '114年（2025）', data: [47.7, 35.3, 13.3, 1.1, 2.6], backgroundColor: '#059669', borderRadius: 6 }
+        ];
+      } else {
+        btnTai.className = 'px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition';
+        btnNat.className = 'px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition';
+        title.textContent = '2025 年台電系統發購電結構（%，不含轉供直供）';
+        note.textContent = '總量 2,524.4 億度；火力合計 81.3%（台電公司 2026-02-24）';
+        genMixChart.data.labels = ['燃氣', '燃煤', '再生能源', '汽電共生', '燃油', '抽蓄水力', '核能', '電池'];
+        genMixChart.data.datasets = [
+          { label: '2025 台電系統 (%)', data: [53.3, 26.6, 12.7, 3.3, 1.4, 1.2, 1.2, 0.3], backgroundColor: '#0284c7', borderRadius: 6 }
+        ];
+      }
+      genMixChart.update();
+    }
+
+    // ---------- 4. Formula Auto-Derivation ----------
+    let deriveTimer = null;
+    let currentDeriveStep = -1;
+
+    function showDeriveStep(idx) {
+      currentDeriveStep = idx;
+      document.querySelectorAll('.derive-step').forEach((el, i) => {
+        el.classList.toggle('step-active', i === idx);
+      });
+    }
+
+    function toggleAutoDerive() {
+      const btn = document.getElementById('btn-auto-derive');
+      if (deriveTimer) {
+        clearInterval(deriveTimer);
+        deriveTimer = null;
+        btn.textContent = '▶ 自動推導';
+        return;
+      }
+      btn.textContent = '⏸ 暫停推導';
+      let next = (currentDeriveStep + 1) % 3;
+      showDeriveStep(next);
+      deriveTimer = setInterval(() => {
+        next = (next + 1) % 3;
+        showDeriveStep(next);
+      }, 2400);
+    }
+
+    function resetDerive() {
+      if (deriveTimer) {
+        clearInterval(deriveTimer);
+        deriveTimer = null;
+        document.getElementById('btn-auto-derive').textContent = '▶ 自動推導';
+      }
+      currentDeriveStep = -1;
+      document.querySelectorAll('.derive-step').forEach(el => el.classList.remove('step-active'));
+    }
+
+    // ---------- 5. Carbon Calculator ----------
+    function applyCalcPreset(preset) {
+      const typeEl = document.getElementById('calc-type');
+      const kwhEl = document.getElementById('calc-kwh');
+      const greenEl = document.getElementById('calc-green');
+      if (preset === 'home') {
+        typeEl.value = '0.471';
+        kwhEl.value = 300;
+        greenEl.value = 0;
+      } else {
+        typeEl.value = '0.466';
+        kwhEl.value = 1000000;
+        greenEl.value = 30;
+      }
+      updateCarbonCalc();
+    }
+
+    function updateCarbonCalc() {
+      const ef = parseFloat(document.getElementById('calc-type').value) || 0.466;
+      const kwh = Math.max(0, parseFloat(document.getElementById('calc-kwh').value) || 0);
+      const greenPct = parseFloat(document.getElementById('calc-green').value) || 0;
+      document.getElementById('calc-green-label').textContent = `${greenPct}%`;
+
+      const grossKg = kwh * ef;
+      const savedKg = grossKg * (greenPct / 100);
+      const netKg = grossKg - savedKg;
+
+      const grossTon = grossKg / 1000;
+      const savedTon = savedKg / 1000;
+      const netTon = netKg / 1000;
+
+      const useKg = kwh < 2000;
+      const unit = useKg ? '公斤 CO₂e' : '公噸 CO₂e';
+      const fmt = v => (useKg ? (v * 1000).toLocaleString('zh-TW', { maximumFractionDigits: 1 }) : v.toLocaleString('zh-TW', { maximumFractionDigits: 2 }));
+
+      document.getElementById('calc-gross').innerHTML = `${fmt(grossTon)} <span class="text-xs font-medium text-slate-500">${unit}</span>`;
+      document.getElementById('calc-saved').innerHTML = `${fmt(savedTon)} <span class="text-xs font-medium text-emerald-600">${unit}</span>`;
+      document.getElementById('calc-net').innerHTML = `${fmt(netTon)} <span class="text-xs font-medium text-sky-600">${unit}</span>`;
+
+      document.getElementById('calc-worked-box').innerHTML =
+        `算式代入：E_gross = ${kwh.toLocaleString('zh-TW')} 度 × ${ef} kg/度 = ${grossKg.toLocaleString('zh-TW', { maximumFractionDigits: 1 })} kgCO₂e` +
+        ` ｜ E_net = ${grossKg.toLocaleString('zh-TW', { maximumFractionDigits: 1 })} × (1 - ${greenPct}%) = ${netKg.toLocaleString('zh-TW', { maximumFractionDigits: 1 })} kgCO₂e`;
+    }
+
+    // ---------- 6. 2050 Mix Simulator ----------
+    function update2050Mix() {
+      const re = parseInt(document.getElementById('slider-2050-re').value, 10);
+      const h2 = parseInt(document.getElementById('slider-2050-h2').value, 10);
+      const ccus = 100 - re - h2;
+
+      document.getElementById('val-2050-re').textContent = `${re}%`;
+      document.getElementById('val-2050-h2').textContent = `${h2}%`;
+      document.getElementById('val-2050-ccus').textContent = `${ccus}%`;
+
+      mix2050Chart.data.datasets[0].data = [re, h2, ccus];
+      mix2050Chart.update();
+
+      const status = document.getElementById('status-2050');
+      if (ccus >= 20 && ccus <= 27) {
+        status.className = 'text-xs px-3 py-2 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200';
+        status.textContent = `✅ 符合國發會 2050 淨零建議區間（再生 ${re}%｜氫能 ${h2}%｜CCUS 火力 ${ccus}%，合計 100%）。`;
+      } else {
+        status.className = 'text-xs px-3 py-2 rounded-lg bg-amber-50 text-amber-800 border border-amber-200';
+        status.textContent = `ℹ️ 目前 CCUS 火力為 ${ccus}%，略微超出官方建議 20%–27% 區間（合計仍為 100%）。`;
+      }
+    }
+
+    function resetMix2050() {
+      document.getElementById('slider-2050-re').value = 65;
+      document.getElementById('slider-2050-h2').value = 11;
+      update2050Mix();
+    }
+
+    // ---------- 8. Copy All Sources ----------
+    function copyAllSources() {
+      const text = [
+        '【台灣電力現況與綠電展望 — 官方資料出處清單】',
+        '1. 經濟部能源署《發電概況》(2026-12-21): https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14437',
+        '2. 台灣電力公司《歷年發購電量占比》(2026-02-24): https://www.taipower.com.tw/2289/2363/2367/2372/10312/',
+        '3. 經濟部《114年度公用售電業電力排碳係數》(2026-06-02): https://www.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=122891',
+        '4. 經濟部產發署《2026年企業綠電需求調查》(2026-12-21): https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906',
+        '5. 經濟部能源署《再生能源與電力供需規劃報告》: https://www.moeaea.gov.tw/ECW/populace/content/wHandHotLink.ashx?no=39',
+        '6. 經濟部新聞稿《綠電是臺灣產業競爭力的重要基礎》(2026-12-24): https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=9&menu_id=22333&news_id=124952',
+        '7. 國家再生能源憑證中心 T-REC: https://www.trec.org.tw/',
+        '8. POXA Energy《綠電交易市場排行榜》(2026-06-29): https://poxa.io/report/20260629',
+        '9. 環境資訊中心《經濟部長證實目標延後2029拚20%》(2026-10-29): https://www.e-info.org.tw/node/244016',
+        '10. 行政院 / 國發會《臺灣2050淨零排放》: https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/7a65a06e-3f71-4c68-b368-85549fbca5d1',
+        '11. 淨零研究所《歷年電力排碳係數 2005–2025》: https://carbon0.com.tw/learn/electricity-emission-factor',
+        '12. 環境部氣候變遷署《碳費專區》: https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html',
+        '13. 內政部《建築光電新制 8 月上路》: https://www.moi.gov.tw/News_Content.aspx?n=4&s=339718',
+        '14. 經濟部《維持現行 5,000 kW 用電大戶義務》: https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=118271',
+        '15. 中小企業減碳服務站《電業法修正重點》: https://www.sme.gov.tw/caas/article-caas-3040-17183',
+        '16. POXA Energy《餘電電證分離草案解析》: https://poxa.io/report/20261026'
+      ].join('\n');
+
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+
+      const toast = document.getElementById('copy-toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    // ---------- Init on DOMContentLoaded + window.onload ----------
+    document.addEventListener('DOMContentLoaded', () => {
+      initCharts();
+      updateCarbonCalc();
+      update2050Mix();
+      renderAllMath();
+    });
+    window.addEventListener('load', () => {
+      renderAllMath();
+    });
+  </script>
+</body>
+</html>

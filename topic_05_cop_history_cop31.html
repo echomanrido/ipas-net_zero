@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COP 減碳的來龍去脈｜從里約到 2026 安塔利亞 COP31 互動教學網頁</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --surface-alt: #edf3ef;
+      --surface-code: #111b1e;
+      --ink: #12211d;
+      --ink-muted: #4b615a;
+      --border: #d2dfd9;
+      --primary: #0f766e;
+      --primary-hover: #0d5e58;
+      --primary-soft: #e0f2ef;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --danger: #b91c1c;
+      --danger-soft: #fee2e2;
+      --info: #1d4ed8;
+      --info-soft: #dbeafe;
+      --purple: #6d28d9;
+      --purple-soft: #ede9fe;
+      --success: #15803d;
+      --success-soft: #dcfce7;
+      --shadow: 0 8px 28px rgba(15, 38, 32, 0.07);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0c1412;
+      --surface: #13201c;
+      --surface-alt: #182924;
+      --surface-code: #0a1012;
+      --ink: #e8f1ee;
+      --ink-muted: #9eb5ad;
+      --border: #283d36;
+      --primary: #2dd4bf;
+      --primary-hover: #5eead4;
+      --primary-soft: rgba(45, 212, 191, 0.14);
+      --accent: #fbbf24;
+      --accent-soft: rgba(251, 191, 36, 0.14);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.15);
+      --info: #60a5fa;
+      --info-soft: rgba(96, 165, 250, 0.15);
+      --purple: #a78bfa;
+      --purple-soft: rgba(167, 139, 250, 0.15);
+      --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.15);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .brand svg { flex-shrink: 0; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-link {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: 6px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-link:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .btn-icon {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-icon:hover {
+      background: var(--surface-alt);
+      border-color: var(--primary);
+    }
+
+    /* Container & Sections */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    section {
+      margin-bottom: 44px;
+      scroll-margin-top: 76px;
+    }
+    .section-head {
+      margin-bottom: 18px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.24;
+      margin: 10px 0 14px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: clamp(1.32rem, 2.3vw, 1.72rem);
+      line-height: 1.3;
+      margin: 0 0 6px;
+      font-weight: 800;
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+    .subtitle {
+      color: var(--ink-muted);
+      margin: 0;
+      font-size: 1.02rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0b3b36 0%, #0f766e 55%, #115e59 100%);
+      color: #f0fdfa;
+      border-radius: 20px;
+      padding: 34px 32px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(94, 234, 212, 0.22), transparent 68%);
+      pointer-events: none;
+    }
+    .hero-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .hero-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #ecfdf5;
+    }
+    .hero-one-liner {
+      font-size: 1.1rem;
+      line-height: 1.65;
+      color: #d9f5f0;
+      max-width: 820px;
+      margin: 0 0 18px;
+    }
+    .hero-refs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.85rem;
+    }
+    .hero-refs a {
+      color: #99f6e4;
+      background: rgba(0, 0, 0, 0.18);
+      padding: 5px 11px;
+      border-radius: 8px;
+      border: 1px solid rgba(153, 246, 228, 0.3);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero-refs a:hover {
+      background: rgba(0, 0, 0, 0.32);
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+    }
+    .card-soft {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    /* KPI / Stat cards */
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .kpi-label { font-size: 0.8rem; color: var(--ink-muted); font-weight: 700; }
+    .kpi-value { font-size: 1.5rem; font-weight: 900; color: var(--primary); line-height: 1.2; }
+    .kpi-note { font-size: 0.82rem; color: var(--ink-muted); }
+
+    /* Callouts */
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: var(--primary-soft);
+      padding: 14px 18px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 14px 0;
+      font-size: 0.96rem;
+    }
+    .callout.warn {
+      border-left-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .callout.danger {
+      border-left-color: var(--danger);
+      background: var(--danger-soft);
+    }
+    .callout.info {
+      border-left-color: var(--info);
+      background: var(--info-soft);
+    }
+
+    /* Roadmap */
+    .roadmap {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .roadmap-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 13px;
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform 0.15s, border-color 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .roadmap-step:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      text-decoration: none;
+    }
+    .roadmap-num {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .roadmap-title { font-size: 0.9rem; font-weight: 700; }
+    .roadmap-desc { font-size: 0.77rem; color: var(--ink-muted); }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill:hover { border-color: var(--primary); color: var(--primary); }
+    .pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Single Vertical Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 11px;
+      top: 10px;
+      bottom: 10px;
+      width: 3px;
+      background: var(--border);
+      border-radius: 3px;
+    }
+    .tl-item {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: 0 3px 14px rgba(15, 38, 32, 0.04);
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .tl-item:hover {
+      border-color: var(--primary);
+    }
+    .tl-item.hidden { display: none; }
+    .tl-dot {
+      position: absolute;
+      left: -30px;
+      top: 22px;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 3px solid var(--surface);
+      box-shadow: 0 0 0 2px var(--primary);
+    }
+    .tl-item.era-warn .tl-dot { background: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+    .tl-item.era-break .tl-dot { background: var(--danger); box-shadow: 0 0 0 2px var(--danger); }
+    .tl-item.era-future .tl-dot { background: var(--info); box-shadow: 0 0 0 2px var(--info); }
+
+    .tl-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .tl-title-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .tl-year {
+      font-family: var(--mono);
+      font-weight: 800;
+      font-size: 0.85rem;
+      color: #fff;
+      background: var(--primary);
+      padding: 2px 9px;
+      border-radius: 6px;
+    }
+    .tl-item.era-warn .tl-year { background: var(--accent); }
+    .tl-item.era-break .tl-year { background: var(--danger); }
+    .tl-item.era-future .tl-year { background: var(--info); }
+    .tl-title {
+      font-weight: 800;
+      font-size: 1.07rem;
+    }
+    .tl-loc {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+    }
+    .tag.t-law { background: var(--info-soft); color: var(--info); border-color: transparent; }
+    .tag.t-fin { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+    .tag.t-fuel { background: var(--danger-soft); color: var(--danger); border-color: transparent; }
+    .tag.t-nat { background: var(--success-soft); color: var(--success); border-color: transparent; }
+    .tl-body {
+      margin: 6px 0 10px;
+      font-size: 0.95rem;
+    }
+    .tl-analogy {
+      background: var(--surface-alt);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.88rem;
+      color: var(--ink);
+      border-left: 3px solid var(--primary);
+    }
+
+    /* Interactive SVG Diagram Panels */
+    .svg-wrap {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      overflow-x: auto;
+    }
+    .svg-node {
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.15s;
+    }
+    .svg-node:hover { opacity: 0.92; }
+    .svg-node.active rect, .svg-node.active circle {
+      stroke: var(--accent) !important;
+      stroke-width: 3.5 !important;
+    }
+    .detail-panel {
+      margin-top: 14px;
+      background: var(--surface);
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+    }
+    .detail-panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .detail-badge {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      background: var(--surface);
+      font-size: 0.9rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      font-weight: 800;
+      font-size: 0.84rem;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    .mini-svg { vertical-align: middle; margin-right: 6px; }
+
+    /* Auto-derivation Stepper */
+    .stepper-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      align-items: center;
+    }
+    .btn {
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 8px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: var(--primary-hover); }
+    .btn.secondary {
+      background: var(--surface-alt);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn.secondary:hover { border-color: var(--primary); color: var(--primary); }
+    .step-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      background: var(--surface);
+      opacity: 0.48;
+      transition: opacity 0.25s, border-color 0.25s, transform 0.2s;
+    }
+    .step-card.active {
+      opacity: 1;
+      border-color: var(--primary);
+      box-shadow: 0 4px 16px rgba(15, 118, 110, 0.12);
+    }
+    .step-card.done { opacity: 0.92; }
+    .formula-box {
+      font-family: var(--mono);
+      background: var(--surface-code);
+      color: #99f6e4;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      margin: 8px 0;
+      overflow-x: auto;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--ink);
+      color: var(--surface);
+      padding: 10px 16px;
+      border-radius: 9px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 200;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Sources */
+    .source-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .source-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.87rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.84rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .roadmap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: 1fr; }
+      .source-list { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .grid-2, .quiz-opts { grid-template-columns: 1fr; }
+      .hero { padding: 24px 20px; }
+      .card { padding: 18px 16px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">
+          <circle cx="14" cy="14" r="12" fill="none" stroke="var(--primary)" stroke-width="2.2"/>
+          <path d="M8 17c2-5 6-8 12-7-2 5-6 8-12 7z" fill="var(--primary)" opacity="0.85"/>
+          <path d="M8 17c3-1.5 6-3.5 9.5-5" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span>COP 減碳全脈絡</span>
+      </div>
+      <nav class="nav-links" aria-label="章節導覽">
+        <a class="nav-link" href="#overview">導讀</a>
+        <a class="nav-link" href="#timeline">時間軸</a>
+        <a class="nav-link" href="#mechanism">運作機制</a>
+        <a class="nav-link" href="#finance">資金與碳市場</a>
+        <a class="nav-link" href="#comparison">總覽對照</a>
+        <a class="nav-link" href="#outlook">2026 現況與展望</a>
+        <a class="nav-link" href="#visual-deep-dive">圖解專區</a>
+      </nav>
+      <div style="display:flex; gap:8px;">
+        <button class="btn-icon" id="copySummaryBtn" type="button" title="複製本頁重點摘要">複製重點</button>
+        <button class="btn-icon" id="themeToggle" type="button" aria-label="切換深淺色主題">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-badge-row">
+        <span class="hero-badge">互動教學網頁</span>
+        <span class="hero-badge">資料更新至 2026 年 12 月（含 COP31 安塔利亞結果）</span>
+        <span class="hero-badge">100% 離線原生 SVG 與互動元件</span>
+      </div>
+      <h1>COP 減碳的來龍去脈：從 1992 里約公約到 2026 COP31</h1>
+      <p class="hero-one-liner">
+        <strong>一句話說明：</strong>COP（締約方大會）是全球近 200 個國家每年齊聚的氣候談判桌，三十多年來從「只有富國受綁定（京都議定書）」演進到「全球人人交考卷、每五年加碼（巴黎協定）」，如今正卡在<strong>化石燃料退場時程</strong>與<strong>兆元級氣候資金誰出</strong>的深水區。
+      </p>
+      <div class="hero-refs">
+        <a href="https://unfccc.int/process/bodies/supreme-bodies/conference-of-the-parties-cop" target="_blank" rel="noopener">UNFCCC 官方 COP 頁面 ↗</a>
+        <a href="https://unfccc.int/cop31" target="_blank" rel="noopener">COP31 安塔利亞（2026）官方資訊 ↗</a>
+        <a href="https://news.un.org/en/story/2025/11/1166433" target="_blank" rel="noopener">UN News：COP30 貝倫（2025）成果 ↗</a>
+        <a href="https://unfccc.int/news/cop29-un-climate-conference-agrees-to-triple-finance-to-developing-countries-protecting-lives-and" target="_blank" rel="noopener">UNFCCC：COP29 巴庫（2024）決議 ↗</a>
+      </div>
+    </section>
+
+    <!-- Overview & Why COP Exists -->
+    <section id="overview">
+      <div class="section-head">
+        <span class="eyebrow">01 · Reading Guide</span>
+        <h2>為什麼世界需要 COP？（公地悲劇與導讀）</h2>
+        <p class="subtitle">先理解「為什麼非得年年開會」，再看時間軸，所有外交術語和僵局都會瞬間變得合理。</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="card">
+          <h3>沒有世界政府，大氣層卻只有一個</h3>
+          <p style="margin:0 0 10px;">
+            大氣層是典型的<strong>公共財</strong>——A 國燒煤發電，受災的是全球所有人。經濟學稱之為「公地悲劇」：如果沒有共同規則，每個國家都會想搭便車（希望別人減碳、自己繼續發展經濟）。
+          </p>
+          <div class="callout" style="margin:0;">
+            <strong>生活化比喻（ELI5）：</strong>想像整棟大樓共用一台老舊冷氣與有限的電量額度。如果沒人開管委會，每戶都想把冷氣開到最強，最後大家一起跳電。<strong>UNFCCC 就是大樓規約，COP 就是每年一次的住戶大會。</strong>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>COP 談判永遠在吵的三件事</h3>
+          <ul style="margin:0; padding-left:18px; display:flex; flex-direction:column; gap:8px;">
+            <li><strong>減緩（Mitigation）：</strong>誰該少排多少碳？化石燃料要「逐步減少」還是「淘汰」？</li>
+            <li><strong>調適與損失損害（Adaptation &amp; L&amp;D）：</strong>海平面上升、極端暴雨已經發生，脆弱國家怎麼防災與獲得賠償？</li>
+            <li><strong>資金與碳市場（Finance &amp; Article 6）：</strong>轉型要花數兆美元，已開發國家與私人資本怎麼掏錢？碳權怎麼算才不重複計算？</li>
+          </ul>
+          <p style="margin:12px 0 0; font-size:0.86rem; color:var(--ink-muted);">
+            關鍵原則 <strong>CBDR（共同但有區別的責任）</strong>：大家都要救地球，但歷史排放多的已開發國家應承擔更多責任與資金支援。
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-4" style="margin-bottom:16px;">
+        <div class="kpi-card">
+          <span class="kpi-label">升溫控制目標</span>
+          <span class="kpi-value">1.5°C</span>
+          <span class="kpi-note">《巴黎協定》遠低於 2°C、力拼 1.5°C（較工業化前）</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">2030 科學減排要求</span>
+          <span class="kpi-value">-43%</span>
+          <span class="kpi-note">COP28 首次全球盤點指出較 2019 年需減 43%</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">COP29 新資金承諾 (NCQG)</span>
+          <span class="kpi-value">US$3,000 億</span>
+          <span class="kpi-note">2035 年前每年至少，廣義目標 US$1.3 兆／年</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">最新 COP 動態</span>
+          <span class="kpi-value">COP31</span>
+          <span class="kpi-note">2026 年 11 月安塔利亞，2009 後首次無總括決議</span>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <h3 style="margin-top:0;">圖解 1：為什麼「減少排放」不夠，還得「淨零」？（浴缸比喻）</h3>
+            <p style="font-size:0.93rem; margin:0 0 10px;">
+              很多人以為「只要今年排碳比去年少，氣溫就會下降」——其實剛好相反！溫室氣體會在大氣中停留數百年，只要<strong>「進水量（人為排放）&gt; 排水量（森林與海洋吸收）」</strong>，大氣裡的碳濃度（水位）就會持續上升、地球繼續升溫。
+            </p>
+            <div class="callout" style="margin:0;">
+              <strong>關鍵轉念：</strong><strong>「減碳」</strong>只是把水龍頭關小（漲得慢一點）；<strong>「淨零（Net-Zero）」</strong>才是讓「進水量＝排水量」，讓水位停止上升，守住 1.5°C 紅線！
+            </div>
+          </div>
+          <div class="svg-wrap" style="padding:12px;">
+            <svg viewBox="0 0 460 220" width="100%" role="img" aria-label="碳預算浴缸比喻示意圖">
+              <defs>
+                <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#b45309" stop-opacity="0.82"/>
+                </linearGradient>
+              </defs>
+              <!-- Faucet (emissions) -->
+              <rect x="65" y="18" width="90" height="16" rx="6" fill="var(--ink-muted)"/>
+              <rect x="140" y="18" width="18" height="32" rx="4" fill="var(--ink-muted)"/>
+              <path d="M145 50 L145 104" stroke="#dc2626" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+              <path d="M145 60 L145 96" stroke="#fca5a5" stroke-width="3" stroke-dasharray="6,6"/>
+              <text x="16" y="30" font-size="11.5" font-weight="800" fill="var(--danger)">人為排放</text>
+              <text x="16" y="45" font-size="10.5" fill="var(--ink-muted)">煤、油、氣、工業</text>
+              <text x="160" y="75" font-size="11" font-weight="700" fill="var(--danger)">進水（持續加碳）</text>
+
+              <!-- Tub body -->
+              <path d="M80 96 L80 165 Q80 182 98 182 L352 182 Q370 182 370 165 L370 96" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+              <!-- Water inside tub -->
+              <rect x="82" y="114" width="286" height="66" rx="8" fill="url(#waterGrad)"/>
+              <!-- 1.5°C Overflow line -->
+              <line x1="72" y1="104" x2="386" y2="104" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+              <text x="388" y="108" font-size="10.5" font-weight="800" fill="#dc2626">1.5°C 滿溢線</text>
+              <text x="225" y="143" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">大氣累積溫室氣體濃度</text>
+              <text x="225" y="162" text-anchor="middle" font-size="10.5" fill="#fef3c7">剩餘「碳預算」空間有限</text>
+
+              <!-- Drain (carbon sinks) -->
+              <rect x="210" y="182" width="30" height="16" fill="var(--primary)"/>
+              <path d="M225 198 L225 214" stroke="var(--primary)" stroke-width="6" stroke-linecap="round"/>
+              <text x="252" y="206" font-size="11" font-weight="800" fill="var(--primary)">自然碳匯排水（森林、海洋、CCUS）</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="roadmap" aria-label="閱讀路線圖">
+        <a class="roadmap-step" href="#timeline">
+          <span class="roadmap-num">STEP 1</span>
+          <span class="roadmap-title">單軸演進時間軸</span>
+          <span class="roadmap-desc">1992 → 2027 關鍵節點</span>
+        </a>
+        <a class="roadmap-step" href="#mechanism">
+          <span class="roadmap-num">STEP 2</span>
+          <span class="roadmap-title">架構與棘輪機制</span>
+          <span class="roadmap-desc">可點擊互動 SVG 圖解</span>
+        </a>
+        <a class="roadmap-step" href="#finance">
+          <span class="roadmap-num">STEP 3</span>
+          <span class="roadmap-title">資金推導與碳市場</span>
+          <span class="roadmap-desc">自動推導 + 第六條解析</span>
+        </a>
+        <a class="roadmap-step" href="#comparison">
+          <span class="roadmap-num">STEP 4</span>
+          <span class="roadmap-title">全景對照總表</span>
+          <span class="roadmap-desc">右側附上生活化比喻</span>
+        </a>
+        <a class="roadmap-step" href="#outlook">
+          <span class="roadmap-num">STEP 5</span>
+          <span class="roadmap-title">現況與台灣連結</span>
+          <span class="roadmap-desc">COP31 雙軌圖解與台灣連結</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Single Vertical Timeline -->
+    <section id="timeline">
+      <div class="section-head">
+        <span class="eyebrow">02 · Chronology</span>
+        <h2>COP 減碳演進：單軸垂直時間軸（1992–2027）</h2>
+        <p class="subtitle">點擊篩選標籤，聚焦法規框架、資金與市場、或化石燃料談判攻防。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="時間軸篩選">
+        <button class="pill active" type="button" data-filter="all">全部里程碑 (12)</button>
+        <button class="pill" type="button" data-filter="law">法規框架</button>
+        <button class="pill" type="button" data-filter="finance">資金與碳市場</button>
+        <button class="pill" type="button" data-filter="fuel">化石燃料攻防</button>
+        <button class="pill" type="button" data-filter="nature">森林與調適</button>
+      </div>
+
+      <div class="timeline" id="timelineList">
+        <article class="tl-item" data-cat="law">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">1992</span>
+              <span class="tl-title">《聯合國氣候變遷綱要公約》（UNFCCC）誕生</span>
+            </div>
+            <span class="tl-loc">巴西里約地球高峰會（1994/03/21 生效）</span>
+          </div>
+          <div class="tag-row"><span class="tag t-law">母法框架</span></div>
+          <p class="tl-body">確立「穩定大氣溫室氣體濃度」的宗旨與 CBDR 原則，但公約本身<strong>沒有強制減排數字</strong>，因此開啟了自 1995 年起每年召開 COP 的進程。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>先簽一份「我們決定要減肥，每年開會檢查」的宣誓書，但還沒寫每人要瘦幾公斤。</div>
+        </article>
+
+        <article class="tl-item" data-cat="law">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">1995</span>
+              <span class="tl-title">COP1：柏林授權</span>
+            </div>
+            <span class="tl-loc">德國柏林</span>
+          </div>
+          <div class="tag-row"><span class="tag t-law">制度啟動</span></div>
+          <p class="tl-body">首屆締約方大會，確認既有承諾不足以應對 2000 年後的氣候問題，決議展開具法律約束力的議定書談判，並將常設秘書處設於德國波昂。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>成立健身督導委員會、固定辦公室，準備寫正式的獎懲規則。</div>
+        </article>
+
+        <article class="tl-item" data-cat="law finance">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">1997</span>
+              <span class="tl-title">COP3：《京都議定書》（Kyoto Protocol）</span>
+            </div>
+            <span class="tl-loc">日本京都（2005/02/16 生效）</span>
+          </div>
+          <div class="tag-row"><span class="tag t-law">由上而下綁定</span><span class="tag t-fin">彈性機制起源</span></div>
+          <p class="tl-body">史上首部具法律約束力的減排條約：要求 37 個工業化國家與歐體在 2008–2012 年（第一承諾期）較 1990 年平均減排約 <strong>5%</strong>，涵蓋 6 種溫室氣體；並首創三大市場機制（排放交易 IET、清潔發展機制 CDM、共同減量 JI）。但美國未批准、加拿大於 2012 年底退出，發展中國家無減排義務。後續 2012 年杜哈修正案（第二承諾期 2013–2020）加入 NF<sub>3</sub> 成 7 種氣體，目標至少減排 18%。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>老師只幫班上「以前最愛亂丟垃圾的大戶」分配打掃配額，其他人不用掃；允許付錢請別組代掃（CDM）。結果幾位大戶退出，總垃圾量還是上升。</div>
+        </article>
+
+        <article class="tl-item era-warn" data-cat="law finance">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2009</span>
+              <span class="tl-title">COP15：哥本哈根協議</span>
+            </div>
+            <span class="tl-loc">丹麥哥本哈根</span>
+          </div>
+          <div class="tag-row"><span class="tag t-fin">千億美元承諾</span><span class="tag t-law">轉向契機</span></div>
+          <p class="tl-body">原被寄望接棒京都議定書，但因已開發與開發中國家嚴重分歧，最終未通過具法律約束力的正式決議；然而政治協議《哥本哈根協議》首次寫入 <strong>2°C 溫控共識</strong>，並承諾已開發國家在 2020 年前每年動員 <strong>US$1,000 億</strong>氣候資金協助開發中國家（實際上遲至 2022 年才首度達標）。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>住戶大會吵翻沒修成規約，但大家口頭說好「溫度不要飆太高，富戶每年湊 1,000 億幫忙裝節能設備」——也埋下後來「人人自訂目標」的種子。</div>
+        </article>
+
+        <article class="tl-item" data-cat="law finance">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2015</span>
+              <span class="tl-title">COP21：《巴黎協定》（Paris Agreement）</span>
+            </div>
+            <span class="tl-loc">法國巴黎（2016/11/04 生效）</span>
+          </div>
+          <div class="tag-row"><span class="tag t-law">歷史轉折</span><span class="tag t-law">由下而上 NDC</span></div>
+          <p class="tl-body">由 <strong>196 個締約方</strong>通過，改採「共同目標、各自承擔」：目標控制全球均溫較工業化前<strong>遠低於 2°C，力拼 1.5°C</strong>。捨棄由上而下分配，改要求所有國家定期提交<strong>國家自定貢獻（NDC）</strong>，搭配每 5 年一次<strong>全球盤點（GST）</strong>、<strong>增強透明度框架（ETF）</strong>與<strong>第六條碳市場</strong>。註：美國於 2026 年 1 月再度正式退出。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>不強迫每人考 90 分，但「全班都要交自訂讀書計畫，每兩年公開成績單、每五年總檢討，下次目標只能比上次更高」。</div>
+        </article>
+
+        <article class="tl-item" data-cat="fuel nature">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2021</span>
+              <span class="tl-title">COP26：《格拉斯哥氣候公約》</span>
+            </div>
+            <span class="tl-loc">英國格拉斯哥</span>
+          </div>
+          <div class="tag-row"><span class="tag t-fuel">首次點名燃煤</span><span class="tag t-nat">森林宣言</span></div>
+          <p class="tl-body">因疫情延後一年舉辦。聯合國氣候決議<strong>首次白紙黑字提及化石燃料</strong>：加速「逐步減少（phase down）未減排燃煤發電」與逐步取消低效化石燃料補貼。同時 145 國簽署 2030 年停止並逆轉毀林宣言，超過全球 90% GDP 涵蓋於淨零承諾中。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>第一次在規約上寫出「抽菸對健康不好」，雖然只寫「少抽一點」而非「戒菸」，卻打破了二十多年的沉默禁忌。</div>
+        </article>
+
+        <article class="tl-item" data-cat="finance nature">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2022</span>
+              <span class="tl-title">COP27：設立「損失與損害基金」</span>
+            </div>
+            <span class="tl-loc">埃及沙姆沙伊赫</span>
+          </div>
+          <div class="tag-row"><span class="tag t-fin">氣候正義</span><span class="tag t-nat">脆弱國救援</span></div>
+          <p class="tl-body">歷經三十年呼籲，終於同意設立專責的<strong>損失與損害基金（Loss and Damage Fund）</strong>，協助承受極端氣候衝擊的脆弱開發中國家，成為氣候正義的重要里程碑。但化石燃料退場文字未能更進一步。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>終於成立大樓的「淹水急難救助金」，但這年還沒談好每戶要捐多少錢。</div>
+        </article>
+
+        <article class="tl-item" data-cat="fuel finance">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2023</span>
+              <span class="tl-title">COP28：《阿聯共識》與首次全球盤點</span>
+            </div>
+            <span class="tl-loc">阿拉伯聯合大公國杜拜</span>
+          </div>
+          <div class="tag-row"><span class="tag t-fuel">轉型脫離化石燃料</span><span class="tag t-fin">L&amp;D 基金啟動</span></div>
+          <p class="tl-body">完成史上第一次<strong>全球盤點（GST）</strong>，確認若要守住 1.5°C，全球排放量在 2030 年前需較 2019 年<strong>減少 43%</strong>。最終決議<strong>首次點名所有化石燃料</strong>，呼籲以公正、有序且公平的方式「轉型脫離（transitioning away from）化石燃料」，並設定 2030 年<strong>再生能源裝置容量增至 3 倍、能源效率年均改善率增至 2 倍</strong>。同時正式啟動損失與損害基金（初期承諾近 US$8 億，官方手冊載 US$7.92 億）。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>五年期體檢報告出爐，醫生說「數值不及格」，全體終於同意「能源要從油氣煤轉走，綠能衝 3 倍、省電效率翻 2 倍」。</div>
+        </article>
+
+        <article class="tl-item" data-cat="finance">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2024</span>
+              <span class="tl-title">COP29：「金融 COP」與第六條定案</span>
+            </div>
+            <span class="tl-loc">亞塞拜然巴庫</span>
+          </div>
+          <div class="tag-row"><span class="tag t-fin">NCQG 資金目標</span><span class="tag t-fin">Article 6 碳市場</span></div>
+          <p class="tl-body">通過<strong>新集體量化資金目標（NCQG / 巴庫金融目標）</strong>：已開發國家承諾在 2035 年前每年至少動員 <strong>US$3,000 億</strong>（原 1,000 億目標的 3 倍），並呼籲公私部門合力將廣義資金擴大到<strong>每年 US$1.3 兆</strong>。同時歷經近十年僵局，終於拍板<strong>《巴黎協定》第六條國際碳市場規則</strong>（6.2 雙邊交易與 6.4 全球減量額度機制 PACM）。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>把修繕基金從一年 1,000 億拉高到 3,000 億（並喊出外部募資 1.3 兆），同時訂好「減碳點數買賣」的防偽規範。</div>
+        </article>
+
+        <article class="tl-item" data-cat="finance nature fuel">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2025</span>
+              <span class="tl-title">COP30：「執行 COP」貝倫 Mutirão 決議</span>
+            </div>
+            <span class="tl-loc">巴西貝倫（亞馬遜雨林邊緣）</span>
+          </div>
+          <div class="tag-row"><span class="tag t-nat">熱帶雨林基金</span><span class="tag t-fin">調適資金 3 倍</span><span class="tag t-fuel">路線圖缺席</span></div>
+          <p class="tl-body">194 個締約方通過 56 項共識決議，重申 2035 年每年 US$1.3 兆氣候資金方向與<strong>調適資金增至 3 倍</strong>，啟動<strong>全球執行加速器</strong>與<strong>貝倫 1.5°C 任務</strong>；首次將<strong>打擊氣候假訊息</strong>納入決議；成立<strong>永久熱帶雨林基金（TFFF，初期募資 US$55 億）</strong>並通過貝倫性別行動計畫（2026–2034）。然而超過 80 國支持的「化石燃料淘汰路線圖」最後未能寫入正式決議，僅重申 COP28 阿聯共識。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>大家在森林裡開會，確認了資金放大、護林與防假消息，但一提到「明確哪年停用油氣」還是有人踩煞車。</div>
+        </article>
+
+        <article class="tl-item era-break" data-cat="fuel finance">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2026</span>
+              <span class="tl-title">COP31：安塔利亞僵局與雙軌分歧</span>
+            </div>
+            <span class="tl-loc">土耳其安塔利亞（2026/11/09–22，土耳其主辦＋澳洲主持談判）</span>
+          </div>
+          <div class="tag-row"><span class="tag t-fuel">無總括決議</span><span class="tag t-law">技術決議續行</span></div>
+          <p class="tl-body">原定 11/20 閉幕卻延長兩天，成為<strong>自 2009 年 COP15 以來首次未能達成「總括決議（cover decision）」的 COP</strong>。草案《安塔利亞公約》因化石燃料文字與氣候資金分歧遭到否決。不過在「技術談判」與「行動議程」軌道仍達成部分進展：涵蓋公正轉型、調適基金與巴黎協定銜接、逾 90 國支持自願性電氣化承諾，熱帶雨林基金（TFFF）承諾也增至 <strong>US$83 億</strong>。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>年度總聲明破局（就像管委會共同公告吵到流會），但幾個實務小組（電氣化聯盟、護林基金、調適技術組）還是各自簽約往下做。</div>
+        </article>
+
+        <article class="tl-item era-future" data-cat="law finance">
+          <span class="tl-dot"></span>
+          <div class="tl-head">
+            <div class="tl-title-group">
+              <span class="tl-year">2027</span>
+              <span class="tl-title">COP32（展望）：回到非洲主場</span>
+            </div>
+            <span class="tl-loc">衣索比亞阿迪斯阿貝巴（預定）</span>
+          </div>
+          <div class="tag-row"><span class="tag t-law">下一關鍵戰場</span></div>
+          <p class="tl-body">下屆 COP 預計移師非洲衣索比亞首都阿迪斯阿貝巴，如何修補 COP31 破局後的信任、釐清 2035 調適資金翻三倍的計算基準，以及推動實際減排缺口收斂，將是核心焦點。</p>
+          <div class="tl-analogy"><strong>生活比喻：</strong>明年輪到最需要防熱防旱的住戶當主席，要把今年沒吵完的「資金基準」與「化石燃料退場」重新搬上談判桌。</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Diagrams -->
+    <section id="mechanism">
+      <div class="section-head">
+        <span class="eyebrow">03 · Core Architecture</span>
+        <h2>運作機制圖解：典範轉移與《巴黎協定》五年棘輪</h2>
+        <p class="subtitle">點擊下方 SVG 流程圖中的任一節點，即可查看詳細解析與生活化比喻。</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:20px;">
+        <div class="card">
+          <h3>舊模式：《京都議定書》（1997）由上而下</h3>
+          <p style="font-size:0.9rem; color:var(--ink-muted); margin-top:0;">少數已開發國家受法律目標綁定，覆蓋率隨新興經濟體崛起而快速下滑。</p>
+          <svg viewBox="0 0 420 175" width="100%" role="img" aria-label="京都議定書由上而下架構圖">
+            <rect x="115" y="10" width="190" height="44" rx="10" fill="var(--info-soft)" stroke="var(--info)" stroke-width="2"/>
+            <text x="210" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">國際條約強制分配配額</text>
+            <path d="M160 54 L105 90" stroke="var(--info)" stroke-width="2" marker-end="url(#arrBlue)"/>
+            <path d="M260 54 L315 90" stroke="var(--border)" stroke-width="2" stroke-dasharray="5,4"/>
+            <rect x="20" y="92" width="170" height="62" rx="10" fill="var(--surface)" stroke="var(--info)" stroke-width="2"/>
+            <text x="105" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">附件一已開發國家</text>
+            <text x="105" y="139" text-anchor="middle" font-size="11.5" fill="var(--ink-muted)">受綁定（平均 -5%）</text>
+            <rect x="230" y="92" width="170" height="62" rx="10" fill="var(--surface-alt)" stroke="var(--border)" stroke-width="2" stroke-dasharray="5,4"/>
+            <text x="315" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink-muted)">開發中國家</text>
+            <text x="315" y="139" text-anchor="middle" font-size="11.5" fill="var(--ink-muted)">無強制減排義務</text>
+            <defs>
+              <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                <path d="M0,0 L8,4 L0,8 Z" fill="var(--info)"/>
+              </marker>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="card">
+          <h3>新模式：《巴黎協定》（2015）由下而上</h3>
+          <p style="font-size:0.9rem; color:var(--ink-muted); margin-top:0;">近乎全球所有國家皆須參與，靠「透明揭露 + 同儕壓力」驅動逐輪加碼。</p>
+          <svg viewBox="0 0 420 175" width="100%" role="img" aria-label="巴黎協定由下而上架構圖">
+            <rect x="20" y="10" width="115" height="44" rx="10" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2"/>
+            <text x="77" y="37" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">已開發國家 NDC</text>
+            <rect x="152" y="10" width="115" height="44" rx="10" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2"/>
+            <text x="210" y="37" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">新興經濟體 NDC</text>
+            <rect x="285" y="10" width="115" height="44" rx="10" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2"/>
+            <text x="342" y="37" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">脆弱小島國 NDC</text>
+            <path d="M77 54 L180 92" stroke="var(--primary)" stroke-width="2" marker-end="url(#arrTeal)"/>
+            <path d="M210 54 L210 92" stroke="var(--primary)" stroke-width="2" marker-end="url(#arrTeal)"/>
+            <path d="M342 54 L240 92" stroke="var(--primary)" stroke-width="2" marker-end="url(#arrTeal)"/>
+            <rect x="95" y="96" width="230" height="58" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="2.2"/>
+            <text x="210" y="121" text-anchor="middle" font-size="13" font-weight="800" fill="var(--primary)">共同溫控目標：遠低於 2°C / 1.5°C</text>
+            <text x="210" y="142" text-anchor="middle" font-size="11.5" fill="var(--ink-muted)">靠 5 年棘輪機制持續收斂差距</text>
+            <defs>
+              <marker id="arrTeal" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                <path d="M0,0 L8,4 L0,8 Z" fill="var(--primary)"/>
+              </marker>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Bidirectional Interactive SVG Flowchart -->
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+          <h3 style="margin:0;">互動圖解：《巴黎協定》五年棘輪循環（Ratchet Mechanism）</h3>
+          <span style="font-size:0.82rem; color:var(--ink-muted);">點擊任一方塊切換下方解析 ↓</span>
+        </div>
+
+        <div class="svg-wrap">
+          <svg viewBox="0 0 860 190" width="100%" style="min-width:640px;" role="img" aria-label="巴黎協定棘輪機制互動流程圖">
+            <defs>
+              <marker id="arrowMain" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="var(--primary)"/>
+              </marker>
+            </defs>
+
+            <!-- Connectors -->
+            <line x1="190" y1="78" x2="225" y2="78" stroke="var(--primary)" stroke-width="2.5" marker-end="url(#arrowMain)"/>
+            <line x1="405" y1="78" x2="440" y2="78" stroke="var(--primary)" stroke-width="2.5" marker-end="url(#arrowMain)"/>
+            <line x1="620" y1="78" x2="655" y2="78" stroke="var(--primary)" stroke-width="2.5" marker-end="url(#arrowMain)"/>
+            <path d="M745 118 L745 158 L100 158 L100 120" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrowMain)"/>
+            <rect x="310" y="143" width="240" height="28" rx="14" fill="var(--surface)" stroke="var(--primary)" stroke-width="1.5"/>
+            <text x="430" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--primary)">不得倒退原則：下一輪目標必須更高</text>
+
+            <!-- Node 1 -->
+            <g class="svg-node active" data-node="ndc">
+              <rect x="14" y="34" width="176" height="84" rx="12" fill="var(--surface)" stroke="var(--primary)" stroke-width="2.2"/>
+              <text x="102" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="var(--primary)">STEP 1 · 承諾</text>
+              <text x="102" y="83" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">國家自定貢獻 (NDC)</text>
+              <text x="102" y="103" text-anchor="middle" font-size="11.5" fill="var(--ink-muted)">每 5 年提交減排計畫</text>
+            </g>
+
+            <!-- Node 2 -->
+            <g class="svg-node" data-node="etf">
+              <rect x="229" y="34" width="176" height="84" rx="12" fill="var(--surface)" stroke="var(--info)" stroke-width="2.2"/>
+              <text x="317" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="var(--info)">STEP 2 · 追蹤</text>
+              <text x="317" y="83" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">透明度框架 (ETF)</text>
+              <text x="317" y="103" text-anchor="middle" font-size="11.5" fill="var(--ink-muted)">每 2 年繳交 BTR 報告</text>
+            </g>
+
+            <!-- Node 3 -->
+            <g class="svg-node" data-node="gst">
+              <rect x="444" y="34" width="176" height="84" rx="12" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.2"/>
+              <text x="532" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="var(--accent)">STEP 3 · 體檢</text>
+              <text x="532" y="83" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">全球盤點 (GST)</text>
+              <text x="532" y="103" text-anchor="middle" font-size="11.5" fill="var(--ink-muted)">每 5 年集體算總帳</text>
+            </g>
+
+            <!-- Node 4 -->
+            <g class="svg-node" data-node="art6">
+              <rect x="659" y="34" width="186" height="84" rx="12" fill="var(--surface)" stroke="var(--purple)" stroke-width="2.2"/>
+              <text x="752" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="var(--purple)">STEP 4 · 工具</text>
+              <text x="752" y="83" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">第六條碳市場與資金</text>
+              <text x="752" y="103" text-anchor="middle" font-size="11.5" fill="var(--ink-muted)">協助加速達標不重複算</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="detail-panel" id="nodeDetailPanel" aria-live="polite">
+          <div class="detail-panel-header">
+            <h3 id="ndTitle" style="margin:0;">國家自定貢獻（NDC, Nationally Determined Contributions）</h3>
+            <span class="detail-badge" id="ndBadge">STEP 1 · 承諾</span>
+          </div>
+          <p id="ndDesc" style="margin:6px 0 10px;">
+            各國依據自身經濟、能源與科技條件，自主提出減排目標與調適策略，但法律規定<strong>必須每 5 年更新一次，而且新的承諾必須比上一輪更具雄心（不得倒退）</strong>。
+          </p>
+          <div class="tl-analogy" id="ndAnalogy">
+            <strong>生活比喻：</strong>就像你自己訂今年要跑幾公里，不用老師強迫；但系統規定你每 5 年交一次新計畫，而且不能越訂越少。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finance Auto-derivation & Article 6 -->
+    <section id="finance">
+      <div class="section-head">
+        <span class="eyebrow">04 · Finance &amp; Carbon Markets</span>
+        <h2>氣候資金演進推導 &amp; 第六條碳市場機制</h2>
+        <p class="subtitle">點擊「自動推導」一步步看懂 US$1,000 億 → US$3,000 億 → US$1.3 兆背後的邏輯與生活化比喻。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>氣候資金數字怎麼來的？（互動推導）</h3>
+          <div class="stepper-controls">
+            <button class="btn" id="autoDeriveBtn" type="button">▶ 自動推導</button>
+            <button class="btn secondary" id="nextStepBtn" type="button">下一步</button>
+            <button class="btn secondary" id="resetStepBtn" type="button">重置</button>
+          </div>
+
+          <div class="step-card active" data-step="0">
+            <strong>步驟 1：哥本哈根基準線（2009 COP15）</strong>
+            <div class="formula-box">舊承諾 = US$100B / 年（原定 2020 達標，實際 2022 才達成）</div>
+            <p style="margin:4px 0 0; font-size:0.88rem;"><strong>生活比喻：</strong>以前大家說好每年湊 1,000 億當修繕費，結果拖了兩年才湊齊，2024 年約 US$1,160 億。</p>
+          </div>
+          <div class="step-card" data-step="1">
+            <strong>步驟 2：COP29 巴庫核心目標（NCQG，2035）</strong>
+            <div class="formula-box">新核心承諾 = 3 × US$100B = <strong>US$300B / 年</strong>（已開發國家主責）</div>
+            <p style="margin:4px 0 0; font-size:0.88rem;"><strong>生活比喻：</strong>通膨加劇、災害變多，管委會拍板富戶每年固定要湊的「基本盤」放大成 3 倍，但開發中國家認為仍遠遠不夠。</p>
+          </div>
+          <div class="step-card" data-step="2">
+            <strong>步驟 3：巴庫到貝倫 1.3 兆路線圖（2024–2025）</strong>
+            <div class="formula-box">廣義總目標 = 核心承諾(0.3T) + 多邊銀行 + 私人資本 ≈ <strong>US$1.3T / 年</strong></div>
+            <p style="margin:4px 0 0; font-size:0.88rem;"><strong>生活比喻：</strong>光是基本盤不夠蓋全套綠能電網，所以要再把銀行貸款、保險與民間投資全部撬動進來，湊足 1.3 兆美元（其中缺口高達 1 兆美元得靠市場機制）。</p>
+          </div>
+          <div class="step-card" data-step="3">
+            <strong>步驟 4：實務驗收瓶頸（2025 COP30 → 2026 COP31）</strong>
+            <div class="formula-box">調適資金目標 = 2025 翻倍 → 2035 增至 3 倍（基準年尚未談妥）</div>
+            <p style="margin:4px 0 0; font-size:0.88rem;"><strong>生活比喻：</strong>大家同意「救災防災預算翻 3 倍」，但 COP31 仍吵不出「要拿哪一年的金額來乘以 3」，這也成為後續談判最大的未完待續。</p>
+          </div>
+        </div>
+
+        <div class="card" style="display:flex; flex-direction:column; gap:16px;">
+          <div>
+            <h3>氣候資金目標量級比較（單位：十億美元／年）</h3>
+            <svg viewBox="0 0 460 220" width="100%" role="img" aria-label="氣候資金目標長條圖">
+              <line x1="52" y1="180" x2="440" y2="180" stroke="var(--border)" stroke-width="1.5"/>
+              <line x1="52" y1="20" x2="52" y2="180" stroke="var(--border)" stroke-width="1.5"/>
+              <!-- Grid -->
+              <line x1="52" y1="120" x2="440" y2="120" stroke="var(--border)" stroke-dasharray="3,4"/>
+              <line x1="52" y1="60" x2="440" y2="60" stroke="var(--border)" stroke-dasharray="3,4"/>
+              <text x="44" y="184" text-anchor="end" font-size="10.5" fill="var(--ink-muted)">0</text>
+              <text x="44" y="124" text-anchor="end" font-size="10.5" fill="var(--ink-muted)">500</text>
+              <text x="44" y="64" text-anchor="end" font-size="10.5" fill="var(--ink-muted)">1000</text>
+              <!-- Bars (scale: 1300 -> 156px => 0.12px per B) -->
+              <rect x="78" y="168" width="60" height="12" rx="4" fill="var(--info)"/>
+              <text x="108" y="161" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">100B</text>
+              <text x="108" y="198" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2009 承諾</text>
+
+              <rect x="166" y="166" width="60" height="14" rx="4" fill="var(--success)"/>
+              <text x="196" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">~116B</text>
+              <text x="196" y="198" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2024 現況</text>
+
+              <rect x="254" y="144" width="60" height="36" rx="4" fill="var(--accent)"/>
+              <text x="284" y="137" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">300B</text>
+              <text x="284" y="198" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2035 NCQG</text>
+
+              <rect x="342" y="24" width="60" height="156" rx="4" fill="var(--primary)"/>
+              <text x="372" y="17" text-anchor="middle" font-size="11" font-weight="800" fill="var(--primary)">1,300B</text>
+              <text x="372" y="198" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2035 廣義</text>
+            </svg>
+          </div>
+
+          <div class="card-soft">
+            <h3 style="margin-bottom:8px;">《巴黎協定》第六條碳市場（COP29 拍板）</h3>
+            <ul style="margin:0; padding-left:18px; font-size:0.89rem; display:flex; flex-direction:column; gap:6px;">
+              <li><strong>Article 6.2（雙邊國家合作）：</strong>兩國直接簽約交易減量成果（ITMOs），必須做「相應調整」避免賣方與買方同時把同一噸減碳算進各自帳本。</li>
+              <li><strong>Article 6.4（PACM 全球集中市場）：</strong>由聯合國監督機構統一把關方法學與查證，取代過去京都時代的 CDM，可產生高品質國際碳權。</li>
+              <li><strong>Article 6.8（非市場途徑）：</strong>不產生可轉讓碳權，改用政策協調、技術移轉與能力建構一起減碳。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Comparison Table (ELI5 ALWAYS rightmost column) -->
+    <section id="comparison">
+      <div class="section-head">
+        <span class="eyebrow">05 · Comparison Table</span>
+        <h2>關鍵機制與協定全景對照表</h2>
+        <p class="subtitle">快速複習各大協定與名詞的核心差異；最右側固定提供生活化比喻（ELI5）。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>機制／條約</th>
+              <th>代表年份／COP</th>
+              <th>法律性質與範圍</th>
+              <th>核心特徵與關鍵數字</th>
+              <th>生活化比喻（ELI5）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <svg class="mini-svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="var(--info)"/></svg>
+                <strong>《京都議定書》</strong>
+              </td>
+              <td>1997 / COP3</td>
+              <td>由上而下；僅 37 工業國 + 歐體</td>
+              <td>2008–2012 較 1990 減約 5%；涵蓋 6 種氣體（第二期增 NF<sub>3</sub> 成 7 種）；創設 CDM / JI / IET</td>
+              <td>只派打掃配額給大戶，結果大戶退群，總垃圾量照樣漲</td>
+            </tr>
+            <tr>
+              <td>
+                <svg class="mini-svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="var(--primary)"/></svg>
+                <strong>《巴黎協定》</strong>
+              </td>
+              <td>2015 / COP21</td>
+              <td>由下而上；196 締約方普遍參與</td>
+              <td>遠低於 2°C、力拼 1.5°C；全員提交 NDC，搭配 5 年棘輪機制與不得倒退原則</td>
+              <td>全員交自訂讀書計畫，定期公開成績，每次目標只能更高</td>
+            </tr>
+            <tr>
+              <td>
+                <svg class="mini-svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="var(--accent)"/></svg>
+                <strong>全球盤點（GST）</strong>
+              </td>
+              <td>2023 / COP28</td>
+              <td>集體進度體檢（不點名罰單國）</td>
+              <td>確認 2030 年前需較 2019 減排 43%；呼籲轉型脫離化石燃料、綠能 3 倍、能效 2 倍</td>
+              <td>五年一次全班模擬考總檢討，把不及格的真相攤在陽光下</td>
+            </tr>
+            <tr>
+              <td>
+                <svg class="mini-svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="var(--danger)"/></svg>
+                <strong>損失與損害基金</strong>
+              </td>
+              <td>2022–2023 / COP27–28</td>
+              <td>氣候正義救援機制</td>
+              <td>專為承受極端氣候衝擊的脆弱國家設立；COP28 啟動（初期承諾近 US$8 億）</td>
+              <td>住戶大樓的淹水急難救助金，幫最倒楣的樓層重建家園</td>
+            </tr>
+            <tr>
+              <td>
+                <svg class="mini-svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="var(--purple)"/></svg>
+                <strong>NCQG 與第六條</strong>
+              </td>
+              <td>2024 / COP29</td>
+              <td>氣候金融與國際碳市場規則</td>
+              <td>2035 年核心 US$3,000 億／年、廣義 US$1.3 兆／年；拍板 Article 6.2 與 6.4 規則</td>
+              <td>把公共基金放大 3 倍，同時印好「減碳點數交易防偽手冊」</td>
+            </tr>
+            <tr>
+              <td>
+                <svg class="mini-svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="var(--success)"/></svg>
+                <strong>貝倫 Mutirão 與 TFFF</strong>
+              </td>
+              <td>2025 / COP30</td>
+              <td>執行加速與自然保育基金</td>
+              <td>重申 1.3 兆目標、調適資金 3 倍、首次反氣候假訊息；TFFF 初期募 US$55 億（COP31 增至 US$83 億）</td>
+              <td>給護林員發穩定薪水，並立規矩不准造謠抹黑科學報告</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Rich Visual Deep-Dive Section -->
+    <section id="visual-deep-dive">
+      <div class="section-head">
+        <span class="eyebrow">05.5 · Illustrated Explainers</span>
+        <h2>圖文深度解析：談判為何常吵架？用語怎麼演進？</h2>
+        <p class="subtitle">用三張視覺化圖解，一次看懂排放差距、化石燃料用語階梯與三大利益陣營的角力。</p>
+      </div>
+
+      <!-- Visual 2: Emission Gap Curve -->
+      <div class="card" style="margin-bottom:18px;">
+        <div class="grid-2" style="align-items:center;">
+          <div class="svg-wrap" style="padding:12px;">
+            <svg viewBox="0 0 460 235" width="100%" role="img" aria-label="全球溫室氣體排放軌跡與排放差距示意圖">
+              <line x1="50" y1="195" x2="430" y2="195" stroke="var(--border)" stroke-width="1.5"/>
+              <line x1="50" y1="22" x2="50" y2="195" stroke="var(--border)" stroke-width="1.5"/>
+              <!-- Grid -->
+              <line x1="50" y1="115" x2="430" y2="115" stroke="var(--border)" stroke-dasharray="3,4"/>
+              <line x1="50" y1="60" x2="430" y2="60" stroke="var(--border)" stroke-dasharray="3,4"/>
+              <!-- Year labels -->
+              <text x="65" y="213" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2015</text>
+              <text x="145" y="213" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2025</text>
+              <text x="235" y="213" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2030</text>
+              <text x="330" y="213" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2040</text>
+              <text x="415" y="213" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">2050</text>
+              <text x="18" y="112" font-size="10.5" fill="var(--ink-muted)" transform="rotate(-90 18 112)" text-anchor="middle">全球排放量（示意趨勢）</text>
+
+              <!-- Pre-Paris trajectory -->
+              <path d="M65 86 Q150 68 235 52 T415 28" fill="none" stroke="var(--danger)" stroke-width="2.6" stroke-dasharray="6,4"/>
+              <text x="315" y="34" font-size="10.5" font-weight="700" fill="var(--danger)">無《巴黎協定》原趨勢</text>
+
+              <!-- Current NDC trajectory -->
+              <path d="M65 86 Q150 84 235 88 T415 110" fill="none" stroke="var(--accent)" stroke-width="3"/>
+              <text x="310" y="92" font-size="10.5" font-weight="700" fill="var(--accent)">現行各國承諾 (NDC)</text>
+
+              <!-- 1.5C Pathway -->
+              <path d="M65 86 Q150 96 235 138 T415 192" fill="none" stroke="var(--primary)" stroke-width="3.2"/>
+              <text x="318" y="182" font-size="10.5" font-weight="800" fill="var(--primary)">1.5°C 路徑（2050 淨零）</text>
+
+              <!-- Gap arrow at 2030 -->
+              <line x1="235" y1="90" x2="235" y2="136" stroke="var(--purple)" stroke-width="2.5"/>
+              <circle cx="235" cy="88" r="4" fill="var(--accent)"/>
+              <circle cx="235" cy="138" r="4" fill="var(--primary)"/>
+              <rect x="164" y="106" width="66" height="22" rx="6" fill="var(--purple-soft)" stroke="var(--purple)" stroke-width="1"/>
+              <text x="197" y="121" text-anchor="middle" font-size="10" font-weight="800" fill="var(--purple)">排放差距</text>
+            </svg>
+          </div>
+          <div>
+            <h3 style="margin-top:0;">圖解 2：《巴黎協定》有用，但為何還差一大截？</h3>
+            <p style="font-size:0.93rem; margin:0 0 10px;">
+              根據歐盟與聯合國氣候報告，若沒有《巴黎協定》，全球排放原本會一路飆升（紅虛線）。有了協定後，排放曲線確實被「壓彎」了（橘線），但距離守住 1.5°C 所需的陡降曲線（綠線，<strong>2030 年較 2019 年減 43%、2050 淨零</strong>），中間仍存在巨大的<strong>「排放差距（Emissions Gap）」</strong>。
+            </p>
+            <div class="callout warn" style="margin:0;">
+              <strong>為什麼年年都在催「加大雄心」？</strong>因為目前各國交出來的考卷總和（NDC），還不足以填平 2030 年的綠色缺口——這就是為什麼全球盤點（GST）必須把差距攤開來，倒逼下一輪承諾加碼。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual 3: Fossil Fuel Language Ladder -->
+      <div class="card" style="margin-bottom:18px;">
+        <h3 style="margin-top:0;">圖解 3：化石燃料談判用語進化階梯（28 年來最敏感的文字攻防）</h3>
+        <p style="font-size:0.92rem; color:var(--ink-muted); margin-top:0;">
+          在外交文件裡，差一個動詞就代表截然不同的政治承諾與能源投資訊號：
+        </p>
+        <div class="svg-wrap" style="padding:14px;">
+          <svg viewBox="0 0 860 170" width="100%" style="min-width:660px;" role="img" aria-label="化石燃料談判用語進化階梯圖">
+            <!-- Step 1 -->
+            <rect x="16" y="102" width="150" height="52" rx="9" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+            <text x="91" y="123" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink-muted)">1997–2020</text>
+            <text x="91" y="142" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">隻字未提化石燃料</text>
+
+            <!-- Step 2 -->
+            <rect x="184" y="80" width="154" height="74" rx="9" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+            <text x="261" y="103" text-anchor="middle" font-size="11" font-weight="800" fill="var(--accent)">2021 · COP26</text>
+            <text x="261" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">逐步減少燃煤</text>
+            <text x="261" y="142" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">phase down unabated coal</text>
+
+            <!-- Step 3 -->
+            <rect x="356" y="54" width="164" height="100" rx="9" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2.4"/>
+            <text x="438" y="79" text-anchor="middle" font-size="11" font-weight="800" fill="var(--primary)">2023 · COP28</text>
+            <text x="438" y="101" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">轉型脫離化石燃料</text>
+            <text x="438" y="119" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">transitioning away</text>
+            <text x="438" y="138" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--primary)">（首次點名煤、油、氣）</text>
+
+            <!-- Step 4 -->
+            <rect x="538" y="54" width="146" height="100" rx="9" fill="var(--info-soft)" stroke="var(--info)" stroke-width="2"/>
+            <text x="611" y="79" text-anchor="middle" font-size="11" font-weight="800" fill="var(--info)">2025 · COP30</text>
+            <text x="611" y="101" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">路線圖未入決議</text>
+            <text x="611" y="119" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">逾 80 國支持但遭刪</text>
+            <text x="611" y="138" text-anchor="middle" font-size="10.5" fill="var(--info)">改推主席自願路線圖</text>
+
+            <!-- Step 5 -->
+            <rect x="702" y="34" width="144" height="120" rx="9" fill="var(--danger-soft)" stroke="var(--danger)" stroke-width="2.4"/>
+            <text x="774" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="var(--danger)">2026 · COP31</text>
+            <text x="774" y="84" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">文字紅線僵局</text>
+            <text x="774" y="104" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">是否明列化石燃料</text>
+            <text x="774" y="122" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">導致《安塔利亞公約》</text>
+            <text x="774" y="139" text-anchor="middle" font-size="11" font-weight="800" fill="var(--danger)">破局、無總括決議</text>
+
+            <!-- Connecting arrows -->
+            <path d="M166 128 L182 128" stroke="var(--ink-muted)" stroke-width="2"/>
+            <path d="M338 117 L354 117" stroke="var(--primary)" stroke-width="2"/>
+            <path d="M520 104 L536 104" stroke="var(--info)" stroke-width="2" stroke-dasharray="4,3"/>
+            <path d="M684 104 L700 104" stroke="var(--danger)" stroke-width="2" stroke-dasharray="4,3"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Visual 4: Three Negotiation Blocs Triangle -->
+      <div class="card">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <h3 style="margin-top:0;">圖解 4：為什麼「共識決」總像在走鋼索？四大立場角力</h3>
+            <p style="font-size:0.92rem; margin:0 0 10px;">
+              COP 採共識決，代表只要任一陣營覺得受損就不簽字。右圖拆解談判桌上最典型的拉鋸：
+            </p>
+            <ul style="margin:0; padding-left:18px; font-size:0.89rem; display:flex; flex-direction:column; gap:6px;">
+              <li><strong>已開發國家（如歐盟）：</strong>強調所有大排放國一起減排，推進化石燃料退場，但對無上限的現金賠償較保留。</li>
+              <li><strong>新興經濟大國（如中國、印度）：</strong>強調發展權與歷史累積責任，要求已開發國家先兌現資金承諾，不願被歸為強制捐資國。</li>
+              <li><strong>脆弱小島與低度開發國：</strong>淹水與極端氣候是存亡問題，最急需 1.5°C 防線、調適資金與損失損害基金。</li>
+              <li><strong>產油國聯盟：</strong>反對直接寫死化石燃料退場時程，主張聚焦「減排放（如 CCUS 碳捕捉）」而非「停用油氣」。</li>
+            </ul>
+          </div>
+          <div class="svg-wrap" style="padding:12px;">
+            <svg viewBox="0 0 460 250" width="100%" role="img" aria-label="COP 四大立場陣營角力圖">
+              <!-- Center Consensus Table -->
+              <circle cx="230" cy="125" r="46" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2.5"/>
+              <text x="230" y="121" text-anchor="middle" font-size="12" font-weight="800" fill="var(--primary)">COP</text>
+              <text x="230" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">共識決談判桌</text>
+
+              <!-- Connecting lines -->
+              <line x1="125" y1="60" x2="195" y2="95" stroke="var(--info)" stroke-width="2" stroke-dasharray="4,3"/>
+              <line x1="335" y1="60" x2="265" y2="95" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4,3"/>
+              <line x1="125" y1="190" x2="195" y2="155" stroke="var(--success)" stroke-width="2" stroke-dasharray="4,3"/>
+              <line x1="335" y1="190" x2="265" y2="155" stroke="var(--danger)" stroke-width="2" stroke-dasharray="4,3"/>
+
+              <!-- Top Left -->
+              <rect x="16" y="20" width="142" height="58" rx="10" fill="var(--surface)" stroke="var(--info)" stroke-width="2"/>
+              <text x="87" y="44" text-anchor="middle" font-size="12" font-weight="800" fill="var(--info)">已開發國家</text>
+              <text x="87" y="63" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">要全球減排・控資金上限</text>
+
+              <!-- Top Right -->
+              <rect x="302" y="20" width="142" height="58" rx="10" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+              <text x="373" y="44" text-anchor="middle" font-size="12" font-weight="800" fill="var(--accent)">新興經濟大國</text>
+              <text x="373" y="63" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">顧發展權・要求先給資金</text>
+
+              <!-- Bottom Left -->
+              <rect x="16" y="172" width="142" height="58" rx="10" fill="var(--surface)" stroke="var(--success)" stroke-width="2"/>
+              <text x="87" y="196" text-anchor="middle" font-size="12" font-weight="800" fill="var(--success)">脆弱小島國</text>
+              <text x="87" y="215" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">守 1.5°C・要救災賠償</text>
+
+              <!-- Bottom Right -->
+              <rect x="302" y="172" width="142" height="58" rx="10" fill="var(--surface)" stroke="var(--danger)" stroke-width="2"/>
+              <text x="373" y="196" text-anchor="middle" font-size="12" font-weight="800" fill="var(--danger)">產油國聯盟</text>
+              <text x="373" y="215" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">保經濟命脈・挺減碳不退油</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Reality & Future Outlook + Taiwan Link -->
+    <section id="outlook">
+      <div class="section-head">
+        <span class="eyebrow">06 · 2026 Status &amp; Taiwan Connection</span>
+        <h2>現況評估：COP31 破局代表沒救了嗎？對台灣有何影響？</h2>
+        <p class="subtitle">區分「政治總括決議（僵局）」與「雙軌實務／市場轉型（加速）」，是讀懂 2026 氣候局勢的關鍵。</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>為什麼 COP 越來越難談？</h3>
+          <p style="font-size:0.92rem; margin:0;">
+            COP 採<strong>共識決（Consensus）</strong>，幾乎等於任何單一陣營都能卡住文字。加上產油國護航利益、地緣政治升溫、以及美國於 2026 年初再度退出《巴黎協定》，讓「化石燃料淘汰」與「誰掏錢」成為 COP31 難以跨越的紅線。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>談判卡關，為何轉型沒停？</h3>
+          <p style="font-size:0.92rem; margin:0;">
+            聯合國秘書處強調 COP 有<strong>雙軌制</strong>：即使總聲明破局，全球「行動議程」與資金市場仍在前進——例如再生能源投資已達化石燃料的 2 倍（2025 聯合國報告），且逾 90 國在 COP31 響應自願性電氣化承諾。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>和台灣企業與減碳證照的關聯</h3>
+          <p style="font-size:0.92rem; margin:0;">
+            COP 定下的國際遊戲規則會透過<strong>供應鏈與貿易門檻</strong>直接傳導到台灣：包含國家 2050 淨零路徑、<strong>環境部碳費制度</strong>、歐盟 CBAM 碳邊境稅，以及企業必做的 <strong>ISO 14064-1 組織盤查</strong>與 <strong>ISO 14067 產品碳足跡</strong>。
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="card">
+          <h3 style="margin-top:0;">圖解 5：COP 的「雙軌制」運作（COP31 關鍵啟示）</h3>
+          <p style="font-size:0.89rem; color:var(--ink-muted); margin-top:0;">總宣言流產不等於全球停擺，實務軌道仍在運轉：</p>
+          <svg viewBox="0 0 460 170" width="100%" role="img" aria-label="COP 雙軌制運作圖">
+            <!-- Track 1 -->
+            <rect x="14" y="16" width="432" height="62" rx="10" fill="var(--danger-soft)" stroke="var(--danger)" stroke-width="1.8"/>
+            <text x="30" y="40" font-size="12" font-weight="800" fill="var(--danger)">軌道一：正式談判軌（共識決）</text>
+            <text x="30" y="61" font-size="11" fill="var(--ink)">總括政治宣言易卡關（COP31 安塔利亞破局）</text>
+            <rect x="336" y="30" width="94" height="32" rx="16" fill="var(--danger)"/>
+            <text x="383" y="50" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">推進緩慢</text>
+
+            <!-- Track 2 -->
+            <rect x="14" y="94" width="432" height="62" rx="10" fill="var(--success-soft)" stroke="var(--success)" stroke-width="1.8"/>
+            <text x="30" y="118" font-size="12" font-weight="800" fill="var(--success)">軌道二：行動議程與市場軌（自願／資本）</text>
+            <text x="30" y="139" font-size="11" fill="var(--ink)">逾 90 國電氣化承諾・TFFF 增至 US$83 億・綠能投資加速</text>
+            <rect x="336" y="108" width="94" height="32" rx="16" fill="var(--success)"/>
+            <text x="383" y="128" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">持續加速</text>
+          </svg>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0;">圖解 6：COP 決議如何一層層傳導到台灣企業？</h3>
+          <p style="font-size:0.89rem; color:var(--ink-muted); margin-top:0;">從聯合國會議室到工廠盤查表，共經過四道傳導：</p>
+          <svg viewBox="0 0 460 170" width="100%" role="img" aria-label="COP 到台灣企業減碳傳導流程圖">
+            <rect x="14" y="52" width="96" height="66" rx="9" fill="var(--info-soft)" stroke="var(--info)" stroke-width="1.8"/>
+            <text x="62" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--info)">國際 COP</text>
+            <text x="62" y="98" text-anchor="middle" font-size="10" fill="var(--ink-muted)">1.5°C / NDC / 第六條</text>
+
+            <path d="M110 85 L125 85" stroke="var(--primary)" stroke-width="2.2"/>
+            <polygon points="125,80 133,85 125,90" fill="var(--primary)"/>
+
+            <rect x="134" y="52" width="96" height="66" rx="9" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="1.8"/>
+            <text x="182" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--primary)">國家政策</text>
+            <text x="182" y="98" text-anchor="middle" font-size="10" fill="var(--ink-muted)">2050 淨零・碳費</text>
+
+            <path d="M230 85 L245 85" stroke="var(--primary)" stroke-width="2.2"/>
+            <polygon points="245,80 253,85 245,90" fill="var(--primary)"/>
+
+            <rect x="254" y="52" width="96" height="66" rx="9" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.8"/>
+            <text x="302" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--accent)">貿易門檻</text>
+            <text x="302" y="98" text-anchor="middle" font-size="10" fill="var(--ink-muted)">歐盟 CBAM・供應鏈</text>
+
+            <path d="M350 85 L365 85" stroke="var(--primary)" stroke-width="2.2"/>
+            <polygon points="365,80 373,85 365,90" fill="var(--primary)"/>
+
+            <rect x="374" y="52" width="76" height="66" rx="9" fill="var(--success-soft)" stroke="var(--success)" stroke-width="1.8"/>
+            <text x="412" y="76" text-anchor="middle" font-size="11" font-weight="800" fill="var(--success)">企業實務</text>
+            <text x="412" y="92" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">ISO 14064-1</text>
+            <text x="412" y="106" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">ISO 14067</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sources -->
+    <section id="sources">
+      <div class="section-head">
+        <span class="eyebrow">07 · Verified Sources</span>
+        <h2>資料來源與延伸閱讀</h2>
+        <p class="subtitle">本網頁所有年份、目標數字與決議狀態均核對自下列公開官方與權威報告。</p>
+      </div>
+      <ul class="source-list">
+        <li class="source-item"><strong>UNFCCC — Conference of the Parties (COP)</strong><br/><a href="https://unfccc.int/process/bodies/supreme-bodies/conference-of-the-parties-cop" target="_blank" rel="noopener">unfccc.int/process/bodies/supreme-bodies/conference-of-the-parties-cop</a></li>
+        <li class="source-item"><strong>UNFCCC — The Kyoto Protocol &amp; Paris Agreement</strong><br/><a href="https://unfccc.int/process-and-meetings/the-kyoto-protocol" target="_blank" rel="noopener">unfccc.int/process-and-meetings/the-kyoto-protocol</a></li>
+        <li class="source-item"><strong>UNFCCC — COP28 Key Takeaways (Global Stocktake)</strong><br/><a href="https://unfccc.int/cop28/5-key-takeaways" target="_blank" rel="noopener">unfccc.int/cop28/5-key-takeaways</a></li>
+        <li class="source-item"><strong>UNFCCC — COP29 Baku Finance Goal &amp; Article 6</strong><br/><a href="https://unfccc.int/news/cop29-un-climate-conference-agrees-to-triple-finance-to-developing-countries-protecting-lives-and" target="_blank" rel="noopener">unfccc.int/news/cop29-un-climate-conference-agrees-to-triple-finance...</a></li>
+        <li class="source-item"><strong>UN News — COP30 Belém Outcomes (2025/11/22)</strong><br/><a href="https://news.un.org/en/story/2025/11/1166433" target="_blank" rel="noopener">news.un.org/en/story/2025/11/1166433</a></li>
+        <li class="source-item"><strong>UNFCCC — COP31 Antalya Conference (2026/11)</strong><br/><a href="https://unfccc.int/cop31" target="_blank" rel="noopener">unfccc.int/cop31</a></li>
+        <li class="source-item"><strong>UK Parliament Research Briefing — What happened at COP31? (2026/12/15)</strong><br/><a href="https://researchbriefings.files.parliament.uk/documents/CBP-12303/CBP-12303.pdf" target="_blank" rel="noopener">CBP-12303.pdf</a></li>
+        <li class="source-item"><strong>European Commission — What did COP30 achieve? (2025/12/01)</strong><br/><a href="https://climate.ec.europa.eu/news-other-reads/news/what-did-cop30-achieve-2025-12-01_en" target="_blank" rel="noopener">climate.ec.europa.eu/.../what-did-cop30-achieve-2025-12-01_en</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    整理基準：2026 年 12 月｜單一離線 HTML 互動教學網頁（支援深淺色切換與鍵盤/觸控操作）
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById("themeToggle");
+      const toast = document.getElementById("toast");
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove("show"), 2000);
+      }
+
+      // Theme toggle (safe localStorage)
+      try {
+        const saved = localStorage.getItem("cop_guide_theme");
+        if (saved === "dark" || saved === "light") {
+          root.setAttribute("data-theme", saved);
+          themeToggle.textContent = saved === "dark" ? "淺色" : "深色";
+        }
+      } catch (e) {}
+
+      themeToggle.addEventListener("click", () => {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        themeToggle.textContent = next === "dark" ? "淺色" : "深色";
+        try { localStorage.setItem("cop_guide_theme", next); } catch (e) {}
+      });
+
+      // Copy summary (fallback execCommand)
+      document.getElementById("copySummaryBtn").addEventListener("click", () => {
+        const summary = [
+          "【COP 減碳核心脈絡速記】",
+          "• 1992 UNFCCC：母法框架，確立 CBDR 原則",
+          "• 1997 COP3 京都議定書：由上而下，37 工業國平均減約 5%，創設 CDM/JI/IET",
+          "• 2009 COP15 哥本哈根：首次提 2°C 與 2020 年前每年 US$1,000 億承諾",
+          "• 2015 COP21 巴黎協定：196 國由下而上交 NDC，遠低於 2°C / 力拼 1.5°C，5 年棘輪循環",
+          "• 2021 COP26 格拉斯哥：首次點名逐步減少未減排燃煤發電",
+          "• 2022 COP27 沙姆沙伊赫：同意設立損失與損害基金",
+          "• 2023 COP28 杜拜：首次全球盤點（2030 減 43%）、首次呼籲轉型脫離化石燃料、綠能 3 倍 / 能效 2 倍",
+          "• 2024 COP29 巴庫：NCQG 2035 年 US$3,000 億（廣義 1.3 兆）、拍板 Article 6 碳市場規則",
+          "• 2025 COP30 貝倫：重申 1.3 兆與調適資金 3 倍、啟動 TFFF 雨林基金、首納打擊假訊息",
+          "• 2026 COP31 安塔利亞：2009 後首次無總括決議，但技術與電氣化等行動議程續行"
+        ].join("\n");
+        const ta = document.createElement("textarea");
+        ta.value = summary;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("已複製 COP 重點速記！");
+        } catch (e) {
+          showToast("複製失敗，請手動選取");
+        }
+        document.body.removeChild(ta);
+      });
+
+      // Timeline filter
+      const pills = document.querySelectorAll(".pill[data-filter]");
+      const tlItems = document.querySelectorAll(".tl-item");
+      pills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+          pills.forEach((p) => p.classList.remove("active"));
+          pill.classList.add("active");
+          const filter = pill.dataset.filter;
+          tlItems.forEach((item) => {
+            const cats = (item.dataset.cat || "").split(" ");
+            const show = filter === "all" || cats.includes(filter);
+            item.classList.toggle("hidden", !show);
+          });
+        });
+      });
+
+      // Interactive SVG node details
+      const nodeData = {
+        ndc: {
+          badge: "STEP 1 · 承諾",
+          title: "國家自定貢獻（NDC, Nationally Determined Contributions）",
+          desc: "各國依據自身經濟、能源與科技條件，自主提出減排目標與調適策略，但法律規定<strong>必須每 5 年更新一次，而且新的承諾必須比上一輪更具雄心（不得倒退）</strong>。",
+          analogy: "<strong>生活比喻：</strong>就像你自己訂今年要跑幾公里，不用老師強迫；但系統規定你每 5 年交一次新計畫，而且不能越訂越少。"
+        },
+        etf: {
+          badge: "STEP 2 · 追蹤",
+          title: "增強透明度框架（ETF）與雙年透明度報告（BTR）",
+          desc: "自 2024 年起實施，要求各國每兩年提交統一格式的國家排放清單與減排進度報告（BTR），並接受國際技術專家審查，確保各國不是光說不練。",
+          analogy: "<strong>生活比喻：</strong>不是五年後才考一次期末考，而是每兩年就要把運動紀錄跟體重計數據公開上傳給大家查驗。"
+        },
+        gst: {
+          badge: "STEP 3 · 體檢",
+          title: "全球盤點（GST, Global Stocktake）",
+          desc: "每五年一次的集體總檢討，用來檢查「全世界加起來到底能不能守住 1.5°C」。2023 年 COP28 完成第一次盤點，指出 2030 年需較 2019 年減排 43%，並成為各國更新下一輪 NDC 的依據。",
+          analogy: "<strong>生活比喻：</strong>全班把成績匯總算出平均，發現「離及格還差一大截」，逼大家回去重新調整讀書強度。"
+        },
+        art6: {
+          badge: "STEP 4 · 工具",
+          title: "《巴黎協定》第六條碳市場與氣候資金",
+          desc: "2024 年 COP29 終於完成 Article 6.2（雙邊交易 ITMOs）與 6.4（PACM 全球集中額度機制）規則，讓資金與技術能更有效率流向減排成本較低且亟需資金的國家，同時透過相應調整避免重複計算。",
+          analogy: "<strong>生活比喻：</strong>如果你家社區空間有限，可以資助隔壁社區裝太陽能板，再經由防偽認證把減碳成效記進帳本，確保同一度綠電不會被算兩次。"
+        }
+      };
+
+      const svgNodes = document.querySelectorAll(".svg-node");
+      const ndBadge = document.getElementById("ndBadge");
+      const ndTitle = document.getElementById("ndTitle");
+      const ndDesc = document.getElementById("ndDesc");
+      const ndAnalogy = document.getElementById("ndAnalogy");
+
+      svgNodes.forEach((node) => {
+        node.addEventListener("click", () => {
+          const key = node.dataset.node;
+          const info = nodeData[key];
+          if (!info) return;
+          svgNodes.forEach((n) => n.classList.remove("active"));
+          node.classList.add("active");
+          ndBadge.textContent = info.badge;
+          ndTitle.textContent = info.title;
+          ndDesc.innerHTML = info.desc;
+          ndAnalogy.innerHTML = info.analogy;
+        });
+      });
+
+      // Finance Auto-derivation Stepper
+      const stepCards = document.querySelectorAll(".step-card");
+      let currentStep = 0;
+      let deriveTimer = null;
+
+      function renderSteps(idx) {
+        stepCards.forEach((card, i) => {
+          card.classList.toggle("active", i === idx);
+          card.classList.toggle("done", i < idx);
+        });
+      }
+
+      document.getElementById("nextStepBtn").addEventListener("click", () => {
+        clearInterval(deriveTimer);
+        deriveTimer = null;
+        currentStep = (currentStep + 1) % stepCards.length;
+        renderSteps(currentStep);
+      });
+
+      document.getElementById("resetStepBtn").addEventListener("click", () => {
+        clearInterval(deriveTimer);
+        deriveTimer = null;
+        currentStep = 0;
+        renderSteps(currentStep);
+      });
+
+      document.getElementById("autoDeriveBtn").addEventListener("click", () => {
+        clearInterval(deriveTimer);
+        currentStep = 0;
+        renderSteps(currentStep);
+        deriveTimer = setInterval(() => {
+          currentStep += 1;
+          if (currentStep >= stepCards.length) {
+            clearInterval(deriveTimer);
+            deriveTimer = null;
+            showToast("已完成氣候資金演進推導");
+            return;
+          }
+          renderSteps(currentStep);
+        }, 1600);
+      });
+    })();
+  </script>
+</body>
+</html>
