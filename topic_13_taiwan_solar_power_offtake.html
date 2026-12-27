@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台灣太陽光電 4 大電力去向方案全解析｜台積電策略對照、2026 綠電沙盒 3.0 與行情</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        darkbg: '#020617',
+                        cardbg: '#0f172a',
+                        solar: '#f59e0b',
+                        greenEnergy: '#10b981',
+                        gridBlue: '#38bdf8',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <!-- KaTeX CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: #020617;
+            color: #f1f5f9;
+        }
+        /* SVG Flow Animations */
+        @keyframes dashFlow {
+            to { stroke-dashoffset: -40; }
+        }
+        .flow-active {
+            stroke-dasharray: 10 10;
+            animation: dashFlow 1.2s linear infinite;
+            opacity: 1;
+            transition: opacity 0.3s ease;
+        }
+        .flow-inactive {
+            stroke-dasharray: 6 6;
+            opacity: 0.14;
+            transition: opacity 0.3s ease;
+        }
+        .node-dim {
+            opacity: 0.35;
+            transition: opacity 0.3s ease;
+        }
+        .node-active {
+            opacity: 1;
+            transition: opacity 0.3s ease;
+        }
+        /* Custom Dark Range Slider */
+        input[type=range] {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 8px;
+            border-radius: 9999px;
+            background: #334155;
+            outline: none;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #f59e0b;
+            border: 3px solid #0f172a;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+            transition: transform 0.15s ease;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-slate-950 text-slate-100 selection:bg-amber-500 selection:text-slate-950">
+
+    <!-- 導覽列 -->
+    <nav class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/90 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#" class="flex items-center gap-2.5 font-bold text-base sm:text-lg tracking-tight text-white">
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+                        </svg>
+                    </span>
+                    <span class="hidden sm:inline">台灣太陽光電教學網</span>
+                    <span class="sm:hidden">光電去向解析</span>
+                </a>
+                <div class="flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-medium overflow-x-auto py-1">
+                    <a href="#four-modes" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">四大方案</a>
+                    <a href="#svg-diagram" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">流向圖</a>
+                    <a href="#tsmc-strategy" class="px-2.5 py-1.5 rounded-lg text-amber-300 hover:text-amber-200 hover:bg-amber-500/10 whitespace-nowrap transition font-bold">台積電專區</a>
+                    <a href="#sandbox-sim" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">沙盒 3.0</a>
+                    <a href="#market-calc" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">行情試算</a>
+                    <a href="#real-cases" class="px-2.5 py-1.5 rounded-lg text-emerald-300 hover:text-emerald-200 hover:bg-emerald-500/10 whitespace-nowrap transition font-bold">真實案例</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. 頁首總覽區 (Hero) -->
+    <header class="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950">
+        <!-- Decorative SVG Grid -->
+        <div class="absolute inset-0 opacity-15 pointer-events-none">
+            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="darkgrid" width="44" height="44" patternUnits="userSpaceOnUse">
+                        <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#334155" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#darkgrid)" />
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs sm:text-sm font-semibold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    2026 年 12 月最新市場數據與綠電沙盒 3.0 整理
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight mb-5">
+                    台灣太陽光電 4 大電力去向方案全解析
+                </h1>
+                <p class="text-lg sm:text-2xl font-medium text-amber-300 leading-relaxed mb-4">
+                    「太陽光電發出的每一度電，在台灣主要走 4 條路：賣給台電、自己用、借道電網轉供，或是自建專線直供。」
+                </p>
+                <p class="text-sm sm:text-base text-slate-400 leading-relaxed mb-8 max-w-3xl">
+                    本教學網頁專為投影教學與自主閱讀設計，整合四大方案真實台灣廠商案例、動態 SVG 電力與 T-REC 憑證流向圖、台積電（TSMC）綠電策略完整對照表、台電「綠電沙盒 3.0」互動餘電模擬器與 2026 年每度綠電總成本試算器。
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="#tsmc-strategy" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm sm:text-base transition shadow-lg shadow-amber-500/20">
+                        查看台積電 4 方案對照表
+                    </a>
+                    <a href="#svg-diagram" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-sm sm:text-base transition">
+                        切換 SVG 電力流向圖
+                    </a>
+                    <a href="#market-calc" class="px-5 py-3 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 font-semibold text-sm sm:text-base transition">
+                        2026 行情與成本試算
+                    </a>
+                </div>
+            </div>
+
+            <!-- Key Metrics Banner -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12 pt-10 border-t border-slate-800">
+                <div class="bg-slate-900/90 rounded-2xl p-4 sm:p-5 border border-slate-800">
+                    <div class="text-slate-400 text-xs sm:text-sm font-medium">2026 民間 CPPA 行情</div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 mt-1">5.8~6.5 <span class="text-sm font-bold">元/度</span></div>
+                    <div class="text-xs text-slate-500 mt-1">未稅，依量體與年期議價</div>
+                </div>
+                <div class="bg-slate-900/90 rounded-2xl p-4 sm:p-5 border border-slate-800">
+                    <div class="text-slate-400 text-xs sm:text-sm font-medium">2026 台電輸配電費</div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-sky-400 mt-1">0.3052 <span class="text-sm font-bold">元/度</span></div>
+                    <div class="text-xs text-slate-500 mt-1">借道台電電網轉供過路費</div>
+                </div>
+                <div class="bg-slate-900/90 rounded-2xl p-4 sm:p-5 border border-slate-800">
+                    <div class="text-slate-400 text-xs sm:text-sm font-medium">台電綠電沙盒 3.0 效益</div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 mt-1">8 成 <span class="text-sm font-bold">餘電消化</span></div>
+                    <div class="text-xs text-slate-500 mt-1">2026 年 10 月正式上路</div>
+                </div>
+                <div class="bg-slate-900/90 rounded-2xl p-4 sm:p-5 border border-slate-800">
+                    <div class="text-slate-400 text-xs sm:text-sm font-medium">台積電整合綠電夥伴</div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-white mt-1">&gt; 40 <span class="text-sm font-bold text-slate-300">家業者</span></div>
+                    <div class="text-xs text-slate-500 mt-1">跨廠區保證收購・不自建大電廠</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-20">
+
+        <!-- 2. 四大電力去向方案與真實台灣廠商案例卡片 -->
+        <section id="four-modes" class="scroll-mt-20">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs sm:text-sm font-bold tracking-widest uppercase text-amber-400">4 Core Pathways</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">四大電力去向方案與真實台灣廠商案例</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    了解每種模式的電力流向、T-REC 綠電憑證歸屬，以及台灣指標性的真實案場與企業實例。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                <!-- Card 1: 全額躉售 -->
+                <article class="bg-slate-900 rounded-2xl border border-slate-800 hover:border-sky-500/50 transition overflow-hidden flex flex-col shadow-lg">
+                    <div class="h-1.5 bg-sky-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col">
+                        <div class="flex items-start justify-between gap-4 mb-4">
+                            <div>
+                                <span class="inline-block px-2.5 py-1 rounded-lg bg-sky-500/15 text-sky-300 border border-sky-500/30 text-xs font-bold mb-2">方案一｜賣給台電 (FiT)</span>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-white">全額躉售</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30 text-xs font-bold shrink-0">無 T-REC 憑證</span>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            電廠發電 100% 併入台電電網，與台電簽訂固定費率合約（通常為 20 年）保證收購。收益穩定但<strong>綠電憑證（T-REC）不會歸給電廠或買方企業</strong>，而是納入台電整體電網的電力排碳係數計算。
+                        </p>
+                        <div class="mt-auto bg-slate-950/70 rounded-xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-sky-400 uppercase tracking-wider mb-2">真實台灣廠商案例</div>
+                            <ul class="space-y-2 text-sm text-slate-300">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-sky-400 font-bold">▪</span>
+                                    <span><strong class="text-white">志光能源：</strong>台南七股大型漁電共生案場（一期 85 MW）。</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-sky-400 font-bold">▪</span>
+                                    <span><strong class="text-white">心忠電業：</strong>學甲大型地面型太陽光電案場（76 MW）。</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2: 自發自用 -->
+                <article class="bg-slate-900 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition overflow-hidden flex flex-col shadow-lg">
+                    <div class="h-1.5 bg-amber-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col">
+                        <div class="flex items-start justify-between gap-4 mb-4">
+                            <div>
+                                <span class="inline-block px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-300 border border-amber-500/30 text-xs font-bold mb-2">方案二｜表後用電 / 餘電躉售</span>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-white">自發自用</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-bold shrink-0">可申請自發型 T-REC</span>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            電廠建於自家廠房屋頂，發出的電直接在「電表後方」供廠內使用，直接省下台電高價尖峰電費。用不完的電力可選擇<strong>「餘電躉售」賣回台電</strong>或搭配儲能設備調度，並可申請自發自用型綠電憑證。
+                        </p>
+                        <div class="mt-auto bg-slate-950/70 rounded-xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-amber-400 uppercase tracking-wider mb-2">真實台灣廠商案例</div>
+                            <ul class="space-y-2 text-sm text-slate-300">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 font-bold">▪</span>
+                                    <span><strong class="text-white">大亞電線電纜：</strong>台南廠建置屋頂型自發自用併聯系統。</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 font-bold">▪</span>
+                                    <span><strong class="text-white">東元電機：</strong>廠房屋頂建置太陽光電，支應廠內自用並兼顧減碳。</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3: 轉供 CPPA -->
+                <article class="bg-slate-900 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition overflow-hidden flex flex-col shadow-lg">
+                    <div class="h-1.5 bg-emerald-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col">
+                        <div class="flex items-start justify-between gap-4 mb-4">
+                            <div>
+                                <span class="inline-block px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-bold mb-2">方案三｜借道台電電網 (CPPA)</span>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-white">轉供（CPPA）</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-bold shrink-0">電證合一 T-REC</span>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            借道台電輸配電網將綠電跨縣市賣給特定企業（簽訂企業購電協議 CPPA），買方同時獲得綠電與 T-REC 憑證（電證合一）。須支付 <strong class="text-sky-300">2026 年台電輸配電費 0.3052 元／度</strong>。
+                        </p>
+                        <div class="mt-auto bg-slate-950/70 rounded-xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-emerald-400 uppercase tracking-wider mb-2">真實台灣廠商案例</div>
+                            <ul class="space-y-2 text-sm text-slate-300">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-emerald-400 font-bold">▪</span>
+                                    <span><strong class="text-white">台積電：</strong>台灣最大綠電轉供買家，跨廠區大規模收購。</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-emerald-400 font-bold">▪</span>
+                                    <span><strong class="text-white">主力售電業者：</strong>富威電力、南方電力、瓦特先生等。</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4: 直供（專線） -->
+                <article class="bg-slate-900 rounded-2xl border border-slate-800 hover:border-slate-500 transition overflow-hidden flex flex-col shadow-lg">
+                    <div class="h-1.5 bg-slate-400"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col">
+                        <div class="flex items-start justify-between gap-4 mb-4">
+                            <div>
+                                <span class="inline-block px-2.5 py-1 rounded-lg bg-slate-700/60 text-slate-200 border border-slate-600 text-xs font-bold mb-2">方案四｜自建專用電纜</span>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-white">直供（專線）</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-bold shrink-0">免付台電轉供費</span>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            發電業者自己拉設專用電纜將電直送用電戶，完全不經過台電電網。雖可免付台電轉供費且交易單純，但<strong>土地路權與工程成本極高</strong>，在台灣實務上極為少見。
+                        </p>
+                        <div class="mt-auto bg-slate-950/70 rounded-xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">真實應用情境</div>
+                            <ul class="space-y-2 text-sm text-slate-300">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-slate-400 font-bold">▪</span>
+                                    <span><strong class="text-white">鄰近園區／同工業區：</strong>電廠就在大用電戶隔壁，或集團內部專屬供電微電網模式。</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. 互動式 SVG 電力與 T-REC 憑證流向圖 -->
+        <section id="svg-diagram" class="scroll-mt-20">
+            <div class="bg-slate-900 rounded-3xl border border-slate-800 shadow-xl p-6 sm:p-8 lg:p-10">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-xs sm:text-sm font-bold tracking-widest uppercase text-sky-400">Interactive Flow Diagram</span>
+                        <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">互動式電力與 T-REC 憑證流向圖</h2>
+                        <p class="text-slate-400 text-sm sm:text-base mt-1">點擊下方按鈕切換模式，即時高亮顯示電力流向與憑證流向。</p>
+                    </div>
+                    <!-- 4 Tab Buttons -->
+                    <div class="flex flex-wrap gap-2" role="tablist">
+                        <button onclick="switchFlow('fit')" id="btn-fit" class="flow-tab px-4 py-2.5 rounded-xl text-sm font-bold transition bg-sky-500 text-slate-950 shadow-md shadow-sky-500/20">全額躉售</button>
+                        <button onclick="switchFlow('self')" id="btn-self" class="flow-tab px-4 py-2.5 rounded-xl text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700">自發自用</button>
+                        <button onclick="switchFlow('wheeling')" id="btn-wheeling" class="flow-tab px-4 py-2.5 rounded-xl text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700">轉供 CPPA</button>
+                        <button onclick="switchFlow('direct')" id="btn-direct" class="flow-tab px-4 py-2.5 rounded-xl text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700">直供專線</button>
+                    </div>
+                </div>
+
+                <!-- SVG Canvas -->
+                <div class="w-full overflow-x-auto bg-slate-950 rounded-2xl border border-slate-800 p-4">
+                    <svg viewBox="0 0 920 340" class="w-full min-w-[680px] h-auto select-text" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+                            </marker>
+                            <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+                            </marker>
+                            <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+                            </marker>
+                            <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                <path d="M 0 1 L 10 5 L 0 9 z" fill="#cbd5e1"/>
+                            </marker>
+                        </defs>
+
+                        <!-- Background Zone Labels -->
+                        <rect x="20" y="20" width="210" height="300" rx="16" fill="#f59e0b" fill-opacity="0.06" stroke="#f59e0b" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+                        <text x="125" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#fbbf24">發電端（太陽光電廠）</text>
+
+                        <rect x="330" y="20" width="260" height="190" rx="16" fill="#38bdf8" fill-opacity="0.06" stroke="#38bdf8" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+                        <text x="460" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#7dd3fc">公用電力網（台電）</text>
+
+                        <rect x="690" y="20" width="210" height="300" rx="16" fill="#10b981" fill-opacity="0.06" stroke="#10b981" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+                        <text x="795" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#6ee7b7">用電端（企業工廠）</text>
+
+                        <!-- FLOW PATHS -->
+                        <!-- 1. FiT -->
+                        <path id="path-fit-1" d="M 210 140 L 350 115" fill="none" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrowBlue)" class="flow-active"/>
+                        <text id="label-fit-fee" x="280" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#38bdf8">20年保價收購</text>
+
+                        <!-- 2. Self-Consumption -->
+                        <path id="path-self-1" d="M 210 175 C 360 175, 560 175, 710 165" fill="none" stroke="#f59e0b" stroke-width="5" marker-end="url(#arrowAmber)" class="flow-inactive"/>
+                        <path id="path-self-excess" d="M 460 175 L 460 148" fill="none" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrowBlue)" class="flow-inactive"/>
+                        <text id="label-self-note" x="460" y="200" text-anchor="middle" font-size="11" font-weight="700" fill="#fbbf24" opacity="0">表後自用（餘電可賣回台電或儲能）</text>
+
+                        <!-- 3. Wheeling (CPPA) -->
+                        <path id="path-wheel-1" d="M 210 130 L 350 110" fill="none" stroke="#10b981" stroke-width="5" marker-end="url(#arrowGreen)" class="flow-inactive"/>
+                        <path id="path-wheel-2" d="M 570 110 L 710 130" fill="none" stroke="#10b981" stroke-width="5" marker-end="url(#arrowGreen)" class="flow-inactive"/>
+                        <path id="path-wheel-trec" d="M 190 215 Q 460 290 730 215" fill="none" stroke="#10b981" stroke-width="3" marker-end="url(#arrowGreen)" class="flow-inactive"/>
+                        <text id="label-wheel-fee" x="460" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#38bdf8" opacity="0">付過路費：0.3052 元/度</text>
+                        <text id="label-wheel-trec" x="460" y="276" text-anchor="middle" font-size="12" font-weight="700" fill="#34d399" opacity="0">T-REC 綠電憑證（電證合一移轉給企業）</text>
+
+                        <!-- 4. Direct Supply -->
+                        <path id="path-direct-1" d="M 210 250 L 710 250" fill="none" stroke="#cbd5e1" stroke-width="6" marker-end="url(#arrowSlate)" class="flow-inactive"/>
+                        <text id="label-direct-note" x="460" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0" opacity="0">自建專用電纜（不經台電，免過路費但路權成本極高）</text>
+
+                        <!-- NODES -->
+                        <g class="node-active">
+                            <rect x="45" y="100" width="160" height="80" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+                            <text x="125" y="132" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">太陽光電案場</text>
+                            <text x="125" y="155" text-anchor="middle" font-size="12" fill="#94a3b8">太陽能板 → 變流器</text>
+                        </g>
+
+                        <g class="node-active">
+                            <rect x="60" y="210" width="130" height="58" rx="10" fill="#1e293b" stroke="#475569"/>
+                            <text x="125" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#fbbf24">發電電表 / 併聯點</text>
+                            <text x="125" y="255" text-anchor="middle" font-size="11" fill="#94a3b8">度數與憑證起點</text>
+                        </g>
+
+                        <g id="node-grid" class="node-active">
+                            <rect x="355" y="75" width="210" height="72" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+                            <text x="460" y="107" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">台電輸配電網</text>
+                            <text x="460" y="129" text-anchor="middle" font-size="12" fill="#7dd3fc">排碳係數 / 調度與轉供</text>
+                        </g>
+
+                        <g id="node-factory" class="node-dim">
+                            <rect x="715" y="100" width="160" height="80" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="3"/>
+                            <text x="795" y="132" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">企業工廠用電</text>
+                            <text x="795" y="155" text-anchor="middle" font-size="12" fill="#94a3b8">生產線 / RE100 目標</text>
+                        </g>
+
+                        <g id="node-trec" class="node-dim">
+                            <rect x="725" y="210" width="140" height="58" rx="10" fill="#059669"/>
+                            <text x="795" y="236" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">T-REC 綠電憑證</text>
+                            <text x="795" y="255" text-anchor="middle" font-size="11" fill="#d1fae5">歸屬企業宣告減碳</text>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Dynamic Description Box -->
+                <div id="flow-desc" class="mt-5 p-4 rounded-xl bg-sky-500/10 border border-sky-500/30 text-sky-200 text-sm sm:text-base leading-relaxed">
+                    <strong>全額躉售（賣給台電）：</strong>電力 100% 併入台電電網，台電以 20 年固定費率收購。注意：企業無法透過此方案拿到 T-REC 綠電憑證，該綠電效益會自動納入全國電力排碳係數中。
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 台積電（TSMC）綠電策略深度解析專區（重點更新） -->
+        <section id="tsmc-strategy" class="scroll-mt-20 space-y-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-xs sm:text-sm font-bold tracking-widest uppercase text-amber-400">TSMC Deep Dive</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">台積電（TSMC）綠電策略深度解析</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    台積電是台灣綠電轉供市場的最大買家，策略非常明確：<strong>「主力轉供 CPPA、保證收購不自建大型電廠」</strong>。
+                </p>
+            </div>
+
+            <!-- 完整對照表：「簡單對照：台積電 vs. 一般電廠 4 方案」 -->
+            <div class="bg-slate-900 rounded-3xl border border-amber-500/30 shadow-2xl overflow-hidden">
+                <div class="px-6 py-5 bg-slate-950/60 border-b border-slate-800 flex items-center justify-between flex-wrap gap-2">
+                    <h3 class="text-lg sm:text-2xl font-extrabold text-white">簡單對照：台積電 vs. 一般電廠 4 方案</h3>
+                    <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 text-xs font-bold">核心教學對照表</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm sm:text-base">
+                        <thead>
+                            <tr class="border-b border-slate-800 text-slate-300 bg-slate-900">
+                                <th class="py-4 px-6 font-bold whitespace-nowrap">方案</th>
+                                <th class="py-4 px-6 font-bold whitespace-nowrap">台積電是否採用</th>
+                                <th class="py-4 px-6 font-bold">實務原因</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800">
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-5 px-6 font-extrabold text-white whitespace-nowrap">全額躉售</td>
+                                <td class="py-5 px-6 text-slate-300">不適用（這是賣給台電）</td>
+                                <td class="py-5 px-6 text-slate-300">台積電是「買電方」，而且需要 T-REC 憑證</td>
+                            </tr>
+                            <tr class="bg-emerald-500/5 hover:bg-emerald-500/10 transition">
+                                <td class="py-5 px-6 font-extrabold text-emerald-400 whitespace-nowrap">轉供 (CPPA)</td>
+                                <td class="py-5 px-6 font-black text-emerald-300 whitespace-nowrap">核心主力</td>
+                                <td class="py-5 px-6 text-slate-200">可跨縣市大規模收購全台風、光電，並取得電證合一憑證</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-5 px-6 font-extrabold text-white whitespace-nowrap">直供（專線）</td>
+                                <td class="py-5 px-6 font-bold text-slate-300 whitespace-nowrap">基本上不用</td>
+                                <td class="py-5 px-6 text-slate-300">用電規模過大，單一鄰近案場無法支應，路權與拉線成本不划算</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-5 px-6 font-extrabold text-white whitespace-nowrap">自發自用</td>
+                                <td class="py-5 px-6 text-amber-300 font-semibold whitespace-nowrap">輔助（廠區屋頂）</td>
+                                <td class="py-5 px-6 text-slate-300">面積受限，僅能支應小部分廠內用電</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 三大關鍵執行細節卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-amber-500/40 transition">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 font-black text-lg mb-4">01</div>
+                    <h4 class="text-lg font-extrabold text-white mb-2">整合超過 40 家業者</h4>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        跨廠區整合超過 <strong class="text-amber-300">40 家發售電業者</strong>，採取「保證收購綠電，不自建大型電廠」策略，有效分散單一案場風險並加速取得龐大綠電供給。
+                    </p>
+                </div>
+                <div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-emerald-500/40 transition">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-black text-lg mb-4">02</div>
+                    <h4 class="text-lg font-extrabold text-white mb-2">首波參與綠電沙盒 3.0</h4>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        台電 <strong class="text-emerald-300">2026 年 10 月</strong>上路的「綠電沙盒 3.0」首波參與者即包含台積電，透過彈性分配機制預計協助消化高達<strong class="text-emerald-300">八成餘電</strong>。
+                    </p>
+                </div>
+                <div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-sky-500/40 transition">
+                    <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 font-black text-lg mb-4">03</div>
+                    <h4 class="text-lg font-extrabold text-white mb-2">Apple 與 RE100 淨零要求</h4>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        直接對應 <strong class="text-sky-300">Apple</strong> 等國際科技客戶對供應鏈的淨零排放要求，以及台積電自身對 <strong class="text-sky-300">RE100</strong> 百分之百使用再生能源的長期承諾。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 新增：台積電綠電採購關鍵里程碑時間軸 -->
+            <div class="bg-slate-900 rounded-3xl border border-slate-800 p-6 sm:p-8 shadow-xl">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest uppercase text-amber-400">Key Milestones</span>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-1">台積電綠電採購關鍵里程碑時間軸</h3>
+                    </div>
+                    <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 text-xs font-bold">2020 – 2026</span>
+                </div>
+                <div class="relative border-l-2 border-slate-700 ml-3 sm:ml-4 space-y-6">
+                    <div class="relative pl-6 sm:pl-8">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-400 border-4 border-slate-900"></span>
+                        <div class="text-xs font-bold text-amber-400">2020 年 7 月</div>
+                        <h4 class="text-base sm:text-lg font-extrabold text-white mt-0.5">加入 RE100 並簽署全球最大離岸風電 CPPA</h4>
+                        <p class="text-sm text-slate-300 mt-1 leading-relaxed">
+                            成為全球第一家加入 RE100 的半導體企業；同步與沃旭能源簽署大彰化西南第二階段與西北離岸風場共 <strong class="text-white">920 MW</strong> 企業購售電合約，創下當時全球最大規模紀錄。
+                        </p>
+                    </div>
+                    <div class="relative pl-6 sm:pl-8">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 border-4 border-slate-900"></span>
+                        <div class="text-xs font-bold text-emerald-400">2020 年</div>
+                        <h4 class="text-base sm:text-lg font-extrabold text-white mt-0.5">首波台灣綠電轉供交易最大買家</h4>
+                        <p class="text-sm text-slate-300 mt-1 leading-relaxed">
+                            參與台灣首波綠電轉供交易（5 座太陽光電廠、年交易量逾 <strong class="text-white">1.1 億度</strong>），確立「電證合一」與透過售電業跨縣市採購的主力模式。
+                        </p>
+                    </div>
+                    <div class="relative pl-6 sm:pl-8">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sky-400 border-4 border-slate-900"></span>
+                        <div class="text-xs font-bold text-sky-400">2023 年底</div>
+                        <h4 class="text-base sm:text-lg font-extrabold text-white mt-0.5">台電「綠電沙盒 1.0」啟動</h4>
+                        <p class="text-sm text-slate-300 mt-1 leading-relaxed">
+                            導入月結制跨廠區彈性分配機制，讓企業得以把 A 廠區用不完的綠電彈性撥給 B 廠區使用，初步紓解比例寫死的痛點。
+                        </p>
+                    </div>
+                    <div class="relative pl-6 sm:pl-8">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sky-400 border-4 border-slate-900"></span>
+                        <div class="text-xs font-bold text-sky-400">2025 年 10 月</div>
+                        <h4 class="text-base sm:text-lg font-extrabold text-white mt-0.5">台電「綠電沙盒 2.0」上路</h4>
+                        <p class="text-sm text-slate-300 mt-1 leading-relaxed">
+                            升級為 15 分鐘匹配為基礎，並開放再生能源售電業聚合多用戶加入，更精準對齊發電與用電曲線。
+                        </p>
+                    </div>
+                    <div class="relative pl-6 sm:pl-8">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 border-4 border-slate-900 shadow-md shadow-emerald-400/50"></span>
+                        <div class="text-xs font-bold text-emerald-400">2026 年 10 月</div>
+                        <h4 class="text-base sm:text-lg font-extrabold text-white mt-0.5">首波導入台電「綠電沙盒 3.0」</h4>
+                        <p class="text-sm text-slate-300 mt-1 leading-relaxed">
+                            結合「15 分鐘各廠區自調分配 ＋ 月結機制」（一般市場另含 4 時段月結制），預計可協助消化台積電高達 <strong class="text-emerald-300">八成餘電</strong>。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 新增：台積電多元綠電來源結構卡片列與 Chart.js 圓餅圖視覺化 -->
+            <div class="bg-slate-900 rounded-3xl border border-slate-800 p-6 sm:p-8 shadow-xl">
+                <div class="mb-6">
+                    <span class="text-xs font-bold tracking-widest uppercase text-sky-400">Portfolio Breakdown</span>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-1">台積電多元綠電來源結構與示意佔比</h3>
+                    <p class="text-sm text-slate-400 mt-1">結合離岸風電（日夜穩定）、跨縣市太陽光電（白天尖峰）與屋頂自發自用，並透過售電業整合達成電證合一。</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 h-64 sm:h-72 bg-slate-950/60 rounded-2xl p-4 border border-slate-800 flex items-center justify-center">
+                        <canvas id="tsmcSourceChart"></canvas>
+                    </div>
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-slate-950/75 rounded-2xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-sky-400 mb-1">離岸風電長約（CPPA）</div>
+                            <h4 class="font-extrabold text-white text-base mb-1">沃旭 920 MW、海龍逾 1 GW</h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">提供 24 小時較穩定的再生能源基載，是支撐半導體廠房夜間用電與 RE100 的核心來源。</p>
+                        </div>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-amber-400 mb-1">太陽光電轉供（CPPA）</div>
+                            <h4 class="font-extrabold text-white text-base mb-1">跨縣市地面型與漁電共生</h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">大規模收購中南部案場電力，補齊白天尖峰用電缺口，並搭配台電綠電沙盒 3.0 跨廠調度。</p>
+                        </div>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-purple-400 mb-1">售電業整合與憑證</div>
+                            <h4 class="font-extrabold text-white text-base mb-1">南方、瓦特先生、富威電力等</h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">透過再生能源售電業彙整分散式光電案場，統一辦理轉供申請與 T-REC 電證合一移轉。</p>
+                        </div>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 border border-slate-800">
+                            <div class="text-xs font-bold text-emerald-400 mb-1">屋頂型自發自用（表後）</div>
+                            <h4 class="font-extrabold text-white text-base mb-1">自家廠房與停車場屋頂</h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">直接支應廠內小部分用電並省下電費，受限於屋頂面積僅作輔助角色。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 新增：台積電綠電採購實務 3 大挑戰與解方 + 官方權威來源 -->
+            <div class="bg-slate-900 rounded-3xl border border-slate-800 p-6 sm:p-8 shadow-xl space-y-6">
+                <div>
+                    <span class="text-xs font-bold tracking-widest uppercase text-emerald-400">Challenges & Solutions</span>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-1">台積電綠電採購實務 3 大挑戰與解方</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="bg-slate-950/75 rounded-2xl p-5 border border-slate-800 space-y-2">
+                        <div class="text-sm font-black text-rose-400">① 餘電浪費痛點</div>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">過去合約寫死各廠區分配比例，易出現「A 廠滿載缺電、B 廠歲修餘電浪費」。</p>
+                        <div class="pt-2 border-t border-slate-800 text-xs sm:text-sm text-emerald-300 font-semibold">
+                            解方：台電綠電沙盒 3.0（15 分鐘各廠區自調分配 ＋ 月結機制）。
+                        </div>
+                    </div>
+                    <div class="bg-slate-950/75 rounded-2xl p-5 border border-slate-800 space-y-2">
+                        <div class="text-sm font-black text-amber-400">② 龐大用電與空間受限</div>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">單一鄰近電廠與自家屋頂遠不足以支應晶圓廠用電量，拉專線成本極高。</p>
+                        <div class="pt-2 border-t border-slate-800 text-xs sm:text-sm text-emerald-300 font-semibold">
+                            解方：放棄自建大型電廠、不走直供專線，專注簽訂長約轉供（CPPA）。
+                        </div>
+                    </div>
+                    <div class="bg-slate-950/75 rounded-2xl p-5 border border-slate-800 space-y-2">
+                        <div class="text-sm font-black text-sky-400">③ 國際客戶供應鏈要求</div>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">須滿足 Apple 等國際大廠對 2030/2040 淨零碳排及可驗證綠電的嚴格稽核。</p>
+                        <div class="pt-2 border-t border-slate-800 text-xs sm:text-sm text-emerald-300 font-semibold">
+                            解方：全面採用「電證合一」取得國家再生能源憑證（T-REC）認證。
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-slate-800 flex flex-wrap items-center gap-3">
+                    <span class="text-xs text-slate-400 font-semibold">台積電官方與權威新聞來源：</span>
+                    <a href="https://esg.tsmc.com/articles/128" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-bold transition">台積電 ESG 網站 ↗</a>
+                    <a href="https://orsted.tw/zh/renewable-energy-solutions/offshore-wind/our-projects/greater-changhua/chw1/news/2020/07/orsted-tsmc-cppa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-bold transition">沃旭能源官方新聞 ↗</a>
+                    <a href="https://iknow.stpi.niar.org.tw/article/3/16601" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-bold transition">國研院科政中心 ↗</a>
+                    <a href="https://www.e-info.org.tw/node/224423" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-bold transition">環境資訊中心 ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 台電「綠電沙盒 3.0」演進與互動餘電模擬器 -->
+        <section id="sandbox-sim" class="scroll-mt-20 space-y-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-xs sm:text-sm font-bold tracking-widest uppercase text-emerald-400">Taipower Sandbox Evolution</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">台電「綠電沙盒 3.0」演進與餘電模擬器</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    為了解決多廠區採購綠電時「A 廠用不完變餘電、B 廠卻不夠用」的痛點，台電持續升級彈性分配機制。
+                </p>
+            </div>
+
+            <!-- 沙盒 1.0 / 2.0 / 3.0 對照表 -->
+            <div class="bg-slate-900 rounded-2xl border border-slate-800 overflow-hidden shadow-lg">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm sm:text-base">
+                        <thead class="bg-slate-950/80 text-slate-300 border-b border-slate-800">
+                            <tr>
+                                <th class="py-4 px-5 font-bold whitespace-nowrap">版本</th>
+                                <th class="py-4 px-5 font-bold whitespace-nowrap">上路時間</th>
+                                <th class="py-4 px-5 font-bold">結算與分配機制</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800 text-slate-300">
+                            <tr>
+                                <td class="py-4 px-5 font-bold text-white">沙盒 1.0</td>
+                                <td class="py-4 px-5 whitespace-nowrap">2023 年底</td>
+                                <td class="py-4 px-5">月結制，允許企業跨廠區彈性分配綠電比例</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-5 font-bold text-sky-400">沙盒 2.0</td>
+                                <td class="py-4 px-5 whitespace-nowrap">2025 年 10 月</td>
+                                <td class="py-4 px-5">15 分鐘匹配為基礎，開放售電業聚合多用戶加入</td>
+                            </tr>
+                            <tr class="bg-emerald-500/10">
+                                <td class="py-4 px-5 font-black text-emerald-400">沙盒 3.0</td>
+                                <td class="py-4 px-5 font-bold text-emerald-300 whitespace-nowrap">2026 年 10 月</td>
+                                <td class="py-4 px-5 text-white font-medium">15 分鐘各廠自調分配 ＋ 月結機制（一般市場含 4 時段月結制），最大化消化餘電</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 互動滑桿模擬器 (搭配 Chart.js) -->
+            <div class="bg-slate-900 rounded-3xl border border-slate-800 shadow-xl p-6 sm:p-8">
+                <h3 class="text-xl font-extrabold text-white mb-2">互動模擬器：切換 1.0 / 2.0 / 3.0 觀察餘電浪費量</h3>
+                <p class="text-sm text-slate-400 mb-6">
+                    假設某企業在 A、B 兩廠區共採購 100 萬度綠電。調整下方「A 廠區負載比例」並切換沙盒版本，即時視覺化「實際消化綠電量」與「餘電浪費量」差異。
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-6">
+                        <div>
+                            <span class="block text-sm font-bold text-slate-200 mb-2">選擇台電沙盒版本</span>
+                            <div class="grid grid-cols-3 gap-2 sm:gap-3">
+                                <button onclick="setSandboxVersion('1.0')" id="sb-v1" class="px-3 py-3 rounded-xl border text-xs sm:text-sm font-bold transition border-slate-700 bg-slate-800 text-slate-300 hover:bg-slate-700">
+                                    沙盒 1.0
+                                </button>
+                                <button onclick="setSandboxVersion('2.0')" id="sb-v2" class="px-3 py-3 rounded-xl border text-xs sm:text-sm font-bold transition border-slate-700 bg-slate-800 text-slate-300 hover:bg-slate-700">
+                                    沙盒 2.0
+                                </button>
+                                <button onclick="setSandboxVersion('3.0')" id="sb-v3" class="px-3 py-3 rounded-xl border text-xs sm:text-sm font-bold transition border-emerald-500 bg-emerald-500/20 text-emerald-300 shadow-md shadow-emerald-500/10">
+                                    沙盒 3.0
+                                </button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-2">
+                                <label for="load-slider" class="text-slate-200">A / B 廠區負載分配比例</label>
+                                <span id="load-val" class="text-amber-400">A 廠 30% ／ B 廠 70%</span>
+                            </div>
+                            <input type="range" id="load-slider" min="10" max="50" value="30" class="w-full" oninput="updateSandboxSim()">
+                            <div class="flex justify-between text-xs text-slate-500 mt-1">
+                                <span>10% / 90%（嚴重失衡）</span>
+                                <span>50% / 50%（負載均等）</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-950/80 rounded-2xl p-4 sm:p-5 border border-slate-800 space-y-2.5 text-sm">
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">模擬原始產生餘電：</span>
+                                <span id="sb-raw" class="font-bold text-white">20.0 萬度</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">實際成功消化綠電量：</span>
+                                <span id="sb-digested" class="font-bold text-emerald-400">96.0 萬度</span>
+                            </div>
+                            <div class="flex justify-between pt-2.5 border-t border-slate-800">
+                                <span class="font-bold text-white">最終餘電浪費量：</span>
+                                <span id="sb-wasted" class="font-black text-rose-400 text-base">4.0 萬度</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chart.js Canvas -->
+                    <div class="h-72 w-full bg-slate-950/50 rounded-2xl p-4 border border-slate-800">
+                        <canvas id="sandboxChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 2026 年綠電每度價格行情與 KaTeX 總成本試算器 -->
+        <section id="market-calc" class="scroll-mt-20 space-y-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-xs sm:text-sm font-bold tracking-widest uppercase text-sky-400">2026 Prices & Cost Calculator</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">2026 年綠電價格行情與總成本試算器</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    確認合約報價是否已內含 <strong class="text-sky-300">2026 年台電輸配電費過路費 0.3052 元／度</strong>，避免低估實際年度採購總支出。
+                </p>
+            </div>
+
+            <!-- 2026 行情對照表 -->
+            <div class="bg-slate-900 rounded-2xl border border-slate-800 overflow-hidden shadow-lg">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm sm:text-base">
+                        <thead class="bg-slate-950 text-slate-300 border-b border-slate-800">
+                            <tr>
+                                <th class="py-4 px-6 font-bold">採購管道</th>
+                                <th class="py-4 px-6 font-bold whitespace-nowrap">2026 每度參考價格（未稅）</th>
+                                <th class="py-4 px-6 font-bold">備註與適用對象</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800 text-slate-300">
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-bold text-white">民間 CPPA（售電業／發電業）</td>
+                                <td class="py-4 px-6 font-extrabold text-emerald-400">約 5.8 ～ 6.5 元</td>
+                                <td class="py-4 px-6">依案場、年限、量體議價；晚進場小量買家可能上看 10 元</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-bold text-white">台電小額綠電（日間型）</td>
+                                <td class="py-4 px-6 font-extrabold text-amber-400">5.8 元</td>
+                                <td class="py-4 px-6">鎖定 07:00～17:00 營業用戶，以太陽光電匹配</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-bold text-white">台電小額綠電（全日型）</td>
+                                <td class="py-4 px-6 font-extrabold text-amber-400">6.0 元</td>
+                                <td class="py-4 px-6">適合三班制或夜間用電戶，光電搭配風電</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-bold text-white">台電小額綠電（選月型）</td>
+                                <td class="py-4 px-6 font-extrabold text-amber-400">6.3 元</td>
+                                <td class="py-4 px-6">2 個月短期轉供，每月上限 10 萬度</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-bold text-white">中小企業平價綠電專案</td>
+                                <td class="py-4 px-6 font-extrabold text-sky-400">底價 4.3 元</td>
+                                <td class="py-4 px-6">經濟部限定資格競標（價高者得），購電 5 年，上限前年用電 3 成</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 互動總成本試算器 (KaTeX) -->
+            <div class="bg-gradient-to-br from-slate-900 to-slate-950 rounded-3xl border border-slate-700/80 p-6 sm:p-10 shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">2026 綠電總成本互動試算器</h3>
+                            <div class="mt-4 p-4 rounded-xl bg-slate-950 border border-slate-800 text-amber-300 text-sm sm:text-base overflow-x-auto">
+                                $$\text{總成本} = (\text{綠電單價} + 0.3052\text{ 元/度}) \times \text{年採購度數}$$
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-2">
+                                <label for="calc-price" class="text-slate-200">合約綠電單價（元／度）</label>
+                                <span id="calc-price-val" class="text-amber-400">6.00 元/度</span>
+                            </div>
+                            <input type="range" id="calc-price" min="4.3" max="10.0" step="0.1" value="6.0" class="w-full" oninput="updateCostCalc()">
+                            <div class="flex justify-between text-xs text-slate-500 mt-1">
+                                <span>4.3 元（專案底價）</span>
+                                <span>6.5 元（主流高標）</span>
+                                <span>10.0 元（小量溢價）</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-2">
+                                <label for="calc-kwh" class="text-slate-200">年採購度數（度／年）</label>
+                                <span id="calc-kwh-val" class="text-emerald-400">1,000,000 度</span>
+                            </div>
+                            <input type="range" id="calc-kwh" min="100000" max="10000000" step="100000" value="1000000" class="w-full" oninput="updateCostCalc()">
+                        </div>
+
+                        <label class="flex items-center gap-3 p-4 rounded-xl bg-slate-950/70 border border-slate-800 cursor-pointer hover:border-sky-500/50 transition">
+                            <input type="checkbox" id="calc-grid-fee" checked onchange="updateCostCalc()" class="w-5 h-5 accent-sky-500 rounded">
+                            <span class="text-sm font-medium text-slate-300">
+                                外加 2026 台電輸配電費過路費（<strong class="text-sky-300">0.3052 元/度</strong>）
+                            </span>
+                        </label>
+                    </div>
+
+                    <!-- Results Panel -->
+                    <div class="lg:col-span-5 bg-slate-950 rounded-2xl border border-emerald-500/40 p-6 sm:p-8 space-y-5 shadow-inner">
+                        <div>
+                            <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">年總支出（未稅）</div>
+                            <div id="res-total" class="text-3xl sm:text-4xl font-black text-white mt-1">NT$ 6,305,200</div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-800">
+                            <div>
+                                <div class="text-xs font-bold text-slate-400">每度含過路費總價</div>
+                                <div id="res-unit" class="text-xl font-extrabold text-sky-400 mt-0.5">6.3052 元</div>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold text-slate-400">預估取得 T-REC</div>
+                                <div id="res-trec" class="text-xl font-extrabold text-emerald-400 mt-0.5">1,000 張</div>
+                            </div>
+                        </div>
+                        <div class="text-xs text-slate-400 leading-relaxed bg-slate-900 p-3 rounded-xl border border-slate-800">
+                            每 1,000 度再生能源發電量核發 1 張國家再生能源憑證（T-REC）。此試算結果為未稅參考值，實際金額依正式合約條款為準。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. 四大方案真實台灣廠商案例深度解析（新增專區） -->
+        <section id="real-cases" class="scroll-mt-20 space-y-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-xs sm:text-sm font-bold tracking-widest uppercase text-emerald-400">Real-World Taiwan Cases</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">四大方案真實台灣廠商案例深度解析</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    透過台灣指標性電廠、售電業與用電企業的真實運作模式，快速掌握每種方案的商業邏輯與憑證歸屬。
+                </p>
+            </div>
+
+            <!-- 篩選按鈕 -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3" role="group" aria-label="案例方案篩選">
+                <button onclick="filterCases('all')" id="case-btn-all" class="case-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-950 shadow-md">全部案例</button>
+                <button onclick="filterCases('fit')" id="case-btn-fit" class="case-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700">全額躉售</button>
+                <button onclick="filterCases('self')" id="case-btn-self" class="case-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700">自發自用</button>
+                <button onclick="filterCases('wheeling')" id="case-btn-wheeling" class="case-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700">轉供 CPPA</button>
+                <button onclick="filterCases('direct')" id="case-btn-direct" class="case-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700">直供專線</button>
+            </div>
+
+            <!-- 案例詳細卡片網格（改為單欄上下垂直排列） -->
+            <div class="flex flex-col gap-6 max-w-4xl mx-auto">
+                <!-- 案例 1：韋能能源（Vena Energy） — 全額躉售 -->
+                <article data-case-type="fit" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-sky-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-sky-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 text-xs font-bold">全額躉售（賣給台電）</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">雲林離島工業區新興島區｜地面型光電</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">韋能能源（Vena Energy）— 雲林新興島區地面型光電</h3>
+                            <p class="text-sm sm:text-base font-bold text-sky-400 mt-1">裝置容量：272 MW｜年發電量約 4 億度（相當逾 9 萬戶家庭年用電）</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            橫跨 226 公頃工業區復育地、鋪設達 68 萬片太陽能板，為台灣極具代表性的超大型地面型太陽光電案場，展現規模化綠電開發與智慧維運能力。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-sky-400">選擇原因：</strong>超大型地面案場初期開發與建置資本極高，採取 20 年長期固定費率併入台電電網收購，可確保穩定投資報酬與專案融資順利推動。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://thingnario.com/success_VENA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 text-xs sm:text-sm font-bold transition">
+                                Thingnario 韋能案例
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 2：志光能源（大亞集團） — 全額躉售 -->
+                <article data-case-type="fit" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-sky-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-sky-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 text-xs font-bold">全額躉售（賣給台電）</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">台南七股｜漁電共生</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">志光能源（大亞集團）— 台南七股漁電共生</h3>
+                            <p class="text-sm sm:text-base font-bold text-sky-400 mt-1">一期裝置容量：85 MW（預估 20 年發電逾 30 億度）</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            台南七股大型漁電共生指標案場，一期 85 MW 已於 2022 年 11 月掛表併聯、2023 年 7 月取得電業執照，後續二、三期（各約 35 MW）持續開發。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-sky-400">選擇原因：</strong>案場規模龐大且資本支出高，採用 20 年固定費率全額躉售予台電，可確保長期現金流穩定與融資條件穩健。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://www.taya.com.tw/sustainability-news-page2200" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 text-xs sm:text-sm font-bold transition">
+                                大亞官方新聞
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 3：心忠電業 — 全額躉售 -->
+                <article data-case-type="fit" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-sky-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-sky-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 text-xs font-bold">全額躉售（賣給台電）</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">台南學甲｜地面型光電</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">心忠電業 — 台南學甲地面型光電</h3>
+                            <p class="text-sm sm:text-base font-bold text-sky-400 mt-1">裝置容量：約 76 MW（75,969.6 kWp）</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            台灣首宗企業整合民間私人土地變更為地面型太陽光電的指標案場，已於 2021 年正式 100% 併網送電，成為大型地面型開發代表作。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-sky-400">選擇原因：</strong>早期大型電廠以台電保價收購為主軸，風險最低且無須承擔民間企業買家的信用與餘電調度風險。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://www.taya.com.tw/case-studies-list-product28" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 text-xs sm:text-sm font-bold transition">
+                                大亞官方實績
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                            <a href="https://www.e-info.org.tw/node/229427" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 text-xs sm:text-sm font-bold transition">
+                                環境資訊中心報導
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 4：台灣電力公司（台電） — 台中龍井太陽光電站 -->
+                <article data-case-type="fit" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-sky-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-sky-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 text-xs font-bold">全額躉售／公營自建</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">台中龍井｜地面型光電</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">台灣電力公司（台電）— 台中龍井太陽光電站</h3>
+                            <p class="text-sm sm:text-base font-bold text-sky-400 mt-1">裝置容量：6.5 MW｜年發電量約 800 萬度（2014 年完工）</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            台電自建的指標性地面型太陽光電站，2014 年（民國 103 年）完工啟用，直接併入公用電網供應區域用電，並成為台灣早期大型太陽光電示範場域。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-sky-400">選擇原因：</strong>公營事業自建案場直接併入台電輸配電網，配合國家能源轉型政策與整體電網排碳係數降低目標。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://service.taipower.com.tw/tpcjournal/article/2570" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 text-xs sm:text-sm font-bold transition">
+                                台電月刊官方報導
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 5：辰亞能源（Chenya Energy） — 新竹埤塘與水面型光電 -->
+                <article data-case-type="fit" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-sky-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-sky-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 text-xs font-bold">水面型／全額躉售與轉供</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">新竹埤塘與全台水庫｜水面型光電</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">辰亞能源（Chenya Energy）— 新竹埤塘與水面型光電</h3>
+                            <p class="text-sm sm:text-base font-bold text-sky-400 mt-1">多元案場開發：水庫、埤塘、地面與屋頂型長期維運</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            專注於水面型（水庫、埤塘）與地面型太陽光電開發與長期維運的台灣指標開發商，善用水域空間降低光電模組溫度以提升發電效率。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-sky-400">選擇原因：</strong>水面型案場無須佔用農地，可依案場合約彈性採台電躉售保價收購，或銜接企業綠電轉供需求。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://www.chenya-energy.com/actual_case/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 text-xs sm:text-sm font-bold transition">
+                                辰亞能源官方實績
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 6：大亞電線電纜 — 自發自用 -->
+                <article data-case-type="self" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-amber-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-amber-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 text-xs font-bold">自發自用（表後用電）</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">台南關廟｜廠房屋頂</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">大亞電線電纜（台南關廟／廠區）</h3>
+                            <p class="text-sm sm:text-base font-bold text-amber-400 mt-1">單廠自用：481.44 kWp（集團全台光電總容量 207 MW）</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            於自家廠區屋頂建置自發自用太陽光電系統；集團本身亦橫跨輸電、創電與儲電領域，展現能源垂直整合能力。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-amber-400">選擇原因：</strong>直接於電表後方抵減工廠白天尖峰用電、省下高昂電費支出，並兼顧企業 ESG 減碳實績。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://www.hengs.com/solar-power-plants2023-taya.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 text-xs sm:text-sm font-bold transition">
+                                聚恆科技實績
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 7：建新國際 — 自發自用 -->
+                <article data-case-type="self" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-amber-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-amber-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 text-xs font-bold">自發自用（表後用電）</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">台中港｜物流倉儲屋頂</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">建新國際（台中港物流園區／10號倉）</h3>
+                            <p class="text-sm sm:text-base font-bold text-amber-400 mt-1">建置容量：1,959.43 kWp 與 1,994.2 kWp（合計近 4 MW）</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            善用物流園區與 10 號倉大型平整屋頂空間，建置近 4 MW 規模的屋頂型太陽光電系統，有效降低倉儲室溫與空調負載。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-amber-400">選擇原因：</strong>倉儲屋頂面積大且日照穩定，表後自發自用可直接降低物流園區營運電費與整體碳排放量。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://www.hengs.com/solar-power-plants2021-chienshing10.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 text-xs sm:text-sm font-bold transition">
+                                聚恆科技實績
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 8：台灣首波綠電轉供交易聯盟 -->
+                <article data-case-type="wheeling" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-emerald-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-emerald-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-bold">轉供 CPPA（電證合一）</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">跨縣市｜借道台電電網</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">台灣首波綠電轉供交易聯盟 — 南方電力、瓦特先生、富威電力 × 台積電等 13 家企業</h3>
+                            <p class="text-sm sm:text-base font-bold text-emerald-400 mt-1">5 座太陽光電廠總裝置容量近 90.4 MW｜年交易量逾 1.1 億度</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            台灣綠電自由化具里程碑意義的首波轉供案例，透過售電業者借道台電輸配電網，將 5 座光電廠綠電與 T-REC 憑證（電證合一）跨縣市轉供予台積電、正崴、元太、大江生醫等 13 家企業買家。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-emerald-400">選擇原因：</strong>跨縣市交易彈性最高，可同時取得綠電與 T-REC 綠電憑證（電證合一），並能透過台電綠電沙盒 3.0 跨廠區調度消化餘電。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://iknow.stpi.niar.org.tw/article/3/16601" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-xs sm:text-sm font-bold transition">
+                                國研院科政中心報導
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                            <a href="https://www.trec.org.tw/epaper/5a18c44b-5f29-4201-b624-c675fdbbd4cb/article1.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-xs sm:text-sm font-bold transition">
+                                國家再生能源憑證中心
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 9：沃旭能源（Ørsted）× 台積電 — 大彰化離岸風場 CPPA -->
+                <article data-case-type="wheeling" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-emerald-500/50 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-emerald-500"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-bold">轉供 CPPA（跨能源對照）</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">彰化外海｜離岸風電轉供</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">沃旭能源（Ørsted）× 台積電 — 大彰化離岸風場 CPPA</h3>
+                            <p class="text-sm sm:text-base font-bold text-emerald-400 mt-1">大彰化西南第二階段與西北離岸風場：共 920 MW 全球最大規模 CPPA</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            2020 年 7 月簽署的歷史性企業購售電契約，涵蓋大彰化西南第二階段與西北離岸風場全數發電量，補齊半導體廠房對夜間與全天候穩定綠電的龐大需求。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-emerald-400">選擇原因：</strong>太陽光電主要發電集中於白天，透過跨能源簽訂離岸風電長約 CPPA，可達成更均衡的全天候再生能源匹配並取得 RE100 認證。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://orsted.tw/zh/renewable-energy-solutions/offshore-wind/our-projects/greater-changhua/chw1/news/2020/07/orsted-tsmc-cppa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-xs sm:text-sm font-bold transition">
+                                沃旭能源官方新聞
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 案例 10：直供（專線）實務限制與園區鄰近供電對照 -->
+                <article data-case-type="direct" class="case-card bg-slate-900 rounded-3xl border border-slate-800 hover:border-slate-500 transition overflow-hidden shadow-xl flex flex-col">
+                    <div class="h-1.5 bg-slate-400"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-slate-700/60 text-slate-200 border border-slate-600 text-xs font-bold">直供（專線）與實務限制</span>
+                            <span class="text-xs sm:text-sm text-slate-400 font-medium">園區鄰近供電對照｜專用線路</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">直供（專線）實務限制與園區鄰近供電對照</h3>
+                            <p class="text-sm sm:text-base font-bold text-slate-300 mt-1">實務比例：台灣純直供案場極為少見</p>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            台灣受限於私人土地路權取得困難、高壓電纜拉線工程與法規成本極高，純「直供（自建專線）」案場比例極少，實務上僅多見於同工業區或緊鄰大用電戶之專用線路概念，大多數業者仍會優先選擇轉供或自發自用搭配儲能。
+                        </p>
+                        <div class="bg-slate-950/75 rounded-2xl p-4 sm:p-5 border border-slate-800 text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-slate-300">選擇原因：</strong>雖然直供可免付台電每度 0.3052 元輸配電過路費，但跨區域拉線與土地路權成本遠高於轉供費，因此較難規模化推廣。
+                        </div>
+                        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <span class="text-xs text-slate-500 font-semibold">真實新聞／官方來源：</span>
+                            <a href="https://www.e-info.org.tw/node/224423" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-700/60 hover:bg-slate-700 border border-slate-500/60 text-slate-200 text-xs sm:text-sm font-bold transition">
+                                環境資訊中心報導
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                            <a href="https://www.trec.org.tw/epaper/5a18c44b-5f29-4201-b624-c675fdbbd4cb/article1.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-700/60 hover:bg-slate-700 border border-slate-500/60 text-slate-200 text-xs sm:text-sm font-bold transition">
+                                國家再生能源憑證中心
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- 真實廠商方案選擇綜合比較表 -->
+            <div class="bg-slate-900 rounded-3xl border border-slate-800 overflow-hidden shadow-xl max-w-5xl mx-auto mt-10">
+                <div class="px-6 py-4 bg-slate-950/80 border-b border-slate-800 flex items-center justify-between flex-wrap gap-2">
+                    <h3 class="text-lg font-extrabold text-white">真實廠商方案選擇綜合比較表</h3>
+                    <span class="text-xs text-slate-400">涵蓋 10 項台灣代表性案場與策略對照</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead class="bg-slate-950/50 text-slate-300 border-b border-slate-800">
+                            <tr>
+                                <th class="py-3.5 px-5 font-bold whitespace-nowrap">方案</th>
+                                <th class="py-3.5 px-5 font-bold whitespace-nowrap">代表廠商／案場</th>
+                                <th class="py-3.5 px-5 font-bold whitespace-nowrap">地區</th>
+                                <th class="py-3.5 px-5 font-bold whitespace-nowrap">規模／代表效益</th>
+                                <th class="py-3.5 px-5 font-bold">核心選擇原因</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800 text-slate-300">
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-sky-400 whitespace-nowrap">全額躉售</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">韋能能源（新興島區）</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">雲林</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">272 MW / 年約 4 億度</td>
+                                <td class="py-3.5 px-5">超大型地面案場保價收購，確保融資與長期現金流</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-sky-400 whitespace-nowrap">全額躉售</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">志光能源（七股漁電）</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">台南</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">一期 85 MW / 20 年逾 30 億度</td>
+                                <td class="py-3.5 px-5">20 年固定費率全額躉售，降低投資回收風險</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-sky-400 whitespace-nowrap">全額躉售</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">心忠電業（學甲光電）</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">台南</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">約 76 MW</td>
+                                <td class="py-3.5 px-5">早期地面型案場，台電保價收購無餘電風險</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-sky-400 whitespace-nowrap">公營自建</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">台電（龍井光電站）</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">台中</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">6.5 MW / 年約 800 萬度</td>
+                                <td class="py-3.5 px-5">直接併入公用電網，配合能源轉型示範</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-sky-400 whitespace-nowrap">水面型光電</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">辰亞能源（新竹埤塘）</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">新竹／全台</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">水庫埤塘長期維運</td>
+                                <td class="py-3.5 px-5">善用水域空間免佔農地，可彈性躉售或轉供</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-amber-400 whitespace-nowrap">自發自用</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">大亞電線電纜</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">台南關廟</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">481.44 kWp（集團 207 MW）</td>
+                                <td class="py-3.5 px-5">表後抵減尖峰電費，兼顧垂直整合與 ESG</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-amber-400 whitespace-nowrap">自發自用</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">建新國際（台中港倉）</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">台中港</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">合計近 4 MW</td>
+                                <td class="py-3.5 px-5">大面積倉儲屋頂降溫並直接節省營運電費</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-emerald-400 whitespace-nowrap">轉供 CPPA</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">首波轉供聯盟 × 台積電等</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">跨縣市</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">90.4 MW / 年逾 1.1 億度</td>
+                                <td class="py-3.5 px-5">電證合一取得 T-REC，可跨廠調度消化餘電</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-emerald-400 whitespace-nowrap">轉供 CPPA</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">沃旭能源 × 台積電</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">彰化外海</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">920 MW 離岸風電</td>
+                                <td class="py-3.5 px-5">全球最大 CPPA，補齊夜間穩定綠電需求</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-3.5 px-5 font-bold text-slate-300 whitespace-nowrap">直供專線</td>
+                                <td class="py-3.5 px-5 text-white font-semibold">同工業區鄰近供電對照</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">實務極少見</td>
+                                <td class="py-3.5 px-5 whitespace-nowrap">免台電過路費</td>
+                                <td class="py-3.5 px-5">受限路權、拉線工程與法規成本高，難規模化</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer：課程總結與資料備註 -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+            <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 sm:p-6 text-left max-w-4xl mx-auto">
+                <h3 class="text-sm sm:text-base font-extrabold text-white mb-2">課程總結與資料備註</h3>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    台灣太陽光電四大去向（全額躉售、自發自用、轉供 CPPA、直供專線）各有適用場景。其中大型企業如台積電以「轉供」為絕對核心，透過 <strong class="text-emerald-300">2026 年 10 月上路的台電綠電沙盒 3.0</strong> 跨廠區消化餘電；試算與合約評估時，務必留意 <strong class="text-sky-300">2026 年台電輸配電費過路費基準為每度 0.3052 元（未稅）</strong>。
+                </p>
+            </div>
+            <div class="text-xs sm:text-sm space-y-1.5 text-center pt-2">
+                <p class="font-bold text-slate-200">台灣太陽光電 4 大電力去向方案全解析（2026 教學版）</p>
+                <p class="text-slate-500">
+                    資料整理自台電公司（綠電沙盒 1.0~3.0 與 2026 輸配電費率）、中華經濟研究院《2026 RE100 台灣市場年報》及相關公開資訊，僅供教學與概念參考。
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        let sandboxChartInstance = null;
+        let currentSandboxVersion = '3.0';
+
+        document.addEventListener("DOMContentLoaded", function() {
+            if (typeof renderMathInElement === 'function') {
+                try {
+                    renderMathInElement(document.body, {
+                        delimiters: [
+                            {left: '$$', right: '$$', display: true},
+                            {left: '$', right: '$', display: false}
+                        ],
+                        throwOnError: false
+                    });
+                } catch (err) {
+                    console.warn('KaTeX render warning:', err);
+                }
+            }
+            if (typeof initSandboxChart === 'function') initSandboxChart();
+            if (typeof initTsmcSourceChart === 'function') initTsmcSourceChart();
+            if (typeof updateCostCalc === 'function') updateCostCalc();
+            if (typeof switchFlow === 'function') switchFlow('fit');
+            if (typeof filterCases === 'function') filterCases('all');
+        });
+
+        // --- 0. TSMC Green Power Portfolio Chart ---
+        function initTsmcSourceChart() {
+            const canvas = document.getElementById('tsmcSourceChart');
+            if (!canvas || typeof Chart === 'undefined') return;
+            const ctx = canvas.getContext('2d');
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['離岸風電長約 (CPPA)', '太陽光電轉供 (CPPA)', '屋頂型自發自用'],
+                    datasets: [{
+                        data: [62, 35, 3],
+                        backgroundColor: ['#38bdf8', '#f59e0b', '#10b981'],
+                        borderColor: '#0f172a',
+                        borderWidth: 3,
+                        hoverOffset: 6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: '#cbd5e1',
+                                font: { size: 12, weight: 'bold' },
+                                padding: 14
+                            }
+                        },
+                        title: {
+                            display: true,
+                            text: '台積電綠電來源結構（概念示意佔比）',
+                            color: '#94a3b8',
+                            font: { size: 12 }
+                        }
+                    }
+                }
+            });
+        }
+
+        // --- 1. Interactive SVG Flow Diagram Switcher ---
+        function switchFlow(mode) {
+            const modes = ['fit', 'self', 'wheeling', 'direct'];
+            const btnColors = {
+                fit: 'bg-sky-500 text-slate-950 shadow-md shadow-sky-500/20',
+                self: 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20',
+                wheeling: 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20',
+                direct: 'bg-slate-200 text-slate-950 shadow-md'
+            };
+
+            modes.forEach(m => {
+                const btn = document.getElementById('btn-' + m);
+                if (!btn) return;
+                if (m === mode) {
+                    btn.className = 'flow-tab px-4 py-2.5 rounded-xl text-sm font-bold transition ' + btnColors[m];
+                } else {
+                    btn.className = 'flow-tab px-4 py-2.5 rounded-xl text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700';
+                }
+            });
+
+            const setPath = (id, active) => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                el.classList.toggle('flow-active', active);
+                el.classList.toggle('flow-inactive', !active);
+            };
+            const setOpacity = (id, val) => {
+                const el = document.getElementById(id);
+                if (el) el.setAttribute('opacity', val);
+            };
+            const setNode = (id, active) => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                el.classList.toggle('node-active', active);
+                el.classList.toggle('node-dim', !active);
+            };
+
+            setPath('path-fit-1', mode === 'fit');
+            setOpacity('label-fit-fee', mode === 'fit' ? '1' : '0');
+
+            setPath('path-self-1', mode === 'self');
+            setPath('path-self-excess', mode === 'self');
+            setOpacity('label-self-note', mode === 'self' ? '1' : '0');
+
+            setPath('path-wheel-1', mode === 'wheeling');
+            setPath('path-wheel-2', mode === 'wheeling');
+            setPath('path-wheel-trec', mode === 'wheeling');
+            setOpacity('label-wheel-fee', mode === 'wheeling' ? '1' : '0');
+            setOpacity('label-wheel-trec', mode === 'wheeling' ? '1' : '0');
+
+            setPath('path-direct-1', mode === 'direct');
+            setOpacity('label-direct-note', mode === 'direct' ? '1' : '0');
+
+            setNode('node-grid', mode === 'fit' || mode === 'wheeling' || mode === 'self');
+            setNode('node-factory', mode !== 'fit');
+            setNode('node-trec', mode === 'wheeling' || mode === 'self' || mode === 'direct');
+
+            const descBox = document.getElementById('flow-desc');
+            if (!descBox) return;
+
+            const descriptions = {
+                fit: {
+                    cls: 'mt-5 p-4 rounded-xl bg-sky-500/10 border border-sky-500/30 text-sky-200 text-sm sm:text-base leading-relaxed',
+                    html: '<strong>全額躉售（賣給台電）：</strong>電力 100% 併入台電電網，台電以 20 年固定費率收購。注意：企業無法透過此方案拿到 T-REC 綠電憑證，該綠電效益會自動納入全國電力排碳係數中。'
+                },
+                self: {
+                    cls: 'mt-5 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-sm sm:text-base leading-relaxed',
+                    html: '<strong>自發自用（表後用電／餘電躉售）：</strong>發出的電直接在自家電表後方使用，省下尖峰電費並可申請自發自用型 T-REC 憑證；多餘電力可賣回台電或存入儲能設備。'
+                },
+                wheeling: {
+                    cls: 'mt-5 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-200 text-sm sm:text-base leading-relaxed',
+                    html: '<strong>轉供 CPPA（電證合一）：</strong>借道台電輸配電網將綠電跨縣市賣給企業，買方須負擔 2026 年過路費 <strong>0.3052 元/度</strong>，並同時取得綠電與 T-REC 憑證。台積電與多數 RE100 企業皆以此為主力。'
+                },
+                direct: {
+                    cls: 'mt-5 p-4 rounded-xl bg-slate-800/80 border border-slate-600 text-slate-200 text-sm sm:text-base leading-relaxed',
+                    html: '<strong>直供（專線）：</strong>發電業者自建專用電纜線直接供電給用電戶，不經過台電電網因此免付轉供過路費，但因土地路權與工程成本極高，實務上極為少見。'
+                }
+            };
+
+            const cfg = descriptions[mode] || descriptions.fit;
+            descBox.className = cfg.cls;
+            descBox.innerHTML = cfg.html;
+        }
+
+        // --- 2. Taipower Sandbox 3.0 Simulator & Chart ---
+        function initSandboxChart() {
+            const canvas = document.getElementById('sandboxChart');
+            if (!canvas || typeof Chart === 'undefined') return;
+            const ctx = canvas.getContext('2d');
+            if (sandboxChartInstance) {
+                sandboxChartInstance.destroy();
+            }
+            sandboxChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['實際成功消化綠電量', '最終餘電浪費量'],
+                    datasets: [{
+                        label: '度數（萬度）',
+                        data: [96, 4],
+                        backgroundColor: ['rgba(16, 185, 129, 0.85)', 'rgba(244, 63, 94, 0.85)'],
+                        borderColor: ['#10b981', '#f43f5e'],
+                        borderWidth: 2,
+                        borderRadius: 10
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        title: {
+                            display: true,
+                            text: '模擬 100 萬度採購量之消化與餘電對照（萬度）',
+                            color: '#cbd5e1',
+                            font: { size: 13, weight: 'bold' },
+                            padding: { bottom: 12 }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100,
+                            ticks: { color: '#94a3b8' },
+                            grid: { color: 'rgba(51, 65, 85, 0.5)' }
+                        },
+                        x: {
+                            ticks: { color: '#e2e8f0', font: { size: 12, weight: 'bold' } },
+                            grid: { display: false }
+                        }
+                    }
+                }
+            });
+            updateSandboxSim();
+        }
+
+        function setSandboxVersion(ver) {
+            currentSandboxVersion = ver;
+            const map = { '1.0': 'sb-v1', '2.0': 'sb-v2', '3.0': 'sb-v3' };
+            Object.entries(map).forEach(([v, id]) => {
+                const btn = document.getElementById(id);
+                if (!btn) return;
+                if (v === ver) {
+                    btn.className = 'px-3 py-3 rounded-xl border text-xs sm:text-sm font-bold transition border-emerald-500 bg-emerald-500/20 text-emerald-300 shadow-md shadow-emerald-500/10';
+                } else {
+                    btn.className = 'px-3 py-3 rounded-xl border text-xs sm:text-sm font-bold transition border-slate-700 bg-slate-800 text-slate-300 hover:bg-slate-700';
+                }
+            });
+            updateSandboxSim();
+        }
+
+        function updateSandboxSim() {
+            const slider = document.getElementById('load-slider');
+            const loadA = slider ? parseInt(slider.value, 10) : 30;
+            const loadB = 100 - loadA;
+
+            const loadValEl = document.getElementById('load-val');
+            if (loadValEl) loadValEl.textContent = `A 廠 ${loadA}% ／ B 廠 ${loadB}%`;
+
+            // 模擬失衡程度導致的原始餘電（以 100 萬度為基準）
+            const imbalance = Math.abs(50 - loadA);
+            const rawExcess = Math.max(4, imbalance * 1.0); // 4 ~ 40 萬度
+
+            // 不同沙盒版本的餘電消化率
+            const digestRates = {
+                '1.0': 0.35, // 月結彈性分配
+                '2.0': 0.55, // 15分鐘匹配 + 聚合
+                '3.0': 0.80  // 15分鐘各廠自調 + 月結制（可消化八成餘電）
+            };
+            const rate = digestRates[currentSandboxVersion] || 0.80;
+            const wasted = rawExcess * (1 - rate);
+            const digested = 100 - wasted;
+
+            const rawEl = document.getElementById('sb-raw');
+            const digEl = document.getElementById('sb-digested');
+            const wstEl = document.getElementById('sb-wasted');
+
+            if (rawEl) rawEl.textContent = `${rawExcess.toFixed(1)} 萬度`;
+            if (digEl) digEl.textContent = `${digested.toFixed(1)} 萬度`;
+            if (wstEl) wstEl.textContent = `${wasted.toFixed(1)} 萬度`;
+
+            if (sandboxChartInstance) {
+                sandboxChartInstance.data.datasets[0].data = [Number(digested.toFixed(1)), Number(wasted.toFixed(1))];
+                sandboxChartInstance.update();
+            }
+        }
+
+        // --- 3. 2026 Green Power Total Cost Calculator ---
+        function updateCostCalc() {
+            const priceEl = document.getElementById('calc-price');
+            const kwhEl = document.getElementById('calc-kwh');
+            const gridFeeEl = document.getElementById('calc-grid-fee');
+            if (!priceEl || !kwhEl || !gridFeeEl) return;
+
+            const price = parseFloat(priceEl.value) || 6.0;
+            const kwh = parseInt(kwhEl.value, 10) || 1000000;
+            const includeGridFee = gridFeeEl.checked;
+            const gridFee = includeGridFee ? 0.3052 : 0;
+
+            const unitTotal = price + gridFee;
+            const totalCost = Math.round(unitTotal * kwh);
+            const trecCount = Math.floor(kwh / 1000);
+
+            const priceValEl = document.getElementById('calc-price-val');
+            const kwhValEl = document.getElementById('calc-kwh-val');
+            const resTotalEl = document.getElementById('res-total');
+            const resUnitEl = document.getElementById('res-unit');
+            const resTrecEl = document.getElementById('res-trec');
+
+            if (priceValEl) priceValEl.textContent = `${price.toFixed(2)} 元/度`;
+            if (kwhValEl) kwhValEl.textContent = `${kwh.toLocaleString('zh-TW')} 度`;
+            if (resTotalEl) resTotalEl.textContent = `NT$ ${totalCost.toLocaleString('zh-TW')}`;
+            if (resUnitEl) resUnitEl.textContent = `${unitTotal.toFixed(4)} 元`;
+            if (resTrecEl) resTrecEl.textContent = `${trecCount.toLocaleString('zh-TW')} 張`;
+        }
+
+        // --- 4. Real-World Taiwan Case Filter ---
+        function filterCases(type) {
+            const types = ['all', 'fit', 'self', 'wheeling', 'direct'];
+            types.forEach(t => {
+                const btn = document.getElementById('case-btn-' + t);
+                if (!btn) return;
+                if (t === type) {
+                    btn.className = 'case-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-950 shadow-md';
+                } else {
+                    btn.className = 'case-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700';
+                }
+            });
+
+            document.querySelectorAll('.case-card').forEach(card => {
+                const cardType = card.getAttribute('data-case-type');
+                if (type === 'all' || cardType === type) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
