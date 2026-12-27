@@ -1,0 +1,1945 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>台積電淨零綠能工作總結（2020–2026 實績與 2050 藍圖）</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --tsmc-navy: #0f2b46;
+      --tsmc-emerald: #059669;
+      --tsmc-sky: #0284c7;
+      --tsmc-amber: #d97706;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .svg-node {
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .svg-node:hover {
+      filter: drop-shadow(0 6px 14px rgba(15, 43, 70, 0.22));
+    }
+    .svg-node.active rect.node-card {
+      stroke-width: 3;
+      stroke: #059669;
+      filter: drop-shadow(0 8px 18px rgba(5, 150, 105, 0.28));
+    }
+    .timeline-line {
+      background: linear-gradient(180deg, #0f2b46 0%, #0284c7 45%, #059669 100%);
+    }
+    input[type="range"] {
+      accent-color: #059669;
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    @media print {
+      nav.sticky-nav, .no-print { display: none !important; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-100 selection:text-emerald-900">
+
+  <!-- Sticky Single-Line Top Navigation -->
+  <nav class="sticky-nav sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0f2b46] text-xs font-extrabold text-white">TSMC</span>
+        <span class="text-sm font-bold tracking-tight text-[#0f2b46] sm:text-base">淨零綠能工作總結</span>
+      </a>
+      <div class="hidden items-center gap-5 text-sm font-medium text-slate-600 md:flex">
+        <a href="#architecture" class="hover:text-[#059669] transition-colors">淨零架構圖</a>
+        <a href="#dashboard" class="hover:text-[#059669] transition-colors">數據看板</a>
+        <a href="#pillars" class="hover:text-[#059669] transition-colors">六大工作總覽</a>
+        <a href="#timeline" class="hover:text-[#059669] transition-colors">時間軸</a>
+        <a href="#inventory" class="hover:text-[#059669] transition-colors">碳盤查流程</a>
+        <a href="#re100" class="hover:text-[#059669] transition-colors">RE100</a>
+        <a href="#trec" class="hover:text-[#059669] transition-colors">憑證取得</a>
+        <a href="#suppliers" class="hover:text-[#059669] transition-colors">綠電買在哪</a>
+        <a href="#controversies" class="hover:text-[#059669] transition-colors">十二大爭議</a>
+        <a href="#bonds" class="hover:text-[#059669] transition-colors">綠債與挑戰</a>
+      </div>
+      <a href="https://esg.tsmc.com/ESG-data-hub/latest-sustainability-information" target="_blank" rel="noopener noreferrer"
+         class="shrink-0 rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800 border border-emerald-200 hover:bg-emerald-100 transition-colors">
+        官方 ESG 中心 ↗
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero & Reading Guide -->
+  <header id="top" class="relative overflow-hidden bg-gradient-to-br from-[#0f2b46] via-[#133a5e] to-[#0a4d4a] text-white">
+    <div class="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-emerald-400/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-sky-400/15 blur-3xl"></div>
+    <div class="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold text-emerald-200 mb-3">
+        <span class="rounded-full bg-white/10 px-3 py-1 backdrop-blur">資料更新至 2026 年 12 月</span>
+        <span class="rounded-full bg-emerald-500/20 px-3 py-1 text-emerald-100">對齊 2025 永續報告書・2026 綠債計畫書</span>
+      </div>
+      <h1 class="text-2xl font-extrabold tracking-tight sm:text-4xl leading-tight">
+        台積電淨零綠能工作總結
+      </h1>
+      <p class="mt-3 max-w-3xl text-sm sm:text-base text-slate-100/95 leading-relaxed">
+        <strong class="text-emerald-300">一句話說明：</strong>面對 AI 與先進製程推升的用電成長，台積電以「源頭氣體革新、RE100 提前至 2040、供應鏈減碳補助、循環經濟與綠債融資」五大引擎，並正式加入 SBTi，承諾以 2025 年為基準，2030 年達成範疇一二減排 31%、範疇三減排 15%、全球 RE60，朝 2050 淨零排放邁進。
+      </p>
+
+      <!-- Official Reference Links Right at Top -->
+      <div class="mt-5 flex flex-wrap gap-2.5 text-xs">
+        <a href="https://esg.tsmc.com/file/public/2025-TSMC-Sustainability-Report-c.pdf" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 rounded-lg bg-white/12 px-3 py-1.5 font-medium text-white ring-1 ring-white/20 hover:bg-white/20 transition">
+          📄 2025 永續報告書 (PDF)
+        </a>
+        <a href="https://esg.tsmc.com/file/public/2025-TSMC-Climate-and-Nature-Report-c.pdf" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 rounded-lg bg-white/12 px-3 py-1.5 font-medium text-white ring-1 ring-white/20 hover:bg-white/20 transition">
+          🌿 2025 氣候暨自然報告 (PDF)
+        </a>
+        <a href="https://www.tpex.org.tw/storage/bond_download/greenbond/2026/1150006934-%E8%A8%88%E5%8A%83%E6%9B%B8.pdf" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 rounded-lg bg-white/12 px-3 py-1.5 font-medium text-white ring-1 ring-white/20 hover:bg-white/20 transition">
+          🏦 2026 綠色債券計畫書 (PDF)
+        </a>
+      </div>
+
+      <!-- 4 Core KPI Snapshot Cards -->
+      <div class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
+          <p class="text-xs font-medium text-sky-200">2025 全球綠電使用量</p>
+          <p class="mt-1.5 text-2xl font-extrabold">57.8 <span class="text-sm font-semibold text-slate-200">億度</span></p>
+          <p class="mt-1 text-xs text-slate-200/90">占全球總用電 287.7 億度之 <strong>20.1%</strong>；台灣廠區占 <strong>11.4%</strong></p>
+        </div>
+        <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
+          <p class="text-xs font-medium text-emerald-200">累計簽約再生能源</p>
+          <p class="mt-1.5 text-2xl font-extrabold">7.3 <span class="text-sm font-semibold text-slate-200">GW</span></p>
+          <p class="mt-1 text-xs text-slate-200/90">全數啟用後估年供約 <strong>158 億度</strong>；沃旭 920MW 已於 2026/09 完工</p>
+        </div>
+        <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
+          <p class="text-xs font-medium text-amber-200">2025 範疇一＋二碳排</p>
+          <p class="mt-1.5 text-2xl font-extrabold">1,332.7 <span class="text-sm font-semibold text-slate-200">萬噸</span></p>
+          <p class="mt-1 text-xs text-slate-200/90">營收碳密集度降至 <strong>3.4 噸/百萬元</strong>（年減 20.37%）</p>
+        </div>
+        <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
+          <p class="text-xs font-medium text-teal-200">綠建築認證（至 2026/09）</p>
+          <p class="mt-1.5 text-2xl font-extrabold">91 <span class="text-sm font-semibold text-slate-200">座</span></p>
+          <p class="mt-1 text-xs text-slate-200/90">58 座美國 LEED ＋ 33 座台灣 EEWH，全球半導體業第一</p>
+        </div>
+      </div>
+
+      <!-- Compact Reading Guide -->
+      <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-white/15 pt-4 text-xs text-slate-200">
+        <span class="font-bold text-white">閱讀路線圖：</span>
+        <a href="#architecture" class="hover:text-emerald-300 underline decoration-white/30">1. 點擊架構圖理解六大支柱</a>
+        <a href="#dashboard" class="hover:text-emerald-300 underline decoration-white/30">2. 用滑桿試算 2030 綠電缺口</a>
+        <a href="#pillars" class="hover:text-emerald-300 underline decoration-white/30">3. 篩選查閱所有工作與白話比喻</a>
+        <a href="#timeline" class="hover:text-emerald-300 underline decoration-white/30">4. 追蹤 2020–2050 關鍵里程碑</a>
+        <a href="#bonds" class="hover:text-emerald-300 underline decoration-white/30">5. 檢視綠債融資與挑戰</a>
+        <a href="#inventory" class="hover:text-emerald-300 underline decoration-white/30">6. 碳盤查 Step-by-Step</a>
+        <a href="#re100" class="hover:text-emerald-300 underline decoration-white/30">7. RE100 規範與進度</a>
+        <a href="#trec" class="hover:text-emerald-300 underline decoration-white/30">8. 綠電憑證如何取得</a>
+        <a href="#suppliers" class="hover:text-emerald-300 underline decoration-white/30">9. 台積電去哪買綠電</a>
+        <a href="#controversies" class="hover:text-emerald-300 underline decoration-white/30">10. 十二大核心爭議</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl space-y-12 px-4 py-10 sm:px-6">
+
+    <!-- Section 1: Interactive Net-Zero Architecture SVG Diagram -->
+    <section id="architecture" class="scroll-mt-20">
+      <div class="mb-5 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 01 ・ 互動全景圖</span>
+          <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">台積電淨零綠能六大支柱架構圖</h2>
+        </div>
+        <p class="text-xs text-slate-500">點擊圖中任一節點，下方即時切換該項工作的核心數據、執行機制與生活化比喻</p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
+        <div class="overflow-x-auto">
+          <svg id="archSvg" viewBox="0 0 980 340" class="w-full min-w-[680px] h-auto select-text" role="img" aria-label="台積電淨零綠能六大支柱架構圖">
+            <defs>
+              <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+              </marker>
+            </defs>
+
+            <!-- Background Zone Labels -->
+            <rect x="12" y="12" width="290" height="316" rx="14" fill="#f0f9ff" stroke="#bae6fd" stroke-dasharray="5 4"/>
+            <text x="28" y="34" font-size="12" font-weight="700" fill="#0369a1">第一層：自身減碳與綠電核心</text>
+
+            <rect x="322" y="12" width="290" height="316" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-dasharray="5 4"/>
+            <text x="338" y="34" font-size="12" font-weight="700" fill="#047857">第二層：製程循環與價值鏈擴散</text>
+
+            <rect x="632" y="12" width="210" height="316" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-dasharray="5 4"/>
+            <text x="648" y="34" font-size="12" font-weight="700" fill="#b45309">第三層：金融與治理護欄</text>
+
+            <!-- Flow Arrows -->
+            <line x1="286" y1="108" x2="338" y2="108" stroke="#64748b" stroke-width="2" marker-end="url(#arrowGreen)"/>
+            <line x1="286" y1="238" x2="338" y2="238" stroke="#64748b" stroke-width="2" marker-end="url(#arrowGreen)"/>
+            <line x1="596" y1="108" x2="648" y2="108" stroke="#64748b" stroke-width="2" marker-end="url(#arrowGreen)"/>
+            <line x1="596" y1="238" x2="648" y2="238" stroke="#64748b" stroke-width="2" marker-end="url(#arrowGreen)"/>
+            <line x1="826" y1="172" x2="862" y2="172" stroke="#059669" stroke-width="3" marker-end="url(#arrowGreen)"/>
+
+            <!-- Node 1: Scope 1 -->
+            <g class="svg-node active" data-node="scope1" transform="translate(28, 54)">
+              <rect class="node-card" width="258" height="108" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+              <rect x="0" y="0" width="258" height="8" rx="4" fill="#0284c7"/>
+              <text x="16" y="34" font-size="14" font-weight="800" fill="#0f2b46">1. 範疇一直接減排</text>
+              <text x="16" y="56" font-size="11.5" fill="#475569">GWP≈1 新氣體專利</text>
+              <text x="16" y="74" font-size="11.5" fill="#475569">Local Scrubber 削減率 &gt;99%</text>
+              <text x="16" y="95" font-size="11" font-weight="700" fill="#0369a1">2025：219.65 萬噸 CO₂e</text>
+            </g>
+
+            <!-- Node 2: Scope 2 -->
+            <g class="svg-node" data-node="scope2" transform="translate(28, 186)">
+              <rect class="node-card" width="258" height="108" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+              <rect x="0" y="0" width="258" height="8" rx="4" fill="#0ea5e9"/>
+              <text x="16" y="34" font-size="14" font-weight="800" fill="#0f2b46">2. 範疇二綠電與節能</text>
+              <text x="16" y="56" font-size="11.5" fill="#475569">累計簽約 7.3 GW・沃旭 920MW</text>
+              <text x="16" y="74" font-size="11.5" fill="#475569">5 大節能團隊・5,000+ 方案</text>
+              <text x="16" y="95" font-size="11" font-weight="700" fill="#0369a1">2025 綠電 57.8 億度 (20.1%)</text>
+            </g>
+
+            <!-- Node 3: Scope 3 -->
+            <g class="svg-node" data-node="scope3" transform="translate(338, 54)">
+              <rect class="node-card" width="258" height="108" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+              <rect x="0" y="0" width="258" height="8" rx="4" fill="#059669"/>
+              <text x="16" y="34" font-size="14" font-weight="800" fill="#0f2b46">3. 範疇三供應鏈減碳</text>
+              <text x="16" y="56" font-size="11.5" fill="#475569">補助 1.6 億・綠電聯合採購</text>
+              <text x="16" y="74" font-size="11.5" fill="#475569">綠電沙盒：40+ 業者 15 分鐘匹配</text>
+              <text x="16" y="95" font-size="11" font-weight="700" fill="#047857">目標：2030 減碳 15%</text>
+            </g>
+
+            <!-- Node 4: Circular -->
+            <g class="svg-node" data-node="circular" transform="translate(338, 186)">
+              <rect class="node-card" width="258" height="108" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+              <rect x="0" y="0" width="258" height="8" rx="4" fill="#10b981"/>
+              <text x="16" y="34" font-size="14" font-weight="800" fill="#0f2b46">4. 循環經濟與水正效益</text>
+              <text x="16" y="56" font-size="11.5" fill="#475569">台中零廢中心・EUV 餘氫發電</text>
+              <text x="16" y="74" font-size="11.5" fill="#475569">永康/安平/南科再生水供應網</text>
+              <text x="16" y="95" font-size="11" font-weight="700" fill="#047857">2025 全球廢棄物回收率 98%</text>
+            </g>
+
+            <!-- Node 5: Finance -->
+            <g class="svg-node" data-node="finance" transform="translate(648, 54)">
+              <rect class="node-card" width="178" height="108" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+              <rect x="0" y="0" width="178" height="8" rx="4" fill="#d97706"/>
+              <text x="14" y="34" font-size="13.5" font-weight="800" fill="#0f2b46">5. 綠債與綠建築</text>
+              <text x="14" y="56" font-size="11" fill="#475569">台灣最大綠債發行人</text>
+              <text x="14" y="74" font-size="11" fill="#475569">91 座 LEED/EEWH</text>
+              <text x="14" y="95" font-size="10.5" font-weight="700" fill="#b45309">2026 計畫投資 2,149 億</text>
+            </g>
+
+            <!-- Node 6: Governance -->
+            <g class="svg-node" data-node="governance" transform="translate(648, 186)">
+              <rect class="node-card" width="178" height="108" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+              <rect x="0" y="0" width="178" height="8" rx="4" fill="#f59e0b"/>
+              <text x="14" y="34" font-size="13.5" font-weight="800" fill="#0f2b46">6. 治理與國際標準</text>
+              <text x="14" y="56" font-size="11" fill="#475569">2025 加入 SBTi</text>
+              <text x="14" y="74" font-size="11" fill="#475569">2026 適用 IFRS S2</text>
+              <text x="14" y="95" font-size="10.5" font-weight="700" fill="#b45309">ESG 連動全員薪酬</text>
+            </g>
+
+            <!-- Goal Pill -->
+            <g transform="translate(866, 76)">
+              <rect width="102" height="192" rx="16" fill="#0f2b46"/>
+              <text x="51" y="42" text-anchor="middle" font-size="12" font-weight="700" fill="#6ee7b7">最終目標</text>
+              <line x1="20" y1="54" x2="82" y2="54" stroke="#334155" stroke-width="1"/>
+              <text x="51" y="82" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">2030</text>
+              <text x="51" y="100" text-anchor="middle" font-size="10.5" fill="#cbd5e1">RE60 / 減碳</text>
+              <text x="51" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">2040</text>
+              <text x="51" y="148" text-anchor="middle" font-size="10.5" fill="#cbd5e1">RE100 / 水正</text>
+              <text x="51" y="176" text-anchor="middle" font-size="13" font-weight="800" fill="#6ee7b7">2050 淨零</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Synchronized Detail Panel -->
+        <div id="nodeDetailPanel" class="mt-5 rounded-xl border border-emerald-200 bg-emerald-50/50 p-4 sm:p-5 transition-all">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Data Dashboard -->
+    <section id="dashboard" class="scroll-mt-20">
+      <div class="mb-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 02 ・ 量化數據看板</span>
+        <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">碳排結構、綠電組成與 2030 缺口互動試算</h2>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-12">
+        <!-- Chart 1: GHG Emissions Toggleable -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:col-span-7 flex flex-col">
+          <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-bold text-[#0f2b46]">2024 vs 2025 溫室氣體排放</h3>
+              <p class="text-xs text-slate-500">資料來源：台積電 2025 永續報告書、證交所 ESG 數位平台</p>
+            </div>
+            <div class="inline-flex rounded-lg bg-slate-100 p-1 text-xs font-semibold">
+              <button type="button" data-ghg-mode="abs" class="ghg-tab rounded-md bg-white px-3 py-1 text-[#0f2b46] shadow-sm">排放總量（萬噸）</button>
+              <button type="button" data-ghg-mode="intensity" class="ghg-tab rounded-md px-3 py-1 text-slate-600 hover:text-[#0f2b46]">營收碳密集度</button>
+            </div>
+          </div>
+          <div class="relative h-64 w-full">
+            <canvas id="ghgChart"></canvas>
+          </div>
+          <p class="mt-3 rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-900 border border-amber-200/70">
+            <strong>判讀提醒：</strong>2025 年範疇三跳升至 3,629.9 萬噸，主因盤查邊界對齊 SBTi 規範，納入所有已完成合併財務報表的母子公司（2024 年未納入日本廠）。
+          </p>
+        </div>
+
+        <!-- Chart 2: 2025 Global RE Mix -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:col-span-5 flex flex-col">
+          <div class="mb-3">
+            <h3 class="text-base font-bold text-[#0f2b46]">2025 全球再生能源結構（57.8 億度）</h3>
+            <p class="text-xs text-slate-500">全球綠電占比 20.1%；台灣廠區 29.4 億度（11.4%）</p>
+          </div>
+          <div class="relative h-56 w-full">
+            <canvas id="reMixChart"></canvas>
+          </div>
+          <div class="mt-4 grid grid-cols-3 gap-2 text-center text-xs">
+            <div class="rounded-lg bg-sky-50 p-2 border border-sky-100">
+              <p class="font-semibold text-sky-800">風力發電</p>
+              <p class="text-lg font-extrabold text-sky-700">41.0%</p>
+            </div>
+            <div class="rounded-lg bg-amber-50 p-2 border border-amber-100">
+              <p class="font-semibold text-amber-800">太陽光電</p>
+              <p class="text-lg font-extrabold text-amber-700">33.4%</p>
+            </div>
+            <div class="rounded-lg bg-teal-50 p-2 border border-teal-100">
+              <p class="font-semibold text-teal-800">水力發電</p>
+              <p class="text-lg font-extrabold text-teal-700">24.8%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 2030 RE60 Gap Simulator -->
+      <div class="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-5 space-y-4">
+            <div>
+              <span class="badge-pill bg-sky-50 text-sky-800 border border-sky-200">互動情境試算</span>
+              <h3 class="mt-2 text-lg font-extrabold text-[#0f2b46]">2030 台灣廠區綠電缺口模擬器</h3>
+              <p class="mt-1 text-xs text-slate-600 leading-relaxed">
+                依台灣氣候行動網絡（TCAN）推估，2030 年台積電台灣廠區用電約達 400 億度（占全台約 15%）。拖曳滑桿調整假設，即時比較已簽約 <strong>7.3 GW（年供估 158 億度）</strong> 的供給差距。
+              </p>
+            </div>
+
+            <div class="space-y-3 rounded-xl bg-slate-50 p-4 border border-slate-200/80">
+              <div>
+                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                  <label for="demandSlider">預估 2030 台灣廠區總用電</label>
+                  <span id="demandValue" class="text-[#0f2b46] font-extrabold">400 億度</span>
+                </div>
+                <input id="demandSlider" type="range" min="320" max="460" step="10" value="400" class="w-full">
+                <div class="flex justify-between text-[11px] text-slate-400"><span>320 億度</span><span>TCAN 基準 400 億度</span><span>460 億度</span></div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                  <label for="reTargetSlider">目標綠電占比（承諾 RE60）</label>
+                  <span id="reTargetValue" class="text-emerald-700 font-extrabold">60%</span>
+                </div>
+                <input id="reTargetSlider" type="range" min="40" max="75" step="5" value="60" class="w-full">
+                <div class="flex justify-between text-[11px] text-slate-400"><span>40%</span><span>官方承諾 60%</span><span>75%</span></div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="rounded-xl bg-slate-50 p-3 border border-slate-200">
+                <p class="text-[11px] text-slate-500">目標綠電需求</p>
+                <p id="simRequired" class="mt-0.5 text-lg font-extrabold text-[#0f2b46]">240 億度</p>
+              </div>
+              <div class="rounded-xl bg-emerald-50 p-3 border border-emerald-200">
+                <p class="text-[11px] text-emerald-700">已簽約年供估</p>
+                <p class="mt-0.5 text-lg font-extrabold text-emerald-800">158 億度</p>
+              </div>
+              <div class="rounded-xl bg-rose-50 p-3 border border-rose-200">
+                <p class="text-[11px] text-rose-700">預估供給缺口</p>
+                <p id="simGap" class="mt-0.5 text-lg font-extrabold text-rose-700">82 億度</p>
+              </div>
+            </div>
+            <p id="simInsight" class="text-xs text-slate-600 leading-relaxed"></p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="relative h-72 w-full">
+              <canvas id="gapChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Filterable Overview Table (Rightmost column = ELI5 / Everyday Analogy) -->
+    <section id="pillars" class="scroll-mt-20">
+      <div class="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 03 ・ 完整工作總覽</span>
+          <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">六大淨零綠能工作項目對照表</h2>
+        </div>
+        <div class="flex flex-wrap gap-1.5" role="group" aria-label="篩選類別">
+          <button type="button" data-filter="all" class="filter-btn rounded-full bg-[#0f2b46] px-3.5 py-1.5 text-xs font-semibold text-white">全部 (6)</button>
+          <button type="button" data-filter="energy" class="filter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">能源與減碳</button>
+          <button type="button" data-filter="circular" class="filter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">製造與循環</button>
+          <button type="button" data-filter="finance" class="filter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">金融與供應鏈</button>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <table class="w-full min-w-[820px] text-left text-sm">
+          <thead class="border-b border-slate-200 bg-slate-50 text-xs font-bold text-slate-700">
+            <tr>
+              <th class="px-4 py-3.5 w-[18%]">工作面向</th>
+              <th class="px-4 py-3.5 w-[26%]">核心做法與代表專案</th>
+              <th class="px-4 py-3.5 w-[22%]">最新關鍵實績數據</th>
+              <th class="px-4 py-3.5 w-[12%]">目標時程</th>
+              <th class="px-4 py-3.5 w-[22%] bg-emerald-50/70 text-emerald-900">生活化比喻（ELI5）</th>
+            </tr>
+          </thead>
+          <tbody id="pillarsTableBody" class="divide-y divide-slate-100 text-xs sm:text-sm">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-2.5 text-xs text-slate-500">
+        補充亮點：工研院估算，採用台積電晶片的資通訊產品 2025 年為全球節電逾 <strong>1,800 億度</strong>、減碳近 <strong>8,900 萬公噸</strong>（每消耗 1 度電生產，可為全球省下 <strong>6.8 度電</strong>；2030 目標近 7 度電）。
+      </p>
+    </section>
+
+    <!-- Section 4: Single-Axis Vertical Timeline -->
+    <section id="timeline" class="scroll-mt-20">
+      <div class="mb-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 04 ・ 單軸時間軸</span>
+        <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">台積電淨零綠能關鍵里程碑（2020–2050）</h2>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
+        <div class="relative pl-8 sm:pl-10 space-y-6">
+          <div class="timeline-line absolute bottom-2 left-2.5 top-2 w-1 rounded-full sm:left-3.5"></div>
+          <div id="timelineItems" class="space-y-6">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Green Bonds & Real-World Challenges -->
+    <section id="bonds" class="scroll-mt-20 space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 05 ・ 永續金融與挑戰</span>
+        <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">綠色債券發行紀錄與三大轉型挑戰</h2>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-5 py-3.5">
+          <div>
+            <h3 class="text-sm font-bold text-[#0f2b46]">2025–2026 台積電國內綠色債券發行一覽</h3>
+            <p class="text-xs text-slate-500">台積電自 2020/12 首發以來為台灣最大綠債發行機構；2026/09 計畫書列示投資總額約 2,149 億元（綠建築 753 億元）</p>
+          </div>
+        </div>
+        <table class="w-full min-w-[600px] text-left text-xs sm:text-sm">
+          <thead class="border-b border-slate-200 bg-white text-xs font-bold text-slate-600">
+            <tr>
+              <th class="px-5 py-3">發行期別</th>
+              <th class="px-5 py-3">定價 / 發行時間</th>
+              <th class="px-5 py-3">發行總額（新台幣）</th>
+              <th class="px-5 py-3">5 年期利率</th>
+              <th class="px-5 py-3">10 年期利率</th>
+              <th class="px-5 py-3">主要資金用途</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr class="hover:bg-slate-50/80">
+              <td class="px-5 py-3 font-semibold text-[#0f2b46]">114 年度第 5 期</td>
+              <td class="px-5 py-3 text-slate-600">2025 年 11 月</td>
+              <td class="px-5 py-3 font-bold">235 億元</td>
+              <td class="px-5 py-3 text-emerald-700 font-semibold">1.50%</td>
+              <td class="px-5 py-3 text-emerald-700 font-semibold">1.58%</td>
+              <td class="px-5 py-3 text-slate-600">綠建築與綠色環保支出</td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="px-5 py-3 font-semibold text-[#0f2b46]">115 年度第 2 期</td>
+              <td class="px-5 py-3 text-slate-600">2026 年 5 月</td>
+              <td class="px-5 py-3 font-bold">184 億元</td>
+              <td class="px-5 py-3 text-amber-700 font-semibold">1.80%</td>
+              <td class="px-5 py-3 text-amber-700 font-semibold">1.85%</td>
+              <td class="px-5 py-3 text-slate-600">綠建築與綠色環保支出</td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="px-5 py-3 font-semibold text-[#0f2b46]">115 年度第 3 期</td>
+              <td class="px-5 py-3 text-slate-600">2026 年 7 月</td>
+              <td class="px-5 py-3 font-bold">185 億元</td>
+              <td class="px-5 py-3 text-amber-700 font-semibold">2.03%</td>
+              <td class="px-5 py-3 text-amber-700 font-semibold">2.10%</td>
+              <td class="px-5 py-3 text-slate-600">綠建築與綠色環保支出</td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="px-5 py-3 font-semibold text-[#0f2b46]">115 年度第 4 期</td>
+              <td class="px-5 py-3 text-slate-600">2026 年 11 月</td>
+              <td class="px-5 py-3 font-bold">148 億元</td>
+              <td class="px-5 py-3 text-rose-700 font-semibold">2.30%</td>
+              <td class="px-5 py-3 text-rose-700 font-semibold">2.42%</td>
+              <td class="px-5 py-3 text-slate-600">綠建築與綠色環保支出</td>
+            </tr>
+            <tr class="bg-emerald-50/40 hover:bg-emerald-50/70">
+              <td class="px-5 py-3 font-bold text-[#0f2b46]">116 年度第 1 期 <span class="ml-1 rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">最新</span></td>
+              <td class="px-5 py-3 text-slate-600">2026 年 12 月</td>
+              <td class="px-5 py-3 font-bold">69 億元</td>
+              <td class="px-5 py-3 text-rose-700 font-semibold">2.35%</td>
+              <td class="px-5 py-3 text-rose-700 font-semibold">2.42%</td>
+              <td class="px-5 py-3 text-emerald-900 font-medium">全數用於綠建築支出</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 3 Key Challenges -->
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+        <div class="rounded-2xl border border-rose-200 bg-white p-5 shadow-sm">
+          <div class="mb-2 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-rose-50 text-rose-700 font-extrabold">01</div>
+          <h3 class="text-base font-bold text-[#0f2b46]">AI 用電倍增與綠電供給缺口</h3>
+          <p class="mt-2 text-xs text-slate-600 leading-relaxed">
+            2025 年全球用電年增 12.6%，台灣廠區占全台總用電逾 10.2%。若 2030 年台灣廠區用電如 TCAN 估算達 400 億度，要達標 RE60 仍面臨約 <strong>82 億度</strong>（部分估計近百億度）缺口，考驗離岸風電 3-3 期與光電開發進度。
+          </p>
+        </div>
+        <div class="rounded-2xl border border-amber-200 bg-white p-5 shadow-sm">
+          <div class="mb-2 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-amber-50 text-amber-700 font-extrabold">02</div>
+          <h3 class="text-base font-bold text-[#0f2b46]">先進製程「絕對減碳」硬仗</h3>
+          <p class="mt-2 text-xs text-slate-600 leading-relaxed">
+            過去產品碳足跡強度下降快（7 奈米以下降 46.5%），但產能擴張使絕對碳排上升。改採 SBTi 絕對減量後，2025 年必須成為歷史碳排高峰，往後每年須平均下降約 <strong>4.2%</strong>，極度仰賴新氣體改機與尾氣去除率突破 99%。
+          </p>
+        </div>
+        <div class="rounded-2xl border border-sky-200 bg-white p-5 shadow-sm">
+          <div class="mb-2 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-sky-50 text-sky-700 font-extrabold">03</div>
+          <h3 class="text-base font-bold text-[#0f2b46]">IFRS 財務揭露與資金成本上揚</h3>
+          <p class="mt-2 text-xs text-slate-600 leading-relaxed">
+            2026 會計年度起適用 IFRS S2 永續揭露準則，氣候策略與轉型資本支出將直接接受投資人財務檢視；同時國內 5 年期綠債利率已從 2025/11 的 <strong>1.50%</strong> 升至 2026/12 的 <strong>2.35%</strong>，綠色基礎建設成本壓力上升。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Step-by-Step Carbon Inventory (ISO 14064-1) -->
+    <section id="inventory" class="scroll-mt-20">
+      <div class="mb-5 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 06 ・ ISO 14064-1 實務</span>
+          <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">碳盤查 Step-by-Step 完整流程</h2>
+        </div>
+        <p class="text-xs text-slate-500">點擊任一步驟卡片，檢視執行重點、公式與生活化比喻</p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+        <!-- Visual SVG Flowchart for ISO 14064-1 -->
+        <div class="mb-5 overflow-x-auto rounded-xl border border-slate-100 bg-slate-50/60 p-3">
+          <svg viewBox="0 0 920 118" class="w-full min-w-[660px] h-auto" role="img" aria-label="ISO 14064-1 碳盤查六步驟流程圖">
+            <defs>
+              <marker id="invArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+              </marker>
+            </defs>
+            <!-- Connectors -->
+            <line x1="138" y1="58" x2="158" y2="58" stroke="#64748b" stroke-width="2" marker-end="url(#invArr)"/>
+            <line x1="292" y1="58" x2="312" y2="58" stroke="#64748b" stroke-width="2" marker-end="url(#invArr)"/>
+            <line x1="446" y1="58" x2="466" y2="58" stroke="#64748b" stroke-width="2" marker-end="url(#invArr)"/>
+            <line x1="600" y1="58" x2="620" y2="58" stroke="#64748b" stroke-width="2" marker-end="url(#invArr)"/>
+            <line x1="754" y1="58" x2="774" y2="58" stroke="#64748b" stroke-width="2" marker-end="url(#invArr)"/>
+            <!-- Step 1 -->
+            <g transform="translate(8,14)">
+              <rect width="128" height="88" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+              <circle cx="64" cy="30" r="14" fill="#0284c7"/>
+              <text x="64" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">01</text>
+              <text x="64" y="59" text-anchor="middle" font-size="12" font-weight="800" fill="#0f2b46">邊界設定</text>
+              <text x="64" y="75" text-anchor="middle" font-size="9.5" fill="#334155">組織與營運範圍</text>
+            </g>
+            <!-- Step 2 -->
+            <g transform="translate(162,14)">
+              <rect width="128" height="88" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.6"/>
+              <circle cx="64" cy="30" r="14" fill="#4f46e5"/>
+              <text x="64" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">02</text>
+              <text x="64" y="59" text-anchor="middle" font-size="12" font-weight="800" fill="#0f2b46">排放源鑑別</text>
+              <text x="64" y="75" text-anchor="middle" font-size="9.5" fill="#334155">範疇一／二／三</text>
+            </g>
+            <!-- Step 3 -->
+            <g transform="translate(316,14)">
+              <rect width="128" height="88" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+              <circle cx="64" cy="30" r="14" fill="#16a34a"/>
+              <text x="64" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">03</text>
+              <text x="64" y="59" text-anchor="middle" font-size="12" font-weight="800" fill="#0f2b46">數據蒐集</text>
+              <text x="64" y="75" text-anchor="middle" font-size="9.5" fill="#334155">電表／氣體單據</text>
+            </g>
+            <!-- Step 4 -->
+            <g transform="translate(470,14)">
+              <rect width="128" height="88" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+              <circle cx="64" cy="30" r="14" fill="#d97706"/>
+              <text x="64" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">04</text>
+              <text x="64" y="59" text-anchor="middle" font-size="12" font-weight="800" fill="#0f2b46">計算排放量</text>
+              <text x="64" y="75" text-anchor="middle" font-size="9.5" fill="#334155">數據×係數×GWP</text>
+            </g>
+            <!-- Step 5 -->
+            <g transform="translate(624,14)">
+              <rect width="128" height="88" rx="12" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.6"/>
+              <circle cx="64" cy="30" r="14" fill="#e11d48"/>
+              <text x="64" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">05</text>
+              <text x="64" y="59" text-anchor="middle" font-size="12" font-weight="800" fill="#0f2b46">第三方查證</text>
+              <text x="64" y="75" text-anchor="middle" font-size="9.5" fill="#334155">ISO 14064-3 稽核</text>
+            </g>
+            <!-- Step 6 -->
+            <g transform="translate(778,14)">
+              <rect width="134" height="88" rx="12" fill="#0f2b46" stroke="#0f2b46" stroke-width="1.6"/>
+              <circle cx="67" cy="30" r="14" fill="#10b981"/>
+              <text x="67" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">06</text>
+              <text x="67" y="59" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">登錄與減量</text>
+              <text x="67" y="75" text-anchor="middle" font-size="9.5" fill="#cbd5e1">IFRS S2／SBTi</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 6-Step Progress Bar Buttons -->
+        <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6" id="invStepButtons"></div>
+
+        <!-- Active Step Detail Card -->
+        <div id="invStepDetail" class="mt-5 rounded-xl border border-sky-200 bg-sky-50/45 p-5 transition-all"></div>
+
+        <!-- Formula Strip -->
+        <div class="mt-5 rounded-xl bg-[#0f2b46] p-4 text-white">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p class="text-[11px] font-semibold text-emerald-300 uppercase tracking-wider">核心計算公式</p>
+              <p class="mt-1 text-sm sm:text-base font-extrabold tracking-wide">
+                溫室氣體排放量（公噸 CO₂e） ＝ 活動數據 × 排放係數 × GWP（全球暖化潛勢）
+              </p>
+            </div>
+            <div class="text-xs text-slate-200 sm:text-right">
+              <p>例：用電度數（kWh）× 電力排碳係數 × 1</p>
+              <p class="text-emerald-200">範疇二外購綠電並持有註銷憑證 → 市場別係數可計為 0</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: RE100 Initiative & TSMC Progress -->
+    <section id="re100" class="scroll-mt-20 space-y-5">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 07 ・ 國際綠電倡議</span>
+        <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">RE100 規範、台積電歷年進度與台灣法規比較</h2>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-12">
+        <!-- RE100 Progress Chart -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:col-span-7 flex flex-col">
+          <div class="mb-3">
+            <h3 class="text-base font-bold text-[#0f2b46]">台積電 RE100 再生能源占比爬升軌跡（2021–2040）</h3>
+            <p class="text-xs text-slate-500">實績（2021–2025）對照階段目標（2026 年 35%・2030 年 60%・2040 年 100%）</p>
+          </div>
+          <div class="relative h-64 w-full">
+            <canvas id="re100Chart"></canvas>
+          </div>
+          <div class="mt-3 grid grid-cols-2 gap-2 text-xs sm:grid-cols-4">
+            <div class="rounded-lg bg-slate-50 p-2.5 border border-slate-200 text-center">
+              <p class="text-slate-500">2020 加入</p>
+              <p class="font-extrabold text-[#0f2b46]">全球首家半導體</p>
+            </div>
+            <div class="rounded-lg bg-emerald-50 p-2.5 border border-emerald-200 text-center">
+              <p class="text-emerald-700">2025 全球實績</p>
+              <p class="font-extrabold text-emerald-800">20.1%</p>
+            </div>
+            <div class="rounded-lg bg-sky-50 p-2.5 border border-sky-200 text-center">
+              <p class="text-sky-700">2025 台灣廠區</p>
+              <p class="font-extrabold text-sky-800">11.4%</p>
+            </div>
+            <div class="rounded-lg bg-amber-50 p-2.5 border border-amber-200 text-center">
+              <p class="text-amber-700">2040 承諾</p>
+              <p class="font-extrabold text-amber-800">提前 10 年達標</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RE100 Rules & Technical Criteria -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:col-span-5 space-y-4">
+          <div>
+            <span class="badge-pill bg-emerald-50 text-emerald-800 border border-emerald-200">RE100 技術準則重點</span>
+            <h3 class="mt-2 text-base font-bold text-[#0f2b46]">哪些綠電才算數？三條關鍵紅線</h3>
+            <p class="mt-1 text-xs text-slate-600">加入門檻：集團年用電 ≥ 1 億度（0.1 TWh），每年透過 CDP 揭露進度。</p>
+          </div>
+          <ul class="space-y-2.5 text-xs text-slate-700">
+            <li class="rounded-xl bg-slate-50 p-3 border border-slate-200/80">
+              <strong class="text-[#0f2b46]">1. 合格六大能源：</strong>風力、太陽能、地熱、海洋能、來源永續的生質能與水力。<span class="text-rose-700 font-semibold">核能、氫氣與儲能不在清單內</span>（RE100 認為買核電不會多蓋新電廠）。
+            </li>
+            <li class="rounded-xl bg-slate-50 p-3 border border-slate-200/80">
+              <strong class="text-[#0f2b46]">2. 同一個市場原則：</strong>台灣工廠的用電，只能用<strong>台灣在地發的綠電與憑證</strong>抵換；海外廠已達 100%，但國外買再多也補不進台灣廠區。
+            </li>
+            <li class="rounded-xl bg-slate-50 p-3 border border-slate-200/80">
+              <strong class="text-[#0f2b46]">3. 案場 15 年年限限制：</strong>2024 年後新簽合約，案場須於 15 年內併網（超過 15 年老案場上限僅占總用電 15%）；自建或第一手長約可豁免。
+            </li>
+            <li class="rounded-xl bg-amber-50 p-3 border border-amber-200/80">
+              <strong class="text-amber-900">4. 2027 年起強制憑證註銷：</strong>台灣屬憑證普遍使用市場，經電網買綠電須連同 T-REC 或 I-REC 註銷才算數。
+            </li>
+          </ul>
+          <p class="text-[11px] text-slate-500">截至 2026/12，台灣共有 37–38 家企業加入 RE100，會員數居全球第 4（僅次於日本、美國、英國）。</p>
+        </div>
+      </div>
+
+      <!-- RE100 vs 用電大戶 vs 碳費 Comparison Table -->
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <table class="w-full min-w-[700px] text-left text-xs sm:text-sm">
+          <thead class="border-b border-slate-200 bg-slate-50 text-xs font-bold text-slate-700">
+            <tr>
+              <th class="px-4 py-3">制度名稱</th>
+              <th class="px-4 py-3">性質與依據</th>
+              <th class="px-4 py-3">管制對象與範圍</th>
+              <th class="px-4 py-3">綠電／憑證認定重點</th>
+              <th class="px-4 py-3 bg-emerald-50/70 text-emerald-900">生活化比喻（ELI5）</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr>
+              <td class="px-4 py-3 font-bold text-[#0f2b46]">RE100</td>
+              <td class="px-4 py-3 text-slate-600">國際民間自願承諾</td>
+              <td class="px-4 py-3 text-slate-600">集團全球營運用電（只管電，不含燃料）</td>
+              <td class="px-4 py-3 text-slate-700">同市場、15 年內案場；長約 PPA 或註銷憑證皆可</td>
+              <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">像自己報名的「100% 吃在地新鮮綠電」國際挑戰賽</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-bold text-[#0f2b46]">用電大戶條款</td>
+              <td class="px-4 py-3 text-slate-600">台灣法律強制義務（再生能源發展條例第 12 條）</td>
+              <td class="px-4 py-3 text-slate-600">契約容量 5,000 kW 以上用戶（契約容量 10%）</td>
+              <td class="px-4 py-3 text-slate-700">可自設、設儲能、繳代金，或<strong>買綠電（須電證合一）</strong></td>
+              <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">像政府規定的「用電大戶最低綠能門檻」，沒達標要罰繳代金</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-bold text-[#0f2b46]">碳費制度</td>
+              <td class="px-4 py-3 text-slate-600">台灣法律強制義務（氣候變遷因應法第 28 條）</td>
+              <td class="px-4 py-3 text-slate-600">環境部公告徵收對象（依實際排放量收費）</td>
+              <td class="px-4 py-3 text-slate-700">使用綠電可降低範疇二排放，但憑證本身不直接抵碳費</td>
+              <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">像按垃圾重量收的「排碳垃圾袋處理費」，少排就能少繳</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Deep Dive: Apple, Google & Cloud Customer Requirements -->
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 space-y-5">
+        <div class="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <span class="badge-pill bg-[#0f2b46] text-white">客戶供應鏈要求深化</span>
+            <h3 class="mt-2 text-lg font-extrabold text-[#0f2b46]">Apple、Google 等國際大廠如何要求台積電與供應鏈？</h3>
+          </div>
+          <p class="text-xs text-slate-500">資料來源：Apple 永續追蹤、EcoSphere (2026/05)、經濟部 (2026/12)</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+          <!-- Apple Card -->
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 text-xs font-extrabold text-white">A</span>
+                <div>
+                  <h4 class="text-sm sm:text-base font-extrabold text-[#0f2b46]">Apple：供應商清潔能源計畫</h4>
+                  <p class="text-[11px] text-slate-500">Supplier Clean Energy Program・Apple 2030</p>
+                </div>
+              </div>
+              <span class="rounded-full bg-slate-900 px-2.5 py-0.5 text-[10px] font-bold text-white">2030 碳中和</span>
+            </div>
+            <ul class="space-y-1.5 text-xs text-slate-700 leading-relaxed">
+              <li>• <strong>硬性商業條件：</strong>2022 年 10 月通知供應商，針對「與 Apple 相關生產」的範疇一、二減碳進度，列為<strong>授予業務與訂單的關鍵標準</strong>。</li>
+              <li>• <strong>參與規模：</strong>截至 2024 年已有 <strong>320+ 家</strong>供應商承諾（占直接製造支出 <strong>95%</strong>）；供應鏈潔淨能源從 2024 年 17.8 GW 成長至 2025 年突破 <strong>20 GW</strong>。</li>
+              <li>• <strong>產品全生命週期：</strong>2030 年目標涵蓋製造供應鏈到終端用戶充電電力 100% 潔淨能源，並要求較 2015 年減碳 75%。</li>
+              <li>• <strong>與台積電直接連動：</strong>台積電與村田製作所（Murata）共同加入 Apple 第二期 <strong>Restore Fund</strong> 自然碳移除基金（總承諾資本 <strong>2.8 億美元</strong>）。</li>
+            </ul>
+          </div>
+
+          <!-- Google Card -->
+          <div class="rounded-xl border border-sky-200 bg-sky-50/50 p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-sky-600 text-xs font-extrabold text-white">G</span>
+                <div>
+                  <h4 class="text-sm sm:text-base font-extrabold text-[#0f2b46]">Google：全天候無碳電力</h4>
+                  <p class="text-[11px] text-slate-500">Clean Energy Addendum・24/7 CFE</p>
+                </div>
+              </div>
+              <span class="rounded-full bg-sky-600 px-2.5 py-0.5 text-[10px] font-bold text-white">逐時匹配</span>
+            </div>
+            <ul class="space-y-1.5 text-xs text-slate-700 leading-relaxed">
+              <li>• <strong>比 RE100 更嚴格：</strong>不只看「全年度總量」，而是要求<strong>一天 24 小時、每小時都在同一電網區域</strong>匹配無碳電力（避免夜晚仍燒煤發電）。</li>
+              <li>• <strong>供應商合約要求：</strong>2023 年起推動 <em>Clean Energy Addendum</em>，要求主要硬體製造供應商就製造 Google 產品的電力達成再生能源或無碳電力匹配。</li>
+              <li>• <strong>認可能源範圍較廣：</strong>除風、光、地熱、海洋、水力外，24/7 CFE <strong>納入核能與含 CCS 火力發電</strong>（但仍須具外加性）。</li>
+              <li>• <strong>台灣在地挑戰：</strong>Google 亞太區能源高層公開關切台灣現行 15 分鐘餘電制度，指出未消化綠電仍付錢卻拿不到憑證。</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Comparison Table: RE100 vs Apple vs Google -->
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full min-w-[760px] text-left text-xs sm:text-sm">
+            <thead class="border-b border-slate-200 bg-slate-50 text-xs font-bold text-slate-700">
+              <tr>
+                <th class="px-4 py-3">框架 / 客戶要求</th>
+                <th class="px-4 py-3">匹配頻率與範圍</th>
+                <th class="px-4 py-3">核能算不算？</th>
+                <th class="px-4 py-3">對供應鏈的拘束力</th>
+                <th class="px-4 py-3 bg-emerald-50/70 text-emerald-900">生活化比喻（ELI5）</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="px-4 py-3 font-bold text-[#0f2b46]">RE100 倡議</td>
+                <td class="px-4 py-3 text-slate-700"><strong>年度總量</strong>匹配；同國家市場（含集團全球所有用電）</td>
+                <td class="px-4 py-3 text-rose-700 font-semibold">不算</td>
+                <td class="px-4 py-3 text-slate-600">自願加入，每年透過 CDP 揭露接受檢視</td>
+                <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">一整年吃滿 365 份素食便當就算達標，不管是不是集中在中秋連假吃</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-[#0f2b46]">Apple 2030</td>
+                <td class="px-4 py-3 text-slate-700"><strong>年度總量</strong>匹配；針對「Apple 產品相關生產」用電與範疇一二</td>
+                <td class="px-4 py-3 text-amber-700 font-semibold">以再生電力為主</td>
+                <td class="px-4 py-3 text-slate-700 font-medium">強：進度直接連動<strong>訂單分配與業務授予</strong></td>
+                <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">大客戶要求「你幫我做的每一道菜都要用綠電煮」，做不到就可能換餐廳</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-sky-800">Google 24/7 CFE</td>
+                <td class="px-4 py-3 text-slate-700"><strong>逐時（每小時）</strong>匹配；須在同一電網區域即時供應</td>
+                <td class="px-4 py-3 text-emerald-700 font-semibold">算（含 CCS 火力）</td>
+                <td class="px-4 py-3 text-slate-700 font-medium">強：寫入 <em>Clean Energy Addendum</em> 採購合約</td>
+                <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">不只整年算總帳，而是「每吃一口飯都要當下確認是不是有機的」，半夜餓了也不能偷吃炸雞</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Taiwan Policy Snapshot Strip -->
+        <div class="rounded-xl bg-amber-50/70 border border-amber-200 px-4 py-3 text-xs text-amber-950 leading-relaxed">
+          <strong>其他雲端大廠與台灣總需求背景：</strong>Microsoft（2030 負碳排、2025 揭露週期要求 Scope 1/2/3 第 1–8 類查證）、Amazon（最高排放供應商 90% 已建減碳計畫）、Meta（2026 前三分之二排碳貢獻供應商須設科學目標）亦同步施壓。依經濟部 2026/12/21 公布《2026 年企業綠電需求調查》，預估 <strong>2030 年全台企業綠電需求達 497 億度</strong>（電子資訊業最急迫），遠高於 2025 年直轉供實績 60 億度（預估 2026 年直轉供破 120 億度）。
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: How to Obtain Green Energy & T-REC Certificates -->
+    <section id="trec" class="scroll-mt-20">
+      <div class="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 08 ・ 綠電與憑證實務</span>
+          <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">綠能與再生能源憑證（T-REC）如何取得？</h2>
+        </div>
+        <div class="inline-flex rounded-full bg-slate-100 p-1 text-xs font-semibold">
+          <button type="button" data-trec-tab="buyer" class="trec-tab rounded-full bg-[#0f2b46] px-4 py-1.5 text-white shadow-sm">企業買方端（取得）</button>
+          <button type="button" data-trec-tab="generator" class="trec-tab rounded-full px-4 py-1.5 text-slate-600 hover:text-[#0f2b46]">發電設備端（核發 6 步驟）</button>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 space-y-6">
+        <!-- Core Unit Callout -->
+        <div class="flex flex-wrap items-center justify-between gap-4 rounded-xl bg-gradient-to-r from-emerald-50 to-sky-50 border border-emerald-200 p-4">
+          <div class="flex items-center gap-3">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-white font-extrabold text-lg">1 張</div>
+            <div>
+              <p class="text-sm font-extrabold text-[#0f2b46]">1 張 T-REC ＝ 1,000 度再生能源電力（1 MWh）</p>
+              <p class="text-xs text-slate-600">由經濟部標準檢驗局「國家再生能源憑證中心」核發，具唯一序號，涵蓋太陽光電、風力、水力、生質能、地熱五類；憑證讓與以一次為原則。</p>
+            </div>
+          </div>
+          <a href="https://www.trec.org.tw/" target="_blank" rel="noopener noreferrer"
+             class="shrink-0 rounded-lg bg-white px-3 py-1.5 text-xs font-bold text-emerald-800 border border-emerald-300 hover:bg-emerald-50 transition">
+            T-REC 憑證中心 ↗
+          </a>
+        </div>
+
+        <!-- Illustrated SVG: Bundled (電證合一) vs Unbundled (電證分離) -->
+        <div class="overflow-x-auto rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+          <svg viewBox="0 0 920 218" class="w-full min-w-[680px] h-auto" role="img" aria-label="電證合一與電證分離流向對照圖">
+            <defs>
+              <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+              </marker>
+              <marker id="arrSk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+              </marker>
+              <marker id="arrSl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+              </marker>
+            </defs>
+
+            <!-- Lane A: 電證合一 -->
+            <rect x="8" y="8" width="904" height="94" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>
+            <rect x="20" y="20" width="112" height="24" rx="12" fill="#059669"/>
+            <text x="76" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">電證合一（主流）</text>
+
+            <rect x="20" y="52" width="150" height="38" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+            <text x="95" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2b46">☀ 再生能源電廠</text>
+
+            <line x1="170" y1="71" x2="294" y2="71" stroke="#059669" stroke-width="2.5" marker-end="url(#arrEm)"/>
+            <text x="232" y="64" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">實體綠電＋CPPA</text>
+
+            <rect x="300" y="52" width="160" height="38" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+            <text x="380" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2b46">台電電網轉供 / 直供</text>
+
+            <line x1="460" y1="71" x2="584" y2="71" stroke="#059669" stroke-width="2.5" marker-end="url(#arrEm)"/>
+            <text x="522" y="64" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">同步讓與 T-REC</text>
+
+            <rect x="590" y="52" width="165" height="38" rx="8" fill="#0f2b46"/>
+            <text x="672" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">企業買方（如台積電）</text>
+
+            <rect x="772" y="28" width="126" height="62" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+            <text x="835" y="50" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">✔ 可抵用電大戶</text>
+            <text x="835" y="68" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">✔ 可申報 RE100</text>
+            <text x="835" y="83" text-anchor="middle" font-size="9.5" fill="#475569">一次讓與・防重算</text>
+
+            <!-- Lane B: 電證分離 -->
+            <rect x="8" y="114" width="904" height="96" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+            <rect x="20" y="126" width="112" height="24" rx="12" fill="#0284c7"/>
+            <text x="76" y="142" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">電證分離（彈性）</text>
+
+            <rect x="20" y="158" width="150" height="38" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+            <text x="95" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2b46">自發自用發電設備</text>
+
+            <line x1="170" y1="168" x2="294" y2="168" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrSl)"/>
+            <text x="232" y="162" text-anchor="middle" font-size="10" fill="#475569">電力自用/分開流向</text>
+
+            <rect x="300" y="158" width="160" height="38" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+            <text x="380" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2b46">T-REC 憑證平台競標</text>
+
+            <line x1="170" y1="186" x2="294" y2="186" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrSk)"/>
+            <line x1="460" y1="177" x2="584" y2="177" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrSk)"/>
+            <text x="522" y="170" text-anchor="middle" font-size="10" font-weight="700" fill="#0369a1">僅移轉電子憑證</text>
+
+            <rect x="590" y="158" width="165" height="38" rx="8" fill="#0369a1"/>
+            <text x="672" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">企業買方（用市電）</text>
+
+            <rect x="772" y="134" width="126" height="62" rx="8" fill="#ffffff" stroke="#7dd3fc"/>
+            <text x="835" y="156" text-anchor="middle" font-size="11" font-weight="800" fill="#e11d48">✘ 不抵用電大戶</text>
+            <text x="835" y="174" text-anchor="middle" font-size="11" font-weight="800" fill="#0369a1">✔ 補 ESG 年度缺口</text>
+            <text x="835" y="189" text-anchor="middle" font-size="9.5" fill="#475569">需留意 15 年年限</text>
+          </svg>
+        </div>
+
+        <!-- Switchable Content Panel -->
+        <div id="trecTabContent"></div>
+
+        <!-- Bundled vs Unbundled Table -->
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full min-w-[680px] text-left text-xs sm:text-sm">
+            <thead class="border-b border-slate-200 bg-slate-50 text-xs font-bold text-slate-700">
+              <tr>
+                <th class="px-4 py-3">交易制度</th>
+                <th class="px-4 py-3">運作方式</th>
+                <th class="px-4 py-3">適用對象與優勢</th>
+                <th class="px-4 py-3">限制與注意事項</th>
+                <th class="px-4 py-3 bg-emerald-50/70 text-emerald-900">生活化比喻（ELI5）</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="px-4 py-3 font-bold text-emerald-800">電證合一（主流）</td>
+                <td class="px-4 py-3 text-slate-700">向發電業、售電業或台電簽訂直供／轉供 CPPA，每買 1,000 度綠電同步讓與 1 張 T-REC。</td>
+                <td class="px-4 py-3 text-slate-700">台積電、用電大戶主力做法；可同時抵用電大戶義務與降低重複計算風險。</td>
+                <td class="px-4 py-3 text-slate-600">須簽訂中長期合約並配合台電轉供，行政與案場媒合期較長。</td>
+                <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">像買有機蔬菜時「菜＋產銷履歷貼紙」一起帶回家，保證來源完全對上</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-sky-800">電證分離（彈性）</td>
+                <td class="px-4 py-3 text-slate-700">電力照常使用市電，另於憑證中心平台競標購買自用發電設備釋出的純憑證。</td>
+                <td class="px-4 py-3 text-slate-700">適合用電規模小、或年底需快速補足 ESG 綠電申報缺口的企業。</td>
+                <td class="px-4 py-3 text-slate-600">不能抵台灣用電大戶條款；若採 RE100 須留意 15 年案場年限與註銷規定。</td>
+                <td class="px-4 py-3 bg-emerald-50/35 text-emerald-950">像家裡照樣吃一般便當，另外買一張「贊助有機農場的環保收據」來抵消碳帳</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 2026 Official Fees & Market Price Reference -->
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <div class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <p class="text-[11px] font-bold text-slate-500">官方行政規費（2026/02 修正）</p>
+            <p class="mt-1 text-lg font-extrabold text-[#0f2b46]">每張 NT$ 3.5 元</p>
+            <p class="mt-1 text-xs text-slate-600">申請審查費 3 元/張＋買方受讓服務費 0.5 元/張；書審費降為 200 元/案（與市場售價無關）。</p>
+          </div>
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4">
+            <p class="text-[11px] font-bold text-emerald-700">2026 台電小額綠電（電證合一）</p>
+            <p class="mt-1 text-lg font-extrabold text-emerald-900">5.8–6.3 元 / 度</p>
+            <p class="mt-1 text-xs text-slate-600">換算每張（1,000 度）約 5,800–6,300 元；大型離岸風電長約地板價約 5.5 元/度。</p>
+          </div>
+          <div class="rounded-xl border border-sky-200 bg-sky-50/60 p-4">
+            <p class="text-[11px] font-bold text-sky-700">電證分離市場價</p>
+            <p class="mt-1 text-lg font-extrabold text-sky-900">競標議價・不公開</p>
+            <p class="mt-1 text-xs text-slate-600">T-REC 無官方定價，平台不公開成交價，實際成本隨案場年限、能源別與供需波動。</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 9: Where TSMC Buys Its Green Energy -->
+    <section id="suppliers" class="scroll-mt-20">
+      <div class="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">SECTION 09 ・ 採購來源與合作案場</span>
+          <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">台積電的綠電都在哪裡買？主要來源總整理</h2>
+        </div>
+        <div class="flex flex-wrap gap-1.5" role="group" aria-label="篩選綠電來源">
+          <button type="button" data-sfilter="all" class="sfilter-btn rounded-full bg-[#0f2b46] px-3.5 py-1.5 text-xs font-semibold text-white">全部 (7)</button>
+          <button type="button" data-sfilter="wind" class="sfilter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">離岸風電</button>
+          <button type="button" data-sfilter="solar" class="sfilter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">太陽光電與售電</button>
+          <button type="button" data-sfilter="self" class="sfilter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">自建與海外</button>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 space-y-5">
+        <!-- Signed Capacity Visual Bar (7.3 GW) -->
+        <div class="rounded-xl bg-slate-50 p-4 border border-slate-200/80">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <p class="text-xs font-bold text-[#0f2b46]">台積電累計簽約 7.3 GW 再生能源組合（依 TCAN 2026/05 推估結構）</p>
+            <span class="text-xs font-semibold text-slate-500">2026/11 市場報導：離岸風電地板價約 5.5 元/度，部分搶購達 6.5 元/度</span>
+          </div>
+          <div class="flex h-7 w-full overflow-hidden rounded-lg bg-slate-200 text-xs font-bold text-white">
+            <div style="width: 27.4%;" class="flex items-center justify-center bg-sky-600 whitespace-nowrap px-2">離岸風電 ~2.0 GW (27%)</div>
+            <div style="width: 72.6%;" class="flex items-center justify-center bg-amber-500 whitespace-nowrap px-2">太陽光電 ~5.3 GW (73%)</div>
+          </div>
+          <p class="mt-2 text-[11px] text-slate-500">說明：離岸風電雖裝置容量占比低於太陽光電，但因全年發電時數較高，是台積電穩定綠電的核心主力；2025 年全球實際用電結構中風力占 41.0%、太陽能 33.4%、水力 24.8%。</p>
+        </div>
+
+        <!-- Suppliers Table -->
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full min-w-[820px] text-left text-xs sm:text-sm">
+            <thead class="border-b border-slate-200 bg-slate-50 text-xs font-bold text-slate-700">
+              <tr>
+                <th class="px-4 py-3 w-[22%]">供應商 / 案場 / 管道</th>
+                <th class="px-4 py-3 w-[12%]">綠能類型</th>
+                <th class="px-4 py-3 w-[20%]">容量規模與合約重點</th>
+                <th class="px-4 py-3 w-[22%]">最新進度（至 2026/12）</th>
+                <th class="px-4 py-3 w-[24%] bg-emerald-50/70 text-emerald-900">生活化比喻（ELI5）</th>
+              </tr>
+            </thead>
+            <tbody id="suppliersTableBody" class="divide-y divide-slate-100">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Future Pipeline Note (3-3) -->
+        <div class="rounded-xl bg-sky-50/70 border border-sky-200 px-4 py-3 text-xs text-sky-950 leading-relaxed">
+          <strong>2031 以後潛在新增來源（離岸風電 3-3 期）：</strong>2026 年 12 月 15 日經濟部公布 3-3 期選商結果，<strong>沃旭「大肚一號」（840 MW）</strong>與 <strong>CIP「渢妙 3 號」（1,150 MW）</strong>獲選為合格開發案（預計 2031 年併網），均鎖定企業 CPPA 自由交易市場，將是台積電與科技大廠後續補足 2030–2040 缺口的重要潛在來源。
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: 12 Core Controversies (Moved to Bottom per User Request) -->
+    <section id="controversies" class="scroll-mt-20">
+      <div class="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-700">SECTION 10 ・ 深度思辨與制度痛點</span>
+          <h2 class="text-xl font-extrabold text-[#0f2b46] sm:text-2xl">綠電憑證與淨零轉型十二大核心爭議</h2>
+          <p class="mt-1 text-xs text-slate-500">涵蓋 T-REC 交易制度、成本排擠、能源路線、土地生態與碳盤查基準年重設等 12 項關鍵爭點</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5" role="group" aria-label="篩選爭議類別">
+          <button type="button" data-cfilter="all" class="cfilter-btn rounded-full bg-[#0f2b46] px-3.5 py-1.5 text-xs font-semibold text-white">全部 (12)</button>
+          <button type="button" data-cfilter="market" class="cfilter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">成本與市場</button>
+          <button type="button" data-cfilter="rule" class="cfilter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">制度與會計</button>
+          <button type="button" data-cfilter="policy" class="cfilter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50">結構與政策</button>
+        </div>
+      </div>
+
+      <!-- Illustrated Overview Strip SVG -->
+      <div class="mb-5 overflow-x-auto rounded-2xl border border-rose-200/80 bg-gradient-to-r from-rose-50/70 via-amber-50/60 to-sky-50/70 p-4">
+        <svg viewBox="0 0 920 82" class="w-full min-w-[640px] h-auto" role="img" aria-label="十二大核心爭議三大象限總覽圖">
+          <rect x="8" y="8" width="290" height="66" rx="12" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <circle cx="38" cy="41" r="16" fill="#ffe4e6"/>
+          <text x="38" y="46" text-anchor="middle" font-size="14">💰</text>
+          <text x="64" y="34" font-size="13" font-weight="800" fill="#9f1239">成本與市場爭議（3 項）</text>
+          <text x="64" y="54" font-size="10.5" fill="#475569">餘電重複付費・大廠排擠・電網費誰出</text>
+
+          <rect x="315" y="8" width="290" height="66" rx="12" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+          <circle cx="345" cy="41" r="16" fill="#fef3c7"/>
+          <text x="345" y="46" text-anchor="middle" font-size="14">⚖️</text>
+          <text x="371" y="34" font-size="13" font-weight="800" fill="#92400e">制度與會計爭議（5 項）</text>
+          <text x="371" y="54" font-size="10.5" fill="#475569">洗綠・雙重計算・法規脫鉤・基準年</text>
+
+          <rect x="622" y="8" width="290" height="66" rx="12" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+          <circle cx="652" cy="41" r="16" fill="#e0f2fe"/>
+          <text x="652" y="46" text-anchor="middle" font-size="14">🌏</text>
+          <text x="678" y="34" font-size="13" font-weight="800" fill="#075985">結構與政策爭議（4 項）</text>
+          <text x="678" y="54" font-size="10.5" fill="#475569">非核基載・土地生態・海內外落差・碳捕捉</text>
+        </svg>
+      </div>
+
+      <div id="controversyGrid" class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Section 11: Verified Citations -->
+    <section id="sources" class="scroll-mt-20 border-t border-slate-200 pt-8 pb-6">
+      <h2 class="text-base font-bold text-[#0f2b46] mb-3">資料來源與查證清單</h2>
+      <ul class="grid grid-cols-1 gap-2 text-xs text-slate-600 md:grid-cols-2">
+        <li>• <a href="https://esg.tsmc.com/file/public/2025-TSMC-Sustainability-Report-c.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">台積電 2025 年永續報告書（2026 年 8 月發布）</a></li>
+        <li>• <a href="https://esg.tsmc.com/file/public/2025-TSMC-Climate-and-Nature-Report-c.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">台積電 2025 年氣候暨自然報告</a></li>
+        <li>• <a href="https://www.tpex.org.tw/storage/bond_download/greenbond/2026/1150006934-%E8%A8%88%E5%8A%83%E6%9B%B8.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">櫃買中心：台積電 2026 年綠色債券計畫書（2026 年 9 月）</a></li>
+        <li>• <a href="https://www.reccessary.com/zh-tw/news/TSMC-2025-Sustainability-Report" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">RECCESSARY：台積電永續報告書解析（2026/08）</a></li>
+        <li>• <a href="https://csr.cw.com.tw/article/44803" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">CSR@天下：2025 台積電永續報告書與範疇一二三數據（2026/08）</a></li>
+        <li>• <a href="https://csr.cw.com.tw/article/44769" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">CSR@天下：台積電如何用科學路徑絕對減碳（2026/06）</a></li>
+        <li>• <a href="https://www.bnext.com.tw/article/92077/2026-orsted-offshore-wind-power" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">數位時代：沃旭 920MW 風場完工全供台積電（2026/09）</a></li>
+        <li>• <a href="https://udn.com/news/story/6839/9957398" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">聯合新聞網：台積電 2030 綠電缺口與 TCAN 估計（2026/12）</a></li>
+        <li>• <a href="https://money.udn.com/money/story/5612/9958329" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">經濟日報：台積電發行 69 億元綠債（2026/12/23）</a></li>
+        <li>• <a href="https://www.aiposthub.com/tsmc-green-bond-6-9-billion-20261224/" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">AI郵報：台積電 2025–2026 歷期綠債利率彙整（2026/12）</a></li>
+        <li>• <a href="https://www.trec.org.tw/page/%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E6%86%91%E8%AD%89%E7%94%B3%E8%AB%8B%E5%8F%8A%E7%AE%A1%E7%90%86%E4%BD%9C%E6%A5%AD%E7%A8%8B%E5%BA%8F" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">經濟部標檢局國家再生能源憑證中心：申請及管理作業程序（T-REC）</a></li>
+        <li>• <a href="https://pr.tsmc.com/chinese/news/3067" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">台積電新聞稿：RE100 目標時程提前至 2040 年（2023/09）</a></li>
+        <li>• <a href="https://hct-inc.tw/what-is-re100" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">RE100 加入條件、2025 技術準則與台灣法規比較（2026/12）</a></li>
+        <li>• <a href="https://opop.tw/re100-tsmc-renewable-target-nuclear/" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">台積電 2021–2025 RE100 進度數據彙整（引自 114 年度永續報告書）</a></li>
+        <li>• <a href="https://esgnews.com/apple-sustainability-tracker/" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">Apple Sustainability Tracker (2021–2026)：320+ 供應商與 Restore Fund</a></li>
+        <li>• <a href="https://ecosphere.ideaschain.com.tw/doc/detail/50" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">EcoSphere：AI 算力擴張與台灣電資供應鏈減碳壓力（2026/05）</a></li>
+        <li>• <a href="https://www.reccessary.com/zh-tw/news/new-unbundled-rec-system-challenge" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">RECCESSARY：餘電電證分離爭議「綠電買愈多虧愈多」（2026/05）</a></li>
+        <li>• <a href="https://hct-inc.tw/t-rec-price" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">T-REC 2026 價格行情、官方規費修正與用電大戶試算（2026/12）</a></li>
+        <li>• <a href="https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=124953" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">經濟部新聞稿：2026 企業綠電需求調查與直轉供進度（2026/12/24）</a></li>
+        <li>• <a href="https://www.e-info.org.tw/node/242356" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">環境資訊中心：台灣首份 24/7 CFE 無碳電力報告（TransitionZero）</a></li>
+        <li>• <a href="https://money.udn.com/money/story/5612/9888663" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">經濟日報：海龍風場轉售台積電與離岸風電動態（2026/11/19）</a></li>
+        <li>• <a href="https://ieknet.iek.org.tw/ieknews/news_open.aspx/news_more.aspx?actiontype=ieknews&indu_idno=1&nsl_id=6a99873784054c5caefd1937b11ae9e0" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">IEK 產業情報網：海龍逾 1GW 風場完工全供台積電（2026/11/18）</a></li>
+        <li>• <a href="https://ec.ltn.com.tw/article/breakingnews/5644122" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">自由財經：台積電一年狂掃逾 70 億度離岸風電地板價 5.5 元（2026/11/18）</a></li>
+        <li>• <a href="https://money.udn.com/money/story/5612/9958535" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">經濟日報：台灣綠電價格與 TCAN 2GW 風電 / 5.3GW 光電推估（2026/12/23）</a></li>
+        <li>• <a href="https://www.nownews.com/news/6900967" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">NOWnews：離岸風電 3-3 期選商結果沃旭 840MW 與 CIP 1,150MW（2026/12/15）</a></li>
+        <li>• <a href="https://www.eco-business.com/opinion/tsmcs-renewable-energy-gap-is-putting-taiwans-ai-chip-advantage-at-risk/" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#059669]">Eco-Business：台積電 2020–2024 產品碳排強度與綠電缺口評論（2026/05）</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <script>
+    // ---------- Data Inventory (Verified from Tool Results) ----------
+    const nodeDetails = {
+      scope1: {
+        tag: "範疇一・製程直接排放",
+        color: "sky",
+        title: "從源頭換新氣體，搭配後端尾氣極限處理",
+        metrics: [
+          { label: "2025 排放量", value: "219.65 萬噸 CO₂e" },
+          { label: "新氣體專利目標", value: "GWP ≈ 1" },
+          { label: "Local Scrubber 去除率", value: "95% → >99%" }
+        ],
+        desc: "半導體蝕刻與清潔製程使用高暖化潛勢（GWP）含氟氣體。台積電取得 GWP 接近 1 的替代氣體專利並與機台商進行改機驗證，同時要求後端現址式廢氣處理設施（Local Scrubber）將去除率（DRE）由 95% 拉升至 99% 以上。",
+        analogy: "就像把家中老舊漏油的瓦斯爐換成高效安全節能爐（源頭改氣體），同時把排油煙機升級成能過濾 99% 以上油煙的頂級濾網（後端尾氣處理）。"
+      },
+      scope2: {
+        tag: "範疇二・外購電力與節能",
+        color: "sky",
+        title: "全球綠電加速導入＋五大節能團隊總動員",
+        metrics: [
+          { label: "2025 全球綠電", value: "57.8 億度 (20.1%)" },
+          { label: "累計簽約綠電", value: "7.3 GW (估 158 億度/年)" },
+          { label: "2016–2025 累計節能率", value: "16%（超標 15%）" }
+        ],
+        desc: "2025 年全球總用電 287.7 億度（年增 12.6%），台灣廠區綠電達 29.4 億度（11.4%）並首度導入離岸風電；2026 年 9 月沃旭 920MW 風場完工全供台積電。廠務與產線共 5 大團隊推動逾 5,000 件節能方案，2025 智慧型備機機制單年省電 8,500 萬度。",
+        analogy: "一方面「開源」簽下 20 年長約買下整座海上風電廠當自家綠色發電機；另一方面「節流」裝上智慧開關，讓沒在運轉的機台自動進入省電休眠模式。"
+      },
+      scope3: {
+        tag: "範疇三・供應鏈價值鏈",
+        color: "emerald",
+        title: "補助、團購與彈性分配，帶動上下游一起減碳",
+        metrics: [
+          { label: "2025 範疇三盤查", value: "3,629.9 萬噸 CO₂e" },
+          { label: "供應鏈減碳補助", value: "新台幣 1.6 億元" },
+          { label: "2025 供應商節電", value: "3.38 億度" }
+        ],
+        desc: "2025 年納入所有合併財報母子公司以對齊 SBTi 邊界，並訂出 2030 年較 2025 年減碳 15% 目標。2023 年首創國內綠電聯合採購模式，2025 年更參與「綠電彈性分配試行計畫」，整合逾 40 家業者以 15 分鐘為單位匹配供需。",
+        analogy: "台積電就像大型社區管委會主委，出資補助鄰居換節能家電，還幫中小供應商「團購批發綠電」，再用智慧電表每 15 分鐘把多餘的綠電分給最需要的住戶。"
+      },
+      circular: {
+        tag: "綠色製造・循環經濟與水資源",
+        color: "emerald",
+        title: "把廢液、餘氫與廢水變資源，邁向 2040 水正效益",
+        metrics: [
+          { label: "2025 全球廢棄物回收率", value: "98%（目標 99.5%）" },
+          { label: "VOCs 削減率", value: "98.9%" },
+          { label: "中科零廢中心年處理", value: "約 9,400 公噸" }
+        ],
+        desc: "啟用台中零廢製造中心（年創約 8,000 萬元效益，並試行薄膜碳捕捉，廢氣 CO₂ 濃度近 5%）。與工研院合作 EUV 製程餘氫資源化，研發 30kW 混氫燃料電池。水資源方面結合永康、安平及台積南科再生水廠，並推動亞利桑那維德河整治。",
+        analogy: "就像一間不浪費食材的頂級廚房：洗菜水過濾後拿來拖地澆花（再生水），果皮菜渣分類再製成肥料與高湯（零廢中心），連瓦斯爐餘熱都拿去燒熱水（EUV 餘氫發電）。"
+      },
+      finance: {
+        tag: "永續金融・綠債與綠建築",
+        color: "amber",
+        title: "台灣最大綠債發行人，鎖定長期低成本綠色資金",
+        metrics: [
+          { label: "LEED＋EEWH 綠建築", value: "58＋33＝91 座" },
+          { label: "2026 綠債計畫投資", value: "約新台幣 2,149 億元" },
+          { label: "2026/12 最新一期", value: "69 億元（5Y 2.35%）" }
+        ],
+        desc: "自 2020 年 12 月首度發債以來持續位居台灣最大綠色債券發行機構。2026 年 9 月綠債計畫書規劃總投資 2,149 億元（其中綠建築 753 億元），PPA 專案估年減碳 560–654 萬噸。廠房綠建築認證面積全球半導體業第一。",
+        analogy: "就像為節能減碳蓋房專設的「專款專用存摺」：法律規定這筆借來的錢只能花在綠建築和環保設備，不能拿去蓋別的東西，每年還要交成績單給社會檢視。"
+      },
+      governance: {
+        tag: "治理制度・國際標準與激勵",
+        color: "amber",
+        title: "對齊 SBTi 與 IFRS S2，ESG 指標連動全員薪資",
+        metrics: [
+          { label: "國際減碳倡議", value: "2025 加入 SBTi" },
+          { label: "財報永續準則", value: "2026 適用 IFRS S2" },
+          { label: "內部當責機制", value: "ESG 連動全員薪酬" }
+        ],
+        desc: "2025 年重新設定基準年並加入科學基礎減量目標倡議（SBTi），董事會完成永續風險與危機管理培訓；2026 會計年度起適用 IFRS S2 氣候相關揭露準則，並規劃將 ESG 指標正式納入全體員工績效與薪酬制度。",
+        analogy: "不只是貼在牆上的環保海報，而是把減碳直接寫進「公司成績單」和「每個人的年終獎金考核」裡，讓所有部門都為同一個目標負責。"
+      }
+    };
+
+    const pillarsData = [
+      {
+        category: "energy",
+        name: "再生能源採購與彈性分配",
+        icon: `<svg class="w-5 h-5 text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>`,
+        actions: "長期 CPPA（沃旭大彰化 920MW 風場）、屋頂光電採購（1.2 GW）、參與綠電分配沙盒與彈性分配試行計畫（整合逾 40 家業者、15 分鐘匹配）。",
+        metrics: "2025 全球綠電 57.8 億度（20.1%）；台灣 29.4 億度（11.4%）；累計簽約 7.3 GW（估年供 158 億度）。",
+        target: "2030 RE60 / 2040 RE100",
+        analogy: "像訂購 20 年的「新鮮綠色電力外送年票」，再裝上智慧調度 App 每 15 分鐘把電送到最需要的廠房。"
+      },
+      {
+        category: "energy",
+        name: "範疇一製程氣體與尾氣削減",
+        icon: `<svg class="w-5 h-5 text-indigo-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>`,
+        actions: "取得 GWP≈1 新型含氟替代氣體專利並與機台商合作改機；升級 Local Scrubber 現址式尾氣處理設備燃燒與水洗效率。",
+        metrics: "2025 範疇一 219.65 萬噸 CO₂e；尾氣去除率（DRE）朝 95% 提升至 >99%。",
+        target: "2030 範疇一二減 31%",
+        analogy: "先換掉容易造成暖化的「高汙染原料」，再替煙囪加裝超強空氣清淨機把剩下的廢氣攔下。"
+      },
+      {
+        category: "circular",
+        name: "節能團隊與 EUV 製程降耗",
+        icon: `<svg class="w-5 h-5 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
+        actions: "五大節能團隊各設 KPI、推動逾 5,000 件節能案；EUV 尾翼動態節能降瞬時功率逾 40%；智慧型備機節能機制；與前十大設備商能耗聯防。",
+        metrics: "2016–2025 累計節能率達 16%（超標 15%）；2025 智慧備機單年省 8,500 萬度；截至 2024 累計節電逾 47 億度。",
+        target: "每年持續節能 1.5%",
+        analogy: "像派五組省電偵探盯著每台家電，並幫最耗電的冷氣與電腦裝上自動感測休眠模式。"
+      },
+      {
+        category: "finance",
+        name: "供應鏈減碳與範疇三管理",
+        icon: `<svg class="w-5 h-5 text-teal-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20v-1a5 5 0 0 1 10 0v1"/><path d="M14 20v-1a3.5 3.5 0 0 1 7 0v1"/></svg>`,
+        actions: "啟動全球營運據點範疇三盤查、推出供應鏈減碳行動指引、補助供應商汰換設備、首創國內再生能源聯合採購模式、攜手華航推 SAF 低碳差旅。",
+        metrics: "2025 範疇三 3,629.9 萬噸 CO₂e；投入新台幣 1.6 億元補助；2025 供應商額外節電 3.38 億度。",
+        target: "2030 範疇三減 15%",
+        analogy: "大象自己跑還不夠，還要幫整條生態鏈的小夥伴出錢買跑鞋、開團購，大家一起變低碳。"
+      },
+      {
+        category: "circular",
+        name: "零廢製造、餘氫與水資源正效益",
+        icon: `<svg class="w-5 h-5 text-cyan-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>`,
+        actions: "台中零廢製造中心整合四大回收鏈並試行薄膜碳捕捉；EUV 餘氫 30kW 混氫燃料電池；永康/安平/台積南科再生水供應鏈與亞利桑那維德河整治。",
+        metrics: "2025 全球廢棄物回收率 98%、VOCs 削減率 98.9%；零廢中心年處理約 9,400 噸、創效 8,000 萬元。",
+        target: "2040 水正效益 / 廢回收 99.5%",
+        analogy: "就像把工廠變成超大型生態循環農場：廢水變純水、廢氣變燃料、垃圾重新變回原料。"
+      },
+      {
+        category: "finance",
+        name: "綠色債券與綠建築",
+        icon: `<svg class="w-5 h-5 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>`,
+        actions: "持續發行新台幣無擔保綠色債券支應綠建築與環保設備支出；全廠房依美國 LEED 與台灣 EEWH 黃金級以上標準設計興建。",
+        metrics: "截至 2026/09 取得 58 座 LEED（3 白金、55 黃金）與 33 座 EEWH（22 鑽石）；2026 綠債計畫總投資 2,149 億元。",
+        target: "2050 淨零與自然無淨損失",
+        analogy: "蓋房子就像穿上一件「自帶隔熱、雨水回收和節能設計的機能外套」，並用專款專用的綠債存摺付錢。"
+      }
+    ];
+
+    const timelineData = [
+      { year: "2020", tag: "制度起步", color: "bg-slate-800", title: "加入 RE100、首發綠色債券與沃旭 20 年 CPPA", desc: "正式加入 RE100 倡議，與沃旭能源簽署 920MW 大彰化西南第二階段及西北風場 20 年購售電合約；同年 12 月首度發行國內綠色債券。" },
+      { year: "2021–2023", tag: "目標加速", color: "bg-[#0f2b46]", title: "承諾 2050 淨零、RE100 提前至 2040", desc: "宣示 2050 年淨零排放目標；2023 年 9 月將全球 RE100 目標由 2050 提前至 2040（2030 達 RE60），並首創國內再生能源聯合採購模式。" },
+      { year: "2024", tag: "海外達標", color: "bg-sky-700", title: "海外廠區範疇一二淨零、零廢中心啟用", desc: "海外生產據點達成範疇一與範疇二淨零排放；台灣廠區使用 100% 碳中和天然氣；啟用台中零廢製造中心並發布首本《氣候暨自然報告》。" },
+      { year: "2025", tag: "SBTi 基準年", color: "bg-emerald-600", title: "加入 SBTi、台灣首度導入離岸風電", desc: "世界地球日宣布加入 SBTi，重設 2025 為基準年。全球綠電達 57.8 億度（20.1%），台灣廠區首度使用離岸風電；投入 1.6 億元補助供應鏈減碳，並參與整合逾 40 家業者的綠電彈性分配試行。" },
+      { year: "2026", tag: "全面深化", color: "bg-emerald-700", title: "沃旭 920MW 完工、IFRS S2 上路、綠債密集發行", desc: "適用 IFRS S2 永續揭露準則，規劃 ESG 納入全體員工績效薪酬。9 月沃旭 920MW 風場完工全供台積電；9 月綠債計畫書規模達 2,149 億元；截至 2026/12 最新一期 69 億綠債定價完成。" },
+      { year: "2030", tag: "中期硬指標", color: "bg-amber-600", title: "RE60＋範疇一二減 31%＋範疇三減 15%", desc: "範疇一二回到 2020 年排放水準（較 2025 年減 31%），範疇三較 2025 年減 15%，每用 1 度電生產為全球節省近 7 度電。" },
+      { year: "2040", tag: "長期轉折", color: "bg-teal-600", title: "全球 RE100 與水資源正效益（Water Positive）", desc: "全球所有營運據點達成 100% 再生能源使用，並實現水資源正效益承諾。" },
+      { year: "2050", tag: "最終願景", color: "bg-[#0f2b46]", title: "淨零排放（Net Zero）與自然正向影響（NPI）", desc: "全價值鏈達成溫室氣體淨零排放，同時實踐自然與生物多樣性無淨損失（NNL）與正向影響（NPI）。" }
+    ];
+
+    // ---------- Render Architecture Detail Panel ----------
+    function renderNodeDetail(key) {
+      const d = nodeDetails[key];
+      const badgeColors = {
+        sky: "bg-sky-100 text-sky-800 border-sky-200",
+        emerald: "bg-emerald-100 text-emerald-800 border-emerald-200",
+        amber: "bg-amber-100 text-amber-800 border-amber-200"
+      };
+      const panel = document.getElementById("nodeDetailPanel");
+      panel.innerHTML = `
+        <div class="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
+          <div class="space-y-2 lg:max-w-2xl">
+            <span class="badge-pill border ${badgeColors[d.color]}">${d.tag}</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#0f2b46]">${d.title}</h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${d.desc}</p>
+            <p class="rounded-lg bg-white px-3 py-2 text-xs text-emerald-900 border border-emerald-200/80">
+              <strong>生活化比喻：</strong>${d.analogy}
+            </p>
+          </div>
+          <div class="grid grid-cols-1 gap-2 sm:grid-cols-3 lg:grid-cols-1 lg:min-w-[230px]">
+            ${d.metrics.map(m => `
+              <div class="rounded-lg bg-white px-3.5 py-2.5 border border-slate-200/80 shadow-xs">
+                <p class="text-[11px] font-medium text-slate-500">${m.label}</p>
+                <p class="text-sm font-extrabold text-[#0f2b46]">${m.value}</p>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll(".svg-node").forEach(node => {
+      node.addEventListener("click", () => {
+        document.querySelectorAll(".svg-node").forEach(n => n.classList.remove("active"));
+        node.classList.add("active");
+        renderNodeDetail(node.dataset.node);
+      });
+    });
+    renderNodeDetail("scope1");
+
+    // ---------- Render Pillars Table & Filter ----------
+    function renderPillarsTable(filter = "all") {
+      const tbody = document.getElementById("pillarsTableBody");
+      const rows = filter === "all" ? pillarsData : pillarsData.filter(p => p.category === filter);
+      tbody.innerHTML = rows.map(r => `
+        <tr class="hover:bg-slate-50/70 transition-colors">
+          <td class="px-4 py-3.5 align-top">
+            <div class="flex items-start gap-2.5">
+              <span class="mt-0.5 shrink-0 rounded-lg bg-slate-100 p-1.5">${r.icon}</span>
+              <span class="font-bold text-[#0f2b46] leading-snug">${r.name}</span>
+            </div>
+          </td>
+          <td class="px-4 py-3.5 align-top text-slate-700 leading-relaxed">${r.actions}</td>
+          <td class="px-4 py-3.5 align-top text-slate-800 font-medium leading-relaxed">${r.metrics}</td>
+          <td class="px-4 py-3.5 align-top">
+            <span class="inline-block rounded-md bg-slate-100 px-2 py-1 text-[11px] font-bold text-[#0f2b46]">${r.target}</span>
+          </td>
+          <td class="px-4 py-3.5 align-top bg-emerald-50/35 text-emerald-950 leading-relaxed">${r.analogy}</td>
+        </tr>
+      `).join("");
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => {
+          b.classList.remove("bg-[#0f2b46]", "text-white");
+          b.classList.add("bg-white", "text-slate-600", "border", "border-slate-200");
+        });
+        btn.classList.remove("bg-white", "text-slate-600", "border", "border-slate-200");
+        btn.classList.add("bg-[#0f2b46]", "text-white");
+        renderPillarsTable(btn.dataset.filter);
+      });
+    });
+    renderPillarsTable("all");
+
+    // ---------- Render Single-Axis Timeline ----------
+    document.getElementById("timelineItems").innerHTML = timelineData.map(item => `
+      <div class="relative">
+        <span class="absolute -left-[27px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-white ${item.color} shadow sm:-left-[31px]"></span>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-sm font-extrabold text-[#0f2b46]">${item.year}</span>
+          <span class="rounded-full px-2.5 py-0.5 text-[11px] font-semibold text-white ${item.color}">${item.tag}</span>
+          <h3 class="text-sm sm:text-base font-bold text-slate-900">${item.title}</h3>
+        </div>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">${item.desc}</p>
+      </div>
+    `).join("");
+
+    // ---------- Chart 1: GHG Emissions (Toggleable) ----------
+    const ghgCtx = document.getElementById("ghgChart").getContext("2d");
+    const ghgChart = new Chart(ghgCtx, {
+      type: "bar",
+      data: {
+        labels: ["範疇一（直接排放）", "範疇二（外購電力）", "範疇三（價值鏈）*"],
+        datasets: [
+          {
+            label: "2024 年",
+            data: [181.94, 1095.74, 822.32],
+            backgroundColor: "#94a3b8",
+            borderRadius: 6
+          },
+          {
+            label: "2025 年",
+            data: [219.65, 1113.06, 3629.9],
+            backgroundColor: "#0f2b46",
+            borderRadius: 6
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: "top", labels: { boxWidth: 12, font: { size: 12 } } },
+          tooltip: {
+            callbacks: {
+              label: ctx => `${ctx.dataset.label}: ${ctx.parsed.y.toLocaleString()} 萬噸 CO₂e`
+            }
+          }
+        },
+        scales: {
+          y: { beginAtZero: true, grid: { color: "#f1f5f9" }, title: { display: true, text: "萬噸 CO₂e", font: { size: 11 } } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    document.querySelectorAll(".ghg-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".ghg-tab").forEach(t => {
+          t.classList.remove("bg-white", "text-[#0f2b46]", "shadow-sm");
+          t.classList.add("text-slate-600");
+        });
+        tab.classList.add("bg-white", "text-[#0f2b46]", "shadow-sm");
+        tab.classList.remove("text-slate-600");
+
+        if (tab.dataset.ghgMode === "abs") {
+          ghgChart.data.labels = ["範疇一（直接排放）", "範疇二（外購電力）", "範疇三（價值鏈）*"];
+          ghgChart.data.datasets = [
+            { label: "2024 年", data: [181.94, 1095.74, 822.32], backgroundColor: "#94a3b8", borderRadius: 6 },
+            { label: "2025 年", data: [219.65, 1113.06, 3629.9], backgroundColor: "#0f2b46", borderRadius: 6 }
+          ];
+          ghgChart.options.scales.y.title.text = "萬噸 CO₂e";
+          ghgChart.options.plugins.tooltip.callbacks.label = ctx => `${ctx.dataset.label}: ${ctx.parsed.y.toLocaleString()} 萬噸 CO₂e`;
+        } else {
+          ghgChart.data.labels = ["2024 年營收碳密集度", "2025 年營收碳密集度"];
+          ghgChart.data.datasets = [
+            { label: "每百萬元營收碳排（噸）", data: [4.2698, 3.4], backgroundColor: ["#64748b", "#059669"], borderRadius: 8, barPercentage: 0.45 }
+          ];
+          ghgChart.options.scales.y.title.text = "噸 CO₂e / 百萬元";
+          ghgChart.options.plugins.tooltip.callbacks.label = ctx => `${ctx.parsed.y} 噸 CO₂e / 百萬元`;
+        }
+        ghgChart.update();
+      });
+    });
+
+    // ---------- Chart 2: 2025 Global Renewable Energy Mix ----------
+    new Chart(document.getElementById("reMixChart").getContext("2d"), {
+      type: "doughnut",
+      data: {
+        labels: ["風力發電", "太陽光電", "水力發電", "其他"],
+        datasets: [{
+          data: [41.0, 33.4, 24.8, 0.8],
+          backgroundColor: ["#0284c7", "#f59e0b", "#14b8a6", "#cbd5e1"],
+          borderWidth: 2,
+          borderColor: "#ffffff"
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: "62%",
+        plugins: {
+          legend: { position: "bottom", labels: { boxWidth: 11, font: { size: 11 } } },
+          tooltip: {
+            callbacks: { label: ctx => `${ctx.label}: ${ctx.parsed}%` }
+          }
+        }
+      }
+    });
+
+    // ---------- Chart 3: Interactive 2030 RE60 Gap Simulator ----------
+    const SIGNED_RE = 158; // 7.3 GW estimated annual supply in 億度
+    const TW_2025_RE = 29.4;
+
+    const gapCtx = document.getElementById("gapChart").getContext("2d");
+    const gapChart = new Chart(gapCtx, {
+      type: "bar",
+      data: {
+        labels: ["2025 台灣綠電實績", "已簽約 7.3 GW 年供估", "2030 目標綠電需求", "預估供給缺口"],
+        datasets: [{
+          label: "億度",
+          data: [TW_2025_RE, SIGNED_RE, 240, 82],
+          backgroundColor: ["#0284c7", "#059669", "#0f2b46", "#e11d48"],
+          borderRadius: 8,
+          barPercentage: 0.62
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: { label: ctx => `${ctx.parsed.y.toFixed(1)} 億度` }
+          }
+        },
+        scales: {
+          y: { beginAtZero: true, max: 350, grid: { color: "#f1f5f9" }, title: { display: true, text: "億度（kWh × 10⁸）", font: { size: 11 } } },
+          x: { grid: { display: false }, ticks: { font: { size: 11 } } }
+        }
+      }
+    });
+
+    function updateSimulator() {
+      const demand = Number(document.getElementById("demandSlider").value);
+      const pct = Number(document.getElementById("reTargetSlider").value);
+      const required = Math.round(demand * (pct / 100) * 10) / 10;
+      const gap = Math.round((required - SIGNED_RE) * 10) / 10;
+
+      document.getElementById("demandValue").textContent = `${demand} 億度`;
+      document.getElementById("reTargetValue").textContent = `${pct}%`;
+      document.getElementById("simRequired").textContent = `${required} 億度`;
+
+      const gapEl = document.getElementById("simGap");
+      const insightEl = document.getElementById("simInsight");
+
+      if (gap > 0) {
+        gapEl.textContent = `${gap} 億度`;
+        gapEl.className = "mt-0.5 text-lg font-extrabold text-rose-700";
+        insightEl.innerHTML = `在此情境下，已簽約案場尚缺 <strong>${gap} 億度/年</strong>，約相當於 <strong>${(gap / 10).toFixed(1)} 十億度</strong>的新增綠電供給（依 2025 新北市年用電 223.9 億度參考，缺口約占新北市 <strong>${((gap / 223.9) * 100).toFixed(0)}%</strong> 用電）。`;
+      } else {
+        gapEl.textContent = `盈餘 ${Math.abs(gap)} 億度`;
+        gapEl.className = "mt-0.5 text-lg font-extrabold text-emerald-700";
+        insightEl.innerHTML = `在此情境下，已簽約 7.3 GW 綠電組合足以覆蓋 2030 年目標，並有 <strong>${Math.abs(gap)} 億度</strong>餘裕可供緩衝或支應後續成長。`;
+      }
+
+      gapChart.data.datasets[0].data = [TW_2025_RE, SIGNED_RE, required, Math.max(0, gap)];
+      gapChart.data.datasets[0].backgroundColor = ["#0284c7", "#059669", "#0f2b46", gap > 0 ? "#e11d48" : "#10b981"];
+      gapChart.options.scales.y.max = Math.max(280, Math.ceil((required + 40) / 50) * 50);
+      gapChart.update();
+    }
+
+    document.getElementById("demandSlider").addEventListener("input", updateSimulator);
+    document.getElementById("reTargetSlider").addEventListener("input", updateSimulator);
+    updateSimulator();
+
+    // ---------- Section 6: Carbon Inventory Step-by-Step ----------
+    const invSteps = [
+      {
+        step: "01",
+        short: "邊界設定",
+        title: "Step 1：設定「組織邊界」與「營運邊界」",
+        what: "先畫出盤查範圍地圖：決定哪些子公司、廠房算在內（組織邊界，台積電 2025 年依 SBTi 要求納入所有合併財報母子公司）；再界定要算哪些排放類別（範疇一直接、範疇二外購能源、範疇三價值鏈）。",
+        tsmc: "2024 年範疇三未含日本廠；2025 年擴增納入所有已完成合併財報之母子公司，確保與國際金融財報邊界一致。",
+        analogy: "就像記帳前先決定：「這本帳只記我自己，還是連配偶、小孩和副業店面都要一起算？」"
+      },
+      {
+        step: "02",
+        short: "排放源鑑別",
+        title: "Step 2：找出所有排放源並分類（範疇一／二／三）",
+        what: "逐一盤點廠內與供應鏈會產生溫室氣體的活動：範疇一（製程含氟氣體、天然氣鍋爐、公務車、冷媒逸散）；範疇二（外購電力、蒸汽）；範疇三（原物料、資本財、運輸、廢棄物、員工通勤與差旅等）。",
+        tsmc: "半導體最特別的排放源是蝕刻與清潔製程使用的高 GWP 含氟氣體（PFCs），以及晶圓廠 24 小時運轉龐大的外購電力。",
+        analogy: "就像把家中所有會花電費或瓦斯費的家電（冰箱、冷氣、熱水器、瓦斯爐、外送運費）列成一張完整清單。"
+      },
+      {
+        step: "03",
+        short: "數據蒐集",
+        title: "Step 3：蒐集活動數據與佐證單據",
+        what: "蒐集每個排放源的「使用量」（活動數據）：台電電費單（度數）、氣體鋼瓶使用紀錄、天然氣帳單、供應商出貨單據與廢棄物清運聯單；數據品質分為直接量測、質量平衡或財務支出法。",
+        tsmc: "透過廠務系統自動記錄用電與製程氣體流量，並要求第一階供應商完成盤查與上傳數據至供應商管理平台。",
+        analogy: "月底收集所有水電帳單、加油發票與網購收據，每一筆都要有憑有據才能算得準。"
+      },
+      {
+        step: "04",
+        short: "計算排放",
+        title: "Step 4：套用排放係數與 GWP 換算 CO₂e",
+        what: "公式為「活動數據 × 排放係數 × GWP（全球暖化潛勢）」。因甲烷、含氟氣體（如 NF₃、SF₆、CF₄）的暖化能力遠高於二氧化碳，必須全部統一換算成「公噸二氧化碳當量（tCO₂e）」。",
+        tsmc: "2025 年計算結果：範疇一 219.65 萬噸、範疇二 1,113.06 萬噸、範疇三 3,629.9 萬噸 CO₂e；營收碳密集度降至 3.4 噸/百萬元。",
+        analogy: "就像把日圓、美元、歐元消費全部乘上匯率，統一換算成新台幣才能算出總共花了多少錢。"
+      },
+      {
+        step: "05",
+        short: "第三方查證",
+        title: "Step 5：內部稽核與外部第三方查證（ISO 14064-3）",
+        what: "先完成內部交叉覆核，確認無漏報或重複計算；再委託合格查驗機構依 ISO 14064-3 進行現場與文件查證（合理保證或有限保證等級），取得正式查證聲明書。",
+        tsmc: "依環境部與證交所規定，所有盤查數據須經過獨立第三方查驗機構稽核，確保對外揭露具備高度公信力。",
+        analogy: "算完家計帳後，請會計師把每張發票抽查一遍並蓋章，證明沒有算錯或漏記。"
+      },
+      {
+        step: "06",
+        short: "登錄揭露",
+        title: "Step 6：政府平台登錄、財報揭露與追蹤減量",
+        what: "將查證結果登錄至環境部「事業溫室氣體排放量資訊平台」與證交所 ESG 數位平台，寫入永續報告書與 IFRS S2 氣候相關揭露，並據此制定熱點減量方案。",
+        tsmc: "台積電已據 2025 基準年訂定 SBTi 路徑：2030 年範疇一二減 31%、範疇三減 15%，並把 ESG 指標連動全員績效薪酬。",
+        analogy: "就像健檢報告出爐後存檔追蹤，針對紅字項目（排碳熱點）擬定明年的飲食與運動減重計畫。"
+      }
+    ];
+
+    function renderInvStep(idx) {
+      const s = invSteps[idx];
+      document.querySelectorAll(".inv-btn").forEach((b, i) => {
+        if (i === idx) {
+          b.className = "inv-btn rounded-xl bg-[#0f2b46] p-3 text-left text-white shadow-md transition";
+        } else {
+          b.className = "inv-btn rounded-xl bg-slate-50 p-3 text-left text-slate-700 border border-slate-200 hover:bg-slate-100 transition";
+        }
+      });
+      document.getElementById("invStepDetail").innerHTML = `
+        <div class="space-y-2.5">
+          <span class="badge-pill bg-sky-100 text-sky-800 border border-sky-200">ISO 14064-1 步驟 ${s.step} / 06</span>
+          <h3 class="text-base sm:text-lg font-extrabold text-[#0f2b46]">${s.title}</h3>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${s.what}</p>
+          <div class="grid grid-cols-1 gap-2.5 pt-1 md:grid-cols-2">
+            <div class="rounded-lg bg-white p-3 border border-slate-200/80 text-xs text-slate-700 leading-relaxed">
+              <strong class="text-[#0f2b46]">台積電實務對應：</strong>${s.tsmc}
+            </div>
+            <div class="rounded-lg bg-emerald-50/70 p-3 border border-emerald-200/80 text-xs text-emerald-950 leading-relaxed">
+              <strong>生活化比喻：</strong>${s.analogy}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    document.getElementById("invStepButtons").innerHTML = invSteps.map((s, i) => `
+      <button type="button" data-inv-idx="${i}" class="inv-btn rounded-xl bg-slate-50 p-3 text-left text-slate-700 border border-slate-200 hover:bg-slate-100 transition">
+        <div class="text-[11px] font-bold opacity-75">STEP ${s.step}</div>
+        <div class="mt-0.5 text-xs sm:text-sm font-extrabold">${s.short}</div>
+      </button>
+    `).join("");
+
+    document.querySelectorAll(".inv-btn").forEach(btn => {
+      btn.addEventListener("click", () => renderInvStep(Number(btn.dataset.invIdx)));
+    });
+    renderInvStep(0);
+
+    // ---------- Section 7: RE100 Progress Chart ----------
+    new Chart(document.getElementById("re100Chart").getContext("2d"), {
+      type: "line",
+      data: {
+        labels: ["2021 實績", "2022 實績", "2023 實績", "2024 實績", "2025 實績", "2026 目標", "2030 目標", "2040 目標"],
+        datasets: [{
+          label: "全球再生能源使用占比 (%)",
+          data: [9.2, 10.4, 11.2, 14.1, 20.1, 35, 60, 100],
+          borderColor: "#059669",
+          backgroundColor: "rgba(5, 150, 105, 0.12)",
+          fill: true,
+          tension: 0.28,
+          borderWidth: 3,
+          pointRadius: 5,
+          pointBackgroundColor: ["#0f2b46", "#0f2b46", "#0f2b46", "#0f2b46", "#059669", "#d97706", "#d97706", "#0284c7"],
+          pointBorderColor: "#ffffff",
+          pointBorderWidth: 2
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: "top", labels: { boxWidth: 12, font: { size: 12 } } },
+          tooltip: { callbacks: { label: ctx => `${ctx.parsed.y}%` } }
+        },
+        scales: {
+          y: { beginAtZero: true, max: 105, grid: { color: "#f1f5f9" }, title: { display: true, text: "占比 (%)", font: { size: 11 } } },
+          x: { grid: { display: false }, ticks: { font: { size: 11 } } }
+        }
+      }
+    });
+
+    // ---------- Section 8: T-REC Tabs (Buyer vs Generator) ----------
+    const trecViews = {
+      buyer: `
+        <div class="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+            <span class="text-xs font-extrabold text-sky-700">管道 1・直供</span>
+            <h4 class="mt-1 text-sm font-bold text-[#0f2b46]">向發電業直購拉專線</h4>
+            <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">不經過台電公用電網，直接拉專線把綠電送到廠房，適合距離案場極近的大型用戶。</p>
+          </div>
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/50 p-4">
+            <span class="text-xs font-extrabold text-emerald-700">管道 2・轉供（台積電主力）</span>
+            <h4 class="mt-1 text-sm font-bold text-[#0f2b46]">向發電業簽 CPPA 轉供</h4>
+            <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">如台積電與沃旭簽 20 年 920MW 合約，經台電電網轉供至各廠電號，電證合一取得 T-REC。</p>
+          </div>
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/50 p-4">
+            <span class="text-xs font-extrabold text-emerald-700">管道 3・售電業</span>
+            <h4 class="mt-1 text-sm font-bold text-[#0f2b46]">向再生能源售電業購電</h4>
+            <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">由售電業整合多個太陽光電或風電案場，送台電轉供；台積電 2025 年亦整合逾 40 家業者做 15 分鐘彈性匹配。</p>
+          </div>
+          <div class="rounded-xl border border-amber-200 bg-amber-50/50 p-4">
+            <span class="text-xs font-extrabold text-amber-700">管道 4・電證分離</span>
+            <h4 class="mt-1 text-sm font-bold text-[#0f2b46]">憑證中心平台競標</h4>
+            <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">不買實體電力，直接於平台競標購買自用發電設備釋出之 T-REC，簽約後 6 個月內完成讓與登錄與宣告。</p>
+          </div>
+        </div>
+      `,
+      generator: `
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+            <span class="text-xs font-extrabold text-[#0f2b46]">STEP 1・註冊申請</span>
+            <p class="mt-1 text-xs text-slate-600 leading-relaxed">至國家再生能源憑證中心註冊帳號，上傳公司登記、設備登記證明與電號文件（採躉購 FIT 者不適用）。</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+            <span class="text-xs font-extrabold text-[#0f2b46]">STEP 2・文件與現場查核</span>
+            <p class="mt-1 text-xs text-slate-600 leading-relaxed">由查驗機構進行書面審查與現場設備查核，通過後取得「查核報告」與發電設備編號。</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+            <span class="text-xs font-extrabold text-[#0f2b46]">STEP 3・電量數據登錄</span>
+            <p class="mt-1 text-xs text-slate-600 leading-relaxed">自動回傳型須每 15 分鐘回傳電表數據；非自動回傳須於每月 3 日前上傳前月電表照片與數據。</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+            <span class="text-xs font-extrabold text-[#0f2b46]">STEP 4・滿 1,000 度核發</span>
+            <p class="mt-1 text-xs text-slate-600 leading-relaxed">每累計 1,000 度電核發 1 張電子憑證，繳交審查費後登錄至申請人平台帳戶。</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+            <span class="text-xs font-extrabold text-[#0f2b46]">STEP 5・媒合與競標交易</span>
+            <p class="mt-1 text-xs text-slate-600 leading-relaxed">賣方登錄能源類型與數量，買方繳交保證金出價競標，採價高者得標或雙方議約。</p>
+          </div>
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4">
+            <span class="text-xs font-extrabold text-emerald-800">STEP 6・讓與與使用宣告</span>
+            <p class="mt-1 text-xs text-slate-700 leading-relaxed">雙方於公告日起 6 個月內辦妥讓與，受讓人取得持有權與宣告權後，原持有人不得再重複使用。</p>
+          </div>
+        </div>
+      `
+    };
+
+    function renderTrecTab(mode) {
+      document.getElementById("trecTabContent").innerHTML = trecViews[mode];
+    }
+
+    document.querySelectorAll(".trec-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".trec-tab").forEach(b => {
+          b.className = "trec-tab rounded-full px-4 py-1.5 text-slate-600 hover:text-[#0f2b46]";
+        });
+        btn.className = "trec-tab rounded-full bg-[#0f2b46] px-4 py-1.5 text-white shadow-sm";
+        renderTrecTab(btn.dataset.trecTab);
+      });
+    });
+    renderTrecTab("buyer");
+
+    // ---------- Section 8: T-REC Controversies ----------
+    const controversies = [
+      {
+        cat: "market",
+        badge: "餘電與成本",
+        color: "rose",
+        title: "1. 餘電「買愈多虧愈多」與電證分離新案爭議",
+        body: "台灣採 15 分鐘匹配與 Take-or-Pay 長約。當企業用電時段與發電不一致產生「餘電」流回電網時，企業既付了錢卻拿不到憑證（台達電、Google 皆曾反映）。2026 年政府預告「餘電電證分離」修正案，但學界與業界擔憂若餘電 0 元無償回流、企業尖峰仍須重買台電電價，形同重複付費。",
+        analogy: "買了預付餐券卻錯過供餐時段，飯被收回沒得吃，還不給你蓋集點章，晚上餓了只好再掏錢重買一份。"
+      },
+      {
+        cat: "rule",
+        badge: "洗綠風險",
+        color: "amber",
+        title: "2. 「外加性」與洗綠（Greenwashing）疑慮",
+        body: "若企業僅購買早已營運多年的老案場憑證，並未真正促成新的再生能源電廠興建，常被環團批評為「紙上減碳」。為此，RE100 自 2024 年起規定案場須於 15 年內併網（老案場上限 15%），並鼓勵第一手長期 CPPA。",
+        analogy: "說自己支持環保，但只是買下別人 20 年前種的老樹冠名權，並沒讓土地多長出一棵新樹。"
+      },
+      {
+        cat: "rule",
+        badge: "重複計算",
+        color: "indigo",
+        title: "3. 雙重計算（Double Counting）風險",
+        body: "若同一批 1,000 度綠電的實體電力被計入電網平均排碳係數、而憑證又被賣給另一家企業宣告零碳，就會發生「一度電減兩次碳」。台灣 T-REC 明定「讓與以一次為原則」並採唯一序號註記；2027 年起 RE100 要求經電網購電須完成憑證註銷。",
+        analogy: "像同一張高鐵票同時拿去公司報帳又給朋友退票領錢，必須剪票蓋章（註銷）才能防止重複申報。"
+      },
+      {
+        cat: "market",
+        badge: "排擠效應",
+        color: "rose",
+        title: "4. 大廠搶購排擠中小企業與價格不透明",
+        body: "T-REC 平台不公開成交價，買方缺乏定價基準。台積電等巨頭以長約鎖定大量離岸風電與光電（光電業者直呼「2 年後的電都賣光了」），造成中小企業買不到綠電或成本高漲，政府因此推動「中小企業平價綠電專案」與台電小額綠電。",
+        analogy: "大胃王把餐廳一整年份的包廂與食材全包走，散客不僅訂不到位，連單點便當價格也被推高。"
+      },
+      {
+        cat: "rule",
+        badge: "法規脫鉤",
+        color: "amber",
+        title: "5. 台灣法規與國際倡議認列不一致",
+        body: "單買「電證分離」T-REC 雖可用於一般 ESG 報告書，但台灣《再生能源發展條例》用電大戶條款強制要求「電證合一」；此外，購買 T-REC 僅能降低範疇二排放，不能直接抵扣環境部碳費，常令企業採購時陷入混亂。",
+        analogy: "同一張集點卡，便利商店（ESG）收，但繳稅窗口（用電大戶／碳費）說「這張不能抵」。"
+      },
+      {
+        cat: "rule",
+        badge: "時間落差",
+        color: "sky",
+        title: "6. 年度總量匹配 vs 24/7 逐時匹配爭議",
+        body: "現行 T-REC 與 RE100 採「全年度總量結算」，忽略太陽能白天發電、夜晚停機的間歇特性。即使企業宣告 RE100，在無風無光時段仍依賴火力發電。GHG Protocol 正修訂準則限縮寬鬆抵減，推升 Google 24/7 CFE 等逐時匹配標準。",
+        analogy: "帳面上說自己「今天吃了 3 碗飯和 3 份菜很均衡」，實際上卻是中午狂吃 6 份菜、晚上只吃炸雞。"
+      },
+      {
+        cat: "rule",
+        badge: "基準年重設",
+        color: "amber",
+        title: "7. 基準年重設：「強度減碳」與「絕對減量」的落差",
+        body: "台積電原訂 2025 年產品碳排強度較 2020 年減 10%，但受擴產影響，2024 年該指標反而較 2020 年高出 19%。2025 年加入 SBTi 後改以 2025 為新基準年（2030 範疇一二減 31%），環團 TCAN 密切關注這是否形同將歷史高點當起跑線，往後每年須硬減約 4.2%。",
+        analogy: "減重原本說好從 60 公斤減到 54 公斤，結果先胖到 70 公斤再宣布「從今天開始重新起算減 10%」。"
+      },
+      {
+        cat: "policy",
+        badge: "能源路線",
+        color: "indigo",
+        title: "8. 「非核家園」與 AI 穩定基載電力的拉鋸",
+        body: "AI 資料中心與晶圓廠需 24 小時穩定電力，風光具間歇性。兩大國際標準亦存在分歧：RE100 排除核能（認為買核電不會多蓋新電廠），但 Google 24/7 CFE 認可核能。台灣社會在「離岸風電＋長時儲能」與「低碳核電基載」之間仍持續拉鋸。",
+        analogy: "家裡辦 24 小時不斷電派對，一邊堅持只用新鮮太陽能和海風，另一邊說陰天沒風還是需要備用發電機。"
+      },
+      {
+        cat: "policy",
+        badge: "土地與生態",
+        color: "rose",
+        title: "9. 再生能源開發的土地、漁業與社區衝突",
+        body: "台灣地狹人稠，地面型光電常面臨農地變更、魚電共生與地方抗議，離岸風電則涉及漁場權益與海洋生態影響。當審查與地方溝通卡關時，綠電建置進度便追不上半導體擴產，導致光電業者喊出「2 年後的電都賣光」，放大 2030 RE60 缺口風險。",
+        analogy: "大家都要買有機蔬菜，但沒人想把自家旁邊的空地或魚塭改成菜園，結果供不應求、菜價愈漲愈高。"
+      },
+      {
+        cat: "market",
+        badge: "電網成本",
+        color: "rose",
+        title: "10. 電網升級成本誰買單？「全民補貼 vs 使用者付費」",
+        body: "台積電台灣用電已占全台逾一成，2030 年恐達 400 億度（約 15%）。電網強化、儲能與備載機組成本該由民生電價分攤或用電巨頭自付，成為政策爭點；對照美國 2026/03 已邀集 Google、Meta、Microsoft 等 7 家科技巨頭簽署「電費保護承諾」，自行負擔電力與電網升級費用。",
+        analogy: "社區裡開了一間 24 小時耗電超大廚房，整棟大樓必須加粗電線，鄰居會問：「改線費應該全部住戶平分，還是廚房自己出？」"
+      },
+      {
+        cat: "policy",
+        badge: "區域落差",
+        color: "sky",
+        title: "11. 海外廠輕鬆 RE100，台灣本廠僅 11.4% 的結構落差",
+        body: "台積電海外據點已於 2024 年達成範疇一二淨零與 100% 綠電，但占耗電主力的台灣廠區 2025 年僅 11.4%。關鍵在 RE100「同市場原則」：海外綠電市場成熟，台灣供給速度卻落後擴產，且國外買再多也不能跨海抵換台灣廠區。",
+        analogy: "在海外分店門口就有大型有機超市，很容易吃滿 100% 有機餐；但台灣總店附近菜市場供貨還不夠，不能從國外空運來抵帳。"
+      },
+      {
+        cat: "policy",
+        badge: "技術門檻",
+        color: "amber",
+        title: "12. 碳捕捉與水資源正效益的「示範規模」落差",
+        body: "半導體製程排氣二氧化碳濃度普遍極低，難以直接捕捉；台積電目前於中科零廢製造中心針對燃燒後近 5% 濃度廢氣試行薄膜碳捕捉，距抵減百萬噸級碳排仍有距離。水資源雖有南科等高階再生水廠，枯水期民生、農業與科技廠用水調配仍高度敏感。",
+        analogy: "就像想把空氣裡的鹽巴撈出來煮菜，濃度太低很難抓；只有在熬得很濃的湯（高濃度廢氣）裡才撈得到。"
+      }
+    ];
+
+    function renderControversies(filter = "all") {
+      const badgeStyles = {
+        rose: "bg-rose-50 text-rose-800 border-rose-200",
+        amber: "bg-amber-50 text-amber-800 border-amber-200",
+        indigo: "bg-indigo-50 text-indigo-800 border-indigo-200",
+        sky: "bg-sky-50 text-sky-800 border-sky-200"
+      };
+      const items = filter === "all" ? controversies : controversies.filter(c => c.cat === filter);
+      const catIcons = {
+        market: `<svg class="w-4 h-4 text-rose-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>`,
+        rule: `<svg class="w-4 h-4 text-amber-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8l7-5 7 5M3 16l4-8 4 8a4 4 0 0 1-8 0zM13 16l4-8 4 8a4 4 0 0 1-8 0z"/></svg>`,
+        policy: `<svg class="w-4 h-4 text-sky-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>`
+      };
+      document.getElementById("controversyGrid").innerHTML = items.map(c => `
+        <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge-pill border ${badgeStyles[c.color]}">${c.badge}</span>
+              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-50 border border-slate-200">${catIcons[c.cat]}</span>
+            </div>
+            <h4 class="mt-2.5 text-sm font-extrabold text-[#0f2b46] leading-snug">${c.title}</h4>
+            <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">${c.body}</p>
+          </div>
+          <p class="mt-3 rounded-lg bg-emerald-50/70 px-3 py-2 text-[11.5px] text-emerald-950 border border-emerald-200/80 leading-relaxed">
+            <strong>💡 生活比喻：</strong>${c.analogy}
+          </p>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".cfilter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cfilter-btn").forEach(b => {
+          b.className = "cfilter-btn rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50";
+        });
+        btn.className = "cfilter-btn rounded-full bg-[#0f2b46] px-3 py-1 text-xs font-semibold text-white";
+        renderControversies(btn.dataset.cfilter);
+      });
+    });
+    renderControversies("all");
+
+    // ---------- Section 9: Where TSMC Buys Green Energy ----------
+    const suppliersData = [
+      {
+        cat: "wind",
+        name: "沃旭能源 Ørsted（大彰化西南二階＋西北）",
+        type: "離岸風電",
+        typeColor: "bg-sky-100 text-sky-800",
+        scale: "920 MW｜20 年固定價 CPPA（2020/07 簽約，100% 專供台積電）",
+        status: "2025/07 首座風機併聯，2026/09/01 正式完工進入運維階段，全球首座專供台積電的大型離岸風場。",
+        analogy: "就像包下整座海上風車牧場 20 年，所有吹出來的電 100% 直送台積電家門。"
+      },
+      {
+        cat: "wind",
+        name: "海龍離岸風電 Hai Long（三井、北陸能源、淨達力）",
+        type: "離岸風電",
+        typeColor: "bg-sky-100 text-sky-800",
+        scale: "總裝置量逾 1 GW（73 座風機）｜原躉購 2A 轉簽企業 CPPA",
+        status: "2026/11/17 正式宣布完工；報導指出台積電年掃逾 70 億度離岸風電，地板價約 5.5 元/度。",
+        analogy: "原本賣給公營電廠（台電）的大批海風電，後來改由台積電直接整批簽走。"
+      },
+      {
+        cat: "wind",
+        name: "達德能源 wpd（離岸／陸域風電）",
+        type: "離岸風電",
+        typeColor: "bg-sky-100 text-sky-800",
+        scale: "簽約 1.2 GW（2021 年報導簽購大型綠電長約）",
+        status: "台積電早期鎖定大型風電供給的核心夥伴之一，協助奠定台灣企業自主購電基礎。",
+        analogy: "早在大家搶破頭之前，就先跟大型風電供應商訂下長期批發訂單。"
+      },
+      {
+        cat: "solar",
+        name: "屋頂型太陽光電採購專案（多座國內案場）",
+        type: "太陽光電",
+        typeColor: "bg-amber-100 text-amber-800",
+        scale: "1.2 GW 持續購入（2026 綠債計畫書揭露，2025 轉供合計達 2.3 GW）",
+        status: "透過長期 CPPA 與轉供機制持續收購國內屋頂型太陽能電力，分散單一案場風險。",
+        analogy: "不只包大風場，也像在全台成千上萬個工廠屋頂「集資收購小農太陽能」。"
+      },
+      {
+        cat: "solar",
+        name: "綠電彈性分配試行計畫（逾 40 家業者）",
+        type: "售電平台",
+        typeColor: "bg-emerald-100 text-emerald-800",
+        scale: "整合逾 40 家再生能源發電與售電業者｜每 15 分鐘彈性匹配",
+        status: "2025 年參與經濟部與台電沙盒試行計畫，依各廠區即時用電需求彈性分配綠電與 T-REC。",
+        analogy: "像建立專屬的「綠電外送調度中心」，把 40 多家供應商的電每 15 分鐘精準送到不同廠房。"
+      },
+      {
+        cat: "self",
+        name: "台積電廠區自發自用太陽能（含美國亞利桑那廠）",
+        type: "自建太陽能",
+        typeColor: "bg-teal-100 text-teal-800",
+        scale: "2025 新設 1,199 kWp；亞利桑那停車場 14.6 MWp 光電系統",
+        status: "自發自用發電量已突破 2,500 萬度（2025 永續報告書），持續擴充廠區屋頂與車棚光電。",
+        analogy: "在自家陽台和停車場頂棚裝滿太陽能板，省錢又能直接宣告 100% 在地綠電。"
+      },
+      {
+        cat: "self",
+        name: "海外營運據點在地採購（美、日、歐、中）",
+        type: "海外綠電",
+        typeColor: "bg-indigo-100 text-indigo-800",
+        scale: "海外據點 100% 再生能源（占 2025 全球綠電 57.8 億度中的約 28.4 億度）",
+        status: "2024 年起海外生產據點已達成範疇一二淨零與 100% 綠電（依當地市場購電與憑證，不能抵台灣）。",
+        analogy: "海外分公司就在當地市場買新鮮有機菜（綠電），但不能空運回來抵台灣廠的帳。"
+      }
+    ];
+
+    function renderSuppliersTable(filter = "all") {
+      const rows = filter === "all" ? suppliersData : suppliersData.filter(s => s.cat === filter);
+      document.getElementById("suppliersTableBody").innerHTML = rows.map(s => `
+        <tr class="hover:bg-slate-50/70 transition-colors">
+          <td class="px-4 py-3.5 align-top font-bold text-[#0f2b46] leading-snug">${s.name}</td>
+          <td class="px-4 py-3.5 align-top">
+            <span class="inline-block rounded-full px-2.5 py-0.5 text-[11px] font-bold ${s.typeColor}">${s.type}</span>
+          </td>
+          <td class="px-4 py-3.5 align-top text-slate-800 font-medium leading-relaxed">${s.scale}</td>
+          <td class="px-4 py-3.5 align-top text-slate-600 leading-relaxed">${s.status}</td>
+          <td class="px-4 py-3.5 align-top bg-emerald-50/35 text-emerald-950 leading-relaxed">${s.analogy}</td>
+        </tr>
+      `).join("");
+    }
+
+    document.querySelectorAll(".sfilter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sfilter-btn").forEach(b => {
+          b.className = "sfilter-btn rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 border border-slate-200 hover:bg-slate-50";
+        });
+        btn.className = "sfilter-btn rounded-full bg-[#0f2b46] px-3.5 py-1.5 text-xs font-semibold text-white";
+        renderSuppliersTable(btn.dataset.sfilter);
+      });
+    });
+    renderSuppliersTable("all");
+  </script>
+</body>
+</html>
